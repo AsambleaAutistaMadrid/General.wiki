@@ -1,4 +1,4 @@
-# Acta 26/07
+# Acta 26/07/22
 
 1. Organización de la asamblea:
 
@@ -13,7 +13,7 @@ La charla será posiblemente a mediados de Septiembre, se cotejará fecha con La
 
 4. RRSS. Tener alguna rrss alternativa. Ir subiendo cosas. Respecto a contenido para RRSS se pueden difundir recursos de autodiagnostico, listas de terapeutas y diagnósticos ❌ y ✅
 
-# Acta 5/07
+# Acta 5/07/22
 
 1. Organización de la asamblea (lo que hemos hablado ahora).
 En principio la ferro está bien. 
