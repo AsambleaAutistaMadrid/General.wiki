@@ -7,5 +7,4 @@ Recursos de autodiagnóstico:
     - Da mucho valor a los diagnosticos oficiales. 
     - Ayuda a no tener que explicar y recopilar mentalmente todos los rasgos autistas y puede usarse incluso de "diario autista".
 
-* Podcast en primera persona de experiencias de mujeres autistas adultas en castellano. Sentirse identificada con muchos de los aspectos que narran puede ser muy revelador para un autodiagnóstico en mujeres: 
-> https://www.rtve.es/play/audios/soy-mujer-soy-autista/
+* [Podcast en primera persona de experiencias de mujeres autistas adultas en castellano:](https://www.rtve.es/play/audios/soy-mujer-soy-autista/) Sentirse identificada con muchos de los aspectos que narran puede ser muy revelador para un autodiagnóstico en mujeres.
