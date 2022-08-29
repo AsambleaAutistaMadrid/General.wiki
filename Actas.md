@@ -1,4 +1,4 @@
-# Acta 25/08
+# Acta 25/08/22
 
 1. Organización de la asamblea:
 
