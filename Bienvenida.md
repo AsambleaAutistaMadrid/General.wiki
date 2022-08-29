@@ -2,12 +2,16 @@ Bienvenida/Bienvenido/Bienvenide
 
 Aquí tienes todos los recursos disponibles. Por favor, lee cuanto antes las normas y principios de la asamblea
 
-Telegram: https://t.me/+fr3Na3j5mlpkNWVk
+Si quieres acudir a la asamblea por primera vez pero prefieres una bienvenida previa personalizada con un miembro con quien quedes un poco antes de la asamblea, te de una breve explicación y te acompañe a unirte al grupo llegada la hora, por favor indícalo en el grupo de Telegram o Whatsapp (indicando si tienes preferencia de género para tu persona de bienvenida) y nos aseguraremos de que alguien te reciba.
 
-Whatsapp: https://chat.whatsapp.com/LHvfOSrvLH7AVUqKEwSEP1
+Si es tu primera asamblea y necesitas algún tipo de adaptación, indícalo también en Telegram o Whatsapp
 
-Repositorio/Wiki: https://github.com/Autiasamblea/Autiasamblea/wiki
+* Telegram: https://t.me/+fr3Na3j5mlpkNWVk
 
-Instagram: https://instagram.com/asamblea_autis
+* Whatsapp: https://chat.whatsapp.com/LHvfOSrvLH7AVUqKEwSEP1
 
-Twitter: https://twitter.com/Asambleautista
+* Repositorio/Wiki: https://github.com/Autiasamblea/Autiasamblea/wiki
+
+* Instagram: https://instagram.com/asamblea_autis
+
+* Twitter: https://twitter.com/Asambleautista
