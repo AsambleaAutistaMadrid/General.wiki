@@ -6,7 +6,7 @@ Cualquier autista puede acudir
 Cualquier autista podrá acudir a miembros de la asamblea para solicitar acompañante a citas de salud en Madrid, a través del canal https://t.me/+1ys4QaWi0jMxMWY0
 En caso de que alguien tenga disponibilidad se ofrecerá voluntarie
 
-#Asesoramiento de búsqueda de empleo
+# Asesoramiento de búsqueda de empleo
 
 Cualquier autista podrá acudir a miembros de la asamblea para solicitar ayuda con su curriculum y con entrevistas de trabajo, a través del canal https://t.me/+TrNj7d1ZXlVlMzdk
 En caso de que alguien tenga disponibilidad se ofrecerá voluntarie
