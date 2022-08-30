@@ -15,3 +15,5 @@ Si es tu primera asamblea y necesitas algún tipo de adaptación, indícalo tamb
 * Instagram: https://instagram.com/asamblea_autis
 
 * Twitter: https://twitter.com/Asambleautista
+
+![image](https://user-images.githubusercontent.com/108836642/187464496-2134d82d-ea7c-4679-be6e-1dc4f8cd4d33.png)
