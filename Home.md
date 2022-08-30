@@ -1,6 +1,8 @@
 Buenas!
-Has llegado a la wiki de la Asamblea autista de Madrid.  
-Hemos pensado que era una de las formas mas accesibles de disponibilizar un montón de información para autistas hecha por autistas.  
+Has llegado a la wiki de la Asamblea autista de Madrid. 
+Hemos pensado que era una de las formas mas accesibles de disponibilizar un montón de información para autistas hecha por autistas. 
+En las paginas de la wiki puedes encontrar recursos muy interesantes que te pueden servir para informarte de todos los aspectos que no se suelen tratar en el sistema formado por asociaciones, instituciones y mundo médico.  
+Tanto si estás en fase de plantearte si pudieras ser autista como si quieres conocer información sobre nuestra realidad o sobre maneras de poder sobrellevar la experiencia autista en un mundo neurotípico creemos que merece la pena que te des un tour por nuestra wiki.
 Somos una asamblea no mixta (autistas solo) que está intentando darle una vuelta a toda nuestra problematica y luchar por nuestros derechos.
   
 Puedes seguirnos en twitter [@Asambleaautista](https://twitter.com/Asambleautista) o en instagram [asamblea_autis](https://instagram.com/asamblea_autis).  
