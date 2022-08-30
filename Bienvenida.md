@@ -10,7 +10,7 @@ Si es tu primera asamblea y necesitas algún tipo de adaptación, indícalo tamb
 
 * Whatsapp: https://chat.whatsapp.com/LHvfOSrvLH7AVUqKEwSEP1
 
-* Repositorio/Wiki: https://github.com/Autiasamblea/Autiasamblea/wiki
+* Repositorio/Wiki: https://github.com/AsambleaAutistaMadrid/General/wiki/Bienvenida
 
 * Instagram: https://instagram.com/asamblea_autis
 
