@@ -1,8 +1,11 @@
-# [Guia de autodiagnostico de autismo para autistas en cuestionamiento](https://docs.google.com/document/d/1Ksa-YqHXeAw8Fdvcu0Wb7_esIhE1_VqV9OQOKFNkTf4/):  
+# [Guia de autodiagnostico de autismo para autistas en cuestionamiento](https://docs.google.com/document/d/1Ksa-YqHXeAw8Fdvcu0Wb7_esIhE1_VqV9OQOKFNkTf4/)  
 Este documento es una herramienta escrita por la Asamblea Autista de Madrid para el autoconocimiento y la recopilación de todos los rasgos "divergentes" o "autistas".  
 - Da mucho valor a los diagnosticos oficiales.  
 - Ayuda a no tener que explicar y recopilar mentalmente todos los rasgos autistas y puede usarse incluso de "diario autista".  
 
+***
+
 # [Diversos tests sobre autismo](https://embrace-autism.com/autism-tests/)
 
-# [Podcast en primera persona de experiencias de mujeres autistas adultas en castellano](https://www.rtve.es/play/audios/soy-mujer-soy-autista/): Sentirse identificade con muchos de los aspectos que narran puede ser muy revelador para un autodiagnóstico
+# [Podcast en primera persona de experiencias de mujeres autistas adultas en castellano](https://www.rtve.es/play/audios/soy-mujer-soy-autista/):  
+Sentirse identificade con muchos de los aspectos que narran puede ser muy revelador para un autodiagnóstico
