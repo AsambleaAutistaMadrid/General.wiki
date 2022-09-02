@@ -1,0 +1,3 @@
+Puedes seguirnos en twitter [@Asambleautista](https://twitter.com/Asambleautista) o en instagram [@asamblea_autis](https://instagram.com/asamblea_autis).  
+Si quieres hacer cosas con nosotres tambien puedes entrar en nuestro [grupo de telegram](https://t.me/+fr3Na3j5mlpkNWVk) o hablar con nosotres por nuestros canales.  
+![Logo de la asamblea autista de Madrid](https://github.com/Autiasamblea/Autiasamblea/blob/b722cc5ddd267d9090683ce92ad208c7f9ab8db1/logo-asamblea-autista.jpg)
