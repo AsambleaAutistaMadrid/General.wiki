@@ -6,6 +6,7 @@ Intentaremos seleccionar salas de reunión donde haya menos eco para las reunion
 # Visuales
 Si consideras que necesitarías algún tipo de adaptación visual. Por favor, comunicalo a la asamblea o a tu persona facilitadora para buscar una solución. 
 # Sociales
+- La bienvenida es la principal adaptación. Puedes solicitar que una persona (une facilitadore) quede contigo antes de la primera asamblea a la que vayas a ir para explicarte sobre la asamblea y te acompañe durante esta. Podrás acudir a tu facilitadore durante la asamblea a cualquier dificultad que tengas.
 - En el caso en los que tengas dificultades para interactuar en la asamblea o para seguir las dinamicas asamblearias puedes acudir a une facilitadore para que te ayude o preguntar en alto tus dudas.  
 - Estamos utilizando reuniones telemáticas para que cualquiera pueda estar en la asamblea a distancia. 
 - Si tienes problemas con las reuniones telemáticas, hay un mecanismo que puede ayudar. Los puntos del dia estarán disponibles algunos dias antes de la asamblea y se pueden mandar sugerencias al correo de la asamblea (con un asunto como "Sugerencias Asamblea DD/MM/AAAA") o directamente al grupo de telegram. Queremos que cualquiera pueda aportar aunque sea de forma asíncrona.  
