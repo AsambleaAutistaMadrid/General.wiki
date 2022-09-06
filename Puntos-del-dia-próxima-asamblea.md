@@ -4,6 +4,7 @@ Puntos del día propuestos, basados en el último acta:
 
 ## Organización de la asamblea:
 Coordinación con la ferro (Patri se encargaba), confirmarlo
+
 La wiki ya tiene algunos contenidos, cualquiera puede editarla y dar feedback sobre lo ya rellenado. Hay un subgrupo de Telegram de wiki donde sois bienvenides si queréis editar o proponer contenidos
 
 ## Actividades:
@@ -20,4 +21,5 @@ La wiki ya tiene algunos contenidos, cualquiera puede editarla y dar feedback so
 ## Tesorería
 Ir haciendo una caja poco a poco. Con pegatinas y tal y en la charlas pedir aportes. Averiguar cómo adquirir bandera del orgullo autista.
 
-## RRSS. Tener alguna rrss alternativa. Ir subiendo cosas. 
+## RRSS
+Tener alguna rrss alternativa. Ir subiendo cosas. 
