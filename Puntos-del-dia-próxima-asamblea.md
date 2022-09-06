@@ -17,6 +17,7 @@ La wiki ya tiene algunos contenidos, cualquiera puede editarla y dar feedback so
 * Apoyo individual: Acompañamientos a salud mental o general, asesoramiento de curriculum/entrevistas, apoyo al autodiagnóstico. Ya se ha subido a la wiki y se han creado grupos de Telegram a los que os podéis unir según lo que os interese. Otras ideas de apoyo son bienvenidas 
 * Visitas a asociaciones a ver que andan haciendo: Por determinar
 
-## Tesorería: ir haciendo una caja poco a poco. Con pegatinas y tal y en la charlas pedir aportes. Averiguar cómo adquirir bandera del orgullo autista.
+## Tesorería
+Ir haciendo una caja poco a poco. Con pegatinas y tal y en la charlas pedir aportes. Averiguar cómo adquirir bandera del orgullo autista.
 
 ## RRSS. Tener alguna rrss alternativa. Ir subiendo cosas. 
