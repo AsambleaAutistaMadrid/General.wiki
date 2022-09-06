@@ -2,7 +2,7 @@
 Este documento es una herramienta escrita por la Asamblea Autista de Madrid para el autoconocimiento y la recopilación de todos los rasgos "divergentes" o "autistas".  
 - Da mucho valor a los diagnosticos oficiales.  
 - Ayuda a no tener que explicar y recopilar mentalmente todos los rasgos autistas y puede usarse incluso de "diario autista".  
-
+Si necesitas ayuda entra en el siguiente grupo => [Telegram](https://t.me/+Dn1zHF63pPAxMmU0)
 ***
 
 # [Diversos tests sobre autismo](https://embrace-autism.com/autism-tests/)
