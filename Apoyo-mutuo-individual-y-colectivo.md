@@ -3,17 +3,17 @@ El ultimo domingo de cada mes tendremos una terapia de grupo para compartir expe
 Cualquier autista puede acudir
 
 # Acompañamiento de salud
-Cualquier autista podrá acudir a miembros de la asamblea para solicitar acompañante a citas de salud en Madrid, a través del canal https://t.me/+1ys4QaWi0jMxMWY0
+Cualquier autista podrá acudir a miembros de la asamblea para solicitar acompañante a citas de salud en Madrid, a través del canal [Telegram](https://t.me/+1ys4QaWi0jMxMWY0)
 
 En caso de que alguien tenga disponibilidad se ofrecerá voluntarie
 
 # Asesoramiento al autodiagnóstico
-Cualquier persona que esté en proceso de autodiagnóstico de autismo podrá acudir a miembros de la asamblea para solicitar asesoramiento, a través del canal [PENDIENTE] 
+Cualquier persona que esté en proceso de autodiagnóstico de autismo podrá acudir a miembros de la asamblea para solicitar asesoramiento, a través del canal [Telegram](https://t.me/+Dn1zHF63pPAxMmU0) 
 
 En caso de que alguien tenga disponibilidad se ofrecerá voluntarie
 
 # Asesoramiento de búsqueda de empleo
 
-Cualquier autista podrá acudir a miembros de la asamblea para solicitar ayuda con su curriculum y con entrevistas de trabajo, a través del canal https://t.me/+TrNj7d1ZXlVlMzdk
+Cualquier autista podrá acudir a miembros de la asamblea para solicitar ayuda con su curriculum y con entrevistas de trabajo, a través del canal [Telegram](https://t.me/+TrNj7d1ZXlVlMzdk)
 
 En caso de que alguien tenga disponibilidad se ofrecerá voluntarie
