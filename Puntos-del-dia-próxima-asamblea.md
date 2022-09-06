@@ -18,9 +18,9 @@ La wiki ya tiene algunos contenidos, cualquiera puede editarla y dar feedback so
 * Pegatinas, fanzines: Auri pregunta presupuesto. 
 * Taller de carteles para el 8-oct, ya se ha preguntado en RRSS sobre lemas y se ha discutido en Telegram, decidir como implementarlo
 * Apoyo individual: Ya se ha subido a la wiki y se han creado grupos de Telegram a los que os podéis unir según lo que os interese. Otras ideas de apoyo son bienvenidas 
->**Acompañamientos a salud mental o general 
->**Asesoramiento de curriculum/entrevistas
->**Apoyo al autodiagnóstico
+ * >Acompañamientos a salud mental o general 
+ * >Asesoramiento de curriculum/entrevistas
+ * >Apoyo al autodiagnóstico
 * Visitas a asociaciones a ver que andan haciendo: Por determinar
 
 ## Tesorería
