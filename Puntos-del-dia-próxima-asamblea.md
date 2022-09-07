@@ -11,12 +11,12 @@ La wiki ya tiene algunos contenidos, cualquiera puede editarla y dar feedback so
 
 ## Actividades:
 * Se decide hacer apoyo mutuo los últimos domingos de cada mes para tener una fecha determinada que subir a redes 
-* Protocolo de adaptación, Jorge se encarga de subirlo a la wiki. 
+* Protocolo de adaptación--> Subido a la wiki
 * Hacer folleto para repartir en clínicas, universidades --> poco a poco. 
-* Charla: se pospone hasta hablar con la ferro y concretar fecha 
+* Charla: se pospone hasta hablar con la ferro y concretar fecha--> Aprovechar el tirón de la concentración? Tener una fecha posterior a la concentración y anunciar la fecha allí con flyers?
 * Quedadas para conocernos --> Se concretará rango de fechas
 * Pegatinas, fanzines: Auri pregunta presupuesto. 
-* Taller de carteles para el 8-oct, ya se ha preguntado en RRSS sobre lemas y se ha discutido en Telegram, decidir como implementarlo
+* Taller de carteles para el 8-oct, ya se ha preguntado en RRSS sobre lemas y se ha discutido en Telegram, decidir como implementarlo. ¿Hacer un decálogo de demandas?
 * Apoyo individual: Ya se ha subido a la wiki y se han creado grupos de Telegram a los que os podéis unir según lo que os interese. Otras ideas de apoyo son bienvenidas 
   >Acompañamientos a salud mental o general
 
