@@ -19,6 +19,7 @@ Para organizar el texto por niveles y secciones se usa lo siguiente:
 # sección  => \#
 ## subsección  => \#\#
 ### subsubsección => \#\#\# 
+Se pueden usar tantas almohadillas como se requiera => \#\#\#\#\#\#\# 
 
 Listas no ordenadas: => **\***, **\-** o **\+** para cada elemento:
 * Elemento 1 => \*
