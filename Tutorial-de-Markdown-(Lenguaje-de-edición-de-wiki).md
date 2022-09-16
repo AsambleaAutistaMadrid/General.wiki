@@ -52,6 +52,7 @@ Para poner imagenes se usa => **\![Alt text o texto de la imagen\]\(Link de la i
 Ejemplo:  
 ![Texto de la imagen/alt text](https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Markdown-mark.svg/120px-Markdown-mark.svg.png)  
 
+Para poner direcciones de email <test@email.com> => \<test@email.com\>
 
 Para separar secciones manualmente se usa **\*\*\*** o **\-\-\-**
 Ejemplo:  
