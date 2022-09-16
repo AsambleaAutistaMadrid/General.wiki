@@ -38,7 +38,7 @@ Y se pueden combinar
   - Elemento no numerado 1
   * Elemento no numerado 2
 
-Para citar texto se usa => \>
+Para citar texto se usa => **\>**
 > Cita  
 >> Subcita 2
 >>> Sub sub cita 3
@@ -47,22 +47,15 @@ Para enlazar cosas => \[Link con texto\]\(url de la cosa\)
 [Texto del link local a la página principal](Home) 
 [Texto del link local a un video de youtube](https://www.youtube.com/watch?v=dQw4w9WgXcQ)    
   
-Para separar secciones manualmente se usa \*\*\* o \-\-\-
-Ejemplo:
+Para separar secciones manualmente se usa **\*\*\*** o **\-\-\-**
+Ejemplo:  
 ***
-Para poner imagenes se usa \![Alt text o texto de la imagen\]\(Link de la imagen \)  
-Ejemplo:
+Para poner imagenes se usa => **\![Alt text o texto de la imagen\]\(Link de la imagen \)**  
+Ejemplo:  
 ![Texto de la imagen/alt text](https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Markdown-mark.svg/120px-Markdown-mark.svg.png)  
 
-Formatear el texto
-**texto en negrita** __texto en negrita con barrabajas__ =>  \*\*texto en negrita\*\* o \-\-texto en negrita\-\-
-_texto en cursiva_  => \* texto en cursiva \* o \- texto en cursiva \-
-`formato código de una linea`  
-```
-formato 
-código 
-multilinea
-monoespaciado
-```
-
-
+Para formatear el texto:
+- Negrita: **Ejemplo 1** __Ejemplo 2__  =>  \*\*Ejemplo 1\*\* o \_\_Ejemplo 2\_\_
+- Cursiva: _texto en cursiva_  => \*Ejemplo 1\* o \_Ejemplo 2\_
+- Monoespaciado: `Ejemplo 1` => \`Ejemplo 1\`  
+- Tachado: ~Ejemplo 1~ => \~Ejemplo 1\~
