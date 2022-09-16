@@ -16,6 +16,8 @@ Hemos tenido que echar echar a una persona, la mayoria ha estado de acuerdo a po
 Lo que parece claro es que tiene que haber un protocolo, por ejemplo un formulario a aceptar al incorporarse al grupo, baneos temporales, o echar del grupo de Telegram pero no del colectivo. Se le puede dar una oportunidad de volver si admite y entiende lo que ha hecho mal
 Podemos añadir en los principios de la asamblea que habrá una serie de acciones que pueden condicionar la participación en el colectivo llegando incluso a ser motivo de expulsión
 La proxima vez se podrá eliminar temporalmente del grupo mientras se vota si se le expulsa si incumple los principios
+Kiwi, Auri, Aris, se ofrecen como moderadores y hablarán por privado con las personas que potencialmente se salten los principios de la asamblea
+Aris se queda el punto de hacer el formulario, necesita los datos para acceder al gmail de la asamblea
 
 2. Actividades:
 
