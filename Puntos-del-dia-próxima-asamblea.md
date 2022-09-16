@@ -53,4 +53,5 @@ Podemos hacer carteles individuales con papel y cartón y podemos hacer un brain
 Ir haciendo una caja poco a poco. Con pegatinas y tal y en la charlas pedir aportes. Averiguar cómo adquirir bandera del orgullo autista.
 
 ## RRSS
-Tener alguna rrss alternativa. Ir subiendo cosas. 
+Tener alguna rrss alternativa. Ir subiendo cosas. No meterse en mierda con la cuenta de la asamblea. ¿Queremos provocar a los padres azules?
+¿Podemos hacer Tik Tok? Nadie se ofrece
