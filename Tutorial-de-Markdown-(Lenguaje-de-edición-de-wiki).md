@@ -44,6 +44,9 @@ Para citar texto se usa => **\>**
 >> Subcita 2
 >>> Sub sub cita 3
 
+Enlaces a cosas:  
+Para separar secciones manualmente se usa **\*\*\*** o **\-\-\-**
+
 Para usar urls y enlazar cosas => \[Link con texto\]\(url de la cosa\) 
 [Texto del link local (Interno a la wiki) a la página principal](Home) 
 [Texto del link externo a la wiki a un video de youtube](https://www.youtube.com/watch?v=dQw4w9WgXcQ)    
@@ -52,9 +55,9 @@ Para poner imagenes se usa => **\![Alt text o texto de la imagen\]\(Link de la i
 Ejemplo:  
 ![Texto de la imagen/alt text](https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Markdown-mark.svg/120px-Markdown-mark.svg.png)  
 
-Para poner direcciones de email <test@email.com> => \<test@email.com\>
+Para poner direcciones de email en github se escribe literal => test@email.com
 
-Para separar secciones manualmente se usa **\*\*\*** o **\-\-\-**
+
 Ejemplo:  
 ***
 
