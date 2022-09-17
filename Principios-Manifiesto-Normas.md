@@ -11,3 +11,12 @@ La asamblea es exclusiva para autistas, siendo posible hacer actividades mixtas 
 
 ## 4. Autogestionada: 
 Somos independientes de cualquier institución, médica o gubernamental, y la asamblea se financia y se sustenta por sí misma. Lo cual se hace para evitar tener que dar explicaciones o rendir cuentas a instituciones que no nos representan ni nos entienden, que nos exigen validación a través de psicologues y psiquiatras de forma paternalista, y que no les interesa que existan colectivos autistas independientes y libres.
+
+## Consecuencias de incumplimiento
+
+El incumplimiento de los principios de la asamblea en cualquier acción puede conllevar limitaciones a la hora de participar en la asamblea.
+Las limitaciones pueden ser:
+- expulsión temporal de los canales de comunicación o de la propia asamblea
+- expulsión permanente de la asamblea
+
+En el caso de la expulsión temporal se puede dar la oportunidad de volver si se admite y se entiende la razón de la expulsión.
