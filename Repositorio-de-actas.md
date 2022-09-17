@@ -6,11 +6,11 @@ Coordinación con la ferro (Patri se encargaba) Se aceptan los principios básic
 Hemos tenido que echar echar a una persona, la mayoria ha estado de acuerdo a posteriori en haberlo echado por la provocación que ha supuesto, machismo, NBfobia, con intención de hacer daño. ¿Sistema de strikes? Parece que ha sido lo suficientemente grave para haber tomado una acción definitiva Lo que parece claro es que tiene que haber un protocolo, por ejemplo un formulario a aceptar al incorporarse al grupo, baneos temporales, o echar del grupo de Telegram pero no del colectivo. Se le puede dar una oportunidad de volver si admite y entiende lo que ha hecho mal Podemos añadir en los principios de la asamblea que habrá una serie de acciones que pueden condicionar la participación en el colectivo llegando incluso a ser motivo de expulsión La proxima vez se podrá eliminar temporalmente del grupo mientras se vota si se le expulsa si incumple los principios Kiwi, Auri, Aris, se ofrecen como moderadores y hablarán por privado con las personas que potencialmente se salten los principios de la asamblea Aris se queda el punto de hacer el formulario, necesita los datos para acceder al gmail de la asamblea
 
 2. Actividades:
-Se decide hacer apoyo mutuo los últimos domingos de cada mes para tener una fecha determinada que subir a redes. El proximo Domingo 24 de septiembre hay apoyo mutuo
+Se decide hacer apoyo mutuo los últimos domingos de cada mes para tener una fecha determinada que subir a redes. El proximo Domingo 25 de septiembre hay apoyo mutuo
 
 Protocolo de adaptación, Jorge lo ha completado en la wiki, leerlo. Ha añadido un apartado de bienvenida previa a la asamblea. Isaac va a añadir en la wiki temas de apoyo para personas no verbales. Podemos hacer un taller de lengua de signos porque ella conoce una persona que lo puede impartir, ella habla con la persona.
 
-Kiwi se queda el punto de hacer el cartel para el apoyo mutuo del domingo 24 de Septiembre y posteriores Auri se queda el punto de hacer un nuevo cartel de llamada a la asamblea (sin su número) y el grupo de bienvenida
+Kiwi se queda el punto de hacer el cartel para el apoyo mutuo del domingo 25 de Septiembre y posteriores Auri se queda el punto de hacer un nuevo cartel de llamada a la asamblea (sin su número) y el grupo de bienvenida
 
 La bienvenida se basa en resumir la actividad y principios de la asamblea a los nuevos para cerciorarse de que están alineades y en contexto, es una adaptación social para personas a las que le pueda saturar una dinámica asamblearia. Se subirán los puntos del dia antes para que se pueda editar en la wiki o pedir a alguien que los añada #SugerenciaASAMBLEA
 
