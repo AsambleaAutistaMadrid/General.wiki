@@ -1,4 +1,4 @@
-##*Presentación*
+## **Presentación**  
 Aqui vamos a aprender los elementos que sirven para editar markdown. \
 Para cualquier duda, en la sección de edición hay un simbolo de "?" \
 en el que se pueden consultar estos elementos. \
@@ -9,7 +9,7 @@ y de convertir a otros formatos puesto que es un estandar. Y por supuesto, \
 es super accesible que es lo principal de esto. Y si te sabes como funcionan \
 los simbolos de edición no necesitas estar pulsando botones para editarlo.
 
-##**Saltos de linea**
+## **Saltos de linea**
 Voy a explicar los principales elementos visualmente.   
 Primero, para escribir es sencillo. Como en cualquier block de notas. \
 Pero la pregunta principal es: "¿Como se hacen los saltos de linea?". \
@@ -49,7 +49,8 @@ Para citar texto se usa => **\>**
 
 ## Enlaces a recursos  
 Para separar secciones manualmente se usa **\*\*\*** o **\-\-\-**
-
+Ejemplo:
+***
 Para usar urls y enlazar cosas => \[Link con texto\]\(url de la cosa\)  
 [Texto del link local (Interno a la wiki) a la página principal](Home)  
 [Texto del link externo a la wiki a un video de youtube](https://www.youtube.com/watch?v=dQw4w9WgXcQ)    
