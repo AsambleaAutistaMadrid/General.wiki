@@ -1,3 +1,4 @@
+##*Presentación*
 Aqui vamos a aprender los elementos que sirven para editar markdown. \
 Para cualquier duda, en la sección de edición hay un simbolo de "?" \
 en el que se pueden consultar estos elementos. \
@@ -8,6 +9,7 @@ y de convertir a otros formatos puesto que es un estandar. Y por supuesto, \
 es super accesible que es lo principal de esto. Y si te sabes como funcionan \
 los simbolos de edición no necesitas estar pulsando botones para editarlo.
 
+##**Saltos de linea**
 Voy a explicar los principales elementos visualmente.   
 Primero, para escribir es sencillo. Como en cualquier block de notas. \
 Pero la pregunta principal es: "¿Como se hacen los saltos de linea?". \
@@ -15,6 +17,7 @@ Hay dos maneras:
 La primera es dejar **DOS** espacios al final de una linea \  
 La segunda es usar una barra invertida al final de la linea separada por Un espacio => **\\**  
 
+## **Organización del texto**
 Para organizar el texto por niveles y secciones se usa lo siguiente:
 # sección  => \#
 ## subsección  => \#\#
@@ -44,7 +47,7 @@ Para citar texto se usa => **\>**
 >> Subcita 2
 >>> Sub sub cita 3
 
-Enlaces a cosas:  
+## Enlaces a recursos  
 Para separar secciones manualmente se usa **\*\*\*** o **\-\-\-**
 
 Para usar urls y enlazar cosas => \[Link con texto\]\(url de la cosa\)  
@@ -57,11 +60,9 @@ Ejemplo:
 
 Para poner direcciones de email en github se escribe literal => test@email.com
 
-
-Ejemplo:  
 ***
 
-Para formatear el texto:
+## *Formato de texto**
 - Negrita: **Ejemplo 1** __Ejemplo 2__  =>  \*\*Ejemplo 1\*\* o \_\_Ejemplo 2\_\_
 - Cursiva: _texto en cursiva_  => \*Ejemplo 1\* o \_Ejemplo 2\_
 - Monoespaciado: `Ejemplo 1` => \`Ejemplo 1\`  
