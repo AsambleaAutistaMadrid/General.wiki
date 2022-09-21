@@ -63,7 +63,7 @@ Para poner direcciones de email en github se escribe literal => test@email.com
 
 ***
 
-## *Formato de texto**
+## **Formato de texto**
 - Negrita: **Ejemplo 1** __Ejemplo 2__  =>  \*\*Ejemplo 1\*\* o \_\_Ejemplo 2\_\_
 - Cursiva: _texto en cursiva_  => \*Ejemplo 1\* o \_Ejemplo 2\_
 - Monoespaciado: `Ejemplo 1` => \`Ejemplo 1\`  
