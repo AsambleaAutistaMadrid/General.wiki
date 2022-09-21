@@ -47,8 +47,8 @@ Para citar texto se usa => **\>**
 Enlaces a cosas:  
 Para separar secciones manualmente se usa **\*\*\*** o **\-\-\-**
 
-Para usar urls y enlazar cosas => \[Link con texto\]\(url de la cosa\) 
-[Texto del link local (Interno a la wiki) a la página principal](Home) 
+Para usar urls y enlazar cosas => \[Link con texto\]\(url de la cosa\)  
+[Texto del link local (Interno a la wiki) a la página principal](Home)  
 [Texto del link externo a la wiki a un video de youtube](https://www.youtube.com/watch?v=dQw4w9WgXcQ)    
   
 Para poner imagenes se usa => **\![Alt text o texto de la imagen\]\(Link de la imagen \)**  
