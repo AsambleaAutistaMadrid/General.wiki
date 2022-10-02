@@ -1,3 +1,35 @@
+# Acta 02/10/22
+
+PUNTOS DEL DÍA:
+
+## Contexto sobre la concentración
+
+No ha habido transparencia. No hay horarios, ponentes, información, normas. Se ha hecho daño a personas anteriormente implicadas. Se han formado varios subgrupos y ahora les están acusando de radicales etc. Hay bulos sobre las personas escindidas. Hubo movida en Twitter por el tema carteles, van a culpar de cualquier cosa que suene radical a la escisión, que son los que se han marcado desde dentro como extremistas. Ahora Comunidad Autista ha sido recuperada por sus autores originales y se ha generado otra cuenta llamada Encuentro Autista, más moderada. Alguien de la asamblea (P) sabe que hay madres azules implicadas en la organización, le consta. Comunidad Autista era una cuenta que iba rulando y ahora se la ha quedado una persona. Se ha contactado desde la Asamblea por Instagram, nos dejan hacer una zona de cuidados, pero no nos dejan hablar con el micrófono. Finalmente no han hecho difusión del taller de carteles como les pedimos. Nos presentaremos con pancartas y no la liamos. A posteriori indicaremos por redes nuestras impresiones, cosas buenas, cosas a mejorar, etc.
+
+## Organización de la asamblea
+
+Coordinación con la ferro (limpieza, asamblea, llaves). Organización de las responsabilidades en la asamblea. Grupo de debate (manifiesto para el 8 Oct, objetivos). Sistema de strikes. Grupo de bienvenida. Protocolo de adaptaciones Isaac va a añadir en la wiki temas de apoyo para personas no verbales.
+
+Actividades fijas: Apoyo mutuo los últimos domingos de cada mes (hacer un grupo de telegram para ello y hacer apoyo individual ahí?). Taller de lengua de signos en el futuro. Cartel para la asamblea. Grupo de Apoyo al autodiagnóstico. Acompañamientos a salud mental o general. Asesoramiento de curriculum/entrevistas. Grupo de autodefensa.
+
+Actividades puntuales: Taller carteles, zona de cuidados, hucha para el 8 octubre. Qué hacer con la participación de supuestos profesionales. Folleto para repartir en clínicas, universidades --> poco a poco.
+
+Charla: se pospone hasta hablar con la ferro y concretar fecha--> Aprovechar el tirón de la concentración? Tener una fecha posterior a la concentración y anunciar la fecha allí con flyers?--> Pendiente resurrección Patri
+
+Quedadas para conocernos (among us XD) --> Se concretará rango de fechas
+
+Pegatinas, chapas, fanzines, camisetas, etc.: buscar como hacerlo.
+
+Visitas a asociaciones a ver que andan haciendo: Por determinar
+
+## Tesorería
+
+Ir haciendo una caja poco a poco. Con pegatinas y tal y en la charlas pedir aportes. Averiguar cómo adquirir bandera del orgullo autista. Ya empieza a haber algunos gastos, pequeña cuota voluntaria?
+
+## RRSS
+
+Pedir difusión.
+
 # Acta 16/09/22
 
 1. Organización de la asamblea:
