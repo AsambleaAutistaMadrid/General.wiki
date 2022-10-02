@@ -38,7 +38,7 @@ Visitas a asociaciones a ver que andan haciendo: Por determinar
 
 ## Tesorería
 
-Ir haciendo una caja poco a poco. Con pegatinas y tal y en la charlas pedir aportes. Averiguar cómo adquirir bandera del orgullo autista. Ya empieza a haber algunos gastos, pequeña cuota voluntaria?. Tejidos Paredes tiene una sección de telas retales y outlet y podríamos comprar telas para confeccionarlas
+Ir haciendo una caja poco a poco. Con pegatinas y tal y en la charlas pedir aportes. Averiguar cómo adquirir bandera del orgullo autista. Ya empieza a haber algunos gastos, pequeña cuota voluntaria?. Tejidos Paredes tiene una sección de telas retales y outlet y podríamos comprar telas para confeccionarlas. Se puede bocetar un diseño y votar sobre la propuesta, indicando unas medidas y un patrón de diseño. 
 
 ## RRSS
 
