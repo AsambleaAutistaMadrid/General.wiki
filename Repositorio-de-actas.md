@@ -42,7 +42,7 @@ Ir haciendo una caja poco a poco. Con pegatinas y tal y en la charlas pedir apor
 
 ## RRSS
 
-Pedir difusión.
+Pedir difusión. Darle retuis, darle likes, darle amor, contestad, interactuad. 
 
 # Acta 16/09/22
 
