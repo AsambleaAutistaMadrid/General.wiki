@@ -1,7 +1,5 @@
 # Acta 02/10/22
 
-PUNTOS DEL DÍA:
-
 ## Concentración
 
 Llevamos pancartas, vamos sacando fotos y videos, hacemos la zona de cuidados , nos ponemos por ejemplo un pañuelo blanco/amarillo para identificarnos en la zona de cuidados. Mejor llevar mascarilla. En el grupo de debate se va a hablar de temas de concentración a posteriori, para difundir cuando sea adecuado.
