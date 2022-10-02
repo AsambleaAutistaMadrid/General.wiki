@@ -2,19 +2,37 @@
 
 PUNTOS DEL DÍA:
 
+## Concentración
+
+Llevamos pancartas, vamos sacando fotos y videos, hacemos la zona de cuidados , nos ponemos por ejemplo un pañuelo blanco/amarillo para identificarnos en la zona de cuidados. Mejor llevar mascarilla. En el grupo de debate se va a hablar de temas de concentración a posteriori, para difundir cuando sea adecuado.
+
 ## Organización de la asamblea
 
-Coordinación con la ferro (limpieza, asamblea, llaves). Organización de las responsabilidades en la asamblea. Grupo de debate (manifiesto para el 8 Oct, objetivos). Sistema de strikes. Grupo de bienvenida. Protocolo de adaptaciones Isaac va a añadir en la wiki temas de apoyo para personas no verbales.
+Coordinación con La Ferro (limpieza, asamblea, llaves). 
+Organización de las responsabilidades en la asamblea. 
+Grupo de debate (manifiesto para el 8 Oct, objetivos). 
+Sistema de strikes--> Puede haber un grupo de purgatorio donde se hagan interventions recordando las normas de la asamblea. Se comenta que la persona podría reportar spam al añadirle al grupo. Puede haber restricciones de abrir conversaciones cuando te reportan spams. Kiwi y Aris comentan hacer un formulario a aceptar al entrar
+Grupo de bienvenida. 
+Protocolo de adaptaciones Isaac va a añadir en la wiki temas de apoyo para personas no verbales. Pendiente
 
-Actividades fijas: Apoyo mutuo los últimos domingos de cada mes (hacer un grupo de telegram para ello y hacer apoyo individual ahí?). Taller de lengua de signos en el futuro. Cartel para la asamblea. Grupo de Apoyo al autodiagnóstico. Acompañamientos a salud mental o general. Asesoramiento de curriculum/entrevistas. Grupo de autodefensa.
+Actividades fijas: 
+Apoyo mutuo los últimos domingos de cada mes (hacer un grupo de telegram para ello y hacer apoyo individual ahí?). 
+Taller de lengua de signos en el futuro. 
+Cartel para la asamblea nuevo con las RRSS
+Grupo de Apoyo al autodiagnóstico. Está yendo muy bien, ha habido hasta tres sesiones y la guia de autodiagnóstico tiene muy buena acogida 
+Acompañamientos a salud mental o general. 
+Asesoramiento de curriculum/entrevistas. 
+Grupo de autodefensa contra misautismia y acoso en redes, respaldando como grupo a las personas afectadas desde la asamblea.
 
-Actividades puntuales: Taller carteles, zona de cuidados, hucha para el 8 octubre. Qué hacer con la participación de supuestos profesionales. Folleto para repartir en clínicas, universidades --> poco a poco.
+Actividades puntuales: Taller carteles, zona de cuidados, hucha para el 8 octubre --> Carteles hechos. Se pueden hacer pegatinas y venderlas, y también se pueden vender los tapones de los oídos. Añadir en las pegatinas las @insta y @tuiter
+Qué hacer con la participación de supuestos profesionales. --> Hablado en la parte privada de la asamblea 
+Folleto para repartir en clínicas, universidades --> poco a poco.
 
-Charla: se pospone hasta hablar con la ferro y concretar fecha--> Aprovechar el tirón de la concentración? Tener una fecha posterior a la concentración y anunciar la fecha allí con flyers?--> Pendiente resurrección Patri
+Charla: se pospone hasta hablar con la ferro y concretar fecha con P
 
-Quedadas para conocernos (among us XD) --> Se concretará rango de fechas
+Quedadas para conocernos (among us XD) --> Se concretará rango de fechas, aunque en realidad puede que baste con la concentración del 8 Oct
 
-Pegatinas, chapas, fanzines, camisetas, etc.: buscar como hacerlo.
+Pegatinas, chapas, fanzines, camisetas: Se pueden diseñar mas cosas gráficas y combinar los contenidos. La se añade a Ki y Au en la subcomisión de RRSS. Los fanzines son muy útiles para distribuir y para transmitir un mensaje, se pueden incluso vender en ferias, repartir, etc
 
 Visitas a asociaciones a ver que andan haciendo: Por determinar
 
@@ -31,7 +49,7 @@ Pedir difusión.
 1. Organización de la asamblea:
 Coordinación con la ferro (Patri se encargaba) Se aceptan los principios básicos a falta de desarrollarlos mejor La wiki ya tiene algunos contenidos, cualquiera puede editarla y dar feedback sobre lo ya rellenado
 
-Hemos tenido que echar echar a una persona, la mayoria ha estado de acuerdo a posteriori en haberlo echado por la provocación que ha supuesto, machismo, NBfobia, con intención de hacer daño. ¿Sistema de strikes? Parece que ha sido lo suficientemente grave para haber tomado una acción definitiva Lo que parece claro es que tiene que haber un protocolo, por ejemplo un formulario a aceptar al incorporarse al grupo, baneos temporales, o echar del grupo de Telegram pero no del colectivo. Se le puede dar una oportunidad de volver si admite y entiende lo que ha hecho mal Podemos añadir en los principios de la asamblea que habrá una serie de acciones que pueden condicionar la participación en el colectivo llegando incluso a ser motivo de expulsión La proxima vez se podrá eliminar temporalmente del grupo mientras se vota si se le expulsa si incumple los principios Kiwi, Auri, Aris, se ofrecen como moderadores y hablarán por privado con las personas que potencialmente se salten los principios de la asamblea Aris se queda el punto de hacer el formulario, necesita los datos para acceder al gmail de la asamblea
+Hemos tenido que echar echar a una persona, la mayoría ha estado de acuerdo a posteriori en haberlo echado por la provocación que ha supuesto, machismo, NBfobia, con intención de hacer daño. ¿Sistema de strikes? Parece que ha sido lo suficientemente grave para haber tomado una acción definitiva Lo que parece claro es que tiene que haber un protocolo, por ejemplo un formulario a aceptar al incorporarse al grupo, baneos temporales, o echar del grupo de Telegram pero no del colectivo. Se le puede dar una oportunidad de volver si admite y entiende lo que ha hecho mal Podemos añadir en los principios de la asamblea que habrá una serie de acciones que pueden condicionar la participación en el colectivo llegando incluso a ser motivo de expulsión La proxima vez se podrá eliminar temporalmente del grupo mientras se vota si se le expulsa si incumple los principios Kiwi, Auri, Aris, se ofrecen como moderadores y hablarán por privado con las personas que potencialmente se salten los principios de la asamblea Aris se queda el punto de hacer el formulario, necesita los datos para acceder al gmail de la asamblea
 
 2. Actividades:
 Se decide hacer apoyo mutuo los últimos domingos de cada mes para tener una fecha determinada que subir a redes. El proximo Domingo 25 de septiembre hay apoyo mutuo
