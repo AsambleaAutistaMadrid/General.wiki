@@ -26,13 +26,13 @@ Taller de carteles para el 8-oct, ya se ha preguntado en RRSS sobre lemas y se h
 
 Apoyo individual: Ya se ha subido a la wiki y se han creado grupos de Telegram a los que os podéis unir según lo que os interese. Otras ideas de apoyo son bienvenidas
 
-Acompañamientos a salud mental o general
+> Acompañamientos a salud mental o general
 
-Asesoramiento de curriculum/entrevistas
+> Asesoramiento de curriculum/entrevistas
 
-Apoyo al autodiagnóstico
+> Apoyo al autodiagnóstico
 
-¿Grupo de apoyo emocional?
+> ¿Grupo de apoyo emocional?
 
 Visitas a asociaciones a ver que andan haciendo: Por determinar
 Tesorería
