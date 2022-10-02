@@ -2,10 +2,6 @@
 
 PUNTOS DEL DÍA:
 
-## Contexto sobre la concentración
-
-No ha habido transparencia. No hay horarios, ponentes, información, normas. Se ha hecho daño a personas anteriormente implicadas. Se han formado varios subgrupos y ahora les están acusando de radicales etc. Hay bulos sobre las personas escindidas. Hubo movida en Twitter por el tema carteles, van a culpar de cualquier cosa que suene radical a la escisión, que son los que se han marcado desde dentro como extremistas. Ahora Comunidad Autista ha sido recuperada por sus autores originales y se ha generado otra cuenta llamada Encuentro Autista, más moderada. Alguien de la asamblea (P) sabe que hay madres azules implicadas en la organización, le consta. Comunidad Autista era una cuenta que iba rulando y ahora se la ha quedado una persona. Se ha contactado desde la Asamblea por Instagram, nos dejan hacer una zona de cuidados, pero no nos dejan hablar con el micrófono. Finalmente no han hecho difusión del taller de carteles como les pedimos. Nos presentaremos con pancartas y no la liamos. A posteriori indicaremos por redes nuestras impresiones, cosas buenas, cosas a mejorar, etc.
-
 ## Organización de la asamblea
 
 Coordinación con la ferro (limpieza, asamblea, llaves). Organización de las responsabilidades en la asamblea. Grupo de debate (manifiesto para el 8 Oct, objetivos). Sistema de strikes. Grupo de bienvenida. Protocolo de adaptaciones Isaac va a añadir en la wiki temas de apoyo para personas no verbales.
