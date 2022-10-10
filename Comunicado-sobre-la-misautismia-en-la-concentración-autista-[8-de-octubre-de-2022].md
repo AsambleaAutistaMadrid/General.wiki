@@ -18,5 +18,5 @@ Debido a estos hechos queremos anunciar a la comunidad autista que la plataforma
 
 Animamos a tener mucho cuidado en futuras concentraciones, formar y convocar desde colectivos no mixtos (sólo para autistas) y no tolerar que se las apropien de esta manera. Y pedimos a la comunidad autista, solidaridad con les compañeres que han sufrido esto. SI NOS TOCAN A UNE NOS TOCAN A TODES.
 
-Grupo de autodefensa autista
+Grupo de autodefensa autista \
 Asamblea Autista de Madrid
