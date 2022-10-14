@@ -8,7 +8,7 @@ Desde la Asamblea Autista Madrid queremos exponer la misautismia acaecida y sufr
 
 - La mitad de les ponentes de la concentración no eran autistas, trayendo a psicólogues y supuestos profesionales a hablar por nosotres, lo cual va en contra del propio espíritu que decía tener la concentración. Cualquier crítica de este tipo habría sido inútil y tachada de radical en la organización.
 
-- Uno de estos supuestos profesionales se dedicó a intentar vender cursos en el escenario proporcionado por la organización, además de ser una persona de muy dudosa ética con sus trabajadores y con la comunidad.
+- Hubo publicidad para propositos que no representan a la comunidad sino a intereses de personas concretas que están muy enamoradas de sus voces.
 
 - Quienes encabezaban la concentración eran mayoría alistas y familiares, quienes de hecho habían organizado todo por nosotres como si nosotres no pudieramos hacerlo, y ocupando un espacio que no les pertenece a la cabeza de una concentración autista. Varios intentos de acercamiento de compañeres activistas autistas fueron recibidos con hostilidad.
 
