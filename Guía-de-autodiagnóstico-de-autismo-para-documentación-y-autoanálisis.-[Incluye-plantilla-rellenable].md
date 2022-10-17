@@ -1,7 +1,7 @@
 Escrito por [<u>Asamblea Autista
 Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
 
-# **<u>Presentación</u>**
+# Presentación
 
 Si has llegado hasta aquí con la intención de buscar respuestas
 significa que hay una probabilidad altísima de que seas autista. Esta
@@ -118,7 +118,7 @@ tienes” por varias razones:
     > diagnóstico. De hecho esta herramienta seguirá siendo útil cada
     > vez que cambien los manuales y pruebas de diagnóstico.
 
-![./guia-media//media/image1.jpeg](https://raw.githubusercontent.com/AsambleaAutistaMadrid/General/main/imagenes/espectro-autista-no-lineal.jpeg)
+####![El espectro autista no es lineal](https://raw.githubusercontent.com/AsambleaAutistaMadrid/General/main/imagenes/espectro-autista-no-lineal.jpeg)
 [<u>https://www.facebook.com/neurodiverletrasau/photos/pb.100063575712237.-2207520000../791956375569110/?type=3</u>](https://www.facebook.com/neurodiverletrasau/photos/pb.100063575712237.-2207520000../791956375569110/?type=3)
 
 Imagen 1. Texto:  
