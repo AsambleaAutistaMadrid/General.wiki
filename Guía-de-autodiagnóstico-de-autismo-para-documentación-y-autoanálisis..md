@@ -1,0 +1,521 @@
+<u>Guía de autodiagnóstico de autismo para documentación y
+autoanálisis.</u>
+
+<u>(Incluye plantilla rellenable al final)</u>
+
+Escrito por [<u>Asamblea Autista
+Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
+
+**<u>Presentación</u>**
+
+Si has llegado hasta aquí con la intención de buscar respuestas
+significa que hay una probabilidad altísima de que seas autista. Esta
+guía fue creada con la idea de facilitar el autodiagnóstico y creemos
+que os puede ayudar mucho, especialmente si no sabéis por dónde empezar.
+Creemos que cualquier persona puede encontrar respuestas sin necesidad
+de que gente que no ha vivido en vuestra piel sea la dueña de vuestro
+proceso. Existe una falta estructural de recursos de diagnóstico y los
+tests simples de 100 preguntas tampoco son la mejor herramienta para
+prepararse antes de un diagnóstico u obtener respuestas definitivas.
+
+Por otra parte no vas a recibir respuestas definitivas a no ser que:
+
+1.  Tengas mucha suerte y conozcas a personas de referencia (autistas
+    > preferiblemente) que te apoyen y te acompañen.
+
+2.  Vayas pasando por diferentes profesionales hasta encontrar uno que
+    > escuche y que esté realmente bien informado, lo cual es muy
+    > improbable, y en la mayoría de los casos van a cuestionarte sin ni
+    > siquiera valorarte ni hacerte ningún tipo de test o entrevista,
+    > cuando no directamente ejerciendo violencia institucional contra
+    > ti y creándote un trauma, que es lo más frecuente.
+
+3.  Encuentres una manera autónoma de buscar respuestas que sea más
+    > fiable y barata.
+
+Somos un colectivo con un 80-96% de paro y que no puede permitirse
+perder más autonomía por el alto grado de intromisión, capacitismo y
+maltrato que existe de parte del sistema capitalista y sus instituciones
+(familias, editoriales, profesionales de la mente, gobiernos, alistas
+influencers, etc) a toda la gente neurodivergente y/o discapacitada.
+Esta guía es una respuesta a eso.
+
+**<u>Planteamiento y objetivo de la guía</u>**
+
+La idea de este documento es documentar todos los rasgos que se puedan
+interpretar como “divergentes a la norma” y autistas. Esto requiere
+identificar qué es la norma social y que es lo que hacemos en nuestras
+interacciones y comportamientos. En nuestro caso autista hay muchos
+aspectos típicos que se pueden identificar. Para evaluar los rasgos
+propios y diferenciarlos de la norma, habría que hacer una valoración
+que dependerá de la intensidad, frecuencia y cantidad en la que estos se
+den en la persona. Si todos los rasgos en conjunto acaban siendo lo
+suficientemente intensos, deberían ser considerados válidos para
+considerarse autista.
+
+Por lo general la idea tradicional del diagnóstico es evaluar cuán
+grandes son las disrupciones que genera tu neurodivergencia junto al
+resto de tus características personales. Para la gente alista, si no son
+lo suficientemente disruptivas o estereotípicas es probable que las
+pruebas diagnósticas que se utilizan para diagnosticar no te clasifiquen
+como autista. Les alistas que hacen diagnósticos y las pruebas
+diagnósticas como el ADOS-2, no son para nada tus aliades ni la mejor
+manera de medir si eres autista y tampoco la “cantidad de autismo que
+tienes” por varias razones:
+
+-   **No necesitas que une profesional te diagnostique** **para poder
+    > considerarte autista.**
+
+-   **El autodiagnóstico es válido.**
+
+-   Las pruebas diagnósticas intentan objetivizar el autismo, que es ya
+    > de por sí difícil de cuantificar. (Ver imagen 1 abajo)
+
+> Dichas pruebas por lo general reducen el autismo a un sistema de
+> puntos incrementales en función de lo disruptivo y atípico que sea el
+> comportamiento. Esto a pesar de tener mucho sentido para revelar
+> algunas cosas, no debería ser más que un indicador y no debería ser
+> nunca la prueba concluyente ni la de mayor peso.
+
+-   Une profesional de diagnósticos puede errar a la hora de hacer la
+    > evaluación de un diagnóstico y ser subjetive. Sin embargo, nuestra
+    > autopercepción y autoobservación constante puede ser confirmada,
+    > discutida y observada por nuestro entorno y finalmente puede ser
+    > documentada. Dicha documentación es mucho más objetiva y el
+    > procedimiento que se propone desde la guía es mucho más cercano al
+    > “método científico” que los diagnósticos oficiales. Por poner un
+    > ejemplo basado en mi experiencia, es mucho más relevante tener
+    > documentados ataques de pánico causados por una hipersensibilidad
+    > que ser observado durante horas por un profesional que no te
+    > conoce de nada y que puede interpretar lo que le apetezca (Y ser
+    > muy capacitista).
+
+-   Muchas veces para detectar rasgos autistas se necesita un nivel de
+    > estrés suficientemente alto. Esto puede darse o no en un
+    > diagnóstico, por ello se intenta hacer atajos o poner parches como
+    > preguntar a los familiares en una entrevista aparte, hacer pruebas
+    > diagnósticas algo diferentes dependiendo de la persona, etc. Las
+    > entrevistas familiares pueden parecer útiles, pero pueden llevar a
+    > más subjetividad, infantilización y a conclusiones erróneas que
+    > enturbian el proceso de diagnóstico y perjudican a la persona que
+    > se está diagnosticando.
+
+-   Rellenar la plantilla de esta guía puede ahorrarte hacer múltiples
+    > sesiones de diagnóstico y se hace mucho más evidente que existe
+    > una divergencia una vez documentada toda tu historia como persona
+    > divergente. Precisamente hay bastantes profesionales que se
+    > aprovechan de su posición para alargar los procesos distrayendote
+    > con pruebas de relleno. Esta guía te sirve tanto si lo que quieres
+    > es una documentación completa de tus “dificultades”, necesidades y
+    > patrones como si lo que buscas es una respuesta definitiva a la
+    > pregunta de si pudieras ser autista (u otra neurodivergencia).
+
+-   El diagnóstico en personas adultas es difícil. Hay que realizar una
+    > gran investigación antes de diagnosticarse de autismo siendo
+    > adulto, sin embargo los procesos diagnósticos en algunos casos
+    > obvian esto y pretenden replicar un diagnóstico infantil con
+    > “ayudas”. Sea por exceso de confianza, capacitismo o ignorancia,
+    > no nos ayuda para nada depender de personas que no han vivido la
+    > experiencia de ser autista.
+
+<!-- -->
+
+-   Esta herramienta de autodiagnóstico es muchísimo más potente si se
+    > usa correctamente y es donde reside la verdadera clave del
+    > diagnóstico. De hecho esta herramienta seguirá siendo útil cada
+    > vez que cambien los manuales y pruebas de diagnóstico.
+
+![./guia-media//media/image1.jpeg](https://raw.githubusercontent.com/AsambleaAutistaMadrid/General/main/imagenes/espectro-autista-no-lineal.jpeg)
+[<u>https://www.facebook.com/neurodiverletrasau/photos/pb.100063575712237.-2207520000../791956375569110/?type=3</u>](https://www.facebook.com/neurodiverletrasau/photos/pb.100063575712237.-2207520000../791956375569110/?type=3)
+
+Imagen 1. Texto:  
+Espectro Autista
+
+El espectro autista no es lineal,
+
+De poco autista a muy autista.  
+El espectro autista se ve así:
+
+Salen dos diagramas de tarta con diferentes apartados: habilidades
+sociales, intereses especiales, rutinas, procesamiento sensorial,
+stimming/autorregulación, percepción, función ejecutiva, otros.
+
+Términos como “alto funcionamiento”, “bajo funcionamiento” y “Asperger”
+son dañinos y obsoletos.
+
+@NEURODIVERLETRAS ÂÛ Autism_sketches
+
+Fuente:
+[<u>https://www.facebook.com/neurodiverletrasau/</u>](https://www.facebook.com/neurodiverletrasau/)
+
+Dado que esta plantilla está orientada a personas adultas que sospechan
+que pueden ser autistas. Lo ideal es que sea rellenada por la persona
+que va a diagnosticarse pero pueden colaborar otras personas de
+confianza o bajo la supervisión de la persona que se va a diagnosticar.
+Es importante que refleje la realidad de esta persona y no tanto las
+percepciones ajenas puesto que pueden llevar a conclusiones erróneas o
+añadir información falsa.
+
+Considero que es mucho más eficaz el diagnóstico de autismo si una
+persona ha conseguido rellenar este papel puesto que proporciona a la
+persona la propiedad de su proceso de diagnóstico y el control sobre
+este. Aparte de que no requiere de introspección constante para
+responder a las preguntas y le ayuda a tener su realidad más fresca y
+escrita en un documento. Todo lo que se escribe sobre este documento
+tiene mucho más poder a la hora de diagnosticar que las preguntas que
+puedan hacer en un proceso de diagnóstico oficial, que posiblemente no
+sea tan concreto, extenso y profundo.
+
+**<u>Apartados</u>  
+Interacción/ comunicación social atípica: =\> Todo lo que sea de
+relacionarse con gente**
+
+En esta sección se tratarán los puntos relacionados con toda interacción
+social que no encaje y que provoque fricciones en todos los ámbitos
+relacionales. Familia, conocidos, extraños, grupos de interacción social
+intensa (amistad y pareja).
+
+-   Reciprocidad socio-emocional / empatía y alexitimia =\> **Todo lo de
+    > entender que pasa con la gente y que nos pasa a nosotres en
+    > general y que nos pasa a nosotres con la gente y a la gente con
+    > nosotres.**
+
+Se deberían incluir aspectos como las manifestaciones atípicas de
+empatía y expresión e identificación de sentimientos propios. Ejemplos:
+Dificultad para entender los mensajes o las emociones ajenas ( que
+pueden convertirse con frecuencia en malentendidos), dificultad para
+expresar las emociones que puedan demostrar “activamente” empatía,
+racionalización de las emociones generalizada, etc.
+
+La alexitimia es una dificultad para detectar cómo nos sentimos
+fisiológicamente o emocionalmente (interocepción). Ejemplos: No percibir
+cuando tienes sed o hambre. Ayer mismo, hasta que no llegué a un espacio
+seguro y conocido (mi casa) no detecté mis ganas de ir al baño y de
+beber agua a pesar de tener un gran dolor de cabeza. Sin embargo, la
+sensación de hambre, para mi, siempre es evidente.
+
+También se pueden mezclar sensaciones con sentimientos, como unos hilos
+que no se pueden desenredar, por ejemplo estar incómodo en un sitio por
+hipersensibilidades no siempre es evidente, y puedes creer que estás
+enfadado con alguien cuando simplemente estás a disgusto en ese momento.
+Al no detectar de forma clara sensaciones, sentimientos y mezclarlos,
+los autistas pueden no poner remedio a sus necesidades a tiempo, por
+ejemplo entrar en una espiral de confundir nerviosismo con hambre y
+pasar el día sin comer y con ansiedad. O no detectar que están tristes
+para conocer el origen y ponerle remedio hasta que es demasiado tarde,
+por ejemplo no alejarse de alguien que te trata mal hasta caer en
+depresión.
+
+La alexitimia que hay que desarrollar en esta parte es respecto a las
+dificultades para socializar. Tanto no identificando bien los
+sentimientos de les demás hasta no sabiendo cómo nos sentimos respecto a
+alguien o cuáles son nuestros propios sentimientos. Habrá un apartado
+más tarde para incluir las dificultades de interocepción fisiológicas.
+
+Ejemplos: No entender que alguien está triste hasta que llora, preguntar
+por cómo se siente alguien porque no entendeis su tono, no entender el
+concepto de “enamoramiento fisiológico” porque no habéis notado “el
+subidón” y pensar que no teneis sentimientos, usar un “manual mental”
+para saber que hacer en caso según se presente cada emoción ajena o cada
+patrón de comunicación y frustrarse cuando las cosas no salen según los
+“manuales”.
+
+-   Comunicación no verbal
+
+Se deberían incluir los patrones atípicos que divergen de lo que se
+considera una comunicación “natural” según parámetros neurotípicos.
+Ejemplos: no mirar a directamente a los ojos de otra persona, no usar
+gestos o usarlos excesivamente, no verbalidad o dificultad para
+comunicarse verbalmente en situaciones como estados límite (estrés alto,
+falta de sueño..), etc... También las personas autistas tienen algunas
+formas atípicas de mover los labios, la cara y de gesticular. Un ejemplo
+que me parece representativo es Mark Zuckerberg el dueño de
+Meta/Facebook que es una persona muy conocida por esto, sin embargo es
+una persona autista y no es bien vista socialmente.
+
+-   Dificultad con amistades y relaciones =\> **Las dinámicas de grupo
+    > autistas son raras para alistas y estamos aquí para demostrarlo.**
+
+Se deberían incluir los problemas para tener relaciones tanto colectivas
+como individuales. Ejemplos: Los rasgos más comunes son malentendidos
+diversos, choques “culturales” (cultura alista vs autista), problemas
+para seguir dinámicas de grupo menos inclusivas, necesidad de acercarse
+despacio a las interacciones sociales, dificultad con el contacto físico
+espontáneo, incapacidad para conectar los intereses propios e
+hiperfijaciones con los intereses ajenos. Es muy común necesitar
+controlar el desarrollo de las interacciones sociales porque pueden ser
+muy agotadoras para una persona autista y de ahí la teoría/metáfora de
+las cucharas de azúcar diarias. Hay actividades sociales o personas que
+pueden consumir la energía social muy rápido o incluso puede ayudar a
+conservar o generar esa energía.
+
+-   ## Disidencias respecto a convenciones sociales =\> **La gente autista tiende a ser progre**
+
+Aquí entraría un aspecto que no es muy comentado en las guías que son
+todos los aspectos que se consideran disidentes en la manera en la que
+está organizada la sociedad.
+
+Aspectos que me parecen disidentes:
+
+-   No ser capitalista
+
+-   No ser individualista, pensar en el bien común y buscar la justicia
+
+-   No ser cisgénero o no asumir como natural el género impuesto
+
+-   Formar parte del colectivo LGTBIAQ+
+
+-   No ser una persona religiosa o ser antirreligiosa
+
+-   Estar en contra de la monogamia o no entenderla como algo natural
+
+-   Ser vegane
+
+-   Ser amable y honeste por sistema
+
+-   No tomar drogas de forma recreativa (Discutible)
+
+**Comportamientos y actividades restrictivas/ repetitivas =\>
+Relacionarse con une misme**
+
+-   Autoestimulación / “Stimming”
+
+Toda actividad de autoestimulación que se produce cuando necesitas
+autorregulación. Puede ir desde movimientos del cuerpo tanto en una
+silla, de pie como tumbade. Las personas autistas se autoestimulan
+cuando no existe un plan a seguir y no hay una concentración total sobre
+este como cuando durante un plan que requiere bastante concentración hay
+capacidad mental y necesidad de estimularse. Ejemplos: Manipular objetos
+con las manos, hacer juegos mentales como búsqueda de patrones o contar
+números, moverse hacia los lados, reclinarse en la silla, masturbarse,
+repetir alguna acción estimulativa, zapear entre diferentes webs (por
+ejemplo: redes sociales, juegos, etc) o canales de multimedia. También
+creo que es normal autoestimularse hasta embotar los sentidos en algunos
+contextos y se puede unir a la procrastinación intensiva cuando no se ve
+une capaz de hacer acciones difíciles o costosas.
+
+-   Comportamiento rígido y patrones de pensamiento atípicos y/o
+    > autistas. =\> **Funciono A -\> B -\> C porque siempre me funciona
+    > y me cuesta no hacerlo.**
+
+Aquí pondremos todos los aspectos que consideremos extraños y es de las
+partes que requiere más autorreflexión. La rigidez mental es la
+incapacidad para hacer cosas de manera diferente a pesar de que son
+perfectamente factibles y en ocasiones más óptimas pero que provocan un
+conflicto interno si se intentan cambiar.
+
+Respecto a patrones de pensamiento, realmente es buscar y leer sobre
+rasgos asociados con el autismo y reflejarse en ellos. Por ejemplo, la
+necesidad de aprender las reglas de algo para poder interactuar con ese
+algo. Unido al comportamiento rígido también hay una intersección y por
+eso estos puntos van juntos. La gente autista se aísla en micromundos
+cerrados donde tiene un cierto control y le puede costar salir de ellos
+o cambiar esos mundos. La idea sería explicar que es lo que compone tu
+pequeño mundo y cómo interactúas con el mundo exterior a este.
+
+Ejemplos de patrones de pensamiento autistas: La literalidad en la
+comunicación, la hiperfuncionalidad ejecutiva o la disfuncionalidad
+ejecutiva dependiendo del contexto, problemas con las interrupciones, el
+afecto intenso a objetos, memoria fotográfica; intereses fijos respecto
+a vestimenta, comida, multimedia, etc; necesidad de control
+(posiblemente TOC y TCA), facilidad para ver patrones neurotípicos como
+extraños y por lo general una percepción muy diferente de la realidad
+(solemos pensar que la forma de funcionar de la sociedad neurotípica es
+extraña y que no tiene lógica), necesidad de justicia (social, personal,
+etc), necesidad de tener planes de escape para situaciones sociales,
+etc. Hay muchos más que se pueden buscar o leer fuera pero creo que es
+un buen resumen.
+
+-   Intereses especiales
+
+La idea es desgranar tus intereses especiales y analizar de que manera
+los disfrutas si es posible, y reflexionar sobre qué diferencias ves
+entre la forma en que la gente neurotípica suele gustar de sus intereses
+y la tuya. Si tienes un grupo de aficiones en común con gente
+neurotípica esto será más fácil. Normalmente, les autistas tenemos
+hiperfijación por ciertos temas de manera que somos capaces de hablar de
+dicho tema sin parar, de estar pensándolo durante largos periodos de
+tiempo y disfrutándolos, sin embargo esto para las personas alistas no
+es algo natural y pueden pensar fácilmente de nosotres que somos
+obsesives o que tenemos algún problema (en realidad el problema es el
+prejuicio de pensar que esto es algo malo cuando nosotres lo
+disfrutamos, y de hecho, podemos aportar grandes cosas a raíz de esta
+capacidad). Estos intereses especiales no siempre son constantes y van
+cambiando con el tiempo. Pueden ser temas muy amplios como política,
+ética, filosofía, arte, matemáticas; juegos o videojuegos que podemos
+jugar durante días sin parar; libros, series, animes que somos capaces
+de ver repetitivamente hasta aprenderlos de memoria; y de hecho, también
+pueden ser personas (muchas veces esto asociado a una atracción
+romántica pero no siempre) (motivo por el cual también nos llaman
+obsesives).
+
+-   Problemas sensoriales =\> **Mucho estimulo, quiero tranquilidad en
+    > mis sentidos**
+
+A veces pueden ser difíciles de sacar a la luz si no son muy disruptivos
+pero deberías desgranar todos tus problemas con los cinco sentidos y
+reflexionar sobre cuáles son los estímulos más molestos. Por otra parte
+también puedes añadir tus pensamientos sobre los casos en los que
+piensas que sufres más que la gente normal.
+
+-   Enfermedades, trastornos y condiciones conocidos =\> **Tengo
+    > enfermedades que parecen normales pero en realidad son posibles
+    > rasgos autistas.**
+
+Hay bastantes enfermedades, trastornos y condiciones relacionadas con el
+autismo. Por ejemplo, la dermatitis, problemas intestinales, desórdenes
+del sueño (sonambulismo, etc), epilepsia, TOCs, ansiedad, otras
+neurodivergencias.
+
+-   ## Disfuncionalidad ejecutiva y/o funcionalidad atípica =\> **Se me da muy bien hacer A -\> B -\> C y encima tengo hiperfijación así que “hiperfunciono”. Pero se me da muy mal hacer C -\> A -\> D -\> B, ayuda.**
+
+La gente autista puede ser muy particular a la hora de funcionar y
+depende de cómo sea la persona puede tener funcionamientos muy buenos en
+determinadas tareas y muy malos en otras. Habría que reflexionar sobre
+en qué tareas existe de verdad una diferencia de capacidad y
+funcionamiento, que clase de estrategias ayudan a funcionar mejor, qué
+tareas o interacciones pueden provocar disfunción o incapacidad.
+
+-   Enmascaramiento/Masking =\> **Ocultar que eres divergente al resto
+    > para poder sobrevivir**
+
+Por lo general toda persona neurodivergente tiene que utilizar
+estrategias para pasar por neurotípica y no llamar la atención o no ser
+descubierte. Esto es importante porque para sobrevivir en esta sociedad
+que valora tanto la socialización debemos usar parte de nuestra energía
+solamente para pasar por normales. Básicamente esta sección sería
+escribir sobre las veces que eres consciente de que has tenido que
+ocultar tus rasgos autistas y como te has sentido al respecto. Ejemplos:
+Concentrarse en algo para dejar de hacer autoestimulación y no mover las
+manos ni cambiar de postura, mirar a los ojos de vez en cuando en una
+conversación y sentirse muy cansade después, tener memorizadas las
+fórmulas y establecer un protocolo para relacionarse con gente
+neurotípica, notar que necesitas descansos después de tener una
+interacción larga con gente al haber usado tu energía haciendo “masking”
+y sentirse muy aliviade cuando puedes dejar de hacerlo.
+
+**Rasgos en la infancia/desarrollo =\> Recuerdos tuyos y de familiares y
+gente cercana del pasado**
+
+Esto es lo que comúnmente en los diagnósticos se trata con la familia.
+Sería conveniente que tras identificar tus rasgos hicieras un recorrido
+por el pasado para ver en ocasiones donde los puedas identificar. Sería
+conveniente que hicieras entrevistas a tus familiares para preguntarles
+sobre esto. Especialmente a tus figuras de apego cercano y gente que
+haya estado realmente atenta a tu desarrollo.
+
+⚠ ️ Si no han prestado atención durante tu desarrollo o son hostiles,
+estate alerta. Podrían hacer más mal que bien en un proceso de
+diagnóstico oficial. Recomiendo que les hagas la entrevista antes de ir
+a diagnóstico y que incluyas sus aportaciones en la plantilla de rasgos
+autistas.
+
+**Efectos en la vida diaria =\> Disrupciones generadas por tus
+características personales y cuanto de graves piensas que son.**
+
+Aquí habría que hacer un recorrido por los rasgos que puedas reconocer
+en tu línea vital y explicar cuáles son los efectos de la disrupción de
+ser autista o básicamente divergente, especialmente en un mundo hecho
+por y para gente neurotípica. Pueden surgir muchos problemas como por
+ejemplo dificultad para relacionarse excepto quizá con gente
+neurodivergente, problemas para conseguir trabajo (estable), problemas
+familiares, malestar general interno (problemas de estrés, depresión,
+etc).
+
+**Otros =\> Borrador**
+
+Aquí entraría todo lo que no consigas poner en ninguna categoría de las
+anteriores pero creas que realmente es un rasgo autista o es una parte
+importante de tu vivencia como persona autista. Puedes usarlo de
+borrador para reorganizarlo luego en donde veas conveniente.
+
+Interacción/ comunicación social atípica
+
+## Reciprocidad socio-emocional
+
+|     |
+|-----|
+
+## 
+
+## Comunicación no verbal
+
+|     |
+|-----|
+
+## Dificultad con amistades y relaciones, alexitimia y dificultades de interocepción emocional
+
+|     |
+|-----|
+
+## Disidencias respecto a convenciones sociales 
+
+|     |
+|-----|
+
+Comportamientos y actividades restrictivas/ repetitivas
+
+## Stimming
+
+|     |
+|-----|
+
+## Comportamiento rígido y patrones de pensamiento atípicos y/o autistas
+
+|     |
+|-----|
+
+## Intereses especiales
+
+|     |
+|-----|
+
+## 
+
+## Dificultades de interocepción fisiológica
+
+|     |
+|-----|
+
+## Problemas sensoriales
+
+|     |
+|-----|
+
+## Enfermedades, transtornos, condiciones conocidos
+
+|     |
+|-----|
+
+## 
+
+## Disfuncionalidad ejecutiva y/o funcionalidad atípica
+
+|     |
+|-----|
+
+## 
+
+## Estrategias de enmascaramiento / “Masking”
+
+|     |
+|-----|
+
+Rasgos en la infancia/desarrollo
+
+|     |
+|-----|
+
+Efecto en la vida diaria
+
+|     |
+|-----|
+
+Otros
+
+|     |
+|-----|
+
+© 2022. Este documento está licenciado a Creative Commons con una
+licencia [**<u>CC
+BY-NC-SA</u>**](https://creativecommons.org/licenses/by-nc-sa/4.0/)
