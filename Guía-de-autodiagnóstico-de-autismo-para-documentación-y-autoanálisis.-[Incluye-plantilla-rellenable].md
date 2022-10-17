@@ -1,7 +1,7 @@
 Escrito por [<u>Asamblea Autista
 Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
 
-**<u>Presentación</u>**
+# **<u>Presentación</u>**
 
 Si has llegado hasta aquí con la intención de buscar respuestas
 significa que hay una probabilidad altísima de que seas autista. Esta
@@ -35,7 +35,7 @@ maltrato que existe de parte del sistema capitalista y sus instituciones
 influencers, etc) a toda la gente neurodivergente y/o discapacitada.
 Esta guía es una respuesta a eso.
 
-**<u>Planteamiento y objetivo de la guía</u>**
+# **<u>Planteamiento y objetivo de la guía</u>**
 
 La idea de este documento es documentar todos los rasgos que se puedan
 interpretar como “divergentes a la norma” y autistas. Esto requiere
@@ -113,8 +113,6 @@ tienes” por varias razones:
     > no nos ayuda para nada depender de personas que no han vivido la
     > experiencia de ser autista.
 
-<!-- -->
-
 -   Esta herramienta de autodiagnóstico es muchísimo más potente si se
     > usa correctamente y es donde reside la verdadera clave del
     > diagnóstico. De hecho esta herramienta seguirá siendo útil cada
@@ -127,19 +125,14 @@ Imagen 1. Texto:
 Espectro Autista
 
 El espectro autista no es lineal,
-
 De poco autista a muy autista.  
 El espectro autista se ve así:
-
 Salen dos diagramas de tarta con diferentes apartados: habilidades
 sociales, intereses especiales, rutinas, procesamiento sensorial,
 stimming/autorregulación, percepción, función ejecutiva, otros.
-
 Términos como “alto funcionamiento”, “bajo funcionamiento” y “Asperger”
 son dañinos y obsoletos.
-
 @NEURODIVERLETRAS ÂÛ Autism_sketches
-
 Fuente:
 [<u>https://www.facebook.com/neurodiverletrasau/</u>](https://www.facebook.com/neurodiverletrasau/)
 
@@ -161,19 +154,19 @@ tiene mucho más poder a la hora de diagnosticar que las preguntas que
 puedan hacer en un proceso de diagnóstico oficial, que posiblemente no
 sea tan concreto, extenso y profundo.
 
-**<u>Apartados</u>  
-Interacción/ comunicación social atípica: =\> Todo lo que sea de
-relacionarse con gente**
+# **Apartados**   
+## Interacción/ comunicación social atípica:
+    > Todo lo que sea de relacionarse con gente
 
 En esta sección se tratarán los puntos relacionados con toda interacción
 social que no encaje y que provoque fricciones en todos los ámbitos
 relacionales. Familia, conocidos, extraños, grupos de interacción social
 intensa (amistad y pareja).
 
--   Reciprocidad socio-emocional / empatía y alexitimia =\> **Todo lo de
-    > entender que pasa con la gente y que nos pasa a nosotres en
+- ###   Reciprocidad socio-emocional / empatía y alexitimia
+    > Todo lo de entender que pasa con la gente y que nos pasa a nosotres en
     > general y que nos pasa a nosotres con la gente y a la gente con
-    > nosotres.**
+    > nosotres.
 
 Se deberían incluir aspectos como las manifestaciones atípicas de
 empatía y expresión e identificación de sentimientos propios. Ejemplos:
@@ -215,7 +208,7 @@ para saber que hacer en caso según se presente cada emoción ajena o cada
 patrón de comunicación y frustrarse cuando las cosas no salen según los
 “manuales”.
 
--   Comunicación no verbal
+- ###   Comunicación no verbal
 
 Se deberían incluir los patrones atípicos que divergen de lo que se
 considera una comunicación “natural” según parámetros neurotípicos.
@@ -228,8 +221,9 @@ que me parece representativo es Mark Zuckerberg el dueño de
 Meta/Facebook que es una persona muy conocida por esto, sin embargo es
 una persona autista y no es bien vista socialmente.
 
--   Dificultad con amistades y relaciones =\> **Las dinámicas de grupo
-    > autistas son raras para alistas y estamos aquí para demostrarlo.**
+- ###   Dificultad con amistades y relaciones
+    > Las dinámicas de grupo autistas son raras para alistas y estamos
+    > aquí para demostrarlo.
 
 Se deberían incluir los problemas para tener relaciones tanto colectivas
 como individuales. Ejemplos: Los rasgos más comunes son malentendidos
@@ -244,37 +238,26 @@ las cucharas de azúcar diarias. Hay actividades sociales o personas que
 pueden consumir la energía social muy rápido o incluso puede ayudar a
 conservar o generar esa energía.
 
--   ## Disidencias respecto a convenciones sociales =\> **La gente autista tiende a ser progre**
+-  ### Disidencias respecto a convenciones sociales =\> **La gente autista tiende a ser progre**
 
 Aquí entraría un aspecto que no es muy comentado en las guías que son
 todos los aspectos que se consideran disidentes en la manera en la que
 está organizada la sociedad.
 
 Aspectos que me parecen disidentes:
-
 -   No ser capitalista
-
 -   No ser individualista, pensar en el bien común y buscar la justicia
-
 -   No ser cisgénero o no asumir como natural el género impuesto
-
 -   Formar parte del colectivo LGTBIAQ+
-
 -   No ser una persona religiosa o ser antirreligiosa
-
 -   Estar en contra de la monogamia o no entenderla como algo natural
-
 -   Ser vegane
-
 -   Ser amable y honeste por sistema
-
 -   No tomar drogas de forma recreativa (Discutible)
 
-**Comportamientos y actividades restrictivas/ repetitivas =\>
-Relacionarse con une misme**
-
--   Autoestimulación / “Stimming”
-
+## Comportamientos y actividades restrictivas/ repetitivas
+> Relacionarse con une misme**
+- ###  Autoestimulación / "Stimming"
 Toda actividad de autoestimulación que se produce cuando necesitas
 autorregulación. Puede ir desde movimientos del cuerpo tanto en una
 silla, de pie como tumbade. Las personas autistas se autoestimulan
@@ -289,9 +272,8 @@ creo que es normal autoestimularse hasta embotar los sentidos en algunos
 contextos y se puede unir a la procrastinación intensiva cuando no se ve
 une capaz de hacer acciones difíciles o costosas.
 
--   Comportamiento rígido y patrones de pensamiento atípicos y/o
-    > autistas. =\> **Funciono A -\> B -\> C porque siempre me funciona
-    > y me cuesta no hacerlo.**
+- ### Comportamiento rígido y patrones de pensamiento atípicos y/o autistas.
+    > Funciono A -\> B -\> C porque siempre me funciona y me cuesta no hacerlo.
 
 Aquí pondremos todos los aspectos que consideremos extraños y es de las
 partes que requiere más autorreflexión. La rigidez mental es la
@@ -321,7 +303,7 @@ etc), necesidad de tener planes de escape para situaciones sociales,
 etc. Hay muchos más que se pueden buscar o leer fuera pero creo que es
 un buen resumen.
 
--   Intereses especiales
+- ### Intereses especiales
 
 La idea es desgranar tus intereses especiales y analizar de que manera
 los disfrutas si es posible, y reflexionar sobre qué diferencias ves
@@ -344,8 +326,8 @@ pueden ser personas (muchas veces esto asociado a una atracción
 romántica pero no siempre) (motivo por el cual también nos llaman
 obsesives).
 
--   Problemas sensoriales =\> **Mucho estimulo, quiero tranquilidad en
-    > mis sentidos**
+- ###  Problemas sensoriales
+    >  Mucho estimulo, quiero tranquilidad en mis sentidos
 
 A veces pueden ser difíciles de sacar a la luz si no son muy disruptivos
 pero deberías desgranar todos tus problemas con los cinco sentidos y
@@ -353,16 +335,18 @@ reflexionar sobre cuáles son los estímulos más molestos. Por otra parte
 también puedes añadir tus pensamientos sobre los casos en los que
 piensas que sufres más que la gente normal.
 
--   Enfermedades, trastornos y condiciones conocidos =\> **Tengo
-    > enfermedades que parecen normales pero en realidad son posibles
-    > rasgos autistas.**
+- ### Enfermedades, trastornos y condiciones conocidos 
+    > Tengo enfermedades que parecen normales pero en realidad son posibles
+    > rasgos autistas.
 
 Hay bastantes enfermedades, trastornos y condiciones relacionadas con el
 autismo. Por ejemplo, la dermatitis, problemas intestinales, desórdenes
 del sueño (sonambulismo, etc), epilepsia, TOCs, ansiedad, otras
 neurodivergencias.
 
--   ## Disfuncionalidad ejecutiva y/o funcionalidad atípica =\> **Se me da muy bien hacer A -\> B -\> C y encima tengo hiperfijación así que “hiperfunciono”. Pero se me da muy mal hacer C -\> A -\> D -\> B, ayuda.**
+-  ### Disfuncionalidad ejecutiva y/o funcionalidad atípica
+    > Se me da muy bien hacer A -\> B -\> C y encima tengo hiperfijación así que “hiperfunciono”. 
+    > Pero se me da muy mal hacer C -\> A -\> D -\> B, ayuda.
 
 La gente autista puede ser muy particular a la hora de funcionar y
 depende de cómo sea la persona puede tener funcionamientos muy buenos en
@@ -371,8 +355,8 @@ en qué tareas existe de verdad una diferencia de capacidad y
 funcionamiento, que clase de estrategias ayudan a funcionar mejor, qué
 tareas o interacciones pueden provocar disfunción o incapacidad.
 
--   Enmascaramiento/Masking =\> **Ocultar que eres divergente al resto
-    > para poder sobrevivir**
+- ###  Enmascaramiento/Masking
+    > Ocultar que eres divergente al resto para poder sobrevivir
 
 Por lo general toda persona neurodivergente tiene que utilizar
 estrategias para pasar por neurotípica y no llamar la atención o no ser
@@ -389,8 +373,8 @@ neurotípica, notar que necesitas descansos después de tener una
 interacción larga con gente al haber usado tu energía haciendo “masking”
 y sentirse muy aliviade cuando puedes dejar de hacerlo.
 
-**Rasgos en la infancia/desarrollo =\> Recuerdos tuyos y de familiares y
-gente cercana del pasado**
+## Rasgos en la infancia/desarrollo 
+    > Recuerdos tuyos y de familiares y gente cercana del pasado
 
 Esto es lo que comúnmente en los diagnósticos se trata con la familia.
 Sería conveniente que tras identificar tus rasgos hicieras un recorrido
@@ -405,8 +389,8 @@ diagnóstico oficial. Recomiendo que les hagas la entrevista antes de ir
 a diagnóstico y que incluyas sus aportaciones en la plantilla de rasgos
 autistas.
 
-**Efectos en la vida diaria =\> Disrupciones generadas por tus
-características personales y cuanto de graves piensas que son.**
+## Efectos en la vida diaria 
+    > Disrupciones generadas por tus características personales y cuanto de graves piensas que son.**
 
 Aquí habría que hacer un recorrido por los rasgos que puedas reconocer
 en tu línea vital y explicar cuáles son los efectos de la disrupción de
@@ -417,8 +401,8 @@ neurodivergente, problemas para conseguir trabajo (estable), problemas
 familiares, malestar general interno (problemas de estrés, depresión,
 etc).
 
-**Otros =\> Borrador**
-
+## Otros
+    > Borrador
 Aquí entraría todo lo que no consigas poner en ninguna categoría de las
 anteriores pero creas que realmente es un rasgo autista o es una parte
 importante de tu vivencia como persona autista. Puedes usarlo de
