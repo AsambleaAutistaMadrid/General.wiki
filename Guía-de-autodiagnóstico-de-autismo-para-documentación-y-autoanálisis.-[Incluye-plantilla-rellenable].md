@@ -16,17 +16,17 @@ prepararse antes de un diagnóstico u obtener respuestas definitivas.
 Por otra parte no vas a recibir respuestas definitivas a no ser que:
 
 1.  Tengas mucha suerte y conozcas a personas de referencia (autistas
-    > preferiblemente) que te apoyen y te acompañen.
+     preferiblemente) que te apoyen y te acompañen.
 
 2.  Vayas pasando por diferentes profesionales hasta encontrar uno que
-    > escuche y que esté realmente bien informado, lo cual es muy
-    > improbable, y en la mayoría de los casos van a cuestionarte sin ni
-    > siquiera valorarte ni hacerte ningún tipo de test o entrevista,
-    > cuando no directamente ejerciendo violencia institucional contra
-    > ti y creándote un trauma, que es lo más frecuente.
+     escuche y que esté realmente bien informado, lo cual es muy
+     improbable, y en la mayoría de los casos van a cuestionarte sin ni
+     siquiera valorarte ni hacerte ningún tipo de test o entrevista,
+     cuando no directamente ejerciendo violencia institucional contra
+     ti y creándote un trauma, que es lo más frecuente.
 
 3.  Encuentres una manera autónoma de buscar respuestas que sea más
-    > fiable y barata.
+     fiable y barata.
 
 Somos un colectivo con un 80-96% de paro y que no puede permitirse
 perder más autonomía por el alto grado de intromisión, capacitismo y
@@ -35,7 +35,7 @@ maltrato que existe de parte del sistema capitalista y sus instituciones
 influencers, etc) a toda la gente neurodivergente y/o discapacitada.
 Esta guía es una respuesta a eso.
 
-# **<u>Planteamiento y objetivo de la guía</u>**
+# Planteamiento y objetivo de la guía
 
 La idea de este documento es documentar todos los rasgos que se puedan
 interpretar como “divergentes a la norma” y autistas. Esto requiere
@@ -58,67 +58,64 @@ diagnósticas como el ADOS-2, no son para nada tus aliades ni la mejor
 manera de medir si eres autista y tampoco la “cantidad de autismo que
 tienes” por varias razones:
 
--   **No necesitas que une profesional te diagnostique** **para poder
-    > considerarte autista.**
+-   **No necesitas que une profesional te diagnostique** **para poder considerarte autista.**
 
 -   **El autodiagnóstico es válido.**
 
--   Las pruebas diagnósticas intentan objetivizar el autismo, que es ya
-    > de por sí difícil de cuantificar. (Ver imagen 1 abajo)
-
-> Dichas pruebas por lo general reducen el autismo a un sistema de
-> puntos incrementales en función de lo disruptivo y atípico que sea el
-> comportamiento. Esto a pesar de tener mucho sentido para revelar
-> algunas cosas, no debería ser más que un indicador y no debería ser
-> nunca la prueba concluyente ni la de mayor peso.
+-   Las pruebas diagnósticas intentan objetivizar el autismo, que es ya de por sí difícil de cuantificar. (Ver imagen 1 abajo)
+ Dichas pruebas por lo general reducen el autismo a un sistema de
+ puntos incrementales en función de lo disruptivo y atípico que sea el
+ comportamiento. Esto a pesar de tener mucho sentido para revelar
+ algunas cosas, no debería ser más que un indicador y no debería ser
+ nunca la prueba concluyente ni la de mayor peso.
 
 -   Une profesional de diagnósticos puede errar a la hora de hacer la
-    > evaluación de un diagnóstico y ser subjetive. Sin embargo, nuestra
-    > autopercepción y autoobservación constante puede ser confirmada,
-    > discutida y observada por nuestro entorno y finalmente puede ser
-    > documentada. Dicha documentación es mucho más objetiva y el
-    > procedimiento que se propone desde la guía es mucho más cercano al
-    > “método científico” que los diagnósticos oficiales. Por poner un
-    > ejemplo basado en mi experiencia, es mucho más relevante tener
-    > documentados ataques de pánico causados por una hipersensibilidad
-    > que ser observado durante horas por un profesional que no te
-    > conoce de nada y que puede interpretar lo que le apetezca (Y ser
-    > muy capacitista).
+     evaluación de un diagnóstico y ser subjetive. Sin embargo, nuestra
+     autopercepción y autoobservación constante puede ser confirmada,
+     discutida y observada por nuestro entorno y finalmente puede ser
+     documentada. Dicha documentación es mucho más objetiva y el
+     procedimiento que se propone desde la guía es mucho más cercano al
+     “método científico” que los diagnósticos oficiales. Por poner un
+     ejemplo basado en mi experiencia, es mucho más relevante tener
+     documentados ataques de pánico causados por una hipersensibilidad
+     que ser observado durante horas por un profesional que no te
+     conoce de nada y que puede interpretar lo que le apetezca (Y ser
+     muy capacitista).
 
 -   Muchas veces para detectar rasgos autistas se necesita un nivel de
-    > estrés suficientemente alto. Esto puede darse o no en un
-    > diagnóstico, por ello se intenta hacer atajos o poner parches como
-    > preguntar a los familiares en una entrevista aparte, hacer pruebas
-    > diagnósticas algo diferentes dependiendo de la persona, etc. Las
-    > entrevistas familiares pueden parecer útiles, pero pueden llevar a
-    > más subjetividad, infantilización y a conclusiones erróneas que
-    > enturbian el proceso de diagnóstico y perjudican a la persona que
-    > se está diagnosticando.
+     estrés suficientemente alto. Esto puede darse o no en un
+     diagnóstico, por ello se intenta hacer atajos o poner parches como
+     preguntar a los familiares en una entrevista aparte, hacer pruebas
+     diagnósticas algo diferentes dependiendo de la persona, etc. Las
+     entrevistas familiares pueden parecer útiles, pero pueden llevar a
+     más subjetividad, infantilización y a conclusiones erróneas que
+     enturbian el proceso de diagnóstico y perjudican a la persona que
+     se está diagnosticando.
 
 -   Rellenar la plantilla de esta guía puede ahorrarte hacer múltiples
-    > sesiones de diagnóstico y se hace mucho más evidente que existe
-    > una divergencia una vez documentada toda tu historia como persona
-    > divergente. Precisamente hay bastantes profesionales que se
-    > aprovechan de su posición para alargar los procesos distrayendote
-    > con pruebas de relleno. Esta guía te sirve tanto si lo que quieres
-    > es una documentación completa de tus “dificultades”, necesidades y
-    > patrones como si lo que buscas es una respuesta definitiva a la
-    > pregunta de si pudieras ser autista (u otra neurodivergencia).
+     sesiones de diagnóstico y se hace mucho más evidente que existe
+     una divergencia una vez documentada toda tu historia como persona
+     divergente. Precisamente hay bastantes profesionales que se
+     aprovechan de su posición para alargar los procesos distrayendote
+     con pruebas de relleno. Esta guía te sirve tanto si lo que quieres
+     es una documentación completa de tus “dificultades”, necesidades y
+     patrones como si lo que buscas es una respuesta definitiva a la
+     pregunta de si pudieras ser autista (u otra neurodivergencia).
 
 -   El diagnóstico en personas adultas es difícil. Hay que realizar una
-    > gran investigación antes de diagnosticarse de autismo siendo
-    > adulto, sin embargo los procesos diagnósticos en algunos casos
-    > obvian esto y pretenden replicar un diagnóstico infantil con
-    > “ayudas”. Sea por exceso de confianza, capacitismo o ignorancia,
-    > no nos ayuda para nada depender de personas que no han vivido la
-    > experiencia de ser autista.
+     gran investigación antes de diagnosticarse de autismo siendo
+     adulto, sin embargo los procesos diagnósticos en algunos casos
+     obvian esto y pretenden replicar un diagnóstico infantil con
+     “ayudas”. Sea por exceso de confianza, capacitismo o ignorancia,
+     no nos ayuda para nada depender de personas que no han vivido la
+     experiencia de ser autista.
 
 -   Esta herramienta de autodiagnóstico es muchísimo más potente si se
-    > usa correctamente y es donde reside la verdadera clave del
-    > diagnóstico. De hecho esta herramienta seguirá siendo útil cada
-    > vez que cambien los manuales y pruebas de diagnóstico.
+     usa correctamente y es donde reside la verdadera clave del
+     diagnóstico. De hecho esta herramienta seguirá siendo útil cada
+     vez que cambien los manuales y pruebas de diagnóstico.
 
-####![El espectro autista no es lineal](https://raw.githubusercontent.com/AsambleaAutistaMadrid/General/main/imagenes/espectro-autista-no-lineal.jpeg)
+![El espectro autista no es lineal](https://raw.githubusercontent.com/AsambleaAutistaMadrid/General/main/imagenes/espectro-autista-no-lineal.jpeg)
 [<u>https://www.facebook.com/neurodiverletrasau/photos/pb.100063575712237.-2207520000../791956375569110/?type=3</u>](https://www.facebook.com/neurodiverletrasau/photos/pb.100063575712237.-2207520000../791956375569110/?type=3)
 
 Imagen 1. Texto:  
@@ -156,17 +153,17 @@ sea tan concreto, extenso y profundo.
 
 # **Apartados**   
 ## Interacción/ comunicación social atípica:
-    > Todo lo que sea de relacionarse con gente
-
+> Todo lo que sea de relacionarse con gente.
+  
 En esta sección se tratarán los puntos relacionados con toda interacción
 social que no encaje y que provoque fricciones en todos los ámbitos
 relacionales. Familia, conocidos, extraños, grupos de interacción social
 intensa (amistad y pareja).
 
 - ###   Reciprocidad socio-emocional / empatía y alexitimia
-    > Todo lo de entender que pasa con la gente y que nos pasa a nosotres en
-    > general y que nos pasa a nosotres con la gente y a la gente con
-    > nosotres.
+    >Todo lo de entender que pasa con la gente y que nos pasa a nosotres en
+    general y que nos pasa a nosotres con la gente y a la gente con
+    nosotres.
 
 Se deberían incluir aspectos como las manifestaciones atípicas de
 empatía y expresión e identificación de sentimientos propios. Ejemplos:
@@ -222,8 +219,8 @@ Meta/Facebook que es una persona muy conocida por esto, sin embargo es
 una persona autista y no es bien vista socialmente.
 
 - ###   Dificultad con amistades y relaciones
-    > Las dinámicas de grupo autistas son raras para alistas y estamos
-    > aquí para demostrarlo.
+    >Las dinámicas de grupo autistas son raras para alistas y estamos
+    aquí para demostrarlo.
 
 Se deberían incluir los problemas para tener relaciones tanto colectivas
 como individuales. Ejemplos: Los rasgos más comunes son malentendidos
@@ -238,7 +235,8 @@ las cucharas de azúcar diarias. Hay actividades sociales o personas que
 pueden consumir la energía social muy rápido o incluso puede ayudar a
 conservar o generar esa energía.
 
--  ### Disidencias respecto a convenciones sociales =\> **La gente autista tiende a ser progre**
+-  ### Disidencias respecto a convenciones sociales
+    >La gente autista tiende a ser progre
 
 Aquí entraría un aspecto que no es muy comentado en las guías que son
 todos los aspectos que se consideran disidentes en la manera en la que
@@ -256,7 +254,8 @@ Aspectos que me parecen disidentes:
 -   No tomar drogas de forma recreativa (Discutible)
 
 ## Comportamientos y actividades restrictivas/ repetitivas
-> Relacionarse con une misme**
+> Relacionarse con une misme
+
 - ###  Autoestimulación / "Stimming"
 Toda actividad de autoestimulación que se produce cuando necesitas
 autorregulación. Puede ir desde movimientos del cuerpo tanto en una
@@ -273,7 +272,7 @@ contextos y se puede unir a la procrastinación intensiva cuando no se ve
 une capaz de hacer acciones difíciles o costosas.
 
 - ### Comportamiento rígido y patrones de pensamiento atípicos y/o autistas.
-    > Funciono A -\> B -\> C porque siempre me funciona y me cuesta no hacerlo.
+     >Funciono A -\> B -\> C porque siempre me funciona y me cuesta no hacerlo.  
 
 Aquí pondremos todos los aspectos que consideremos extraños y es de las
 partes que requiere más autorreflexión. La rigidez mental es la
@@ -327,7 +326,7 @@ romántica pero no siempre) (motivo por el cual también nos llaman
 obsesives).
 
 - ###  Problemas sensoriales
-    >  Mucho estimulo, quiero tranquilidad en mis sentidos
+> Mucho estimulo, quiero tranquilidad en mis sentidos
 
 A veces pueden ser difíciles de sacar a la luz si no son muy disruptivos
 pero deberías desgranar todos tus problemas con los cinco sentidos y
@@ -336,8 +335,7 @@ también puedes añadir tus pensamientos sobre los casos en los que
 piensas que sufres más que la gente normal.
 
 - ### Enfermedades, trastornos y condiciones conocidos 
-    > Tengo enfermedades que parecen normales pero en realidad son posibles
-    > rasgos autistas.
+>    Tengo enfermedades que parecen normales pero en realidad son posibles rasgos autistas.
 
 Hay bastantes enfermedades, trastornos y condiciones relacionadas con el
 autismo. Por ejemplo, la dermatitis, problemas intestinales, desórdenes
@@ -345,8 +343,8 @@ del sueño (sonambulismo, etc), epilepsia, TOCs, ansiedad, otras
 neurodivergencias.
 
 -  ### Disfuncionalidad ejecutiva y/o funcionalidad atípica
-    > Se me da muy bien hacer A -\> B -\> C y encima tengo hiperfijación así que “hiperfunciono”. 
-    > Pero se me da muy mal hacer C -\> A -\> D -\> B, ayuda.
+> Se me da muy bien hacer A -\> B -\> C y encima tengo hiperfijación así que “hiperfunciono”. 
+> Pero se me da muy mal hacer C -\> A -\> D -\> B, ayuda.
 
 La gente autista puede ser muy particular a la hora de funcionar y
 depende de cómo sea la persona puede tener funcionamientos muy buenos en
@@ -356,7 +354,7 @@ funcionamiento, que clase de estrategias ayudan a funcionar mejor, qué
 tareas o interacciones pueden provocar disfunción o incapacidad.
 
 - ###  Enmascaramiento/Masking
-    > Ocultar que eres divergente al resto para poder sobrevivir
+> Ocultar que eres divergente al resto para poder sobrevivir
 
 Por lo general toda persona neurodivergente tiene que utilizar
 estrategias para pasar por neurotípica y no llamar la atención o no ser
@@ -374,7 +372,7 @@ interacción larga con gente al haber usado tu energía haciendo “masking”
 y sentirse muy aliviade cuando puedes dejar de hacerlo.
 
 ## Rasgos en la infancia/desarrollo 
-    > Recuerdos tuyos y de familiares y gente cercana del pasado
+> Recuerdos tuyos y de familiares y gente cercana del pasado
 
 Esto es lo que comúnmente en los diagnósticos se trata con la familia.
 Sería conveniente que tras identificar tus rasgos hicieras un recorrido
@@ -390,7 +388,7 @@ a diagnóstico y que incluyas sus aportaciones en la plantilla de rasgos
 autistas.
 
 ## Efectos en la vida diaria 
-    > Disrupciones generadas por tus características personales y cuanto de graves piensas que son.**
+> Disrupciones generadas por tus características personales y cuanto de graves piensas que son.**
 
 Aquí habría que hacer un recorrido por los rasgos que puedas reconocer
 en tu línea vital y explicar cuáles son los efectos de la disrupción de
@@ -402,7 +400,7 @@ familiares, malestar general interno (problemas de estrés, depresión,
 etc).
 
 ## Otros
-    > Borrador
+> Borrador
 Aquí entraría todo lo que no consigas poner en ninguna categoría de las
 anteriores pero creas que realmente es un rasgo autista o es una parte
 importante de tu vivencia como persona autista. Puedes usarlo de
