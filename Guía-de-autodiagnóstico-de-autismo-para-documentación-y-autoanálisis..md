@@ -1,6 +1,3 @@
-<u>Guía de autodiagnóstico de autismo para documentación y
-autoanálisis.</u>
-
 <u>(Incluye plantilla rellenable al final)</u>
 
 Escrito por [<u>Asamblea Autista
@@ -428,6 +425,10 @@ Aquí entraría todo lo que no consigas poner en ninguna categoría de las
 anteriores pero creas que realmente es un rasgo autista o es una parte
 importante de tu vivencia como persona autista. Puedes usarlo de
 borrador para reorganizarlo luego en donde veas conveniente.
+
+## Plantillas rellenables:
+- [Formato Texto](https://github.com/AsambleaAutistaMadrid/General/blob/main/plantillas-autodiagnostico/plantilla.txt)
+- [Formato Word](https://github.com/AsambleaAutistaMadrid/General/blob/main/plantillas-autodiagnostico/plantilla-estilo-word.docx)
 
 © 2022. Este documento está licenciado a Creative Commons con una
 licencia [**<u>CC
