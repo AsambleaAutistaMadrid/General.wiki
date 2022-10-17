@@ -1,5 +1,3 @@
-<u>(Incluye plantilla rellenable al final)</u>
-
 Escrito por [<u>Asamblea Autista
 Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
 
@@ -429,6 +427,42 @@ borrador para reorganizarlo luego en donde veas conveniente.
 ## Plantillas rellenables:
 - [Formato Texto](https://github.com/AsambleaAutistaMadrid/General/blob/main/plantillas-autodiagnostico/plantilla.txt)
 - [Formato Word](https://github.com/AsambleaAutistaMadrid/General/blob/main/plantillas-autodiagnostico/plantilla-estilo-word.docx)
+
+# Plantilla rellenable
+---
+## Reciprocidad socio-emocional
+
+* ### Comunicación no verbal
+
+* ### Dificultad con amistades y relaciones, alexitimia y dificultades de interocepción emocional
+
+* ### Disidencias respecto a convenciones sociales 
+
+---
+## Comportamientos y actividades restrictivas/ repetitivas
+
+* ### Stimming
+
+* ### Comportamiento rígido y patrones de pensamiento atípicos y/o autistas
+
+* ### Intereses especiales
+
+* ### Dificultades de interocepción fisiológica
+
+* ### Problemas sensoriales
+
+* ### Enfermedades, transtornos, condiciones conocidos
+
+* ### Disfuncionalidad ejecutiva y/o funcionalidad atípica
+
+* ### Estrategias de enmascaramiento / “Masking”
+
+---
+## Rasgos en la infancia/desarrollo
+
+## Efecto en la vida diaria
+
+## Otros
 
 © 2022. Este documento está licenciado a Creative Commons con una
 licencia [**<u>CC
