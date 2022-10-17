@@ -32,7 +32,7 @@ Somos un colectivo con un 80-96% de paro y que no puede permitirse
 perder más autonomía por el alto grado de intromisión, capacitismo y
 maltrato que existe de parte del sistema capitalista y sus instituciones
 (familias, editoriales, profesionales de la mente, gobiernos, alistas
-influencers, etc) a toda la gente neurodivergente y/o discapacitada.
+influencers, etc.) a toda la gente neurodivergente y/o discapacitada.
 Esta guía es una respuesta a eso.
 
 # Planteamiento y objetivo de la guía
@@ -152,7 +152,7 @@ puedan hacer en un proceso de diagnóstico oficial, que posiblemente no
 sea tan concreto, extenso y profundo.
 
 # **Apartados**   
-## Interacción/ comunicación social atípica:
+## Interacción/comunicación social atípica:
 > Todo lo que sea de relacionarse con gente.
   
 En esta sección se tratarán los puntos relacionados con toda interacción
@@ -253,7 +253,7 @@ Aspectos que me parecen disidentes:
 -   Ser amable y honeste por sistema
 -   No tomar drogas de forma recreativa (Discutible)
 
-## Comportamientos y actividades restrictivas/ repetitivas
+## Comportamientos y actividades restrictivas/repetitivas
 > Relacionarse con une misme
 
 - ###  Autoestimulación / "Stimming"
@@ -266,7 +266,7 @@ capacidad mental y necesidad de estimularse. Ejemplos: Manipular objetos
 con las manos, hacer juegos mentales como búsqueda de patrones o contar
 números, moverse hacia los lados, reclinarse en la silla, masturbarse,
 repetir alguna acción estimulativa, zapear entre diferentes webs (por
-ejemplo: redes sociales, juegos, etc) o canales de multimedia. También
+ejemplo: redes sociales, juegos, etc.) o canales de multimedia. También
 creo que es normal autoestimularse hasta embotar los sentidos en algunos
 contextos y se puede unir a la procrastinación intensiva cuando no se ve
 une capaz de hacer acciones difíciles o costosas.
@@ -293,12 +293,12 @@ Ejemplos de patrones de pensamiento autistas: La literalidad en la
 comunicación, la hiperfuncionalidad ejecutiva o la disfuncionalidad
 ejecutiva dependiendo del contexto, problemas con las interrupciones, el
 afecto intenso a objetos, memoria fotográfica; intereses fijos respecto
-a vestimenta, comida, multimedia, etc; necesidad de control
+a vestimenta, comida, multimedia, etc.; necesidad de control
 (posiblemente TOC y TCA), facilidad para ver patrones neurotípicos como
 extraños y por lo general una percepción muy diferente de la realidad
 (solemos pensar que la forma de funcionar de la sociedad neurotípica es
 extraña y que no tiene lógica), necesidad de justicia (social, personal,
-etc), necesidad de tener planes de escape para situaciones sociales,
+etc.), necesidad de tener planes de escape para situaciones sociales,
 etc. Hay muchos más que se pueden buscar o leer fuera pero creo que es
 un buen resumen.
 
@@ -339,7 +339,7 @@ piensas que sufres más que la gente normal.
 
 Hay bastantes enfermedades, trastornos y condiciones relacionadas con el
 autismo. Por ejemplo, la dermatitis, problemas intestinales, desórdenes
-del sueño (sonambulismo, etc), epilepsia, TOCs, ansiedad, otras
+del sueño (sonambulismo, etc.), epilepsia, TOCs, ansiedad, otras
 neurodivergencias.
 
 -  ### Disfuncionalidad ejecutiva y/o funcionalidad atípica
@@ -397,7 +397,7 @@ por y para gente neurotípica. Pueden surgir muchos problemas como por
 ejemplo dificultad para relacionarse excepto quizá con gente
 neurodivergente, problemas para conseguir trabajo (estable), problemas
 familiares, malestar general interno (problemas de estrés, depresión,
-etc).
+etc.).
 
 ## Otros
 > Borrador
@@ -421,7 +421,7 @@ borrador para reorganizarlo luego en donde veas conveniente.
 * ### Disidencias respecto a convenciones sociales 
 
 ---
-## Comportamientos y actividades restrictivas/ repetitivas
+## Comportamientos y actividades restrictivas/repetitivas
 
 * ### Stimming
 
