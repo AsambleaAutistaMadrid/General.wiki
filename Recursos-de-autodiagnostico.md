@@ -1,4 +1,4 @@
-# [Guía de autodiagnóstico de autismo para documentación y autoanálisis](https://github.com/AsambleaAutistaMadrid/General/wiki/Gu%C3%ADa-de-autodiagn%C3%B3stico-de-autismo-para-documentaci%C3%B3n-y-autoan%C3%A1lisis.-%5BIncluye-plantilla-rellenable%5D)  
+# [Guía de autodiagnóstico de autismo para documentación y autoanálisis](Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable])  
 Este documento es una herramienta escrita por la Asamblea Autista de Madrid para el autoconocimiento y la recopilación de todos los rasgos "divergentes" o "autistas".  
 - Permite adueñarse de la propia experiencia autista y evita depender de las conclusiones de profesionales probablemente neurotípiques.
 - Permite facilitar mucho los diagnosticos "oficiales".  
