@@ -1,6 +1,36 @@
 Escrito por [<u>Asamblea Autista
 Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
 
+# Tabla de contenidos
+<details>
+<summary><b>(Click para expandir)</b></summary>
+<!-- MarkdownTOC -->
+
+1. [Presentación:](#presentación)
+1. [Planteamiento y objetivo de la guía:](#planteamiento-y-objetivo-de-la-guía)
+1. [Apartados](#apartados)
+    1. [Interacción/comunicación social atípica](#interaccióncomunicación-social-atípica)
+        1. [Reciprocidad socio-emocional / empatía y alexitimia](#reciprocidad-socio-emocional--empatía-y-alexitimia)
+        1. [Comunicación no verbal](#comunicación-no-verbal)
+        1. [Dificultad con amistades y relaciones](#dificultad-con-amistades-y-relaciones)
+a-markdown-table-to-improve-vertical-spacing-of-odd-sizedodd-shaped-images)
+        1. [Disidencias respecto a convenciones sociales](#disidencias-respecto-a-convenciones-sociales)
+    1. [Comportamientos y actividades restrictivas/repetitivas](#comportamientos-y-actividades-restrictivasrepetitivas)
+        1. [Autoestimulación / "Stimming"](#autoestimulación--stimming)
+        1. [Comportamiento rígido y patrones de pensamiento atípicos y/o autistas.](#comportamiento-rígido-y-patrones-de-pensamiento-atípicos-yo-autistas)
+        1. [Intereses especiales](#intereses-especiales)
+        1. [Problemas sensoriales](#problemas-sensoriales)
+        1. [Enfermedades, trastornos y condiciones conocidos](#enfermedades-trastornos-y-condiciones-conocidos)
+        1. [Disfuncionalidad ejecutiva y/o funcionalidad atípica](#disfuncionalidad-ejecutiva-yo-funcionalidad-atípica)
+        1. [Enmascaramiento/Masking](#enmascaramientomasking)
+    1. [Rasgos en la infancia/desarrollo](#rasgos-en-la-infanciadesarrollo)
+    1. [Efectos en la vida diaria](#efectos-en-la-vida-diaria)
+    1. [Otros](#otros)
+
+<!-- /MarkdownTOC -->
+</details>
+
+
 # Presentación
 
 Si has llegado hasta aquí con la intención de buscar respuestas
