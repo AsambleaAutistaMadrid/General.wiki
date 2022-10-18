@@ -1,6 +1,8 @@
 En primer lugar decir que el autismo es muy complejo, se cree que hay una variedad de entre 600 y 1.200 genes diferentes en una persona autista, y estamos muy lejos de conocerlos a fondo por lo que todo lo que se diga es teorizar.  
 
-![Meme de cerebro iluminado](https://github.com/AsambleaAutistaMadrid/General/raw/main/imagenes/teoria-del-mundo-intenso/pp%2C504x498-pad%2C600x600%2Cf8f8f8.jpg)  
+<p align="center">
+    <img alt="Meme de cerebro iluminado" src="https://github.com/AsambleaAutistaMadrid/General/raw/main/imagenes/teoria-del-mundo-intenso/pp%2C504x498-pad%2C600x600%2Cf8f8f8.jpg"> 
+</p>
 
 Sin embargo, sí que se conocen procesos clave que pueden explicar muchos de los rasgos autistas y permiten hacer hipótesis con sentido sobre las interacciones que pueden estar sucediendo en un cerebro autista.
 
