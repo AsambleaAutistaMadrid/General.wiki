@@ -3,7 +3,7 @@ Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
 
 # Tabla de contenidos
 <details>
-<summary><b>(Click para expandir)</b></summary>
+<summary><b>Haz click aquí para expandir</b></summary>
 <!-- MarkdownTOC -->
 
 1. [Presentación:](#presentación)
@@ -25,6 +25,7 @@ Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
     1. [Rasgos en la infancia/desarrollo](#rasgos-en-la-infanciadesarrollo)
     1. [Efectos en la vida diaria](#efectos-en-la-vida-diaria)
     1. [Otros](#otros)
+1. [Plantillas rellenables](#plantillas-rellenables)
 
 <!-- /MarkdownTOC -->
 </details>
@@ -435,12 +436,14 @@ anteriores pero creas que realmente es un rasgo autista o es una parte
 importante de tu vivencia como persona autista. Puedes usarlo de
 borrador para reorganizarlo luego en donde veas conveniente.
 
-## Plantillas rellenables:
+# Plantillas rellenables:
+## Enlaces
 - [Formato Texto](https://github.com/AsambleaAutistaMadrid/General/blob/main/plantillas-autodiagnostico/plantilla.txt)
 - [Formato Word](https://github.com/AsambleaAutistaMadrid/General/blob/main/plantillas-autodiagnostico/plantilla-estilo-word.docx)
 
-# Plantilla rellenable
+## Plantilla lista para copiar y pegar
 ---
+```
 ## Reciprocidad socio-emocional
 
 * ### Comunicación no verbal
@@ -468,12 +471,14 @@ borrador para reorganizarlo luego en donde veas conveniente.
 
 * ### Estrategias de enmascaramiento / “Masking”
 
----
 ## Rasgos en la infancia/desarrollo
 
 ## Efecto en la vida diaria
 
 ## Otros
+```
+---
+
 
 © 2022. Este documento está licenciado a Creative Commons con una
 licencia [**<u>CC
