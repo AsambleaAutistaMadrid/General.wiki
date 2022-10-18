@@ -2,10 +2,8 @@ Escrito por [<u>Asamblea Autista
 Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
 
 # Tabla de contenidos
-<details>
-<summary><b>Haz click aquí para expandir</b></summary>
-<!-- MarkdownTOC -->
 
+<!-- MarkdownTOC -->
 1. [Presentación:](#presentación)
 1. [Planteamiento y objetivo de la guía:](#planteamiento-y-objetivo-de-la-guía)
 1. [Apartados](#apartados)
@@ -28,7 +26,7 @@ Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
 1. [Plantillas rellenables](#plantillas-rellenables)
 
 <!-- /MarkdownTOC -->
-</details>
+
 
 
 # Presentación
