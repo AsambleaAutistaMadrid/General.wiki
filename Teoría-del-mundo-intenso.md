@@ -40,8 +40,8 @@ Esto explica muchos de los rasgos autistas y casa muy bien con la teoría del mu
 También explica por qué muchas personas autistas somos hipersensibles a los sentidos, hacemos movimientos motores repetitivos o somos hiperactivas (exceso de conexiones neuronales / falta de inhibición por parte de las interneuronas).
 
 La gran cantidad de estímulos que procesan nuestras neuronas es lo que hace que nos bloqueemos a nivel social. Porque estamos pendientes de mil cosas que suceden a nuestro alrededor y no somos capaces de filtrarlas.
-
-También explica por qué muchas personas autistas hablamos sin filtros. Porque literalmente nuestras neuronas no tienen el filtro de las interneuronas y de la microglía, o es un filtro neurodiverso.
+ 
+Esto explica también por qué muchas personas autistas hablamos sin filtros; porque literalmente nuestras neuronas no tienen el filtro de las interneuronas y de la microglía, o es un filtro neurodiverso.
 
 Esta carencia de filtros también explica por qué muchas personas autistas necesitamos una organización rígida ya que nos dispersamos con facilidad y tenemos problemas con las funciones ejecutivas.  
 
