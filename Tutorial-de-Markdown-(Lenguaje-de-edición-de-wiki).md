@@ -1,4 +1,13 @@
-## ==> [Enlace para saltar directamente al tutorial](#tutorial) <==
+# Tabla de contenidos
+1. [Presentación/FAQ](#presentaciónfaq)
+1. [Tutorial](#tutorial)
+    1. [Saltos de linea](#saltos-de-linea)
+    1. [Organización del texto](#organización-del-texto)
+        1. [Secciones](#secciones)
+        1. [Listas](#listas)
+    1. [Enlaces a recursos](#enlaces-a-recursos)
+    1. [Formato de texto](#formato-de-texto)
+
 # **Presentación/FAQ**  
 ## ¿Que es Markdown?
 Markdown es un lenguaje **ligero** de marcado para editar documentos estructurados. 
@@ -65,20 +74,21 @@ La primera es dejar **DOS** espacios al final de una linea \
 La segunda es usar una barra invertida al final de la linea separada por **un** espacio => `X\` 
 
 ## **Organización del texto**
+### Secciones
 Para organizar el texto por niveles y secciones se usa lo siguiente:
 ```
-# sección  => \#
-## subsección  => \#\#
-### subsubsección => \#\#\# 
+# sección h1
+## subsección h2
+### subsubsección h3
+###### sub sub sub sub sub sub sección h6
 ```
-# sección  => \#
-## subsección  => \#\#
-### subsubsección => \#\#\# 
-
-Se pueden usar tantas almohadillas como se requiera, no hay limite de niveles => `######`
+# sección h1
+## subsección h2
+### subsubsección h3
+###### sub sub sub sub sub sub sección h6
 ---
-
-Listas no ordenadas: => `* - +`. Son equivalentes:
+### Listas
+Listas no ordenadas => `* ó - ó +`. Son equivalentes:
 ```
 * Elemento 1
 - Elemento 2
@@ -88,7 +98,7 @@ Listas no ordenadas: => `* - +`. Son equivalentes:
 - Elemento 2
 + Elemento 3
 
-Lista numerada: => Numero seguido de un punto (1,, 2., n.)  
+Lista numerada => Numero seguido de un punto (1., 2., n.)  
 ```
 1. Elemento 1
 2. Elemento 2  
@@ -106,7 +116,8 @@ Listas de compleción:
 - [ ] Tarea 1
 - [X] Tarea 2 completada
 
-Y se pueden combinar los tipos de listas
+Y se pueden combinar los tipos de listas y hacer sublistas. 
+Tienen que ir separadas por cuatro espacios de indentación entre niveles.
 ```
 - Elemento grande 1
     1. Elemento pequeño 1
@@ -134,7 +145,6 @@ Para citar texto se usa => `>`
 >> Subcita 2
 >>> Sub sub cita 3
 ```
-
 > Cita  
 >> Subcita 2
 >>> Sub sub cita 3
@@ -169,13 +179,13 @@ test@email.com
 >\`\`\`  
 >Ejemplo 1  
 >\`\`\` 
->
+
 >Resultado:  
 >```
 >Ejemplo 1
 >Ejemplo 2
 >```
 
-Emojis: `:+1: :pager: :100:` => :+1: :pager: :100:
-Si escribes `:` en el editor de github, te salen sugerencias.
+- Emojis: `:+1: :pager: :100:` => :+1: :pager: :100:  
+Si escribes `:` en el editor de github, te salen sugerencias.  
 Visita la [emoji cheatsheet](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md)
