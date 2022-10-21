@@ -1,25 +1,25 @@
 ## ==> [Enlace para saltar directamente al tutorial](#tutorial) <==
 # **Presentación/FAQ**  
-## ¿Por qué este tutorial?
-Los tutoriales de Markdown están en inglés y eso no es accesible. Por otra parte, no eran suficientemente completos, concisos, etc.
-
 ## ¿Que es Markdown?
-Markdown es un lenguaje **ligero** de marcado, esto significa que es muy sencillo para aprender a editar 
-documentos con formato. 
+Markdown es un lenguaje **ligero** de marcado para editar documentos estructurados. 
 
-## ¿Por qué usar Markdown?
+## ¿Por qué usar Markdown para crear documentos estructurados?
 No requiere conocimientos de programación para aprenderlo.
 Es muy facil de exportar y de convertir a otros formatos puesto que es un estandar. 
 Es super accesible puesto que no requiere de ninguna clase de programa propietario porque se usa edición de texto básica.
 El editor integrado de github de edición te permite usarlo sin aprenderte los "simbolos" de memoría.
 
-## ¿Por qué no usar Google Docs /pads online u otras herramientas?
+## ¿Por qué este tutorial?
+Los tutoriales de Markdown están en inglés y eso no es accesible. Por otra parte, no eran suficientemente completos, concisos, etc.
+
+## ¿Por qué preferimos Google Docs /pads online u otras herramientas para crear páginas o wikis?
 Los problemas que tienen esos servicios son:
 1. Se depende de la existencia de una empresa 
 1. Requieren de una cuenta exclusivamente de google, etc. 
 1. No usan estandares y por lo tanto no son faciles de clonar, exportar y replicar en otro servidor/servicio.
 1. Para hacer edición sin internet presentan problemas o requiere instalar software privativo y restrictivo.
 1. La edición simultanea puede ser confusa y es muy facil de generar conflictos entre editores.
+1. No permiten referenciarse entre sí de la misma manera a la hora de editar. Los enlaces son mas complejos y no permite enlazar tan bien entre documentos, secciones del texto o incluso diferentes repositorios.
 Por otra parte, creo que probablemente ni siquiera necesites esa edición simultanea salvo para sesiones de lluvia de ideas.
 
 ## ¿Por qué usar Github wiki?
@@ -42,8 +42,9 @@ Posibles inconvenientes:
 1. Hay que tener cuidado con realizar cambios "simultaneos" en un documento puesto que no permite edición en paralelo. Se podrían pisar los cambios de otra persona si alguien tiene una versión desactualizada.
 1. No es tan fácil recibir comentarios como en google docs o programas de edición de texto para revisión de escritos.
 
-## ¿Donde puedo consultar la especificación de markdown?
-La especificación completa se puede encontrar en inglés [aquí.](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+## ¿Donde puedo consultar la documentación oficial de Github Markdown?
+La especificación completa se puede encontrar en inglés [aquí](https://github.github.com/gfm/).
+El tutorial simplificado en inglés está [aquí.](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 Para cualquier duda, en la interfaz de edición de github hay un simbolo de "?" a la derecha de la barra superior en el que se pueden consultar estos elementos.
 
 ## Sobre Github Markdown. Tip importante.
@@ -77,41 +78,57 @@ Para organizar el texto por niveles y secciones se usa lo siguiente:
 Se pueden usar tantas almohadillas como se requiera, no hay limite de niveles => `######`
 ---
 
-Listas no ordenadas: => **\***, **\-** o **\+** para cada elemento:
-* Elemento 1 => \*
-- Elemento 2 => \-
-+ Elemento 3 => \+
+Listas no ordenadas: => `* - +`. Son equivalentes:
+```
+* Elemento 1
+- Elemento 2
++ Elemento 3
+```
+* Elemento 1
+- Elemento 2
++ Elemento 3
 
 Lista numerada: => Numero seguido de un punto (1,, 2., n.)  
+```
+1. Elemento 1
+2. Elemento 2  
+3. Elemento 3  
+```
 1. Elemento 1
 2. Elemento 2  
 3. Elemento 3  
 
-Y se pueden combinar
+Listas de compleción:
+```
+- [ ] Tarea 1
+- [X] Tarea 2 completada
+```
+- [ ] Tarea 1
+- [X] Tarea 2 completada
+
+Y se pueden combinar los tipos de listas
 ```
 - Elemento grande 1
     1. Elemento pequeño 1
     2. Elemento pequeño 2
 - Elemento grande 2
     - Elemento no numerado 1
-    * Elemento no numerado 2
+        * Elemento no numerado 2
 - Elemento grande 3
-    1. Numero 1
-    1. Numero 2
+    1. [ ] Numero 1
+    1. [X] Numero 2
 ```
-
-
 - Elemento grande 1
     1. Elemento pequeño 1
     2. Elemento pequeño 2
 - Elemento grande 2
     - Elemento no numerado 1
-    * Elemento no numerado 2
+        * Elemento no numerado 2
 - Elemento grande 3
-    1. Numero 1
-    1. Numero 2
+    1. [ ] Numero 1
+    1. [X] Numero 2
 
-Para citar texto se usa => **\>**
+Para citar texto se usa => `>`
 ```
 > Cita  
 >> Subcita 2
@@ -159,4 +176,6 @@ test@email.com
 >Ejemplo 2
 >```
 
-  
+Emojis: `:+1: :pager: :100:` => :+1: :pager: :100:
+Si escribes `:` en el editor de github, te salen sugerencias.
+Visita la [emoji cheatsheet](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md)
