@@ -1,28 +1,79 @@
-## **Presentación**  
-Aqui vamos a aprender los elementos que sirven para editar markdown. \
-Para cualquier duda, en la sección de edición hay un simbolo de "?" \
-en el que se pueden consultar estos elementos. \
-Si embargo los tutoriales están en inglés y eso no es accesible \
-Markdown es un lenguaje de texto marcado muy sencillo de editar y \
-que no requiere conocimientos de programación. Es muy facil de exportar  
-y de convertir a otros formatos puesto que es un estandar. Y por supuesto, \
-es super accesible que es lo principal de esto. Y si te sabes como funcionan \
-los simbolos de edición no necesitas estar pulsando botones para editarlo.
+## ==> [Enlace para saltar directamente al tutorial](#tutorial) <==
+# **Presentación/FAQ**  
+## ¿Por qué este tutorial?
+Los tutoriales de Markdown están en inglés y eso no es accesible. Por otra parte, no eran suficientemente completos, concisos, etc.
 
+## ¿Que es Markdown?
+Markdown es un lenguaje **ligero** de marcado, esto significa que es muy sencillo para aprender a editar 
+documentos con formato. 
+
+## ¿Por qué usar Markdown?
+No requiere conocimientos de programación para aprenderlo.
+Es muy facil de exportar y de convertir a otros formatos puesto que es un estandar. 
+Es super accesible puesto que no requiere de ninguna clase de programa propietario porque se usa edición de texto básica.
+El editor integrado de github de edición te permite usarlo sin aprenderte los "simbolos" de memoría.
+
+## ¿Por qué no usar Google Docs /pads online u otras herramientas?
+Los problemas que tienen esos servicios son:
+    1. Se depende de la existencia de una empresa 
+    1. Requieren de una cuenta exclusivamente de google, etc. 
+    1. No usan estandares y por lo tanto no son faciles de clonar, exportar y replicar en otro servidor/servicio.
+    1. Para hacer edición sin internet presentan problemas o requiere instalar software privativo y restrictivo.
+    1. La edición simultanea puede ser confusa y es muy facil de generar conflictos entre editores.
+Por otra parte, probablemente no necesites edición simultanea.
+
+## ¿Por qué usar Github wiki?
+A pesar de que la edición sea mas compleja que el editor de texto similar a Microsoft Word, Libreoffice Documents, etc tiene muchas ventajas.
+    1. Utiliza lenguaje markdown estandar (texto) en vez de documentos en formatos binarios (docx, odt, pdf) esto facilita la edición y es mas accesible por lo cual no se depende de tener programas instalados extra. (Todo sistema operativo tiene un editor de texto básico)
+    1. No requiere de una cuenta exclusiva para poder hostearlo
+    1. Tiene editor de texto integrado y accesble desde la web 
+    1. La wiki es en si un repositorio git, lo cual implica:
+        1. Facilidad clonar toda la wiki super rápido.
+        1. Utilización de SSH/HTTPS para subir cambios desde el dispositivo local o actualizar los cambios remotos.
+        1. Utilización de cambios granulares y posibilidad de retroceder a versiones anteriores en local de forma muy sencilla.
+        1. Permite recrear la wiki en otro servicio de forma automatizada (tambien desde terminal).
+        1. Que es un estandar de control de proyectos muy eficiente.
+
+Posibles inconvenientes: 
+    1. La gestión de archivos (imágenes) es algo compleja puesto que requiere de alojarlas y no es trivial.
+    1. Hay que tener cuidado con realizar cambios "simultaneos" en un documento puesto que no permite edición en paralelo. Se podrían pisar los cambios de otra persona si alguien tiene una versión desactualizada.
+    1. No es tan fácil recibir comentarios como en google docs o programas de edición de texto para revisión de escritos.
+
+## ¿Donde puedo consultar la especificación de markdown?
+La especificación completa se puede encontrar en inglés [aquí.](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+Para cualquier duda, en la interfaz de edición de github hay un simbolo de "?" a la derecha de la barra superior \
+en el que se pueden consultar estos elementos.
+
+## Sobre Github Markdown. Tip importante.
+El estilo de markdown usado por github es un formato especial llamado Github Markdown o Github Flavored Markdown. 
+A la hora de buscar recursos hay que tener en cuenta que podrían haber elementos no compatibles con otros tipos de markdown.
+Por eso recomiendo mirar este tutorial y la especificación oficial para dudas.
+
+---
+---
+
+# **Tutorial**
 ## **Saltos de linea**
 Voy a explicar los principales elementos visualmente.   
 Primero, para escribir es sencillo. Como en cualquier block de notas. \
 Pero la pregunta principal es: "¿Como se hacen los saltos de linea?". \
 Hay dos maneras:  
 La primera es dejar **DOS** espacios al final de una linea \  
-La segunda es usar una barra invertida al final de la linea separada por Un espacio => **\\**  
+La segunda es usar una barra invertida al final de la linea separada por **un** espacio => `X\` 
 
 ## **Organización del texto**
 Para organizar el texto por niveles y secciones se usa lo siguiente:
+```
 # sección  => \#
 ## subsección  => \#\#
 ### subsubsección => \#\#\# 
-Se pueden usar tantas almohadillas como se requiera => \#\#\#\#\#\#\# 
+```
+# sección  => \#
+## subsección  => \#\#
+### subsubsección => \#\#\# 
+
+Se pueden usar tantas almohadillas como se requiera, no hay limite de niveles => `######`
+---
 
 Listas no ordenadas: => **\***, **\-** o **\+** para cada elemento:
 * Elemento 1 => \*
@@ -35,36 +86,75 @@ Lista numerada: => Numero seguido de un punto (1,, 2., n.)
 3. Elemento 3  
 
 Y se pueden combinar
+```
 - Elemento grande 1
-  1. Elemento pequeño 1
-  2. Elemento pequeño 2
+    1. Elemento pequeño 1
+    2. Elemento pequeño 2
 - Elemento grande 2
-  - Elemento no numerado 1
-  * Elemento no numerado 2
+    - Elemento no numerado 1
+    * Elemento no numerado 2
+- Elemento grande 3
+    1. Numero 1
+    1. Numero 2
+```
+
+
+- Elemento grande 1
+    1. Elemento pequeño 1
+    2. Elemento pequeño 2
+- Elemento grande 2
+    - Elemento no numerado 1
+    * Elemento no numerado 2
+- Elemento grande 3
+    1. Numero 1
+    1. Numero 2
 
 Para citar texto se usa => **\>**
+```
+> Cita  
+>> Subcita 2
+>>> Sub sub cita 3
+```
+
 > Cita  
 >> Subcita 2
 >>> Sub sub cita 3
 
-## Enlaces a recursos  
-Para separar secciones manualmente se usa **\*\*\*** o **\-\-\-**
+Para separar secciones manualmente se usa `***` o `---`
 Ejemplo:
 ***
-Para usar urls y enlazar cosas => \[Link con texto\]\(url de la cosa\)  
+## Enlaces a recursos
+- Para links normales se usa => `[Texto del link](url)` 
+- Para links de imágenes se añade un `!` al principio => `![Texto del link](url)`
+- Para direcciones de email se escriben como tal => `test@email.com`
+```
+[Texto del link de la página "Enlaces a recursos"](#enlaces-a-recursos)  
 [Texto del link local (Interno a la wiki) a la página principal](Home)  
-[Texto del link externo a la wiki a un video de youtube](https://www.youtube.com/watch?v=dQw4w9WgXcQ)    
-  
-Para poner imagenes se usa => **\![Alt text o texto de la imagen\]\(Link de la imagen \)**  
-Ejemplo:  
-![Texto de la imagen/alt text](https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Markdown-mark.svg/120px-Markdown-mark.svg.png)  
-
-Para poner direcciones de email en github se escribe literal => test@email.com
-
+[Texto del link externo a la wiki a un video de youtube](https://www.youtube.com/watch?v=dQw4w9WgXcQ) 
+![Alt text o texto de la imagen\]\(Link de la imagen \)
+test@email.com
+```
+[Texto del link de la página "Enlaces a recursos"](#enlaces-a-recursos)  
+[Texto del link local (Interno a la wiki) a la página principal](Home)  
+[Texto del link externo a la wiki a un video de youtube](https://www.youtube.com/watch?v=dQw4w9WgXcQ)  
+![Texto de la imagen/alt text](https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Markdown-mark.svg/120px-Markdown-mark.svg.png)    
+test@email.com
 ***
 
 ## **Formato de texto**
-- Negrita: **Ejemplo 1** __Ejemplo 2__  =>  \*\*Ejemplo 1\*\* o \_\_Ejemplo 2\_\_
-- Cursiva: _texto en cursiva_  => \*Ejemplo 1\* o \_Ejemplo 2\_
-- Monoespaciado: `Ejemplo 1` => \`Ejemplo 1\`  
-- Tachado: ~Ejemplo 1~ => \~Ejemplo 1\~
+- Negrita: **Ejemplo 1** __Ejemplo 2__  =>  `**Ejemplo 1**` o `__Ejemplo 2__`
+- Cursiva: _texto en cursiva_  => `*Ejemplo 1*` o `_Ejemplo 2_`
+- Tachado: ~Ejemplo 1~ => `~Ejemplo 1~`
+- Monoespaciado: `Ejemplo 1` => \`Ejemplo 1\`
+- Parrafo monoespaciado:  
+>\`\`\`  
+>Ejemplo 1  
+>\`\`\` 
+>
+>Resultado:  
+>```
+>Ejemplo 1
+>Ejemplo 2
+>```
+
+  
