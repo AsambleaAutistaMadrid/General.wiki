@@ -44,8 +44,7 @@ Posibles inconvenientes:
 
 ## ¿Donde puedo consultar la especificación de markdown?
 La especificación completa se puede encontrar en inglés [aquí.](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
-Para cualquier duda, en la interfaz de edición de github hay un simbolo de "?" a la derecha de la barra superior \
-en el que se pueden consultar estos elementos.
+Para cualquier duda, en la interfaz de edición de github hay un simbolo de "?" a la derecha de la barra superior en el que se pueden consultar estos elementos.
 
 ## Sobre Github Markdown. Tip importante.
 El estilo de markdown usado por github es un formato especial llamado Github Markdown o Github Flavored Markdown. 
