@@ -23,16 +23,19 @@ Los problemas que tienen esos servicios son:
 Por otra parte, probablemente no necesites edición simultanea.
 
 ## ¿Por qué usar Github wiki?
-A pesar de que la edición sea mas compleja que el editor de texto similar a Microsoft Word, Libreoffice Documents, etc tiene muchas ventajas.
-    1. Utiliza lenguaje markdown estandar (texto) en vez de documentos en formatos binarios (docx, odt, pdf) esto facilita la edición y es mas accesible por lo cual no se depende de tener programas instalados extra. (Todo sistema operativo tiene un editor de texto básico)
-    1. No requiere de una cuenta exclusiva para poder hostearlo
-    1. Tiene editor de texto integrado y accesble desde la web 
-    1. La wiki es en si un repositorio git, lo cual implica:
-        1. Facilidad clonar toda la wiki super rápido.
-        1. Utilización de SSH/HTTPS para subir cambios desde el dispositivo local o actualizar los cambios remotos.
-        1. Utilización de cambios granulares y posibilidad de retroceder a versiones anteriores en local de forma muy sencilla.
-        1. Permite recrear la wiki en otro servicio de forma automatizada (tambien desde terminal).
-        1. Que es un estandar de control de proyectos muy eficiente.
+A pesar de que es cierto que la edición en Markdown es menos visual que en los editores como a Microsoft Word, Libreoffice Documents, etc, tiene muchas ventajas:  
+1. Utiliza lenguaje markdown estandar (texto) en vez de documentos en formatos binarios (docx, odt, pdf) esto facilita la edición y es mas accesible por lo cual no se depende de tener programas instalados extra. (Todo sistema operativo tiene un editor de texto básico).
+1. No requiere de una cuenta exclusiva para poder hostearlo.
+1. Tiene editor de texto integrado y accesble desde la web.
+1. La wiki es en si un repositorio git, lo cual implica:
+    1. Facilidad clonar toda la wiki super rápido.
+    1. Posibilidad de usar de SSH/HTTPS para subir cambios desde el dispositivo local o actualizar los cambios remotos.
+    1. Posibilidad de hacer cambios granulares y posibilidad de retroceder a versiones anteriores en local de forma muy sencilla.
+    1. Permite recrear la wiki en otro servicio de forma automatizada (tambien desde terminal).
+    1. Que utiliza por debajo un estandar de gestión de proyectos muy eficiente.
+    1. Que nadie va a necesitar guardar archivos binarios para editar texto. Lo cual es mucho mas reducido.
+1. Visitar una web cuyo contenido está escrito en markdown la hacer de por sí mucho mas ligera y simple. Es mucho mas rápida a la hora de visitarla y permite acceder al contenido a pesar de tener un dispositivo peor o peores conexiones para internet.
+1. Se puede seguir utilizando HTML, CSS (quien sepa) por debajo para editar elementos concretos que se salen de las limitaciones de Markdown.
 
 Posibles inconvenientes: 
     1. La gestión de archivos (imágenes) es algo compleja puesto que requiere de alojarlas y no es trivial.
