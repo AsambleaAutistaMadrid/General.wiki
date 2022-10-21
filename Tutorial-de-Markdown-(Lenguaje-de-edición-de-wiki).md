@@ -15,12 +15,12 @@ El editor integrado de github de edición te permite usarlo sin aprenderte los "
 
 ## ¿Por qué no usar Google Docs /pads online u otras herramientas?
 Los problemas que tienen esos servicios son:
-    1. Se depende de la existencia de una empresa 
-    1. Requieren de una cuenta exclusivamente de google, etc. 
-    1. No usan estandares y por lo tanto no son faciles de clonar, exportar y replicar en otro servidor/servicio.
-    1. Para hacer edición sin internet presentan problemas o requiere instalar software privativo y restrictivo.
-    1. La edición simultanea puede ser confusa y es muy facil de generar conflictos entre editores.
-Por otra parte, probablemente no necesites edición simultanea.
+1. Se depende de la existencia de una empresa 
+1. Requieren de una cuenta exclusivamente de google, etc. 
+1. No usan estandares y por lo tanto no son faciles de clonar, exportar y replicar en otro servidor/servicio.
+1. Para hacer edición sin internet presentan problemas o requiere instalar software privativo y restrictivo.
+1. La edición simultanea puede ser confusa y es muy facil de generar conflictos entre editores.
+Por otra parte, creo que probablemente ni siquiera necesites esa edición simultanea salvo para sesiones de lluvia de ideas.
 
 ## ¿Por qué usar Github wiki?
 A pesar de que es cierto que la edición en Markdown es menos visual que en los editores como a Microsoft Word, Libreoffice Documents, etc, tiene muchas ventajas:  
@@ -38,9 +38,9 @@ A pesar de que es cierto que la edición en Markdown es menos visual que en los 
 1. Se puede seguir utilizando HTML, CSS (quien sepa) por debajo para editar elementos concretos que se salen de las limitaciones de Markdown.
 
 Posibles inconvenientes: 
-    1. La gestión de archivos (imágenes) es algo compleja puesto que requiere de alojarlas y no es trivial.
-    1. Hay que tener cuidado con realizar cambios "simultaneos" en un documento puesto que no permite edición en paralelo. Se podrían pisar los cambios de otra persona si alguien tiene una versión desactualizada.
-    1. No es tan fácil recibir comentarios como en google docs o programas de edición de texto para revisión de escritos.
+1. La gestión de archivos (imágenes) es algo compleja puesto que requiere de alojarlas y no es trivial.
+1. Hay que tener cuidado con realizar cambios "simultaneos" en un documento puesto que no permite edición en paralelo. Se podrían pisar los cambios de otra persona si alguien tiene una versión desactualizada.
+1. No es tan fácil recibir comentarios como en google docs o programas de edición de texto para revisión de escritos.
 
 ## ¿Donde puedo consultar la especificación de markdown?
 La especificación completa se puede encontrar en inglés [aquí.](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
