@@ -29,16 +29,19 @@ Se seguirán afinando las normas en el grupo de debate
 Pasamos formulario, explicamos valores de la asamblea y contextualizamos en que estamos trabajando para que en la primera asamblea no se pierdan
 
 **Protocolo de adaptaciones:**
-Pendiente de adaptar a las personas no verbales. Habría que hacer talleres y actividades más centradas en personas no verbales. Ru preguntará a su profe de Lengua de Signos para impartir un taller. En caso de que se haga se debería remunerar con una colecta. En la wiki el protocolo es adhoc para asambleas y similar, no general para cualquier actividad 
+Pendiente de adaptar a las personas no verbales. Habría que hacer talleres y actividades más centradas en personas no verbales. Ru preguntará a su profe de Lengua de Signos para impartir un taller. En caso de que se haga se debería remunerar con una colecta. En la wiki el protocolo es adhoc para asambleas y similar, no general para cualquier actividad. Se pueden hacer actividades enfocadas en autistas no verbales porque puede que no les interesen las asambleas como tal.
+La Ferro hoy tiene mala conexión porque estamos abajo, Pa ofrece el espacio alternativo que ha ofrecido otras veces
+Podemos poner hora fija de finalización y tener una persona que limite el tiempo 
 
 2. Actividades fijas: 
-Apoyo mutuo el próximo domingo (como cada último domingo de cada mes):
+**Apoyo mutuo el próximo domingo (como cada último domingo de cada mes):** Se pone por el grupo a ver si alguien puede y si no únicamente online
 
-Avisar a La Ferro para entrar. Talleres adaptados (lengua de signos u otros que podamos hacer). Grupo de Apoyo al autodiagnóstico. Acompañamientos a salud mental o general. Asesoramiento de curriculum/entrevistas. Grupo de autodefensa.
+Talleres adaptados (lengua de signos u otros que podamos hacer). Grupo de Apoyo al autodiagnóstico. Acompañamientos a salud mental o general. Asesoramiento de curriculum/entrevistas. Grupo de autodefensa.
 
 3. Actividades puntuales: Folleto para repartir en clínicas, universidades --> poco a poco.
 
-Charla: concretar fecha y hacer cafetada pa la ferro--> grabarlo, materiales para ello, etc.
+Charla: concretar fecha y hacer cafetada pa la ferro--> grabarlo, materiales para ello, etc. Se ha propuesto 5 noviembre por la tarde. Estaría bien que hubiese personas NT en la barra para evitar burnouts/meltdowns. No tenemos muy claro como va la logística de 
+Ru hace el cartel, hay que difundir por redes ASAP. Antipsiquiatría en el espectro es el título 
 
 Quedadas para conocernos (among us, juegos...) 
 
