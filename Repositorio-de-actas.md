@@ -13,12 +13,13 @@ Comunidad Autista era una cuenta común llevada por autistas de bien para organi
 Tras colgar nuestro comunicado y varios memes tuvimos que eliminar varias cosas para evitar represalias de DM (temas legales etc)
 Ki y Pa repartieron flyers y fue muy bien, tuvimos mucha gente acercándose a raiz de los flyers y hoy tenemos personas nuevas en la asamblea que nos han conocido gracias a esto.
 
-**Normas y sistema de strikes: podemos hacer un protocolo antiviolencia**
+**Normas y sistema de strikes:**
+Podemos hacer un protocolo antiviolencia. 
 Hay un formulario para aceptar las normas de la asamblea que deberían aceptar todas las personas que participen activamente. Si se saltan las normas se explicará y se avisará, si se reincide habrá intervenciones en privado para intentar dialogar y si no se consigue la persona tendrá que ser expulsada del grupo. Esto puede ocurrir con valores LGTBIQ+, con personas que insisten en que exista jerarquía o en ponerse por encima de las demás personas de la asamblea. Puede haber un sistema de tres avisos, hablando con la persona. No es tanto una expulsión sino separar caminos para cuidar la asamblea.
 Si se comenten fallos de terminología, alguien se equivoca de pronombre sin ninguna mala intención o dice algo desde el desconocimiento, y se le explica y, si no intenta insistir o imponerse, los strikes son infinitos, todes estamos aprendiendo.
 Es normal que haya desacuerdos puntuales entre miembros del grupo, eso no será motivo de strike ni de expulsión
 Hay que confiar en que como grupo sabremos moderar cada situación dependiendo del contexto y la circunstancia 
-¡¡RELLENAD TODES EL FORMULARIO!! Estipula los valores de la asamblea y cada une acepta si los acepta al unirse
+_¡¡RELLENAD TODES EL FORMULARIO!!_ Estipula los valores de la asamblea y cada une acepta si los acepta al unirse
 Se seguirán afinando las normas en el grupo de debate
 
 **Como hacer la bienvenida:**
@@ -30,7 +31,7 @@ La Ferro hoy tiene mala conexión porque estamos abajo, Pa ofrece el espacio alt
 Podemos poner hora fija de finalización y tener una persona que limite el tiempo 
 
 ## 2. Actividades fijas: 
-**Apoyo mutuo el próximo domingo (como cada último domingo de cada mes):** Se pone por el grupo a ver si alguien puede y si no únicamente online
+**Apoyo mutuo el próximo domingo (como cada último domingo de cada mes):** Se pone por el grupo a ver si alguien puede coordinar con la Ferro las llaves o la entrada, y si no únicamente online
 
 Talleres adaptados (lengua de signos u otros que podamos hacer). Grupo de Apoyo al autodiagnóstico. Acompañamientos a salud mental o general. Asesoramiento de curriculum/entrevistas. Grupo de autodefensa.
 
