@@ -1,3 +1,7 @@
+Acta 23 Octubre 2022
+
+
+
 # Acta 02/10/22
 
 ## Concentración
