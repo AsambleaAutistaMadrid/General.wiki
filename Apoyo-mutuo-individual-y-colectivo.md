@@ -1,5 +1,5 @@
 # Terapia/tertulia grupal
-El ultimo domingo de cada mes tendremos una terapia de grupo para compartir experiencias, preocupaciones, etc
+El ultimo domingo de cada mes tendremos una terapia de grupo para compartir experiencias, preocupaciones, etc.
 Cualquier autista puede acudir
 
 # [Apoyo y acompañamiento general](https://t.me/+1ys4QaWi0jMxMWY0)
