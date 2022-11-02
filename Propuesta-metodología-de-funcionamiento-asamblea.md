@@ -86,7 +86,7 @@ y veraz. También recogerá los acuerdos de forma fiel.
 
 # **PROPUESTA METODOLÓGICA**
 
-## *Preparacón:*
+## Preparación:
 
 1. Se informará de la fecha, hora y lugar (físico y telemático), de la
 hora de inicio y finalización.
