@@ -7,7 +7,7 @@ construir consensos fuertes.
 Este documento es por tanto, un manual de aproximación al modelo
 asambleario y una propuesta metodológica.
 
-EL CONSENSO
+# **EL CONSENSO**
 
 El consenso es un acuerdo en el que todas las personas se ven
 representadas, ya que se trata de reformular las propuestas hasta que
@@ -30,23 +30,19 @@ las necesidades de las anteriores.
 El consenso se alcanza cuando en la asamblea NO hay ninguna postura
 rotundamente en contra con la propuesta presentada.
 
--   Llamamos Consenso Directo al alcanzado sin opiniones en contra.
+-   Llamamos "Consenso directo" al alcanzado sin opiniones en contra.
     Propuesta-Consenso
--   Llamamos Consenso Indirecto al alcanzado después de debatir posturas
+-   Llamamos "Consenso indirecto" al alcanzado después de debatir posturas
     diferentes ante una misma propuesta que NO ha alcanzado un Consenso
     Directo.
 
 Consenso, significa dos cosas a la vez:
-
-1\. un acuerdo general y 2. un proceso para alcanzar dicho acuerdo.
+1. Un acuerdo general
+2. Un proceso para alcanzar dicho acuerdo.
 
 Implica, identificar y debatir las inquietudes, generar nuevas
-alternativas, combinar elementos de
-
-múltiples opciones y confirmar que todas las personas implicadas asumen
-una propuesta o
-
-argumento.
+alternativas, combinar elementos de múltiples opciones y confirmar que todas las personas implicadas asumen
+una propuesta o argumento.
 
 Esta forma de proceder otorgaría poder a las minorías, a aquellas
 personas con objeciones difíciles de plantear y a aquellas que son menos
@@ -58,7 +54,7 @@ colectiva.
 La construcción de consensos requiere poder abandonar una idea inicial
 en favor de la mejor idea colectiva posible.
 
-**LA MODERACIÓN**
+# **LA MODERACIÓN**
 
 Presentará los puntos del orden del día en el orden que se haya previsto
 y los tiempos para cada uno de ellos.
@@ -68,12 +64,12 @@ consenso es aquella que amplía el campo lógico de las propuestas para
 que incluya las críticas que se hayan encontrado a la propuesta. A
 menudo es suficiente con reformular una cuestión.
 
-LA FACILITACIÓN
+# **LA FACILITACIÓN**
 
 Su función es la de sugerir propuestas de consenso a la moderación.
 Ayudar a la persona que modera a sintetizar y reformular las propuestas.
 
-TURNOS DE PALABRA
+# **TURNOS DE PALABRA**
 
 Objetivo: ordenar las intervenciones, que no se repitan “palabras”,
 facilitar que todes puedan intervenir y agilizar el debate. Se tratará
@@ -81,21 +77,21 @@ de facilitar la participación de todes tratando de que no se copen los
 turnos por quienes tengan mayores habilidades comunicativas, priorizando
 a quienes aun no pudieron hablar.
 
-EL ACTA
+# **EL ACTA**
 
 Es el documento que recoge lo sucedido durante la asamblea. Incluye los
 puntos del orden del dia, las propuestas, argumentos, críticas, datos
 técnicos e informaciones utilizadas para tomar acuerdos…, de forma clara
 y veraz. También recogerá los acuerdos de forma fiel.
 
-PROPUESTA METODOLÓGICA
+# **PROPUESTA METODOLÓGICA**
 
-*Preparacón:*
+## *Preparacón:*
 
-1\. Se informará de la fecha, hora y lugar (físico y telemático), de la
+1. Se informará de la fecha, hora y lugar (físico y telemático), de la
 hora de inicio y finalización.
 
-2\. El orden del día: se realiza previamente a la asamblea con las
+2. El orden del día: se realiza previamente a la asamblea con las
 aportaciones de todes les participantes (en la wiki (?), poner enlace).
 Se podrán incluir temas previos que no se pudieron tratar o finalizar y
 otros nuevos.
@@ -107,13 +103,13 @@ quedar fuera de tiempo algún punto que será aplazado.
 Antes de comenzar la asamblea se consultará si la propuesta de orden del
 día definitiva es aceptada. Si lo es, se dará comienzo.
 
-*Formas de participar y expresión:*
+## *Formas de participar y expresión:*
 
 La Asamblea Autista de Madrid es de participación mixta, presencial y
 telemática, en la que se permite y se facilita la expresión tanto oral
 como por escrito tanto en la forma presencial como en la telemática.
 
-Facilitación sensorial acustica:
+## Facilitación sensorial acustica:
 
 Para evitar ruidos se mutearán todos los micrófonos dando voz unicamente
 a quien tenga el turno de palabra.
@@ -123,11 +119,11 @@ moderación, quien administre los turnos de palabra o quien tenga el
 turno de palabra, tratando en todo caso de evitar hablar varias personas
 al mismo tiempo.
 
-Inicio:
+## Inicio:
 
-1\. La moderación presentará el primer punto.
+1. La moderación presentará el primer punto.
 
-2\. Los turnos de palabra se iniciarán tras cada exposición del tema a
+2. Los turnos de palabra se iniciarán tras cada exposición del tema a
 tratar de forma que no se interrumpa a quien este hablando. Para ello:
 
 -   Participación presencial: se levantará la mano hasta que quien
@@ -138,25 +134,21 @@ tratar de forma que no se interrumpa a quien este hablando. Para ello:
     videollamada a la que se podrá entrar con enlace directo, tanto
     quienes participen a distancia como quienes estén presencialmente y
     quieran o necesiten hacerlo por escrito.
+-   Participantes textuales: pediremos turno en el chat de la
+    llamada con la palabra TURNO, escribiendo a continuación lo que
+    queremos expresar, que será leido por la persona que dinamice la
+    videoconferencia de forma prioritaria sobre el resto de turnos
+-   Participantes orales: pediremos turno en el chat con la palabra
+    TURNO y esperaremos hasta que nos den paso.
 
--   
-
-    -   Participantes textuales: pediremos turno en el chat de la
-        llamada con la palabra TURNO, escribiendo a continuación lo que
-        queremos expresar, que será leido por la persona que dinamice la
-        videoconferencia de forma prioritaria sobre el resto de turnos
-
-    -   Participantes orales: pediremos turno en el chat con la palabra
-        TURNO y esperaremos hasta que nos den paso.
-
-3\. Una vez expuestas todas las propuestas la moderación propondrá una
+3. Una vez expuestas todas las propuestas la moderación propondrá una
 opción de consenso, que podrá alcanzarse de forma directa (sin opiniones
 en contra) o indirecta (después de debatir posturas diferentes que no
 alcanzó consenso directo). Si esto no fuese posible tras varias
 reformulaciones y busquedas de propuestas alternativas o por falta de
 tiempo se podrá aplazar la toma de decisión.
 
-4\. Una vez dado el consenso se formulará de forma clara para hacerlo
+4. Una vez dado el consenso se formulará de forma clara para hacerlo
 constar en el acta. Incluyendo, si es el caso, las personas que se harán
 cargo, los tiempos en que se realizará, o cualquier otra consideración
 sobre su ejecución y evolución.
