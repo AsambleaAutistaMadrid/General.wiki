@@ -21,7 +21,7 @@ Animamos a tener mucho cuidado en futuras concentraciones, formar y convocar des
 Grupo de autodefensa autista \
 Asamblea Autista de Madrid
 
-# Programa
+# Programa [:middle_finger: => no es autista]
 
 - 16:15 - 16:20 BIENVENIDA *Patricia Bárcena* :middle_finger: ([@autistaenpracticas](https://www.instagram.com/autistaenpracticas/))
 - 16:25 - 16:30 AUTISMO NO HABLANTE video de Ido Kedar y lectura de *Mar Ramos*:middle_finger: ([@mar.ramos.sanz](https://www.instagram.com/mar.ramos.sanz/))
