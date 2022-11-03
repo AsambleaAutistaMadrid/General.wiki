@@ -31,7 +31,7 @@ Asamblea Autista de Madrid
 - 16. 50 SOCIO SANITARIO Aina Pellicer ([@palabritadeenfermera](https://www.instagram.com/palabritadeenfermera/)) más vídeo de Daniel Millán López ([@danielmillanlopez](https://www.instagram.com/danielmillanlopez/))
 - 17.00 SALUD MENTAL Laura Jurado ([@lauraautismoysaludmental](https://www.instagram.com/lauraautismoysaludmental/))
 - 17. 10 EMPLEO Mar Ramos ([@mar.ramos.sanz](https://www.instagram.com/mar.ramos.sanz/)) basado en el testimonio de David Fuente ([@soyaspieyque](https://www.instagram.com/soyaspieyque/) )
-- 17.20 EDUCACIÓN Patricia Bárcena y Cristina ([@autistaenpracticas](https://www.instagram.com/autistaenpracticas/) y [@planea_educa](https://www.instagram.com/planea_educa/))
+- 17.20 EDUCACIÓN Patricia Bárcena y Cristina ([@autistaenpracticas](https://www.instagram.com/autistaenpracticas/) y [@planea__educa](https://www.instagram.com/planea__educa/))
 - 17.30 BULLYING: Video en primera persona (Ana)
 - 17.35 CONCLUSIONES: CREANDO UNIÓN Patricia Bárcena ([@autistaenpracticas](https://www.instagram.com/autistaenpracticas/))
 
