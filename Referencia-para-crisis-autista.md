@@ -50,6 +50,9 @@ Se sufre una sobrecarga mediante la cual se expresa la frustración que siente l
 
 
 ## Protocolo
+Se realizaría el mismo protocolo que para el burnout una vez la persona se ha podido calmar.
+Hay que adaptarse según la persona para ver que necesita.
+Lo mas importante es entender que la persona necesita autorregularse y por lo tanto hay que dejarle expresar su frustración.
 
 # Glosario
 
