@@ -1,5 +1,4 @@
-# PUNTOS DEL DÍA:
-
+# Puntos del dia:
 1. Organización de la asamblea: Coordinación con la ferro (llaves, ir a su asamblea). 
     1. Grupo de debate (redacción normas y funcionamiento). 
     1. Sistema de strikes. Grupo de bienvenida. 
@@ -29,8 +28,8 @@
     1.  Rular las cuentas. 
     1. Difundir convocatorias de otras cosas?
 
-# Propuestas activas (Vienes a la asamblea)
-## Anota aqui cualquier idea que tengas y que quieras venir a la asamblea a comentarlas:
+# Propuestas "activas" (Vienes a la asamblea)
+## Anota aqui cualquier idea que tengas y que quieras venir a la asamblea a comentarlas
 
 Revisión de textos de la wiki: 
 - Referencia sobre crisis autista 
