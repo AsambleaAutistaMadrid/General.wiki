@@ -4,7 +4,7 @@
     1. Sistema de strikes. 
     1. Grupo de bienvenida. 
     1. Adaptaciones: talleres adaptados con visita previa, cómo hacerlos. 
-    1. wiki: ir subiendo cosillas, como hacer las actas, etc. delegar y repartir tareas. 
+    1. Wiki: ir subiendo cosillas, como hacer las actas, etc. delegar y repartir tareas. 
     1. Participación.
 
 2. Actividades fijas: Apoyo mutuo y asamblea con frecuencia fija.
