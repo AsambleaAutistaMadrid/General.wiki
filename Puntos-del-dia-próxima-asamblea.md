@@ -1,4 +1,4 @@
-PUNTOS DEL DÍA:
+# PUNTOS DEL DÍA:
 
 1. Organización de la asamblea: Coordinación con la ferro (llaves, ir a su asamblea). 
     1. Grupo de debate (redacción normas y funcionamiento). 
