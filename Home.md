@@ -1,6 +1,6 @@
 Bienvenida/Bienvenido/Bienvenide!  
 Has llegado a la wiki de la Asamblea autista de Madrid.  
-Somos una asamblea no mixta (autistas solo), interseccional, anticapacitista, LGTBIAQ+ friendly que está intentando darle una vuelta a toda nuestra problematica y luchar por nuestros derechos.
+Somos una asamblea no mixta ([solo autistas](#Aclaración)) , interseccional, anticapacitista, LGTBIAQ+ friendly que está intentando darle una vuelta a toda nuestra problematica y luchar por nuestros derechos.
 Hemos pensado que una wiki era una de las formas mas accesibles de disponibilizar un montón de información para autistas hecha por autistas.
 En las paginas de la wiki puedes encontrar recursos muy interesantes y poderosos (**como la guia de autodiagnostico de la asamblea**) que te pueden servir para informarte de todos los aspectos que no se suelen tratar en el sistema formado por asociaciones, instituciones y mundo médico.  
 
@@ -13,4 +13,8 @@ Que tengas un dia muy tranquilo y pacifico. :)
 
 ![image](https://user-images.githubusercontent.com/108836642/187464496-2134d82d-ea7c-4679-be6e-1dc4f8cd4d33.png)
 
-  
+# Aclaración
+Se puede asistir a la asamblea si cumples estos perfiles:
+* Eres autista en cuestionamiento 
+* Eres autista autodiagnosticade
+* Tienes diagnostico
