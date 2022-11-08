@@ -1,3 +1,46 @@
+# Acta del Domingo, 06 de noviembre de 2022
+
+1. Organización de la asamblea:
+    1. Organización e intentar aportar a la Ferro: Se concluye con que a la siguiente asamblea de la Ferro (Jueves 17 de noviembre a las 19:00h) van a asistir Ar, Kw y La. Preguntan:
+	    - Aportes y colectivos internos o externos.
+	    - Posibilidad de realizar una charla alrededor del 3 de diciembre.
+        - Posibilidad de hacer un comedor vegano.
+    1. Sistema de strikes. Concluimos en mirarnos la propuesta de metodología asamblearia y leérselo para la próxima asamblea.
+    1. Va bien el grupo de bienvenida.
+    1. Tenemos intérprete de lengua de signos. Posibilidad de hacer un post de la importancia de lengua de signos relacionándolo con autismo. De ese post se pueden encargar: Ru, La y La(2) Posibilidad de hacer un taller. Un taller adaptado y accesible.
+    1. Wiki (edición): 
+	    - Búsqueda de participantes para editar la wiki. Ru y Jo interesades. Se busca delegar.
+	    - Textos crisis autistas. Se solicita revisión.
+        - Comunicado 8 octubre. Se solicita revisión para los emojis.
+        - Explicar el paradigma autista y padres azules. No nos gusta el azul. Explicitar en los principios y concretar con una buena mayúscula.
+        - Propuestas: Tests autodiagnostico, artículo de sexualidad autista, protocolo asambleario, Asociaciones amigas
+    1. Hacer eventos de la asamblea en en Google calendar.
+
+1. Actividades fijas
+    1. Apoyo mutuo y asamblea comentado. Check.
+    1. Cartel de difusión de redes. Kw controla eso.
+    1. Grupo de apoyo al autodiagnóstico. Conclusión: va guay. Pensamos en un test adaptado o reformulado. Desentrañado vaya. Test de la asamblea. Se sugiere una web pero queda inconcluso.
+    1. Grupo de acompañamiento. Apoyo en ir a médicos y preguntar más concretamente por necesidades específicas como sugerencia.
+    1. CV asesoramiento. Han seguido con su vida sin altercados. Las cartas de motivación pueden redirigirse a este grupo.
+    1. Grupo de autodefensa. Existe y media con gente chunga.
+
+1. Actividades puntuales:
+    1. Folletos clínicas y universidades. Proponemos un tríptico pero queda inconcluso. 
+    1. Grabar las charlas con dos cámaras porque se recalientan y necesitamos solucionarlo en postproducción y montarlo para que no se note. Para la próxima, grabar el streaming.
+    1. Quedar, among us, Discord. Le se propone como Discord master. Check a generar nuestro canal de Discord.
+    1. Fanzines, pegatinas y merch. 1€ la pegatina como conclusión. Iz recorta pegatinas. Interesades en fanzinear: Kw, R, Jo, Is, La. Crear un grupo de fanzines que se llame Graphic design is my passion.
+    1. Jo fue a ver a colectivo loko y pluma diska. Visitas asociaciones: a lo mejor en algún futuro orgullo vallekano, picnic, talleres. Idea de comedor vegano para navidad. All I want for Christmas is vegan food. Idea de charla el 3 de diciembre aprox.
+
+1. Tesorería:
+    1. hacer caja poco a poco. tenemos caja física. ¿llevar un excel? ar guarda la caja.
+    2. bandera orgullo autista. na tiene máquina de coser. meterse este tema en el grupo del graphic design is my passion. 
+    3. ¿cuotas? hablar primero con la ferro.
+1. RRSS:
+    1. Posts. Se encargan: Kw, Au, La. Fijar hilo en twitter. Generar y diseñar una plantilla en algún sitio para editar.
+    2. El grupo de Whatsapp se gestiona entre todes.
+    3. Rular las cuentas.
+    4. Dar difusión a convocatorias externas de cosas que nos tocan.
+	
 # Acta 23 Octubre 2022
 
 ## 1. Organización de la asamblea: 
