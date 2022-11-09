@@ -1,4 +1,4 @@
-# Grupo de autodiagnostico => [[Telegram]](https://t.me/+Dn1zHF63pPAxMmU0)
+# Grupo de autodiagnostico => ![Logo Telegram](https://github.com/AsambleaAutistaMadrid/General/blob/4b33c634db67c1b5c14b9425930e6315d897b205/imagen-asamblearia/telegram-logo-circle-32x32.png) [[Telegram]](https://t.me/+Dn1zHF63pPAxMmU0)
 En este grupo hacemos sesiones de autodiagnostico guiado con los recursos de esta página.
 
 ## [Guía de autodiagnóstico de autismo para documentación y autoanálisis](Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable])  
