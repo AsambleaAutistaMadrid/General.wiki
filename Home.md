@@ -15,6 +15,6 @@ Que tengas un dia muy tranquilo y pacifico. :)
 
 # Aclaración
 Se puede asistir a la asamblea si cumples estos perfiles:
-* Eres autista en cuestionamiento 
-* Eres autista autodiagnosticade
-* Tienes diagnostico
+* Eres autista en cuestionamiento o tienes dudas de si podrías serlo. Las dudas se van mas rápido cuando te relacionas con autistas y haces inmersión total en el tema. :smiley_cat: 
+* Eres autista con autodiagnostico es decir, no tienes dudas. 
+* Tienes diagnostico.
