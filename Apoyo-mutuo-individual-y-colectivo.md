@@ -1,4 +1,4 @@
-# Terapia/tertulia grupal
+# Terapia/tertulia grupal [[Calendario]](Calendario-asambleas-y-terapia)
 El ultimo domingo de cada mes tendremos una terapia de grupo para compartir experiencias, preocupaciones, etc.
 Cualquier autista puede acudir
 
