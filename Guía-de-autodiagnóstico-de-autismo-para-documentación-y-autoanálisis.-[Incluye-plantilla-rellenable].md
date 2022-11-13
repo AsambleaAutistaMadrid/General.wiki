@@ -143,7 +143,7 @@ tienes” por varias razones:
      diagnóstico. De hecho esta herramienta seguirá siendo útil cada
      vez que cambien los manuales y pruebas de diagnóstico.
 
-![El espectro autista no es lineal](https://raw.githubusercontent.com/AsambleaAutistaMadrid/General/main/imagenes/espectro-autista-no-lineal.jpeg)
+![El espectro autista no es lineal](https://github.com/AsambleaAutistaMadrid/General/blob/4b33c634db67c1b5c14b9425930e6315d897b205/imagenes/guia-de-autodiagnostico/espectro-autista-no-lineal.jpeg)
 [<u>https://www.facebook.com/neurodiverletrasau/photos/pb.100063575712237.-2207520000../791956375569110/?type=3</u>](https://www.facebook.com/neurodiverletrasau/photos/pb.100063575712237.-2207520000../791956375569110/?type=3)
 
 Imagen 1. Texto:  
