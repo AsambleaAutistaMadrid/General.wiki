@@ -366,9 +366,14 @@ piensas que sufres más que la gente normal.
 >    Tengo enfermedades que parecen normales pero en realidad son posibles rasgos autistas.
 
 Hay bastantes enfermedades, trastornos y condiciones relacionadas con el
-autismo. Por ejemplo, la dermatitis, problemas intestinales, desórdenes
-del sueño (sonambulismo, etc.), epilepsia, TOCs, ansiedad, otras
-neurodivergencias.
+autismo. Ejemplos:
+* Dermatitis
+* problemas intestinales 
+* Desórdenes del sueño (sonambulismo, etc.)
+* Epilepsia
+* TOCs (Transtorno obsesivo compulsivo)
+* TraAnsiedad
+* Otras neurodivergencias.
 
 -  ### Disfuncionalidad ejecutiva y/o funcionalidad atípica
 > Se me da muy bien hacer A -\> B -\> C y encima tengo hiperfijación así que “hiperfunciono”. 
