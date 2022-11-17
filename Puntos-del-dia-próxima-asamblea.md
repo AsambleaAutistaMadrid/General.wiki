@@ -1,5 +1,6 @@
 # Puntos del dia:
-1. Organización de la asamblea: Coordinación con la ferro (llaves, ir a su asamblea). 
+1. Organización de la asamblea: 
+    1. Coordinación con la ferro (llaves, ir a su asamblea). 
     1. Grupo de debate (redacción normas y funcionamiento). 
     1. Sistema de strikes. 
     1. Grupo de bienvenida. 
@@ -27,7 +28,7 @@
 
 5. RRSS: cómo van. 
     1. Grupo de whasapp.
-    1.  Rular las cuentas. 
+    1. Rular las cuentas. 
     1. Difundir convocatorias de otras cosas?
 
 # Propuestas "activas" (Vienes a la asamblea)
