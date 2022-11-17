@@ -58,12 +58,13 @@ Vacio
  # Pendiente de anteriores asambleas
 
 ## Revisión de textos de la wiki:
-    * Referencia sobre crisis autista
-    * Distinción entre personas autistas y no autistas del comunicado de 8 de octubre
-    * Principios y normas (falta la redacción de la norma sobre el paradigma autista)
-## Propuestas de wiki
-    * Plantear escribir tests propios para autodiagnosticos
-    * Plantear hacer articulo o manual de sexualidad ND/autista.
-    * Escribir el protocolo de la asamblea. (Existe una propuesta para trabajar sobre ella)
-    * Página o sección de asociaciones amigas
-    * Delegar tareas de la wiki de forma efectiva (Dar trabajo a la gente para escribir)
+* Referencia sobre crisis autista
+* Distinción entre personas autistas y no autistas del comunicado de 8 de octubre
+* Principios y normas (falta la redacción de la norma sobre el paradigma autista)
+
+## Propuestas de wiki  
+* Plantear escribir tests propios para autodiagnosticos
+* Plantear hacer articulo o manual de sexualidad ND/autista.
+* Escribir el protocolo de la asamblea. (Existe una propuesta para trabajar sobre ella)
+* Página o sección de asociaciones amigas
+* Delegar tareas de la wiki de forma efectiva (Dar trabajo a la gente para escribir)
