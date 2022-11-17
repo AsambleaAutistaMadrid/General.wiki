@@ -1,56 +1,69 @@
-# Puntos del dia:
-1. Organización de la asamblea: 
-    1. Coordinación con la ferro (llaves, ir a su asamblea). 
-    1. Grupo de debate (redacción normas y funcionamiento). 
-    1. Sistema de strikes. 
-    1. Grupo de bienvenida. 
-    1. Adaptaciones: talleres adaptados con visita previa, cómo hacerlos. 
-    1. Wiki: ir subiendo cosillas, como hacer las actas, etc. delegar y repartir tareas. 
-    1. Participación.
+# Puntos del día
 
-2. Actividades fijas: Apoyo mutuo y asamblea con frecuencia fija.
-    1. Talleres adaptados (lengua de signos u otros que podamos hacer). 
-    1. Grupo de Apoyo al autodiagnóstico. 
-    1. Acompañamientos a salud mental o general (hacerlos). 
-    1. Asesoramiento de curriculum/entrevistas. 
-    1. Grupo de autodefensa.
-
-3. Actividades puntuales: 
-    1. Folleto para repartir en clínicas, universidades --> poco a poco.
-    1. Charla: grabación y charlas futuras
-    1. Quedadas para conocernos (among us, juegos...) grupo de juegos
-    1. Pegatinas, chapas, fanzines, camisetas, etc.: quienes pueden ir haciendolo.
-    1. Visitas a asociaciones a ver que andan haciendo: Por determinar
-
-4. Tesorería: Ir haciendo una caja poco a poco. Con pegatinas y tal y en la charlas pedir aportes. 
-    1. Averiguar cómo adquirir bandera del orgullo autista. 
-    1. Ya empieza a haber algunos gastos, pequeña cuota voluntaria?
-
-5. RRSS: cómo van. 
-    1. Grupo de whasapp.
-    1. Rular las cuentas. 
-    1. Difundir convocatorias de otras cosas?
+Vacio
 
 # Propuestas "activas" (Vienes a la asamblea)
 ## Anota aqui cualquier idea que tengas y que quieras venir a la asamblea a comentarlas
 
-Revisión de textos de la wiki: 
-- Referencia sobre crisis autista 
-- Distinción entre personas autistas y no autistas del comunicado de 8 de octubre
-- Principios y normas (falta la redacción de la norma sobre el paradigma autista)
 
-Propuestas de wiki:
-- Plantear escribir tests propios para autodiagnosticos
-- Plantear hacer articulo o manual de sexualidad ND/autista.
-- Escribir el protocolo de la asamblea. (Existe una propuesta para trabajar sobre ella)
-- Página o sección de asociaciones amigas
-- Delegar tareas de la wiki de forma efectiva (Dar trabajo a la gente para escribir)
-
-Propuesta de hacer un evento google calendar periodico para asambleas y demás eventos.
+1. Fusionar la sección de apoyo mutuo con colectivo loko y pluma diska
+1. Por otra parte se sugiere en algún momento crear una plataforma anticapacitista junto a pluma diska y colectivo loko.
+De Colectivo loko:
+```
+Hemos pensando en hacer un grupo de telegram para acompañamientos, para juntarnos nosotres y aliases de lo diska en ese grupo
+Y que la peña pueda pedir que le acompañen al médico, hacer gestiones burocraticas, pasar la ITV ... Etc
+Si os mola en Asamblea Autista podemos crear uno conjunto con pluma diska y asi
+```
 
 ---
 ---
 
 # Propuestas "pasivas" (No vienes a la asamblea)
 ## Anota aquí cualquier idea/comentario que quieras que se trate en la asamblea pero no puedas aportar por no poder acudir o por no poder expresarte en ese momento por cualquier motivo
-PUNTOS DEL DÍA:
+
+Vacio
+
+---
+# Plantilla de puntos del dia
+# Puntos del dia:
+1. Preguntas y comentarios sobre la organización de la asamblea: 
+    1. Sobre la coordinación con la Ferro (llaves, ir a su asamblea). 
+    1. Sobre la wiki (incluir páginas a revisar, cambios, etc)
+	1. Sobre funcionamiento interno interno: (Reglas, relaciones internas entre miembros, accesibilidad de esta, etc)
+
+2. Comentar estado de las actividades fijas: 
+    1. Apoyo mutuo 
+    1. Talleres (Wiki, accesibilidad, etc).
+    1. Grupo de Apoyo al autodiagnóstico. 
+    1. Acompañamientos a salud mental o general.
+    1. Asesoramiento de curriculum/entrevistas. 
+    1. Grupo de autodefensa.
+	1. Grupo de diseño gráfico.
+
+3. Comentar estado de las actividades puntuales: 
+    1. Charlas.
+    1. Quedadas y socialización interna para conocernos (among us, juegos...).
+    1. Visitas a asociaciones.
+
+4. Tesorería y material gráfico de la asamblea: 
+    1. Actualización del estado de la tesorería (Deudas, saldo, etc).
+    1. Discusión sobre los métodos de financiación (Cuota voluntaria, venta de cosas, etc).
+	1. Comentar estado de la creación de material gráfico (Pegatinas, chapas, fanzines, camisetas, etc).
+
+5. Redes sociales:
+	1. Actualización del estado y de los hitos conseguidos.
+    1. Comentar estado de la difusión de la asamblea.
+    1. Comentar sobre la difusión de publicaciones de otros colectivos y personas.
+
+ # Pendiente de anteriores asambleas
+
+## Revisión de textos de la wiki:
+    * Referencia sobre crisis autista
+    * Distinción entre personas autistas y no autistas del comunicado de 8 de octubre
+    * Principios y normas (falta la redacción de la norma sobre el paradigma autista)
+## Propuestas de wiki
+    * Plantear escribir tests propios para autodiagnosticos
+    * Plantear hacer articulo o manual de sexualidad ND/autista.
+    * Escribir el protocolo de la asamblea. (Existe una propuesta para trabajar sobre ella)
+    * Página o sección de asociaciones amigas
+    * Delegar tareas de la wiki de forma efectiva (Dar trabajo a la gente para escribir)
