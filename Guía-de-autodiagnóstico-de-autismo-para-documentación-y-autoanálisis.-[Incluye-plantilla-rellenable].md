@@ -6,7 +6,6 @@ Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
 <!-- MarkdownTOC -->
 1. [Presentación:](#presentación)
 1. [Planteamiento y objetivo de la guía:](#planteamiento-y-objetivo-de-la-guía)
-1. [Planteamiento y objetivo de la guía:](#planteamiento-y-objetivo-de-la-guía)
 1. [Glosario](#glosario)
     1. [Interacción/comunicación social atípica](#interaccióncomunicación-social-atípica)
         1. [Reciprocidad socio-emocional / empatía y alexitimia](#reciprocidad-socio-emocional--empatía-y-alexitimia)
