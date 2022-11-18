@@ -6,7 +6,8 @@ Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
 <!-- MarkdownTOC -->
 1. [Presentación:](#presentación)
 1. [Planteamiento y objetivo de la guía:](#planteamiento-y-objetivo-de-la-guía)
-1. [Apartados](#apartados)
+1. [Planteamiento y objetivo de la guía:](#planteamiento-y-objetivo-de-la-guía)
+1. [Glosario](#glosario)
     1. [Interacción/comunicación social atípica](#interaccióncomunicación-social-atípica)
         1. [Reciprocidad socio-emocional / empatía y alexitimia](#reciprocidad-socio-emocional--empatía-y-alexitimia)
         1. [Comunicación no verbal](#comunicación-no-verbal)
@@ -24,10 +25,7 @@ Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
     1. [Efectos en la vida diaria](#efectos-en-la-vida-diaria)
     1. [Otros](#otros)
 1. [Plantillas rellenables](#plantillas-rellenables)
-
 <!-- /MarkdownTOC -->
-
-
 
 # Presentación
 
@@ -179,6 +177,11 @@ tiene mucho más poder a la hora de diagnosticar que las preguntas que
 puedan hacer en un proceso de diagnóstico oficial, que posiblemente no
 sea tan concreto, extenso y profundo.
 
+# Glosario
+* "Stimming": Autoestimulación, cosas que hacen les autistas para autorregularse
+* NT: Neurotipique, gente que no es neurodivergente
+* ND: Neurodivergente, Tu cerebro es diferente a lo habitual. Puede ser por desarrollo o de nacimiento.
+
 # **Apartados**   
 ## Interacción/comunicación social atípica:
 > Todo lo que sea de relacionarse con gente.
@@ -194,14 +197,15 @@ intensa (amistad y pareja).
     nosotres.
 
 Se deberían incluir aspectos como las manifestaciones atípicas de
-empatía y expresión e identificación de sentimientos propios. Ejemplos:
-Dificultad para entender los mensajes o las emociones ajenas ( que
+empatía y expresión e identificación de sentimientos propios. 
+
+**Ejemplos**: Dificultad para entender los mensajes o las emociones ajenas ( que
 pueden convertirse con frecuencia en malentendidos), dificultad para
 expresar las emociones que puedan demostrar “activamente” empatía,
 racionalización de las emociones generalizada, etc.
 
 La alexitimia es una dificultad para detectar cómo nos sentimos
-fisiológicamente o emocionalmente (interocepción). Ejemplos: No percibir
+fisiológicamente o emocionalmente (interocepción). **Ejemplos**: No percibir
 cuando tienes sed o hambre. Ayer mismo, hasta que no llegué a un espacio
 seguro y conocido (mi casa) no detecté mis ganas de ir al baño y de
 beber agua a pesar de tener un gran dolor de cabeza. Sin embargo, la
@@ -212,7 +216,7 @@ que no se pueden desenredar, por ejemplo estar incómodo en un sitio por
 hipersensibilidades no siempre es evidente, y puedes creer que estás
 enfadado con alguien cuando simplemente estás a disgusto en ese momento.
 Al no detectar de forma clara sensaciones, sentimientos y mezclarlos,
-los autistas pueden no poner remedio a sus necesidades a tiempo, por
+les autistas pueden no poner remedio a sus necesidades a tiempo, por
 ejemplo entrar en una espiral de confundir nerviosismo con hambre y
 pasar el día sin comer y con ansiedad. O no detectar que están tristes
 para conocer el origen y ponerle remedio hasta que es demasiado tarde,
@@ -225,7 +229,7 @@ sentimientos de les demás hasta no sabiendo cómo nos sentimos respecto a
 alguien o cuáles son nuestros propios sentimientos. Habrá un apartado
 más tarde para incluir las dificultades de interocepción fisiológicas.
 
-Ejemplos: No entender que alguien está triste hasta que llora, preguntar
+**Ejemplos**: No entender que alguien está triste hasta que llora, preguntar
 por cómo se siente alguien porque no entendeis su tono, no entender el
 concepto de “enamoramiento fisiológico” porque no habéis notado “el
 subidón” y pensar que no teneis sentimientos, usar un “manual mental”
@@ -234,10 +238,12 @@ patrón de comunicación y frustrarse cuando las cosas no salen según los
 “manuales”.
 
 - ###   Comunicación no verbal
+    > Tengo una comunicación muy diferente de la alista que mola mucho, parece muy rara a les neurotipiques.
 
 Se deberían incluir los patrones atípicos que divergen de lo que se
 considera una comunicación “natural” según parámetros neurotípicos.
-Ejemplos: no mirar a directamente a los ojos de otra persona, no usar
+
+**Ejemplos**: no mirar a directamente a los ojos de otra persona, no usar
 gestos o usarlos excesivamente, no verbalidad o dificultad para
 comunicarse verbalmente en situaciones como estados límite (estrés alto,
 falta de sueño..), etc... También las personas autistas tienen algunas
@@ -251,7 +257,9 @@ una persona autista y no es bien vista socialmente.
     aquí para demostrarlo.
 
 Se deberían incluir los problemas para tener relaciones tanto colectivas
-como individuales. Ejemplos: Los rasgos más comunes son malentendidos
+como individuales. 
+
+**Ejemplos**: Los rasgos más comunes son malentendidos
 diversos, choques “culturales” (cultura alista vs autista), problemas
 para seguir dinámicas de grupo menos inclusivas, necesidad de acercarse
 despacio a las interacciones sociales, dificultad con el contacto físico
@@ -290,7 +298,9 @@ autorregulación. Puede ir desde movimientos del cuerpo tanto en una
 silla, de pie como tumbade. Las personas autistas se autoestimulan
 cuando no existe un plan a seguir y no hay una concentración total sobre
 este como cuando durante un plan que requiere bastante concentración hay
-capacidad mental y necesidad de estimularse. Ejemplos: Manipular objetos
+capacidad mental y necesidad de estimularse. 
+
+**Ejemplos**: Manipular objetos
 con las manos, hacer juegos mentales como búsqueda de patrones o contar
 números, moverse hacia los lados, reclinarse en la silla, masturbarse,
 repetir alguna acción estimulativa, zapear entre diferentes webs (por
@@ -317,9 +327,9 @@ cerrados donde tiene un cierto control y le puede costar salir de ellos
 o cambiar esos mundos. La idea sería explicar que es lo que compone tu
 pequeño mundo y cómo interactúas con el mundo exterior a este.
 
-Ejemplos de patrones de pensamiento autistas: La literalidad en la
+**Ejemplos** de patrones autistas: La literalidad en la
 comunicación, la hiperfuncionalidad ejecutiva o la disfuncionalidad
-ejecutiva dependiendo del contexto, problemas con las interrupciones, el
+ejecutiva dependiendo del contexto, frustración al recibir interrupciones, el
 afecto intenso a objetos, memoria fotográfica; intereses fijos respecto
 a vestimenta, comida, multimedia, etc.; necesidad de control
 (posiblemente TOC y TCA), facilidad para ver patrones neurotípicos como
@@ -366,18 +376,20 @@ piensas que sufres más que la gente normal.
 >    Tengo enfermedades que parecen normales pero en realidad son posibles rasgos autistas.
 
 Hay bastantes enfermedades, trastornos y condiciones relacionadas con el
-autismo. Ejemplos:
+autismo. 
+
+**Ejemplos**:
 * Dermatitis
 * problemas intestinales 
 * Desórdenes del sueño (sonambulismo, etc.)
 * Epilepsia
 * TOCs (Transtorno obsesivo compulsivo)
-* TraAnsiedad
+* Transtornos de ansiedad (Generalizada, etc)
 * Otras neurodivergencias.
 
 -  ### Disfuncionalidad ejecutiva y/o funcionalidad atípica
-> Se me da muy bien hacer A -\> B -\> C y encima tengo hiperfijación así que “hiperfunciono”. 
-> Pero se me da muy mal hacer C -\> A -\> D -\> B, ayuda.
+> Se me da muy bien hacer este patrón A -\> B -\> C y encima tengo hiperfijación así que “hiperfunciono”. 
+> Pero se me da muy mal hacer este otro C -\> A -\> D -\> B, ayuda, me atasco y me "hipercuesta".
 
 La gente autista puede ser muy particular a la hora de funcionar y
 depende de cómo sea la persona puede tener funcionamientos muy buenos en
@@ -386,8 +398,16 @@ en qué tareas existe de verdad una diferencia de capacidad y
 funcionamiento, que clase de estrategias ayudan a funcionar mejor, qué
 tareas o interacciones pueden provocar disfunción o incapacidad.
 
+**Ejemplos**: A altas horas de la noche tras haber despejado mi cabeza de socializar durante el dia soy capaz de hacer escritos
+y guías de autodiagnóstico de forma mucho mas eficiente y rápida que de dia.
+Sin embargo me tiro el dia languideciendo cuando pierdo la energía social.
+Solo soy capaz de trabajar cuando mis deberes van de dinosaurios o de otro tema por el que tengo interés especial.
+Me cuesta muchisimo limpiar la casa o simplemente hacer una tarea de 5 minutos y tiendo a procrastinar durante dias.
+Olvido conscientemente de beber, comer y demás porque me cuesta levantarme de la silla si estoy muy muy cansade.
+Si me mandan tareas nuevas que no conozco o que me disgustan, tardo muchisimo mas tiempo.
+
 - ###  Enmascaramiento/Masking
-> Ocultar que eres divergente al resto para poder sobrevivir
+> Ocultar que tus cosas autistas al resto para poder sobrevivir.
 
 Por lo general toda persona neurodivergente tiene que utilizar
 estrategias para pasar por neurotípica y no llamar la atención o no ser
@@ -395,7 +415,9 @@ descubierte. Esto es importante porque para sobrevivir en esta sociedad
 que valora tanto la socialización debemos usar parte de nuestra energía
 solamente para pasar por normales. Básicamente esta sección sería
 escribir sobre las veces que eres consciente de que has tenido que
-ocultar tus rasgos autistas y como te has sentido al respecto. Ejemplos:
+ocultar tus rasgos autistas y como te has sentido al respecto. 
+
+**Ejemplos**:
 Concentrarse en algo para dejar de hacer autoestimulación y no mover las
 manos ni cambiar de postura, mirar a los ojos de vez en cuando en una
 conversación y sentirse muy cansade después, tener memorizadas las
