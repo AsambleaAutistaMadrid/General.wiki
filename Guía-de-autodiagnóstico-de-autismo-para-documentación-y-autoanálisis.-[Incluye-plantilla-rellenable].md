@@ -178,9 +178,9 @@ puedan hacer en un proceso de diagnóstico oficial, que posiblemente no
 sea tan concreto, extenso y profundo.
 
 # Glosario
-* "Stimming": Autoestimulación, cosas que hacen les autistas para autorregularse
-* NT: Neurotipique, gente que no es neurodivergente
-* ND: Neurodivergente, Tu cerebro es diferente a lo habitual. Puede ser por desarrollo o de nacimiento.
+* **"Stimming"**: Autoestimulación, cosas que hacen les autistas para autorregularse
+* **NT**: Neurotipique, gente que no es neurodivergente
+* **ND**: Neurodivergente, Tu cerebro es diferente a lo habitual. Puede ser por desarrollo o de nacimiento.
 
 # **Apartados**   
 ## Interacción/comunicación social atípica:
@@ -191,7 +191,7 @@ social que no encaje y que provoque fricciones en todos los ámbitos
 relacionales. Familia, conocidos, extraños, grupos de interacción social
 intensa (amistad y pareja).
 
-- ###   Reciprocidad socio-emocional / empatía y alexitimia
+###   Reciprocidad socio-emocional / empatía y alexitimia
     >Todo lo de entender que pasa con la gente y que nos pasa a nosotres en
     general y que nos pasa a nosotres con la gente y a la gente con
     nosotres.
@@ -204,20 +204,22 @@ pueden convertirse con frecuencia en malentendidos), dificultad para
 expresar las emociones que puedan demostrar “activamente” empatía,
 racionalización de las emociones generalizada, etc.
 
-La alexitimia es una dificultad para detectar cómo nos sentimos
-fisiológicamente o emocionalmente (interocepción). **Ejemplos**: No percibir
-cuando tienes sed o hambre. Ayer mismo, hasta que no llegué a un espacio
+La **alexitimia** es una dificultad para detectar cómo nos sentimos
+fisiológicamente o emocionalmente (interocepción o sentir como se siente el interior de nuestro cuerpo). 
+
+**Ejemplos**: No percibir cuando tienes sed o hambre. Ayer mismo, hasta que no llegué a un espacio
 seguro y conocido (mi casa) no detecté mis ganas de ir al baño y de
 beber agua a pesar de tener un gran dolor de cabeza. Sin embargo, la
 sensación de hambre, para mi, siempre es evidente.
 
-También se pueden mezclar sensaciones con sentimientos, como unos hilos
-que no se pueden desenredar, por ejemplo estar incómodo en un sitio por
+Es habitual mezclar sensaciones con sentimientos, como unos hilos
+que no se pueden desenredar, **por ejemplo** estar incómodo en un sitio por
 hipersensibilidades no siempre es evidente, y puedes creer que estás
 enfadado con alguien cuando simplemente estás a disgusto en ese momento.
+
 Al no detectar de forma clara sensaciones, sentimientos y mezclarlos,
-les autistas pueden no poner remedio a sus necesidades a tiempo, por
-ejemplo entrar en una espiral de confundir nerviosismo con hambre y
+les autistas pueden no poner remedio a sus necesidades a tiempo, **por
+ejemplo** entrar en una espiral de confundir nerviosismo con hambre y
 pasar el día sin comer y con ansiedad. O no detectar que están tristes
 para conocer el origen y ponerle remedio hasta que es demasiado tarde,
 por ejemplo no alejarse de alguien que te trata mal hasta caer en
