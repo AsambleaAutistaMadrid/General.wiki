@@ -4,7 +4,7 @@
 	1. Sobre la coordinación con otros colectivos.
 	    1. Fusionar la sección de apoyo mutuo con colectivo loko y pluma diska
 	    1. Por otra parte se sugiere en algún momento crear una plataforma anticapacitista junto a pluma diska y colectivo loko. Para hacer actividades conjuntas, convocar protestas.
-	    Mensaje de Colectivo loko: 
+	    Mensaje de Colectivo loko:  
 	    ```Hemos pensando en hacer un grupo de telegram para acompañamientos, para juntarnos nosotres y aliases de lo diska en ese grupo. Y que la peña pueda pedir que le acompañen al médico, hacer gestiones burocraticas, pasar la ITV ... Etc. Si os mola en Asamblea Autista podemos crear uno conjunto con pluma diska y asi.```
 
          1. Sobre la wiki (incluir páginas a revisar, cambios, etc)
