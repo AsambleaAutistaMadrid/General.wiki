@@ -3,12 +3,12 @@
     1. Sobre la coordinación con la Ferro (llaves, ir a su asamblea). 
 	1. Sobre la coordinación con otros colectivos.
 	    1. Fusionar la sección de apoyo mutuo con colectivo loko y pluma diska
-		1. Por otra parte se sugiere en algún momento crear una plataforma anticapacitista junto a pluma diska y colectivo loko. Para hacer actividades conjuntas, convocar protestas.
-	        Mensaje de Colectivo loko: 
-		```
-		Hemos pensando en hacer un grupo de telegram para acompañamientos, para juntarnos nosotres y aliases de lo diska en ese grupo. Y que la peña pueda pedir que le acompañen al médico, hacer gestiones burocraticas, pasar la ITV ... Etc. Si os mola en Asamblea Autista podemos crear uno conjunto con pluma diska y asi```	 
-		1. Sobre la wiki (incluir páginas a revisar, cambios, etc)
-		    * Manual de funcionamiento de Telegram para gente nueva (Instalación guiada con capturas, funciones relevantes para la asamblea, etc)
+	    1. Por otra parte se sugiere en algún momento crear una plataforma anticapacitista junto a pluma diska y colectivo loko. Para hacer actividades conjuntas, convocar protestas.
+	    Mensaje de Colectivo loko: 
+	    ```Hemos pensando en hacer un grupo de telegram para acompañamientos, para juntarnos nosotres y aliases de lo diska en ese grupo. Y que la peña pueda pedir que le acompañen al médico, hacer gestiones burocraticas, pasar la ITV ... Etc. Si os mola en Asamblea Autista podemos crear uno conjunto con pluma diska y asi.```
+
+         1. Sobre la wiki (incluir páginas a revisar, cambios, etc)
+		* Manual de funcionamiento de Telegram para gente nueva (Instalación guiada con capturas, funciones relevantes para la asamblea, etc)
         1. Sobre funcionamiento interno: (Reglas, relaciones internas entre miembros, accesibilidad de esta, etc)
            * Revisar el protocolo de violencias escrito el domingo 20 por la mañana. (Framapad https://hebdo.framapad.org)
 		   * Puesta en común de herramientas para trabajo (Photoshop vs Canva, Github, pads para edición colaborativa, google drive para excel, etc)
