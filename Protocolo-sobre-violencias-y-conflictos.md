@@ -5,7 +5,7 @@ En caso de denuncia de violencia o conflicto se puede:
 - Convocarse una asamblea de resolución de conflictos o de denuncia de violencia.
 - Solicitar y ofrecer acompañamiento: entendido como apoyo emocional, así como, para conocer su parte y ayudarla a comunicarse. lo más prontamente posible, y a ambas partes si se considera seguro hacerlo también para la parte denunciada. si es en el marco de una opresión se tratará de que le acompañante también esté dentro de ese marco como oprimide.
 - **Mediación**: Si por la naturaleza del conflicto parece adecuado, la asamblea puede comisionar mediadores para resolver malentendidos, si ésta parece estar dentro de las causas del conflicto. siempre y cuando sea admitida por ambas partes.
-- **Acción de barrera de seguridad*: Instaurar una barrera, tanto física como comunicativa, entre ambas partes si se solicita o si se valora como necesidad.
+- **Acción de barrera de seguridad**: Instaurar una barrera, tanto física como comunicativa, entre ambas partes si se solicita o si se valora como necesidad.
 - **Seguimiento**: se puede valorar una comisión de seguimiento tras una expulsión o limitación de participación, no sólo como acto para reintegrar a la persona sino para seguridad de la otra parte, o para la seguridad de otros colectivos y personas con las que interactúe en el futuro.
 
 # Aspectos a valorar en el proceso de resolución de conflictos
