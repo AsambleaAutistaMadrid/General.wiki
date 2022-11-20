@@ -2,68 +2,64 @@
 
 1. Organizacion de la asamblea:
 
-Llaves y prganizacion con La Ferro: han pasado resumen por Telegram de la asamblea de La Ferro. Somos un colectivo externo, aunque no tienen muy claro como se organiza eso en cuanto a llaves y logística. Aportamos con cafetas y charlas. Nos dirán algo en un futuro. Iri ha escrito desde el correo de la asamblea a logística de La Ferro con el calendario de asambleas y apoyo mutuo
+    * **Llaves y prganizacion con La Ferro**: han pasado resumen por Telegram de la asamblea de La Ferro. Somos un colectivo externo, aunque no tienen muy claro como se organiza eso en cuanto a llaves y logística. Aportamos con cafetas y charlas. Nos dirán algo en un futuro. Iri ha escrito desde el correo de la asamblea a logística de La Ferro con el calendario de asambleas y apoyo mutuo
 
-Fusionar el grupo de apoyo con PlumaDisca y Colectivo Loco, son grupos que tratan el anticapacitismo en sus asambleas
-Tenemos grupos de apoyo para hacer asistencia, acompañamientos, etc
-Tendría sentido porque partimos de sensibilidades similares
-Es una propuesta interesante pero tenemos nuestros propios grupos, aunque sean afines no son autistas y puede no ser lo mismo. Podemos coordinarnos entre todes pero es importante mantener el nuestro propio. La forma parte de Colectivo Loco y los tratarán en proxima asamblea, en función de eso seguimos debatiendo, ella puede hacer de enlace. Parece que falta definir de forma un poco mas concreta la propuesta.  
+    * Fusionar el grupo de apoyo con PlumaDisca y Colectivo Loco, son grupos que tratan el anticapacitismo en sus asambleas
+    Tenemos grupos de apoyo para hacer asistencia, acompañamientos, etc
+    Tendría sentido porque partimos de sensibilidades similares
+    Es una propuesta interesante pero tenemos nuestros propios grupos, aunque sean afines no son autistas y puede no ser lo mismo. Podemos coordinarnos entre todes pero es importante mantener el nuestro propio. La forma parte de Colectivo Loco y los tratarán en proxima asamblea, en función de eso seguimos debatiendo, ella puede hacer de enlace. Parece que falta definir de forma un poco mas concreta la propuesta.  
 
-Plataforma/coordinadora anticapacitista ¿Que implicaría? ¿Actividades conjuntas? Una coordinadora es una entidad supraasambleas que aglutina varios colectivos afines. 
-Ire plantea que igual eso es mas facil de cara a crear colectivos en otros lugares, ciudades mas pequeñas, etc. Au acalara que la coordinadora igual es a nivel Madrid, aunque podrá extenderse a nivel nacional.
-Is comenta que habría que mantener el grupo propio y el de la coordinadora.
-Se puede hacer promo conjunta de recursos y actividades de todas las asambleas en conjunto. To opina que la coordinadora podría tener un buzón anónimo para recoger peticiones
+    * Plataforma/coordinadora anticapacitista ¿Que implicaría? ¿Actividades conjuntas? Una coordinadora es una entidad supraasambleas que aglutina varios colectivos afines. 
+        Ire plantea que igual eso es mas facil de cara a crear colectivos en otros lugares, ciudades mas pequeñas, etc. Au acalara que la coordinadora igual es a nivel Madrid, aunque podrá extenderse a nivel nacional.
+        Is comenta que habría que mantener el grupo propio y el de la coordinadora.
+        Se puede hacer promo conjunta de recursos y actividades de todas las asambleas en conjunto. To opina que la coordinadora podría tener un buzón anónimo para recoger peticiones
 
-Wiki, cosas nuevas: Jo propone pequeño artículo sobre Telegram para personas no familiarizadas (enlaces, grupos, etc), explicar por que usamos Telegram. Hay mucha gente en el mundo y no podemos dar por hecho. Jo ha estado completando la guia de autodiagnóstico en base a los casos prácticos que hemos tenido, ejemplos relevantes de acolalias, patrones, prosodia, prosopagnosia, particularidades, etc. To opina que sería interesante que para diagnósticos tardíos se cuenten experiencias concretas. Au opina que podriamos hacer sección aparte de experiencias, que pueden ser escritas, en audio, tiktok, etc.
-Jo ha remodelado la página de puntos del dia con una plantilla para poder añadir en cada sección lo que toque.
-Iri propone una página sobre que pasa a nivel laboral/ búsqueda de empleo cuando eres diagnosticade o te reconocen discapacidad, porque es imposible ser discriminade por esto porque nadie que no sea tu médique lo puede saber en ningún caso.
-Si alguien quiere editar la wiki que se meta en el grupo o hable con Jo
+    * **Wiki, cosas nuevas**: Jo propone pequeño artículo sobre Telegram para personas no familiarizadas (enlaces, grupos, etc), explicar por que usamos Telegram. Hay mucha gente en el mundo y no podemos dar por hecho. Jo ha estado completando la guia de autodiagnóstico en base a los casos prácticos que hemos tenido, ejemplos relevantes de acolalias, patrones, prosodia, prosopagnosia, particularidades, etc. To opina que sería interesante que para diagnósticos tardíos se cuenten experiencias concretas. Au opina que podriamos hacer sección aparte de experiencias, que pueden ser escritas, en audio, tiktok, etc.
+        Jo ha remodelado la página de puntos del dia con una plantilla para poder añadir en cada sección lo que toque.
+        Iri propone una página sobre que pasa a nivel laboral/ búsqueda de empleo cuando eres diagnosticade o te reconocen discapacidad, porque es imposible ser discriminade por esto porque nadie que no sea tu médique lo puede saber en ningún caso.
+        Si alguien quiere editar la wiki que se meta en el grupo o hable con Jo
 
-Revisar el protocolo de violencias: se ha revisado esta mañana, las conclusiones han sido positivas para usarlo como herramienta si surge algún conflicto. Está en la wiki, deberíamos leerlo todes. El protocolo ha tenido en cuenta muchos casos y aun así es conciso. Se ha añadido una parte referente al grupo de bienvenida, dado que todos los grupos de la asamblea deben tener el mismo paraguas normativo
+    * **Revisar el protocolo de violencias**: se ha revisado esta mañana, las conclusiones han sido positivas para usarlo como herramienta si surge algún conflicto. Está en la wiki, deberíamos leerlo todes. El protocolo ha tenido en cuenta muchos casos y aun así es conciso. Se ha añadido una parte referente al grupo de bienvenida, dado que todos los grupos de la asamblea deben tener el mismo paraguas normativo
 
-Herramientas utilizadas en la asamblea: Canva/photoshop? podríamos fijar una serie de recursos en particular. Habría que hacer tutoriales iniciales para utilizarlas? Estaría bien, hay tutoriales de wiki, se pueden hacer sesiones de wiki, hacer preguntas, etc. Se podría hacer un apartado de la wiki con enlaces a herramientas y tutoriales correspondientes.
+    * **Herramientas utilizadas en la asamblea**: Canva/photoshop? podríamos fijar una serie de recursos en particular. Habría que hacer tutoriales iniciales para utilizarlas? Estaría bien, hay tutoriales de wiki, se pueden hacer sesiones de wiki, hacer preguntas, etc. Se podría hacer un apartado de la wiki con enlaces a herramientas y tutoriales correspondientes.
 
-Entidad sin ánimo de lucro: Iri se ofrece a crear administrativamente la entidad para poder recibir donaciones. Tarda tres meses. ¿Habría conflicto en que la Asamblea use el dinero de la entidad? Hace falta domicilio fiscal. Ire trabaja en hacienda y puede aclarar dudas. Ver comenta que habría que registrar presidente/vocal. Movemos el tema.
+    * **Entidad sin ánimo de lucro**: Iri se ofrece a crear administrativamente la entidad para poder recibir donaciones. Tarda tres meses. ¿Habría conflicto en que la Asamblea use el dinero de la entidad? Hace falta domicilio fiscal. Ire trabaja en hacienda y puede aclarar dudas. Ver comenta que habría que registrar presidente/vocal. Movemos el tema.
 
-Propuesta de organizar la asamblea por comisiones: que cada comisión pueda proponer un punto o dos y proponga portavoz.
+    * **Propuesta de organizar la asamblea por comisiones**: Que cada comisión pueda proponer un punto o dos y proponga portavoz.
 
 2. Actividades fijas
 
-Apoyo mutuo: todo ok
+    * **Apoyo mutuo**: todo ok
 
-Talleres: se pueden pedir talleres de wiki, etc. Taller de lengua de signos pendiente de fechas. Se quiere hacer adaptado a autistas no verbales y necesitan acompañantes, visitándoles, conociendoles y aprendiendo su forma de comunicarse. Lau comenta que echa una mano con eso. Au indica que se apunte la gente que quiera. Pat se apunta pero tiene poco tiempo por trabajo+uni. Ver se paunta a las adaptaciones. ¿Seria conveniente que acompañen sus familiares? ¿Pedir donativo por ese taller? ¿A auitistas no y a alistas si? Ru indica que igual 2€ por hora. Lau indica que si el taller de lengua de signos es en abierto no participa porque es intrusismo laboral y apropiación para con las personas sordas. No cobraría por esto ni lo haría en abierto. Es un problema en la comunidad sorda. Au dice que no nos hemos entendido. Lau dice que su propuesta es un taller interno y gratuito. Ru indica que había entendido que las aportaciones económicas eran simbólicas para La Ferro etc, o para compensar a una persona que sea formadora de lengua de signos de forma profesional. Ire indica que conoce a una persona sorda que puede hacerlo online y forma en mediación comunicativa. Au dice que ok a hacerlo para personas autistas/ND. Solo se aporta si hay formadore.
+    * **Talleres**: se pueden pedir talleres de wiki, etc. Taller de lengua de signos pendiente de fechas. Se quiere hacer adaptado a autistas no verbales y necesitan acompañantes, visitándoles, conociendoles y aprendiendo su forma de comunicarse. Lau comenta que echa una mano con eso. Au indica que se apunte la gente que quiera. Pat se apunta pero tiene poco tiempo por trabajo+uni. Ver se paunta a las adaptaciones. ¿Seria conveniente que acompañen sus familiares? ¿Pedir donativo por ese taller? ¿A auitistas no y a alistas si? Ru indica que igual 2€ por hora. Lau indica que si el taller de lengua de signos es en abierto no participa porque es intrusismo laboral y apropiación para con las personas sordas. No cobraría por esto ni lo haría en abierto. Es un problema en la comunidad sorda. Au dice que no nos hemos entendido. Lau dice que su propuesta es un taller interno y gratuito. Ru indica que había entendido que las aportaciones económicas eran simbólicas para La Ferro etc, o para compensar a una persona que sea formadora de lengua de signos de forma profesional. Ire indica que conoce a una persona sorda que puede hacerlo online y forma en mediación comunicativa. Au dice que ok a hacerlo para personas autistas/ND. Solo se aporta si hay formadore.
 
-Apoyo autodiagnóstico: lo hizo Jo a una persona presencialmente, hubo buen feedback y el método fue exitoso. Au confirma que va muy bien. Se ha valorado hacer una quedada presencial de apoyo mútuo al autodiagnóstico. Habría que buscar fechas. Ru apoya la quedada y Fa está muy interesado en autodiagnóstico, Iz también.
+    * **Apoyo autodiagnóstico**: lo hizo Jo a una persona presencialmente, hubo buen feedback y el método fue exitoso. Au confirma que va muy bien. Se ha valorado hacer una quedada presencial de apoyo mútuo al autodiagnóstico. Habría que buscar fechas. Ru apoya la quedada y Fa está muy interesado en autodiagnóstico, Iz también.
 
-Acompañamiento: que se solicite con dia y hora por el grupo correspondiente. Para ir al médique etc
+    * **Acompañamiento**: que se solicite con dia y hora por el grupo correspondiente. Para ir al médique etc
 
-Asesoramiento con CV y entrevistas: se ha dado feedback a CVs, se han pasado preguntas de prueba por si alguien quiere hacer entrevistas de ensayo. Se podrá 
+    * **Asesoramiento con CV y entrevistas**: se ha dado feedback a CVs, se han pasado preguntas de prueba por si alguien quiere hacer entrevistas de ensayo. Se podrá 
 
-Mecanismo de autodefensa: ¿Pat pregunta que leches es? Si alguien recibe violencia institucional, por RRSS, y necesita que se saquen comunicados conjuntos o alguna otra acción por parte de la asamblea, se trata. Pat propone enseñar autodefensa física. Jo dice que cortan tanto los papeles como las navajas
+    * **Mecanismo de autodefensa**: ¿Pat pregunta que leches es? Si alguien recibe violencia institucional, por RRSS, y necesita que se saquen comunicados conjuntos o alguna otra acción por parte de la asamblea, se trata. Pat propone enseñar autodefensa física. Jo dice que cortan tanto los papeles como las navajas
 
-Diseño gráfico: pegatinas? fanzines? experiencias de alexitimia necesarias para un fanzine que se sacará proximamente. Pat recuerda que tiene una impresora profesional en la ofi y material para hacer pegatinas, pero que colaboremos con la tinta. Iri dice que puede imprimir sin coste de tinta en su ofi si le dan papel de pegatina.Kiw tiene el papel de pagatinas?. Cuanto se conbrarían? Ya se verá
+    * **Diseño gráfico**: pegatinas? fanzines? experiencias de alexitimia necesarias para un fanzine que se sacará proximamente. Pat recuerda que tiene una impresora profesional en la ofi y material para hacer pegatinas, pero que colaboremos con la tinta. Iri dice que puede imprimir sin coste de tinta en su ofi si le dan papel de pegatina.Kiw tiene el papel de pagatinas?. Cuanto se conbrarían? Ya se verá
 
-Actividades puntuales:
-
+    * **Actividades puntuales**:
 Charla dia 3 por dia de la discpacidad: se podría hacer el 4 Dic, el 3 hay un podcast en La Ferro. Jos no está. Ru dice que lo habla con él pero que se ha quedado el punto de elaborar el cartel. Habría que confirmar fecha y hora a La Ferro seǵun lo que diga Jos
 
-Quedadas y socializar: por el grupo de juegos y social saldrá lo que sea de forma improvisada
+    * **Quedadas y socializar**: por el grupo de juegos y social saldrá lo que sea de forma improvisada
 
-Comida vegana de navidad en La Ferro: puede ser una fecha cercana a Navidad. La idea es recaudar donativos para la Asamblea y hacer una comida inclusiva para con les veganes. Propuesta 23 Dic a mediodia, a partir de 4€. Cafés, turrones, etc. Podemos hacer apoyo mútuo después. Pat dice que tiene una vitro enchufable. Cocinamos nosotres restringido a vegan. A Iz le llena mucho hacer croquetas veganas y se ofrece a hacer chorrocientas. Es una actividad externa y abierta. Pat abre grupo y les voluntaries se meten. Comisión gráfica se queda cartel.
+    * **Comida vegana de navidad en La Ferro**: puede ser una fecha cercana a Navidad. La idea es recaudar donativos para la Asamblea y hacer una comida inclusiva para con les veganes. Propuesta 23 Dic a mediodia, a partir de 4€. Cafés, turrones, etc. Podemos hacer apoyo mútuo después. Pat dice que tiene una vitro enchufable. Cocinamos nosotres restringido a vegan. A Iz le llena mucho hacer croquetas veganas y se ofrece a hacer chorrocientas. Es una actividad externa y abierta. Pat abre grupo y les voluntaries se meten. Comisión gráfica se queda cartel.
 
 4. Tesorería 
 
-Actualización de saldo: hoja excel movimientos, Jo pide feedback, ha registrado ingresos y deudas. Poner link a la hoja. ¿Cual es el saldo actual de la asamblea? Hacemos una celda grandecita 
+    * **Actualización de saldo**: hoja excel movimientos, Jo pide feedback, ha registrado ingresos y deudas. Poner link a la hoja. ¿Cual es el saldo actual de la asamblea? Hacemos una celda grandecita 
 
 5. RRSS
 
-600 seguidores en insta! Pdte material en Twitter pero va ok.
-
-Tinder & Hiki podrían ser herramientas de recruiting, alguien se ofrece?
-
-Tik tok, Ire tiene mucha motivación para hacerlo y Ver también
-
-Difundir cosas de otros colectivos afines? Ok
+    * 600 seguidores en insta! Pdte material en Twitter pero va ok.
+    * Tinder & Hiki podrían ser herramientas de recruiting, alguien se ofrece?
+    * Tik tok, Ire tiene mucha motivación para hacerlo y Ver también
+    * Difundir cosas de otros colectivos afines? Ok
 
 # Acta del Domingo, 06 de noviembre de 2022
 
