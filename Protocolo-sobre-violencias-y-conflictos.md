@@ -10,7 +10,7 @@ En caso de denuncia de violencia o conflicto se puede:
 
 # Aspectos a valorar en el proceso de resolución de conflictos
 
-- Las dinámicas de poder presentes en el conflicto en ambas direcciones (machismo, lgtbia+fobia, racismo, capacitismo, etc). Cada grupo de personas oprimidas en cada categoría, valorará la situación del conflicto en ese ámbito y se le deberá dar espacio para ser escuchade. Si ha existido un abuso de poder en el marco de una opresión queda a decisión de las personas oprimidas por el mismo, teniendo en cuenta que puede haber una pluralidad de abusos o dinámicas de privilegios y cada uno puede presentarse en una dirección diferente en el conflicto en concreto.
+- **Las dinámicas de poder presentes en el conflicto en ambas direcciones** (machismo, lgtbia+fobia, racismo, capacitismo, etc). Cada grupo de personas oprimidas en cada categoría, valorará la situación del conflicto en ese ámbito y se le deberá dar espacio para ser escuchade. Si ha existido un abuso de poder en el marco de una opresión queda a decisión de las personas oprimidas por el mismo, teniendo en cuenta que puede haber una pluralidad de abusos o dinámicas de privilegios y cada uno puede presentarse en una dirección diferente en el conflicto en concreto.
 
 - **Análisis del propio conflicto**: Si ha existido violencia, agresión, acoso en el marco de una opresión o fuera de ella, y la gravedad de lo sucedido. Pudiéndose solicitar en caso de necesidad una comisión de investigación, la cual debe tener en cuenta la decisión en cuanto a marcos de opresión que se haya discutido en primer lugar.
 - **Resolución**: Una vez informada la asamblea, por los diferentes grupos y por la comisión de investigación si la hubiese, ésta decidirá si se lleva a cabo alguna sanción.
