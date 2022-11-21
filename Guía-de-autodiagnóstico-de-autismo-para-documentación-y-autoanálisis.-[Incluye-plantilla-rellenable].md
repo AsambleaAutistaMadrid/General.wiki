@@ -16,6 +16,7 @@ Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
     1. [Comportamientos y actividades restrictivas/repetitivas](#comportamientos-y-actividades-restrictivasrepetitivas)
         1. [Autoestimulación / "Stimming"](#autoestimulación--stimming)
         1. [Comportamiento rígido y patrones de pensamiento atípicos y/o autistas.](#comportamiento-rígido-y-patrones-de-pensamiento-atípicos-yo-autistas)
+        1. [Ecolalias](#ecolalias)
         1. [Intereses especiales](#intereses-especiales)
         1. [Problemas sensoriales](#problemas-sensoriales)
         1. [Enfermedades, trastornos y condiciones conocidos](#enfermedades-trastornos-y-condiciones-conocidos)
@@ -342,6 +343,21 @@ etc.), necesidad de tener planes de escape para situaciones sociales,
 etc. Hay muchos más que se pueden buscar o leer fuera pero creo que es
 un buen resumen.
 
+- ### Ecolalias
+Consisten en la repetición de palabras que se acaban de escuchar. Puede ser en una conversación, dichas por une misme, en películas, en audios, etc. siempre con componente sonoro. Normalmente, se repiten las últimas palabras que dice la otra persona en una conversación con el fin de generar una respuesta que es esperada por les alistas sin tener que hacer un esfuerzo comunicativo. Ejemplo:
+
+```
+- Pues hoy fui al trabajo, mi jefe me gritó, acabé muy tarde y estoy muy cansade, en fin día de mierda.
++ Día de mierda.
+- Sí, me duele todo pero bueno, y tú ¿Cómo estás? ¿Estás bien?
++ ¿Estás bien?
+- ¿Estás repitiendo ecolalicamente todo lo que digo?
++ Todo lo que digo.
+```
+
+Es el ejemplo más clásico, aunque la definición puede ser más amplia, por ejemplo repetir conversaciones, canciones, sonidos (como zumbidos por ejemplo), repetición de pensamientos, etc. Les autistas que somos capaces de hacer masking no solemos identificarnos con la ecolalia, pues llega a ser un masking muy interiorizado si eres consciente de ello, sin embargo, si se prueba a conversar de esta forma podéis encontrarlo satisfactorio, o que os requiere menos cucharas, o que os permite generar una respuesta comunicativa a la vez que se piensan o hacen otras cosas. Además, puede ser una forma de autorregulación (stim). No hay que confundirlo con el lenguaje preformado en el que se dan respuestas también automáticas pero no son generadas a raíz de lo que se escucha o se ha estado escuchando, sino que suelen ser meditadas y requieren un mayor esfuerzo cognitivo a priori, a modo de pensar en posibles respuestas a determinadas situaciones en conversaciones, y luego realizarlas ya pensadas de forma más automática para satisfacer las demandas de respuesta del interlocutore.
+
+
 - ### Intereses especiales
 
 La idea es desgranar tus intereses especiales y analizar de que manera
@@ -487,6 +503,8 @@ borrador para reorganizarlo luego en donde veas conveniente.
 * ### Comportamiento rígido y patrones de pensamiento atípicos y/o autistas
 
 * ### Intereses especiales
+
+* ### Ecolalias
 
 * ### Dificultades de interocepción fisiológica
 
