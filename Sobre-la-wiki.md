@@ -6,7 +6,7 @@
 * Plantear escribir tests propios para autodiagnosticos
 
 ## Páginas por revisar:
-* Distinción entre personas autistas y no autistas del [comunicado de 8 de octubre](Comunicado-sobre-la-misautismia-en-la-concentración-autista-8-de-octubre-de-2022)
+* Distinción entre personas autistas y no autistas del [comunicado de 8 de octubre](Comunicado-sobre-la-misautismia-en-la-concentración-autista-\[8-de-octubre-de-2022\])
 * [Principios y normas](Principios-Manifiesto-Normas) (falta la redacción de la norma sobre el paradigma autista)
 * [Referencia sobre crisis autista](Referencia-para-crisis-autista)
 * Propuesta [Protocolo de la asamblea](Propuesta-metodología-de-funcionamiento-asamblea).
