@@ -196,12 +196,12 @@ intensa (amistad y pareja).
 > Todo lo de entender que pasa con la gente y que nos pasa a nosotres en general y que nos pasa a nosotres con la gente y a la gente con nosotres.
 
 Se deberían incluir aspectos como las manifestaciones atípicas de
-empatía y expresión e identificación de sentimientos propios. 
+empatía y expresión e identificación de sentimientos propios. Por lo general, la gente autista se dice que suele tener mejores capacidades para reconocer patrones visuales o sociales en los que detectar ocasiones en las que una persona puede sufrir y sin embargo desde el punto de vista emocional le cuesta mas captar las señales. Sin embargo, una vez les autistas hemos confirmado dicho sufrimiento ajeno, suele haber una forma racional de ayudar a les demás. Ya sea mediante información relevante o mecanismos que a nosotres nos sirven para resolver dicho sufrimiento.
 
 **Ejemplos**: Dificultad para entender los mensajes o las emociones ajenas ( que
 pueden convertirse con frecuencia en malentendidos), dificultad para
 expresar las emociones que puedan demostrar “activamente” empatía,
-racionalización de las emociones generalizada, etc.
+racionalización de las emociones generalizada, aconsejar en base a nuestra experiencia y la percepción de la situación, etc.
 
 La **alexitimia** es una dificultad para detectar cómo nos sentimos
 fisiológicamente o emocionalmente (interocepción o sentir como se siente el interior de nuestro cuerpo). 
