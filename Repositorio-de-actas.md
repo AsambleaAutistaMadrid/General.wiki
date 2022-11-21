@@ -106,7 +106,7 @@ Charla dia 3 por dia de la discpacidad: se podría hacer el 4 Dic, el 3 hay un p
 	
 # Acta 23 Octubre 2022
 
-## 1. Organización de la asamblea: 
+1. Organización de la asamblea: 
 
 Coordinación con la ferro (llaves, ir a su asamblea, cafetada). Grupo de debate (valoración post 8 octubre). Cambios en las normas y sistema de strikes. Grupo de bienvenida: como hacer la bienvenida. Protocolo de adaptaciones Isaac va a añadir en la wiki temas de apoyo para personas no verbales, talleres adaptados con visita previa. wiki: ir subiendo cosillas, como hacer las actas, etc. delegar y repartir tareas.
 
@@ -136,12 +136,12 @@ Pendiente de adaptar a las personas no verbales. Habría que hacer talleres y ac
 La Ferro hoy tiene mala conexión porque estamos abajo, Pa ofrece el espacio alternativo que ha ofrecido otras veces
 Podemos poner hora fija de finalización y tener una persona que limite el tiempo 
 
-## 2. Actividades fijas: 
+2. Actividades fijas: 
 **Apoyo mutuo el próximo domingo (como cada último domingo de cada mes):** Se pone por el grupo a ver si alguien puede coordinar con la Ferro las llaves o la entrada, y si no únicamente online
 
 Talleres adaptados (lengua de signos u otros que podamos hacer). Grupo de Apoyo al autodiagnóstico. Acompañamientos a salud mental o general. Asesoramiento de curriculum/entrevistas. Grupo de autodefensa.
 
-## 3. Actividades puntuales: 
+3. Actividades puntuales: 
 Folleto para repartir en clínicas, universidades --> poco a poco.
 
 Charla: concretar fecha y hacer cafetada pa la ferro--> grabarlo, materiales para ello, etc. Se ha propuesto 5 noviembre por la tarde. Estaría bien que hubiese personas NT en la barra para evitar burnouts/meltdowns. No tenemos muy claro como va la logística de 
@@ -153,10 +153,10 @@ Pegatinas, chapas, fanzines, camisetas, etc.: quienes pueden ir haciéndolo.
 
 Visitas a asociaciones a ver que andan haciendo: Por determinar
 
-## 4. Tesorería: 
+4. Tesorería: 
 Ir haciendo una caja poco a poco. Con pegatinas y tal y en la charlas pedir aportes. Averiguar cómo adquirir bandera del orgullo autista. Ya empieza a haber algunos gastos, pequeña cuota voluntaria?
 
-## 5. RRSS:
+5. RRSS:
 cómo van. Cómo cuidarnos de denuncias y movidas.
 
 # Acta 02/10/22
