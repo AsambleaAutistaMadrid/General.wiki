@@ -193,9 +193,7 @@ relacionales. Familia, conocidos, extraños, grupos de interacción social
 intensa (amistad y pareja).
 
 ###   Reciprocidad socio-emocional / empatía y alexitimia
-    >Todo lo de entender que pasa con la gente y que nos pasa a nosotres en
-    general y que nos pasa a nosotres con la gente y a la gente con
-    nosotres.
+> Todo lo de entender que pasa con la gente y que nos pasa a nosotres en general y que nos pasa a nosotres con la gente y a la gente con nosotres.
 
 Se deberían incluir aspectos como las manifestaciones atípicas de
 empatía y expresión e identificación de sentimientos propios. 
