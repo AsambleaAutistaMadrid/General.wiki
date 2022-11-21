@@ -488,7 +488,9 @@ borrador para reorganizarlo luego en donde veas conveniente.
 
 * ### Comunicación no verbal
 
-* ### Dificultad con amistades y relaciones, alexitimia y dificultades de interocepción emocional
+* ### Dificultad con amistades y relaciones. Muestras de empatía atípica.
+
+* ### Alexitimia y dificultades con la interocepción (fisiológica y emocional)
 
 * ### Disidencias respecto a convenciones sociales 
 
