@@ -226,11 +226,10 @@ para conocer el origen y ponerle remedio hasta que es demasiado tarde,
 por ejemplo no alejarse de alguien que te trata mal hasta caer en
 depresión.
 
-La alexitimia que hay que desarrollar en esta parte es respecto a las
-dificultades para socializar. Tanto no identificando bien los
-sentimientos de les demás hasta no sabiendo cómo nos sentimos respecto a
-alguien o cuáles son nuestros propios sentimientos. Habrá un apartado
-más tarde para incluir las dificultades de interocepción fisiológicas.
+Lo que habría que documentar en la plantilla personal de autodiagnostico
+ son las dificultades para socializar provocadas por la alexitimia. 
+Tanto por no identificar bien los sentimientos ajenos como no saber cómo
+ nos sentimos respecto alguien o cuáles son nuestros propios sentimientos. 
 
 **Ejemplos**: No entender que alguien está triste hasta que llora, preguntar
 por cómo se siente alguien porque no entendeis su tono, no entender el
