@@ -486,11 +486,13 @@ borrador para reorganizarlo luego en donde veas conveniente.
 ```
 ## Reciprocidad socio-emocional
 
-* ### Comunicación no verbal
-
-* ### Dificultad con amistades y relaciones. Muestras de empatía atípica.
+* ### Reciprocidad socio-emocional / empatía y alexitimia. Muestras de empatía atípica.
 
 * ### Alexitimia y dificultades con la interocepción (fisiológica y emocional)
+
+* ### Comunicación no verbal.
+
+* ### Dificultad con amistades y relaciones.
 
 * ### Disidencias respecto a convenciones sociales 
 
