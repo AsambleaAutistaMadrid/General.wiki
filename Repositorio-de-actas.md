@@ -161,11 +161,11 @@ cómo van. Cómo cuidarnos de denuncias y movidas.
 
 # Acta 02/10/22
 
-## Concentración
+* Concentración
 
 Llevamos pancartas, vamos sacando fotos y videos, hacemos la zona de cuidados , nos ponemos por ejemplo un pañuelo blanco/amarillo para identificarnos en la zona de cuidados. Mejor llevar mascarilla. En el grupo de debate se va a hablar de temas de concentración a posteriori, para difundir cuando sea adecuado.
 
-## Organización de la asamblea
+* Organización de la asamblea
 
 Coordinación con La Ferro (limpieza, asamblea, llaves). 
 Organización de las responsabilidades en la asamblea. 
@@ -195,11 +195,11 @@ Pegatinas, chapas, fanzines, camisetas: Se pueden diseñar mas cosas gráficas y
 
 Visitas a asociaciones a ver que andan haciendo: Por determinar
 
-## Tesorería
+* Tesorería
 
 Ir haciendo una caja poco a poco. Con pegatinas y tal y en la charlas pedir aportes. Averiguar cómo adquirir bandera del orgullo autista. Ya empieza a haber algunos gastos, pequeña cuota voluntaria? Tejidos Paredes tiene una sección de telas retales y outlet y podríamos comprar telas para confeccionarlas. Se puede bocetar un diseño y votar sobre la propuesta, indicando unas medidas y un patrón de diseño. 
 
-## RRSS
+* RRSS
 
 Pedir difusión. Darle retuis, darle likes, darle amor, contestad, interactuad. 
 
