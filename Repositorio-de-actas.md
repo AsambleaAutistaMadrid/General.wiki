@@ -2,7 +2,7 @@
 
 1. Organizacion de la asamblea:
 
-    * **Llaves y prganizacion con La Ferro**: han pasado resumen por Telegram de la asamblea de La Ferro. Somos un colectivo externo, aunque no tienen muy claro como se organiza eso en cuanto a llaves y logística. Aportamos con cafetas y charlas. Nos dirán algo en un futuro. Iri ha escrito desde el correo de la asamblea a logística de La Ferro con el calendario de asambleas y apoyo mutuo
+    * **Llaves y organizacion con La Ferro**: han pasado resumen por Telegram de la asamblea de La Ferro. Somos un colectivo externo, aunque no tienen muy claro como se organiza eso en cuanto a llaves y logística. Aportamos con cafetas y charlas. Nos dirán algo en un futuro. Iri ha escrito desde el correo de la asamblea a logística de La Ferro con el calendario de asambleas y apoyo mutuo
 
     * Fusionar el grupo de apoyo con PlumaDisca y Colectivo Loco, son grupos que tratan el anticapacitismo en sus asambleas
     Tenemos grupos de apoyo para hacer asistencia, acompañamientos, etc
