@@ -15,6 +15,7 @@
 | [Comunicado 8 de octubre](Comunicado-sobre-la-misautismia-en-la-concentración-autista-\[8-de-octubre-de-2022\]) |     |     |      | :white_check_mark:  |    |  Falta aclarar como señalar autistas/alistas  |
 |  [Asociaciones amigas](asociaciones-amigas)  | :white_check_mark:     |     |      |     |    |    |
 |  [Referencia sobre crisis autista](Referencia-sobre-crisis-autista) |     | :white_check_mark: |      | :white_check_mark:     |    |   |
+|  [Protocolo de la asamblea](Propuesta-metodología-de-funcionamiento-asamblea) |     | :white_check_mark: |      | :white_check_mark:     |    |   |
 
 # Tareas de mantenimiento
 | Tarea  | Sin empezar| Primer borrador | En desarrollo | Pendiente de revisión | Terminadas | Comentario |
