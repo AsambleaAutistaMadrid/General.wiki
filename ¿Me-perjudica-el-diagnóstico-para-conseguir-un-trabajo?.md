@@ -4,13 +4,13 @@ Dicho esto, **no hay absolutamente ningún mecanismo por el que una empresa o em
 
 Las personas con discapacidad reconocida pueden acceder a una serie de plazas preferentes, bolsas de empleo específicas y  facilidades a la contratación. Por ejemplo, las empresas están exentas de una serie de cotizaciones que hacen que les salga significativamente mas barato contratar una persona discapacitada. Evidentemente para acceder a esto tendríamos que comunicar y demostrar con documentos que somos personas discapacitadas, aunque no tenemos por qué especificar que condiciones han hecho que nos reconozcan la discapacidad, la empresa no puede exigirnos que digamos si nuestra discapacidad se debe a que estamos diagnosticades de autismo, una histerectomía o un marcapasos. Esto es importante, aunque decidamos comunicar nuestra discapacidad para acceder a estas bolsas de trabajo, puestos reservados por cuota o simplemente porque creemos que facilitará nuestra contratación al salirle más barato a la empresa contratarnos, EN NINGÚN CASO TENEMOS QUE EXPLICAR POR QUÉ NOS HAN CONCEDIDO LA DISCAPACIDAD Y LA EMPRESA NO TIENE FORMA DE SABERLO SI NO SE LO DECIMOS
 
-Entonces ¿Estoy obligade a presentar los papeles de discapacidad a mi empresa para que puedan ahorrar en cotizaciones?
+* Entonces ¿Estoy obligade a presentar los papeles de discapacidad a mi empresa para que puedan ahorrar en cotizaciones?
 No, en ningún caso estás obligade, que se jodan. A no ser que vayas a beneficiarte de puestos reservados para discapacitades, bolsa de empleo específica o ayudas de algún tipo, no tienes que comunicarlo.
 
-Quiero que mi empresa me proporcione adaptaciones, ¿Tengo que comunicarles mi diagnóstico de autismo?
+* Quiero que mi empresa me proporcione adaptaciones, ¿Tengo que comunicarles mi diagnóstico de autismo?
 De nuevo, no tenemos por qué comunicar nuestro diagnóstico en ningún caso, pero si queremos obtener adaptaciones puede ser útil decirlo para que la empresa sepa por qué las pedimos. Por ejemplo, si queremos 100% de teletrabajo porque nos molestan las condiciones de la oficina (luz, ruido) será útil explicar que lo necesitamos porque somos autistas. También podemos pedir la adaptación sin decir el motivo y explicarlo solo si nos la deniegan en primera instancia.
 
-Con la discapacidad reconocida puedo pagar menos impuestos ¿Para beneficiarme de esto tengo que comunicarle a mi empresa mi discapacidad o mi diagnóstico? 
+* Con la discapacidad reconocida puedo pagar menos impuestos ¿Para beneficiarme de esto tengo que comunicarle a mi empresa mi discapacidad o mi diagnóstico? 
 No, en absoluto, esto queda entre tú y hacienda y aunque tú rellenes tu grado de discapacidad en tu declaración de la renta para pagar menos impuestos tu empresa no lo va a saber, simplemente hacienda te devolverá anualmente parte de las retenciones, no hace falta ninguna comunicación a tu empresa.
 
 En conclusión, comunica tu diagnóstico o tu grado de discapacidad SOLO SI TE VA A BENEFICIAR A TI
