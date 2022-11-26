@@ -10,6 +10,9 @@ No, en ningún caso estás obligade, que se jodan. A no ser que vayas a benefici
 * Quiero que mi empresa me proporcione adaptaciones, ¿Tengo que comunicarles mi diagnóstico de autismo?
 De nuevo, no tenemos por qué comunicar nuestro diagnóstico en ningún caso, pero si queremos obtener adaptaciones puede ser útil decirlo para que la empresa sepa por qué las pedimos. Por ejemplo, si queremos 100% de teletrabajo porque nos molestan las condiciones de la oficina (luz, ruido) será útil explicar que lo necesitamos porque somos autistas. También podemos pedir la adaptación sin decir el motivo y explicarlo solo si nos la deniegan en primera instancia.
 
+* En el reconocimiento médico de la empresa me ha preguntado si tengo algún diagnóstico que comentar ¿Tengo que comunicar mi diagnóstico de autismo?
+No, no tienes por qué, de nuevo no es obligatorio aunque en algunas mutuas o empresas insistan en que si. La empresa quiere que si, por ejemplo, tenemos problemas de espalda o túnel carpiano lo comuniquemos en el reconocimiento médico cuanto antes para que nos ofrezcan adaptaciones y luego no denunciemos que las lesiones nos las ha provocado el puesto de trabajo, de ahí que insistan mucho, sobre todo en el primer reconocimiento, en listar cualquier condición conocida. 
+
 * Con la discapacidad reconocida puedo pagar menos impuestos ¿Para beneficiarme de esto tengo que comunicarle a mi empresa mi discapacidad o mi diagnóstico? 
 No, en absoluto, esto queda entre tú y hacienda y aunque tú rellenes tu grado de discapacidad en tu declaración de la renta para pagar menos impuestos tu empresa no lo va a saber, simplemente hacienda te devolverá anualmente parte de las retenciones, no hace falta ninguna comunicación a tu empresa.
 
