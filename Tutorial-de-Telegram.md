@@ -27,7 +27,7 @@ Los grupos de Telegram están divididos por temas y regulados por cantidad de ac
 * Utilizamos los mensajes fijados para compartir los mensajes importantes o llamamientos cuando fuera necesario.
 * Para entrar o salir de una **comisión** es tan sencillo como entrar o salir del grupo de Telegram correspondiente.
 * Cuando quieras saber la cantidad de gente que estaría disponible para agendar un evento utiliza una [**encuesta de respuesta múltiple**](https://t.me/TelegramTips/207). Preferiblemente no son anónimas y evitan el uso de "encuestas" de copiar-pegar que son spam.
-* Si estás en varios grupos de la Asamblea, te recomendamos que utilices una **carpeta de chats**. [Video](https://t.me/TelegramTips/211). Es muy útil para controlar los grupos en los que estás y en los que hay actividad de un vistazo. Aparte ayuda a separarlos del resto de chats.
+* Si estás en varios grupos de la Asamblea, te recomendamos que utilices una **carpeta de chats**. [Video](https://t.me/TelegramTips/211). Es muy útil para controlar los grupos en los que estás y en los que hay actividad de un vistazo. Aparte ayuda a separarlos del resto de chats. Se puede encontrar en Ajustes > Carpetas en los clientes de Telegram
 * Si tienes dudas de cualquier tipo, pregunta si es necesario en el grupo principal o pide a alguien (une facilitadore por ejemplo) que te explique lo que necesites. Es peor no saber que hacer o con quien hablar sobre un tema que causar problemas por hablar en el canal equivocado. Los mensajes siempre se pueden borrar, sin embargo las dudas no se pueden "desresolver".
 
 
