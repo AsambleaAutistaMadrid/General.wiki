@@ -353,6 +353,12 @@ Consisten en la repetición de palabras que se acaban de escuchar. Puede ser en 
 ```
 
 Es el ejemplo más clásico, aunque la definición puede ser más amplia, por ejemplo repetir conversaciones, canciones, sonidos (como zumbidos por ejemplo), repetición de pensamientos, etc. Les autistas que somos capaces de hacer masking no solemos identificarnos con la ecolalia, pues llega a ser un masking muy interiorizado si eres consciente de ello, sin embargo, si se prueba a conversar de esta forma podéis encontrarlo satisfactorio, o que os requiere menos cucharas, o que os permite generar una respuesta comunicativa a la vez que se piensan o hacen otras cosas. Además, puede ser una forma de autorregulación (stim). No hay que confundirlo con el lenguaje preformado en el que se dan respuestas también automáticas pero no son generadas a raíz de lo que se escucha o se ha estado escuchando, sino que suelen ser meditadas y requieren un mayor esfuerzo cognitivo a priori, a modo de pensar en posibles respuestas a determinadas situaciones en conversaciones, y luego realizarlas ya pensadas de forma más automática para satisfacer las demandas de respuesta del interlocutore.
+Otros ejemplos: 
+- Escribir con las manos lo que se está escuchando como si estuvieses haciendo mecanografía
+- Repetir un sonido que te ha sobresaltado
+- Al mover un objeto repetitivamente, como balanceándolo (una puerta...) ir haciendo soniditos "wiiii, wiiii..."
+- Cuando una palabra te suena graciosa o chula la repites como saboreándola, o haces con ella una canción.
+- Dar una respuesta parecida siempre a lo que te mandan para seguir el juego. Como responder a un sticker con otro del mismo pack, un gif en respuesta a otro gif, básicamente como haciendo eco. 
 
 
 - ### Intereses especiales
