@@ -18,7 +18,7 @@ Para poder entrar al canal oficial de la asamblea se debe firmar el [formulario 
 # Reglas de uso de los canales de Telegram
 Los grupos de Telegram están divididos por temas y regulados por cantidad de actividad permitida:
 * El **grupo principal** no es de charla libre y debe servir para llamamientos, comunicaciones generales (asambleas, eventos periódicos y puntuales, etc):
-* Está **terminantemente prohibido** cualquier clase de debate o conversación larga en este grupo, especialmente si no es de relevancia general o si incumple los principios de la asamblea. 
+    * Está **terminantemente prohibido** cualquier clase de debate o conversación larga en este grupo, especialmente si no es de relevancia general o si incumple los principios de la asamblea. 
     * Cualquier debate debe realizarse en el canal apropiado, en caso de que no se haga se tomarán medidas.
 * Los asuntos de comisiones se deben resolver en **grupos de comisiones** y evitar los canales generales puesto que la gente tiene limitada energía para seguirlos.
 * Los **grupos expuestos al público** (Grupos de apoyo, etc) son de charla libre regulada por el tema del grupo.
