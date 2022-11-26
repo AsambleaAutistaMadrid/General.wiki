@@ -10,7 +10,7 @@
 
 | Enlace a la página  | Sin empezar| Primer borrador | En desarrollo | Pendiente de revisión | Terminadas | Comentario |
 | ------------------- | :-------: | :-------------: | :-----------: | :-------------------: | :---------: | :---------: |
-| [Interno: Tutorial de Telegram](Interno-Tutorial-de-Telegram) | :white_check_mark:  |    |     |     |  | |
+| [Interno: Tutorial de Telegram](Interno-Tutorial-de-Telegram) |   | :white_check_mark:  |     |     |  | |
 | [Principios y normas](Principios-Manifiesto-Normas) |     |     |      |  :white_check_mark:    |    | Falta revisar norma de paradigma autista |
 | [Comunicado 8 de octubre](Comunicado-sobre-la-misautismia-en-la-concentración-autista-\[8-de-octubre-de-2022\]) |     |     |      | :white_check_mark:  |    |  Falta aclarar como señalar autistas/alistas  |
 |  [Asociaciones amigas](asociaciones-amigas)  | :white_check_mark:     |     |      |     |    |    |
