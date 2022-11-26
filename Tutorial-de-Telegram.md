@@ -8,7 +8,7 @@ Hay versiones para:
  
 Puedes ir a tu tienda de apps en el movil o a la [web de Telegram](telegram.org)
 
-# Para participar en los canales de Telegram la Asamblea Autista Madrid
+# Para participar en los canales de Telegram de la Asamblea
 Solo tienes que seguir en enlace de Telegram del grupo de bienvenida.  
 Si tienes Telegram instalado entrarás automáticamente en el grupo de bienvenida.  
 En el grupo de bienvenida se te informará de lo que necesites respecto a la primera asamblea, o se te redigirá al grupo de apoyo correspondiente.  
