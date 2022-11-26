@@ -5,7 +5,7 @@
 # Estado de las páginas
 <!-- Copia pega para editores markdown  -->
 <!-- |   Nombre de página   |  1  |  2  | 3   |  4  |  5 | 6 | -->
-<!-- |  []()                  |     |     |      |     |    |   |-->
+<!-- |  []()                  |     |     |      |     |    |   | -->
 <!-- :white_check_mark: -->
 
 | Enlace a la página  | Sin empezar| Primer borrador | En desarrollo | Pendiente de revisión | Terminadas | Comentario |
@@ -14,6 +14,7 @@
 | [Principios y normas](Principios-Manifiesto-Normas) |     |     |      |  :white_check_mark:    |    | Falta revisar norma de paradigma autista |
 | [Comunicado 8 de octubre](Comunicado-sobre-la-misautismia-en-la-concentración-autista-\[8-de-octubre-de-2022\]) |     |     |      | :white_check_mark:  |    |  Falta aclarar como señalar autistas/alistas  |
 |  [Asociaciones amigas](asociaciones-amigas)  | :white_check_mark:     |     |      |     |    |    |
+|  [Referencia sobre crisis autista](Referencia-sobre-crisis-autista) |     | :white_check_mark: |      | :white_check_mark:     |    |   |
 
 # Tareas de mantenimiento
 | Tarea  | Sin empezar| Primer borrador | En desarrollo | Pendiente de revisión | Terminadas | Comentario |
