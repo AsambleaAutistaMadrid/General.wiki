@@ -9,12 +9,11 @@ Hay versiones para:
 Puedes ir a tu tienda de apps en el movil o a la [web de Telegram](telegram.org)
 
 # Para participar en los canales de Telegram la Asamblea Autista Madrid
-Solo tienes que seguir en enlace de Telegram del grupo de bienvenida.
-Si tienes Telegram instalado entrarás automáticamente en el grupo de bienvenida. 
-Al entrar encontrarás un grupo de chat normal y corriente.
-En el grupo de bienvenida se te informará de lo que necesites respecto a la primera asamblea, o se te redigirá al grupo de apoyo correspondiente.
-Se debe abandonar el grupo de bienvenida despues de esta redirección.
-Para poder entrar al canal oficial de la asamblea se debe firmar el [formulario de aceptación de las normas y principios](https://forms.gle/5FGvqwmB54erCSXK8) y se debe de haber asistido a una asamblea.
+Solo tienes que seguir en enlace de Telegram del grupo de bienvenida.  
+Si tienes Telegram instalado entrarás automáticamente en el grupo de bienvenida.  
+En el grupo de bienvenida se te informará de lo que necesites respecto a la primera asamblea, o se te redigirá al grupo de apoyo correspondiente.  
+Se debe abandonar el grupo de bienvenida despues de esta redirección.  
+Para poder entrar al canal oficial de la asamblea se debe firmar el [formulario de aceptación de las normas y principios](https://forms.gle/5FGvqwmB54erCSXK8) y se debe de haber asistido a una asamblea.  
 
 # Reglas de uso de los canales de Telegram
 * Los grupos de Telegram están divididos por temas y regulados por cantidad de actividad permitida:
