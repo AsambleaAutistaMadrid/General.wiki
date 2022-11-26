@@ -1,4 +1,4 @@
-En la sociedad capitalista y capacitista el mercado laboral puede ser hostil para les autistas, así como los mecanismos de acceso al empleo, que conllevan entrevistas y burocracia que pueden hacernos complejo el acceso a un puesto de trabajo.
+En la sociedad capitalista y capacitista el mercado laboral puede ser hostil para les autistas, así como los mecanismos de acceso al empleo, que conllevan entrevistas y burocracia que pueden hacernos complejo el acceso a un puesto de trabajo. Además, los innumerables prejuicios existentes hacia las personas autistas hacen que en muchos casos prefiramos no decir que lo somos en ciertos entornos, entre ellos el laboral.
 
 Dicho esto, **no hay absolutamente ningún mecanismo por el que una empresa o empleador pueda conocer nuestro diagnóstico ni nuestro grado de discapacidad, a no ser que nosotres por voluntad propia se lo comuniquemos**. Nuestros diagnósticos, sean de autismo, de hemorroides o de COVID, son privados. Solo nosotres y les profesionales médicos que nos traten los conocerán.
 
