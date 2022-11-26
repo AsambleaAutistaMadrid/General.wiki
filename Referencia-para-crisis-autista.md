@@ -10,7 +10,7 @@ Los sintomas de burnout son faciles de confundir con una depresión. Son:
 - Irritabilidad
 - Ansiedad
 - Letargo
-- Cambios en la sensibilidad a información sensorial
+- Cambios en la sensibilidad a la información sensorial
 - Perdida de capacidad comunicación escrita u oral.
 - Aumento de las cantidades de shutdowns y meltdowns.
 - Dificultad para autorregular las emociones
