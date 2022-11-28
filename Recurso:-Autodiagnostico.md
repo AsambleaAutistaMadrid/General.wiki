@@ -1,7 +1,9 @@
 # Grupo de autodiagnostico => ![Logo Telegram](https://github.com/AsambleaAutistaMadrid/General/blob/4b33c634db67c1b5c14b9425930e6315d897b205/imagen-asamblearia/telegram-logo-circle-32x32.png) [[Telegram]](https://t.me/+Dn1zHF63pPAxMmU0)
-En este grupo hacemos sesiones de autodiagnostico guiado con los recursos de esta página.
-Estas sesiones se realizan por videollamada principalmente por [Jitsi](https://meet.jit.si), que es un servicio de videollamadas.
-Si necesitarías que nos adaptaramos de cualquier manera, por favor explicanos tu situación e intentaremos adaptarnos. Ponoslo facil puesto que tenemos energía límitada y poca gente actualmente dando este servicio. Lo ideal sería que nos dijeras primero una fecha y hora en la que puedas acceder a un espacio donde puedas tener una reunión de llamada de alrededor de 2 horas.
+En este grupo hacemos sesiones de autodiagnostico guiado con los recursos de esta página.  
+Estas sesiones se realizan por videollamada principalmente por [Jitsi](https://meet.jit.si), que es un servicio de videollamadas. 
+* Si necesitarías que nos adaptaramos de cualquier manera, por favor explicanos tu situación e intentaremos adaptarnos. 
+* Ponoslo facil puesto que tenemos energía límitada y poca gente actualmente dando este servicio. 
+* Lo ideal sería que nos dijeras primero una fecha y hora en la que puedas acceder a un espacio donde puedas tener una reunión de llamada de alrededor de 2 horas.
 
 ## [Guía de autodiagnóstico de autismo para documentación y autoanálisis](Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable])  
 Este documento es una herramienta escrita por la Asamblea Autista de Madrid para el autoconocimiento y la recopilación de todos los rasgos "divergentes" o "autistas".  
