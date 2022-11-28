@@ -8,9 +8,9 @@
     
     * [Psicologues recomendades](./Recurso%3A-Psicologues-recomendades)
 * # Interno
+    * [**Manifiesto de principios y normas**](./Interno%3A-Manifiesto-de-principios-y-normas)
     * [Adaptaciones disponibles para miembros](./Interno%3A-Adaptaciones-disponibles-para-miembros)
     * [**Calendario asambleas y terapia**](./Interno%3A-Calendario-asambleas-y-terapia)
-    * [Manifiesto de principios y normas](./Interno%3A-Manifiesto-de-principios-y-normas)
     * [Propuesta metodología de funcionamiento asamblea](./Interno%3A-Propuesta-metodología-de-funcionamiento-asamblea)
     * [Protocolo sobre violencias y conflictos](./Interno%3A-Protocolo-sobre-violencias-y-conflictos)
     * [Puntos del dia próxima asamblea](./Interno%3A-Puntos-del-dia-próxima-asamblea)
