@@ -2,9 +2,10 @@
 * # Recurso
     * [Referencia para crisis autista](./Recurso%3A-Referencia-para-crisis-autista)
     * [Autodiagnostico](./Recurso%3A-Autodiagnostico)
+        * [Guía de autodiagnóstico de autismo](./Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable])
     * [Diagnostico](./Recurso%3A-Diagnostico)
     * [Grupos de apoyo mutuo individual y colectivo](./Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo)
-    * [Guía de autodiagnóstico de autismo](./Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable])
+    
     * [Psicologues recomendades](./Recurso%3A-Psicologues-recomendades)
 * # Interno
     * [Adaptaciones disponibles para miembros](./Interno%3A-Adaptaciones-disponibles-para-miembros)
