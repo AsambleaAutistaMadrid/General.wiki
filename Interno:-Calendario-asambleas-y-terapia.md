@@ -5,9 +5,9 @@ Para agregar el calendario de la asamblea a tu cuenta de google puedes ir a [Añ
 
 ![Añadir calendario en google. Pega el email de la asamblea](https://user-images.githubusercontent.com/8699204/204400067-a7913168-2ec4-40b1-bd98-60ca80143488.png)
 
-* [CLICK] para añadir el evento de apoyo mutuo a tu calendario Google => <a target="_blank" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=NmczdWg3ZTI0bTF0MGtic2swZWU2NWwwZmdfMjAyMjExMjdUMTcwMDAwWiBhc2FtYmxlYWF1dGlzdGFtYWRyaWRAbQ&amp;tmsrc=asambleaautistamadrid%40gmail.com&amp;scp=ALL"><img border="0" src="https://www.google.com/calendar/images/ext/gc_button1_es.gif"></a>
+* Haz click para añadir el evento de apoyo mutuo a tu calendario Google => <a target="_blank" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=NmczdWg3ZTI0bTF0MGtic2swZWU2NWwwZmdfMjAyMjExMjdUMTcwMDAwWiBhc2FtYmxlYWF1dGlzdGFtYWRyaWRAbQ&amp;tmsrc=asambleaautistamadrid%40gmail.com&amp;scp=ALL"><img border="0" src="https://www.google.com/calendar/images/ext/gc_button1_es.gif"></a>
 
-* [CLICK] para añadir el evento de la asamblea autista a tu calendario google => <a target="_blank" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=MnVibzRyOGRmOXNhOGpkc2xxNmJjM3E5cGtfMjAyMjEyMDRUMTcwMDAwWiBhc2FtYmxlYWF1dGlzdGFtYWRyaWRAbQ&amp;tmsrc=asambleaautistamadrid%40gmail.com&amp;scp=ALL"><img border="0" src="https://www.google.com/calendar/images/ext/gc_button1_es.gif"></a>
+* Haz click para añadir el evento de la asamblea autista a tu calendario google => <a target="_blank" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=MnVibzRyOGRmOXNhOGpkc2xxNmJjM3E5cGtfMjAyMjEyMDRUMTcwMDAwWiBhc2FtYmxlYWF1dGlzdGFtYWRyaWRAbQ&amp;tmsrc=asambleaautistamadrid%40gmail.com&amp;scp=ALL"><img border="0" src="https://www.google.com/calendar/images/ext/gc_button1_es.gif"></a>
 
 * [Link para agregar el calendario a aplicaciones (.ics)](https://calendar.google.com/calendar/ical/asambleaautistamadrid%40gmail.com/public/basic.ics)
 
