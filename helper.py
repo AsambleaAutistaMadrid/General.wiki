@@ -95,7 +95,8 @@ if __name__ == "__main__":
             md = f.read()
             links = find_md_links(md)
             for alt_text, link in links["regular"]:
-                if "http" in link or "#" in link:
+                if "http" in link or "#" == link[0]:
+                    print("Skipped", link)
                     continue
                 if link in replaces:
                     new_link = replaces[link]
