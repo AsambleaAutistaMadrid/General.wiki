@@ -1,7 +1,7 @@
 # Grupo de autodiagnostico => ![Logo Telegram](https://github.com/AsambleaAutistaMadrid/General/blob/4b33c634db67c1b5c14b9425930e6315d897b205/imagen-asamblearia/telegram-logo-circle-32x32.png) [[Telegram]](https://t.me/+Dn1zHF63pPAxMmU0)
 En este grupo hacemos sesiones de autodiagnostico guiado con los recursos de esta página.
 
-## [Guía de autodiagnóstico de autismo para documentación y autoanálisis](./Recurso:-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable])  
+## [Guía de autodiagnóstico de autismo para documentación y autoanálisis](Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable])  
 Este documento es una herramienta escrita por la Asamblea Autista de Madrid para el autoconocimiento y la recopilación de todos los rasgos "divergentes" o "autistas".  
 - Permite adueñarse de la propia experiencia autista y evita depender de las conclusiones de profesionales probablemente neurotípiques.
 - Permite facilitar mucho los diagnosticos "oficiales".  

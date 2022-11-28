@@ -104,6 +104,9 @@ if __name__ == "__main__":
                     continue
                 elif input("breakpoint [y/n]") == "y":
                     breakpoint()
+                elif link.startswith('./') and ':' in link:
+                    new_link = link[2:].replace(":", "%3A")
+                    print(f"fixed bad {link=} with\n{new_link=}")
                 else:
                     print(f"{link=} is being processed")
                     new_link = ask_for_new_link(link)
