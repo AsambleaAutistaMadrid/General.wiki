@@ -11,11 +11,11 @@
 | Enlace a la página  | Sin empezar| Primer borrador | En desarrollo | Pendiente de revisión | Terminadas | Comentario |
 | ------------------- | :-------: | :-------------: | :-----------: | :-------------------: | :---------: | :---------: |
 | [Interno: Tutorial de Telegram](./Interno:-Tutorial-de-Telegram) |   | :white_check_mark:  |     |     |  | |
-| [Principios y normas](Principios-Manifiesto-Normas) |     |     |      |  :white_check_mark:    |    | Falta revisar norma de paradigma autista |
+| [Principios y normas](./Interno:-Principios-Manifiesto-Normas) |     |     |      |  :white_check_mark:    |    | Falta revisar norma de paradigma autista |
 | [Comunicado 8 de octubre](Comunicado-sobre-la-misautismia-en-la-concentración-autista-\[8-de-octubre-de-2022\]) |     |     |      | :white_check_mark:  |    |  Falta aclarar como señalar autistas/alistas  |
-|  [Asociaciones amigas](asociaciones-amigas)  | :white_check_mark:     |     |      |     |    |    |
-|  [Referencia sobre crisis autista](Referencia-sobre-crisis-autista) |     | :white_check_mark: |      | :white_check_mark:     |    |  Muy mejorable la escritura y el estilo. Faltan referencias y datos.  |
-|  [Protocolo de la asamblea](Propuesta-metodología-de-funcionamiento-asamblea) |     | :white_check_mark: |      | :white_check_mark:     |    |  Habría que revisar supongo. Había alguien encargade. |
+|  [Asociaciones amigas](./Interno:-Asociaciones-amigas)  | :white_check_mark:     |     |      |     |    |    |
+|  [Referencia sobre crisis autista](./Recurso:-Referencia-sobre-crisis-autista) |     | :white_check_mark: |      | :white_check_mark:     |    |  Muy mejorable la escritura y el estilo. Faltan referencias y datos.  |
+|  [Protocolo de la asamblea](./Interno:-Propuesta-metodología-de-funcionamiento-asamblea) |     | :white_check_mark: |      | :white_check_mark:     |    |  Habría que revisar supongo. Había alguien encargade. |
 
 # Tareas de mantenimiento
 | Tarea  | Sin empezar| Primer borrador | En desarrollo | Pendiente de revisión | Terminadas | Comentario |

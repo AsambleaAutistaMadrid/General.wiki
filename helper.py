@@ -2,6 +2,10 @@ import glob
 import re
 import sys
 
+CATEGORIES = ["Interno", "Recurso", "Articulo"]
+CATEGORIES_NUMBERED = "\n".join(
+    [f"{i} => {cat}" for i, cat in enumerate(CATEGORIES)]
+)
 
 def find_md_links(md):
     """Returns dict of links in markdown:
@@ -57,15 +61,28 @@ def mychange(s, prefix="/static/entrades/", suffix=".md.html"):
     else:
         return s
 
+
+def select_link(link):
+    if literal_link := input("insert whole link [Enter for NO]"):
+        return literal_link
+    print("Select from the list: \n", CATEGORIES_NUMBERED)
+    category_index = int(input("Insert a number:"))
+    try:
+        category = CATEGORIES[category_index]
+    except Exception as e:
+        print(e)
+    return f"./{category}:-{link}"
+
+
 def ask_for_new_link(link):
-    new_link = input(f"What do you want to replace {link} with?")
+    new_link = select_link(link)
     while (
         actually_replace := input(
-            f"[y/n] Do you want to replace:\nold => {link} new => \n{new_link}"
+            f"Do you want to replace:\nold => {link}\nnew => {new_link} [y/n]:"
         )
     ) != "y":
-        new_link = input(f"What do you want to replace {link} with?")
-    if actually_replace != 'y':
+        new_link = select_link(link)
+    if actually_replace != "y":
         return
     return new_link
 
@@ -73,18 +90,24 @@ def ask_for_new_link(link):
 if __name__ == "__main__":
     replaces = {}
     for __file in glob.glob("*.md"):
-        with open(__file, "rw") as f:
+        with open(__file, "r+") as f:
             print(f"{__file=}")
             md = f.read()
-            f.seek(0)
             links = find_md_links(md)
             for alt_text, link in links["regular"]:
                 if "http" in link or "#" in link:
                     continue
                 if link in replaces:
                     new_link = replaces[link]
+                elif input(f"Skip {link} [y/n]") == "y":
+                    continue
+                elif input("breakpoint [y/n]") == "y":
+                    breakpoint()
                 else:
+                    print(f"{link=} is being processed")
                     new_link = ask_for_new_link(link)
+                    replaces[link] = new_link
                 if new_link:
-                    md.replace(link, new_link)
-                    f.write(md)
+                    md = md.replace(link, new_link)
+            f.seek(0)
+            f.writelines(md)
