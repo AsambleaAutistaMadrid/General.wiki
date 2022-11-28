@@ -1,5 +1,6 @@
 # [Home](./Home)
 * # Recurso
+    * [Referencia para crisis autista](./Articulo%3A-Referencia-para-crisis-autista)
     * [Autodiagnostico](./Recurso%3A-Autodiagnostico)
     * [Diagnostico](./Recurso%3A-Diagnostico)
     * [Grupos de apoyo mutuo individual y colectivo](./Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo)
@@ -21,7 +22,6 @@
     * [El autismo explicado [Teoría del mundo intenso]](./Articulo%3A-El-autismo-explicado-[Teoría-del-mundo-intenso])
     * [Mistificación de la experiencia en psiquiatría](./Articulo%3A-Mistificación-de-la-experiencia-en-psiquiatría)
     * [Productos culturales hechos por autistas](./Articulo%3A-Productos-culturales-hechos-por-autistas)
-    * [Referencia para crisis autista](./Articulo%3A-Referencia-para-crisis-autista)
     * [Sobre el uso de S.A. vs autista](./Articulo%3A-Sobre-el-uso-de-S.A.-vs-autista)
     * [¿Me perjudica el diagnóstico para conseguir un trabajo?](./Articulo%3A-¿Me-perjudica-el-diagnóstico-para-conseguir-un-trabajo%3F)
 [Comunicado sobre la misautismia en la concentración autista [8 de octubre de 2022]](./Comunicado-sobre-la-misautismia-en-la-concentración-autista-[8-de-octubre-de-2022])
