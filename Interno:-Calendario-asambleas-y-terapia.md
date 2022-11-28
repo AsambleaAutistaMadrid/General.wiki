@@ -11,7 +11,7 @@ Para agregar el calendario de la asamblea a tu cuenta de google puedes ir a [Añ
 
 * [Link para agregar el calendario a aplicaciones (.ics)](https://calendar.google.com/calendar/ical/asambleaautistamadrid%40gmail.com/public/basic.ics)
 
-## Calendario en imágen
+## Calendario en imágenes
 En verde asambleas, en naranja terapia:
 
 ![SmartSelect_20221106_162338_Write on PDF](https://user-images.githubusercontent.com/108836642/200182219-61a54388-215d-4e59-9e2c-3b2c9580bda2.jpg)
