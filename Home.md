@@ -6,7 +6,7 @@ En las paginas de la wiki puedes encontrar recursos muy interesantes y poderosos
 
 Tanto si estás en fase de plantearte si pudieras ser autista como si quieres conocer información sobre nuestra realidad o sobre maneras de poder sobrellevar la experiencia autista en un mundo neurotípico creemos que merece la pena que te des un tour por nuestra wiki.  
 
-Si quieres acudir a la asamblea por primera vez por favor, **lee cuanto antes las [normas y principios de la asamblea](https://github.com/AsambleaAutistaMadrid/General/wiki/Principios-Manifiesto-Normas)**.  
+Si quieres acudir a la asamblea por primera vez por favor, **lee cuanto antes las [normas y principios de la asamblea](./Interno:-Manifiesto-de-principios-y-normas)**.  
 Ofrecemos si lo pides una bienvenida previa personalizada. Une miembro que te explicará lo necesario y te acompañará a tu primera asamblea. Deberías indicarnos tu preferencia de tratamiento de genero para tu persona de bienvenida y posibles adaptaciones que pudieras necesitar. Nos aseguraremos de que alguien te reciba.
 
 Que tengas un dia muy tranquilo y pacifico. :)
