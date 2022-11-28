@@ -10,7 +10,7 @@
 
 | Enlace a la página  | Sin empezar| Primer borrador | En desarrollo | Pendiente de revisión | Terminadas | Comentario |
 | ------------------- | :-------: | :-------------: | :-----------: | :-------------------: | :---------: | :---------: |
-| [Interno: Tutorial de Telegram](Interno%3A-Tutorial-de-Telegram) |   | :white_check_mark:  |     |     |  | |
+| [Interno: Tutorial de Telegram](Interno%3A-Tutorial-de-Telegram) |   |  |     |     |  :white_check_mark: |  |
 | [Principios y normas](Interno%3A-Principios-Manifiesto-Normas) |     |     |      |  :white_check_mark:    |    | Falta revisar norma de paradigma autista |
 | [Comunicado 8 de octubre](Comunicado-sobre-la-misautismia-en-la-concentración-autista-\[8-de-octubre-de-2022\]) |     |     |      | :white_check_mark:  |    |  Falta aclarar como señalar autistas/alistas  |
 |  [Asociaciones amigas](Interno%3A-Asociaciones-amigas)  | :white_check_mark:     |     |      |     |    |    |
@@ -20,8 +20,8 @@
 # Tareas de mantenimiento
 | Tarea  | Sin empezar| Primer borrador | En desarrollo | Pendiente de revisión | Terminadas | Comentario |
 | ------------------- | :-------: | :-------------: | :-----------: | :-------------------: | :---------: |  :---------: |
-| Reorganización de páginas de wiki por categorías | :white_check_mark:     |     |      |     |    |   |
-| Creación de sidebar | :white_check_mark:     |     |      |     |    |   |
+| Reorganización de páginas de wiki por categorías |  |     |      |     |  :white_check_mark:  |   |
+| Creación de sidebar | :white_check_mark:     |     |      |     |  :white_check_mark:  |   |
 
  # Otras propuestas
 * Escribir tests propios de autodiagnostico
