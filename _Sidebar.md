@@ -1,6 +1,6 @@
 # [Home](./Home)
 * # Recurso
-    * [Referencia para crisis autista](./Articulo%3A-Referencia-para-crisis-autista)
+    * [Referencia para crisis autista](./Recurso%3A-Referencia-para-crisis-autista)
     * [Autodiagnostico](./Recurso%3A-Autodiagnostico)
     * [Diagnostico](./Recurso%3A-Diagnostico)
     * [Grupos de apoyo mutuo individual y colectivo](./Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo)
