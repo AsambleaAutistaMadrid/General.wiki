@@ -21,7 +21,7 @@
 | Tarea  | Sin empezar| Primer borrador | En desarrollo | Pendiente de revisión | Terminadas | Comentario |
 | ------------------- | :-------: | :-------------: | :-----------: | :-------------------: | :---------: |  :---------: |
 | Reorganización de páginas de wiki por categorías |  |     |      |     |  :white_check_mark:  |   |
-| Creación de sidebar | :white_check_mark:     |     |      |     |  :white_check_mark:  |   |
+| Creación de sidebar |  |     |      |     |  :white_check_mark:  |   |
 
  # Otras propuestas
 * Escribir tests propios de autodiagnostico
