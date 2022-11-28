@@ -1,16 +1,15 @@
 # [Home](./Home)
 * # Recurso
     * [Referencia para crisis autista](./Recurso%3A-Referencia-para-crisis-autista)
-    * [Autodiagnostico](./Recurso%3A-Autodiagnostico)
-        * [Guía de autodiagnóstico de autismo](./Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable])
+    * [**Autodiagnostico**](./Recurso%3A-Autodiagnostico)
+        * [**Guía de autodiagnóstico de autismo**](./Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable])
     * [Diagnostico](./Recurso%3A-Diagnostico)
     * [Grupos de apoyo mutuo individual y colectivo](./Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo)
     
     * [Psicologues recomendades](./Recurso%3A-Psicologues-recomendades)
 * # Interno
     * [Adaptaciones disponibles para miembros](./Interno%3A-Adaptaciones-disponibles-para-miembros)
-    * [Calendario asambleas y terapia](./Interno%3A-Calendario-asambleas-y-terapia)
-    * [Estado de tareas de la wiki](./Interno%3A-Estado-de-tareas-de-la-wiki)
+    * [**Calendario asambleas y terapia**](./Interno%3A-Calendario-asambleas-y-terapia)
     * [Manifiesto de principios y normas](./Interno%3A-Manifiesto-de-principios-y-normas)
     * [Propuesta metodología de funcionamiento asamblea](./Interno%3A-Propuesta-metodología-de-funcionamiento-asamblea)
     * [Protocolo sobre violencias y conflictos](./Interno%3A-Protocolo-sobre-violencias-y-conflictos)
@@ -18,6 +17,7 @@
     * [Repositorio de actas](./Interno%3A-Repositorio-de-actas)
     * [Tutorial de Markdown (Lenguaje de edición de wiki)](./Interno%3A-Tutorial-de-Markdown-(Lenguaje-de-edición-de-wiki))
     * [Tutorial de Telegram](./Interno%3A-Tutorial-de-Telegram)
+    * [Estado de tareas de la wiki](./Interno%3A-Estado-de-tareas-de-la-wiki)
 * # Articulo
     * [Antipsiquiatria y autogestión de la neurodiversidad.](./Articulo%3A-Antipsiquiatria-y-autogestión-de-la-neurodiversidad.)
     * [El autismo explicado [Teoría del mundo intenso]](./Articulo%3A-El-autismo-explicado-[Teoría-del-mundo-intenso])
