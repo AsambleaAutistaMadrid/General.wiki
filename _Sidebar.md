@@ -1,11 +1,11 @@
-  * [Home](./Home)
-  * Recurso
+# [Home](./Home)
+* Recurso
     * [Autodiagnostico](./Recurso%3A-Autodiagnostico)
     * [Diagnostico](./Recurso%3A-Diagnostico)
     * [Grupos de apoyo mutuo individual y colectivo](./Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo)
     * [Guía de autodiagnóstico de autismo](./Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable])
     * [Psicologues recomendades](./Recurso%3A-Psicologues-recomendades)
-  * Interno
+* Interno
     * [Adaptaciones disponibles para miembros](./Interno%3A-Adaptaciones-disponibles-para-miembros)
     * [Calendario asambleas y terapia](./Interno%3A-Calendario-asambleas-y-terapia)
     * [Estado de tareas de la wiki](./Interno%3A-Estado-de-tareas-de-la-wiki)
@@ -16,7 +16,7 @@
     * [Repositorio de actas](./Interno%3A-Repositorio-de-actas)
     * [Tutorial de Markdown (Lenguaje de edición de wiki)](./Interno%3A-Tutorial-de-Markdown-(Lenguaje-de-edición-de-wiki))
     * [Tutorial de Telegram](./Interno%3A-Tutorial-de-Telegram)
-  * Articulo
+* Articulo
     * [Antipsiquiatria y autogestión de la neurodiversidad.](./Articulo%3A-Antipsiquiatria-y-autogestión-de-la-neurodiversidad.)
     * [El autismo explicado [Teoría del mundo intenso]](./Articulo%3A-El-autismo-explicado-[Teoría-del-mundo-intenso])
     * [Mistificación de la experiencia en psiquiatría](./Articulo%3A-Mistificación-de-la-experiencia-en-psiquiatría)
@@ -24,4 +24,4 @@
     * [Referencia para crisis autista](./Articulo%3A-Referencia-para-crisis-autista)
     * [Sobre el uso de S.A. vs autista](./Articulo%3A-Sobre-el-uso-de-S.A.-vs-autista)
     * [¿Me perjudica el diagnóstico para conseguir un trabajo?](./Articulo%3A-¿Me-perjudica-el-diagnóstico-para-conseguir-un-trabajo%3F)
-  * [Comunicado sobre la misautismia en la concentración autista [8 de octubre de 2022]](./Comunicado-sobre-la-misautismia-en-la-concentración-autista-[8-de-octubre-de-2022])
+[Comunicado sobre la misautismia en la concentración autista [8 de octubre de 2022]](./Comunicado-sobre-la-misautismia-en-la-concentración-autista-[8-de-octubre-de-2022])
