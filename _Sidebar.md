@@ -1,5 +1,5 @@
 # [Home](./Home)
-* # Recurso
+* # Recursos
     * [Referencia para crisis autista](./Recurso%3A-Referencia-para-crisis-autista)
     * [**Autodiagnostico**](./Recurso%3A-Autodiagnostico)
         * [**Guía de autodiagnóstico de autismo**](./Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable])
@@ -18,7 +18,7 @@
     * [Tutorial de Markdown (Lenguaje de edición de wiki)](./Interno%3A-Tutorial-de-Markdown-(Lenguaje-de-edición-de-wiki))
     * [Tutorial de Telegram](./Interno%3A-Tutorial-de-Telegram)
     * [Estado de tareas de la wiki](./Interno%3A-Estado-de-tareas-de-la-wiki)
-* # Articulo
+* # Articulos
     * [Antipsiquiatria y autogestión de la neurodiversidad.](./Articulo%3A-Antipsiquiatria-y-autogestión-de-la-neurodiversidad.)
     * [El autismo explicado [Teoría del mundo intenso]](./Articulo%3A-El-autismo-explicado-[Teoría-del-mundo-intenso])
     * [Mistificación de la experiencia en psiquiatría](./Articulo%3A-Mistificación-de-la-experiencia-en-psiquiatría)
