@@ -54,6 +54,16 @@ Vacio
 # Propuestas "activas" (Vienes a la asamblea)
 ## Anota aqui cualquier idea que tengas y que quieras venir a la asamblea a comentarlas
 
+```
+Buenos días, compis!! Ayer tuvimos la segunda parte de la asamblea de Colectivo Loko. 
+
+Trasladé el ok a crear la Coordinadora Anticapacitista y que necesitamos más info para crear el grupo de apoyo conjunto (en caso de que se cree). 
+
+Se ha planteado una quedada de los tres colectivos (pluma diska, Colectivo Loko y nosotres) para conocernos mejor y empezar a confabular... Todavía no hay fecha, sólo la propuesta de quedada.
+
+Seguiré informando! 🤗
+``
+
 
 
 ---
