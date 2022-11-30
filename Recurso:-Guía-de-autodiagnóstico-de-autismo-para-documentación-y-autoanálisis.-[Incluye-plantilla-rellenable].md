@@ -235,7 +235,16 @@ concepto de “enamoramiento fisiológico” porque no habéis notado “el
 subidón” y pensar que no teneis sentimientos, usar un “manual mental”
 para saber que hacer en caso según se presente cada emoción ajena o cada
 patrón de comunicación y frustrarse cuando las cosas no salen según los
-“manuales”.
+“manuales”. Otra forma de expresarlo es que vuestro cuerpo os "pide"  
+acercaros o alejaros de alguien pero no sabeis por qué. Esto pasa cuando  
+alguien realmente os hace estar agusto/disgusto y actuais por inercia, el cuerpo es  
+muy sabio, hacedle caso menos cuando os olvidais de hacerle caso.
+
+**Mas ejemplos**: A veces me siento mal y tengo que repasar los eventos del dia para ver cual es la causa.  
+Tambien puedo tener meltdowns sin saber por qué y me doy cuenta de que mi  
+ambiente es saturante y se produce misautismia hacia mi. 
+
+
 
 - ###   Comunicación no verbal
     > Tengo una comunicación muy diferente de la alista que mola mucho, parece muy rara a les neurotipiques.
