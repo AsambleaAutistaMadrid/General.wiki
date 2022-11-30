@@ -62,7 +62,7 @@ Trasladé el ok a crear la Coordinadora Anticapacitista y que necesitamos más i
 Se ha planteado una quedada de los tres colectivos (pluma diska, Colectivo Loko y nosotres) para conocernos mejor y empezar a confabular... Todavía no hay fecha, sólo la propuesta de quedada.
 
 Seguiré informando! 🤗
-``
+```
 
 
 
