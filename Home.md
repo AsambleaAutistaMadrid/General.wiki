@@ -1,20 +1,37 @@
 Bienvenida/Bienvenido/Bienvenide!  
 Has llegado a la wiki de la Asamblea autista de Madrid.  
-Somos una asamblea no mixta ([solo autistas](#Aclaración)) , interseccional, anticapacitista, LGTBIAQ+ friendly que está intentando darle una vuelta a toda nuestra problematica y luchar por nuestros derechos.
-Hemos pensado que una wiki era una de las formas mas accesibles de disponibilizar un montón de información para autistas hecha por autistas.
-En las paginas de la wiki puedes encontrar recursos muy interesantes y poderosos (**como la [guia de autodiagnostico de la asamblea](Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable])**) que te pueden servir para informarte de todos los aspectos que no se suelen tratar en el sistema formado por asociaciones, instituciones y mundo médico.  
+Somos una asamblea no mixta ([solo autistas](#Aclaración)) , interseccional, anticapacitista, LGTBIAQ+ friendly que está intentando darle una vuelta a toda nuestra problematica y luchar por nuestros derechos. Puedes ver aquí nuestros [grupos](Grupos) y nuestras [actividades](#Actividades).
 
-Tanto si estás en fase de plantearte si pudieras ser autista como si quieres conocer información sobre nuestra realidad o sobre maneras de poder sobrellevar la experiencia autista en un mundo neurotípico creemos que merece la pena que te des un tour por nuestra wiki.  
+Hemos pensado que una wiki era una de las formas mas accesibles de disponibilizar un montón de información para autistas hecha por autistas puesto que estamos trabajando por crear recursos y documentación. Nos encargamos de ir mas allá de lo establecido en el **modelo médico**(ejemplo: Antipsiquiatria) y el sistema alista de asociaciones, instituciones y familiares de autistas.
 
-Si quieres acudir a la asamblea por primera vez por favor, **lee cuanto antes las [normas y principios de la asamblea](Interno%3A-Manifiesto-de-principios-y-normas)**.  
-Ofrecemos si lo pides una bienvenida previa personalizada. Une miembro que te explicará lo necesario y te acompañará a tu primera asamblea. Deberías indicarnos tu preferencia de tratamiento de genero para tu persona de bienvenida y posibles adaptaciones que pudieras necesitar. Nos aseguraremos de que alguien te reciba.
+Si tienes **sospechas de que eres autista** puedes encontrar recursos muy interesantes en la [sección de autodiagnostico](Recursos-de-autodiagnostico) que te pueden servir para encontrar información y ayuda por parte de la asamblea.   
+
+Si quieres entrar a **formar parte de la asamblea**, pásate por el [grupo de bienvenida](https://t.me/+ZFzhsaTNQv4yOTA0). Aqui tienes las [normas y principios de la asamblea](Interno%3A-Manifiesto-de-principios-y-normas)**. Ofrecemos una bienvenida personalizada. Te explicaremos lo necesario y te acompañará a tu primera asamblea. Deberías indicarnos tu preferencia de tratamiento de genero y [adaptaciones](Interno%3A-Adaptaciones-disponibles-para-miembros) que pudieras necesitar. Nos aseguraremos de que alguien te reciba.
+- Reuniónes  presenciales: en CSOA La ferroviaria [Twitter](https://twitter.com/LaFerroviaria_) `Metro Delicias. Pl. Luca de Tena, 7, 28045 Madrid` => [Enlace en Google Maps](https://goo.gl/maps/DXqmqk9kvGT4Fpaq8)
+- Reuniones online: Usamos [JITSI](https://meet.jit.si/Asamblea_Autista) (Servicio de reuniones por videollamada).
+
+Si quieres conocer nuestra realidad o conseguir maneras de poder sobrellevar la experiencia autista en un mundo neurotípico creemos que merece la pena que te des un tour por los **articulos** y los **recursos** de la wiki.
 
 Que tengas un dia muy tranquilo y pacifico. :)
 
 ![image](https://user-images.githubusercontent.com/108836642/187464496-2134d82d-ea7c-4679-be6e-1dc4f8cd4d33.png)
 
+# Grupos
++ **Apoyo mutuo entre autistas**: que nos reunimos una vez al mes para contarnos cositas a modo de "terapia"
+- **Apoyo al autodiagnóstico**: para quien lo necesite o para quien le interese ayudar a otres autistas a autodiagnosticarse.
++ **Grupo de debate** para miembros y tambien de **autodefensa autista**: por si hay que redactar cositas, sacar folletos autistas, fanzines, etc. y para señalar casos de bullying y maltrato a autistas. Lo usamos para formarnos también en comunidad.
++ La **asamblea general** que es donde coordinamos todo esto.
+- Aparte tenemos **comisiones** de wiki/IT, diseño gráfico, redes sociales y otras.
+
+# Actividades
+- **Charlas de concienciación** sobre autismo en centros sociales.
++ **Talleres adaptados* a autistas con cualquier limitación en el futuro.
+- Seguramente ayudemos a **organizar el dia del orgullo autista** aunque para eso queda mucho aún
++ Estamos intentando sacar **merchandising** (pegatinas, banderas, chapas, etc) rollo orgullo autista, para compartir con la comunidad
+- Estamos intentando hacer **quedadas (ocio) entre autistas** en Madrid.
+
 # Aclaración
 Se puede asistir a la asamblea si cumples estos perfiles:
 * Eres autista en cuestionamiento o tienes dudas de si podrías serlo. Las dudas se van mas rápido cuando te relacionas con autistas y haces inmersión total en el tema. :smiley_cat: 
 * Eres autista con autodiagnostico es decir, no tienes dudas. 
-* Tienes diagnostico.
+* Tienes diagnostico de autismo de cualquier tipo.
