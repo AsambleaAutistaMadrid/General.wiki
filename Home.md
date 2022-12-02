@@ -7,8 +7,8 @@ Hemos pensado que una wiki era una de las formas mas accesibles de disponibiliza
 Si tienes **sospechas de que eres autista** puedes encontrar recursos muy interesantes en la [sección de autodiagnostico](Recursos-de-autodiagnostico) que te pueden servir para encontrar información y ayuda por parte de la asamblea.   
 
 Si quieres entrar a **formar parte de la asamblea**, pásate por el [grupo de bienvenida](https://t.me/+ZFzhsaTNQv4yOTA0). Aqui tienes las [normas y principios de la asamblea](Interno%3A-Manifiesto-de-principios-y-normas)**. Ofrecemos una bienvenida personalizada. Te explicaremos lo necesario y te acompañará a tu primera asamblea. Deberías indicarnos tu preferencia de tratamiento de genero y [adaptaciones](Interno%3A-Adaptaciones-disponibles-para-miembros) que pudieras necesitar. Nos aseguraremos de que alguien te reciba.
-- Reuniónes  presenciales: en CSOA La ferroviaria [Twitter](https://twitter.com/LaFerroviaria_) `Metro Delicias. Pl. Luca de Tena, 7, 28045 Madrid` => [Enlace en Google Maps](https://goo.gl/maps/DXqmqk9kvGT4Fpaq8)
-- Reuniones online: Usamos [JITSI](https://meet.jit.si/Asamblea_Autista) (Servicio de reuniones por videollamada).
+- **Reuniónes  presenciales**: en CSOA La ferroviaria [Twitter](https://twitter.com/LaFerroviaria_) `Metro Delicias. Pl. Luca de Tena, 7, 28045 Madrid` => [Enlace en Google Maps](https://goo.gl/maps/DXqmqk9kvGT4Fpaq8)
+- **Reuniones online**: Usamos [JITSI](https://meet.jit.si/Asamblea_Autista) (Servicio de reuniones por videollamada).
 
 Si quieres conocer nuestra realidad o conseguir maneras de poder sobrellevar la experiencia autista en un mundo neurotípico creemos que merece la pena que te des un tour por los **articulos** y los **recursos** de la wiki.
 
