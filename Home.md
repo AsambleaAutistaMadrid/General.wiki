@@ -1,5 +1,6 @@
-Bienvenida/Bienvenido/Bienvenide! :rainbow_flag: :infinity: 
-Has llegado a la wiki de la Asamblea autista de Madrid.  
+# ¡Bienvenida/Bienvenido/Bienvenide!  :rainbow_flag: :infinity: :sparkles: :sparkles: :sparkles: :sparkles:   
+
+Has llegado a la wiki de la Asamblea autista de Madrid.   
 Somos una asamblea no mixta ([solo autistas](#Aclaración)) , interseccional, anticapacitista, LGTBIAQ+ friendly que está intentando darle una vuelta a toda nuestra problematica y luchar por nuestros derechos. Puedes ver aquí nuestros [grupos](#Grupos) y nuestras [actividades](#Actividades).
 
 Hemos pensado que una wiki era una de las formas mas accesibles de disponibilizar un montón de información para autistas hecha por autistas puesto que estamos trabajando por crear recursos y documentación. Nos encargamos de ir mas allá de lo establecido en el **modelo médico**(ejemplo: Antipsiquiatria) y el sistema alista de asociaciones, instituciones y familiares de autistas.
