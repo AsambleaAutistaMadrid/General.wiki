@@ -33,7 +33,11 @@ Que tengas un dia muy tranquilo y pacifico. :)
 - Estamos intentando hacer **quedadas (ocio) entre autistas** en Madrid.
 
 # Solo autistas
-Se puede asistir a la asamblea si cumples estos perfiles:
-* Eres autista en cuestionamiento o tienes dudas de si podrías serlo. Las dudas se van mas rápido cuando te relacionas con autistas y haces inmersión total en el tema. :smiley_cat: 
-* Eres autista con autodiagnostico es decir, no tienes dudas. 
-* Tienes diagnostico de autismo de cualquier tipo.
+Se puede asistir a la asamblea si:
+* Eres autista **en cuestionamiento** o **tienes dudas razonables** de si podrías serlo. Las dudas se van mas rápido cuando te relacionas con autistas y haces inmersión total en el tema. :smiley_cat: 
+* Eres autista **con autodiagnostico** es decir, lo tienes bastante claro. 
+* Estás diagnosticade.
+
+No se puede asistir si no eres autista. Incluso en los siguientes casos:
+* Eres profesional de algún tipo
+* Eres familiar o vinculo cercano de alguien autista
