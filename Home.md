@@ -17,8 +17,8 @@ Que tengas un dia muy tranquilo y pacifico. :)
 ![image](https://user-images.githubusercontent.com/108836642/187464496-2134d82d-ea7c-4679-be6e-1dc4f8cd4d33.png)
 
 # Grupos
-+ **Apoyo mutuo entre autistas**: que nos reunimos una vez al mes para contarnos cositas a modo de "terapia"
-- **Apoyo al autodiagnóstico**: para quien lo necesite o para quien le interese ayudar a otres autistas a autodiagnosticarse.
++ **[Apoyo mutuo entre autistas](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo#apoyo-y-acompañamiento-general--telegram)**: que nos reunimos una vez al mes para contarnos cositas a modo de "terapia"
+- **[Apoyo al autodiagnóstico](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo#asesoramiento-al-autodiagnóstico--telegram)**: para quien lo necesite o para quien le interese ayudar a otres autistas a autodiagnosticarse.
 + **Grupo de debate** para miembros y tambien de **autodefensa autista**: por si hay que redactar cositas, sacar folletos autistas, fanzines, etc. y para señalar casos de bullying y maltrato a autistas. Lo usamos para formarnos también en comunidad.
 + La **asamblea general** que es donde coordinamos todo esto.
 - Aparte tenemos **comisiones** de wiki/IT, diseño gráfico, redes sociales y otras.
