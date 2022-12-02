@@ -5,6 +5,7 @@ Estas sesiones se realizan por videollamada principalmente por [Jitsi](https://m
 * Ponoslo facil puesto que tenemos energía límitada y poca gente actualmente dando este servicio. 
 * Lo ideal sería que nos dijeras primero una fecha y hora en la que puedas acceder a un espacio donde puedas tener una reunión de llamada de alrededor de 2 horas. 
 
+# Lista de recursos
 ## [Guía de autodiagnóstico de autismo para documentación y autoanálisis](Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable])  
 Este documento es una herramienta escrita por la Asamblea Autista de Madrid para el autoconocimiento y la recopilación de todos los rasgos "divergentes" o "autistas".  
 - Permite adueñarse de la propia experiencia autista y evita depender de las conclusiones de profesionales probablemente neurotípiques.
