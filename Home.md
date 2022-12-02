@@ -39,5 +39,5 @@ Se puede asistir a la asamblea si:
 * Estás diagnosticade.
 
 No se puede asistir si no eres autista. Incluso en los siguientes casos:
-* Eres profesional de algún tipo
-* Eres familiar o vinculo cercano de alguien autista
+* Eres profesional de algún tipo de disciplina relacionada excepto quizá si te hemos invitado a titulo personal para algo concreto.
+* Eres familiar o vinculo cercano de alguien autista.
