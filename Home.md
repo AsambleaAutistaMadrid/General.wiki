@@ -25,7 +25,7 @@ Que tengas un dia muy tranquilo y pacifico. :)
 
 # Actividades
 - **Charlas de concienciación** sobre autismo en centros sociales.
-+ **Talleres adaptados* a autistas con cualquier limitación en el futuro.
++ **Talleres adaptados*** a autistas con cualquier limitación en el futuro.
 - Seguramente ayudemos a **organizar el dia del orgullo autista** aunque para eso queda mucho aún
 + Estamos intentando sacar **merchandising** (pegatinas, banderas, chapas, etc) rollo orgullo autista, para compartir con la comunidad
 - Estamos intentando hacer **quedadas (ocio) entre autistas** en Madrid.
