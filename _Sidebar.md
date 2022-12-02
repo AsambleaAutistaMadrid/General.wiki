@@ -26,4 +26,4 @@
     * [Sobre el uso de S.A. vs autista](./Articulo%3A-Sobre-el-uso-de-S.A.-vs-autista)
     * [¿Me perjudica el diagnóstico para conseguir un trabajo?](./Articulo%3A-¿Me-perjudica-el-diagnóstico-para-conseguir-un-trabajo%3F)
 * # Difusión
-    * [Comunicado sobre la misautismia en la concentración autista [8 de octubre de 2022]](./Comunicado-sobre-la-misautismia-en-la-concentración-autista-[8-de-octubre-de-2022])
+    * [Comunicado sobre la misautismia en la concentración autista [8 de octubre de 2022]](./Difusión%3A-Comunicado-sobre-la-misautismia-en-la-concentración-autista-[8-de-octubre-de-2022])
