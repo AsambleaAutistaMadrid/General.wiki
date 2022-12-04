@@ -6,7 +6,7 @@ Lo ideal sería que una persona autista pudiera organizar su espacio, tiempo y p
 Los burnout están relacionados a los shutdown y meltdown, sufrir muchos episodios de estos puede generar burnout.
 
 Los sintomas de burnout son faciles de confundir con una depresión. Son:
-- [Disfunción ejecutiva](#disfuncion-ejecutiva)
+- [Disfunción ejecutiva](#disfunción-ejecutiva)
 - Irritabilidad
 - Ansiedad
 - Letargo
