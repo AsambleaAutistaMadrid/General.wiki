@@ -1,6 +1,6 @@
 # [Página principal](./Home)
 * # Recursos
-    * [Referencia para crisis autista](./Recurso%3A-Referencia-para-crisis-autista)
+    * [Referencia para crisis autista](./Recurso%3A-Referencia-sobre-crisis-autistas-y-como-ayudar)
     * [**Autodiagnostico**](./Recurso%3A-Autodiagnostico)
         * [**Guía de autodiagnóstico de autismo**](./Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable])
     * [Diagnostico](./Recurso%3A-Diagnostico)
