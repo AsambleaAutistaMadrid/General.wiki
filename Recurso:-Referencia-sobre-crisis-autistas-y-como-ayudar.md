@@ -1,69 +1,69 @@
 # Burnout
-Por lo general la sociedad neurotípica genera un burnout crónico por su dificultad para vivir en ella.
-Sin embargo, episodios concretos pueden generar un burnout agudo para el que la persona puede requerir 
-que se adapten a esta temporalmente para ayudarle a sobrellevarlo.
-Lo ideal sería que una persona autista pudiera organizar su espacio, tiempo y planes al 100% para evitar los burnout.
-Los burnout están relacionados a los shutdown y meltdown, sufrir muchos episodios de estos puede generar burnout.
+Por lo general, la sociedad neurotípica genera un **_burnout_ (un desgaste o agotamiento)** crónico por su dificultad para vivir en ella.
+Sin embargo, **episodios concretos **(como mucho estrés por buscar trabajo o tras una temporada de exámenes) pueden generar un **burnout agudo** para el que una persona autista puede requerir que se adapten a ella temporalmente para ayudarle a sobrellevarlo.
+Lo ideal sería que una persona autista pudiera organizar su espacio, tiempo y planes al 100% para evitar los burnouts.
+Los burnouts están relacionados con los ([shutdowns](#shutdown)) y ([meltdowns](#meltdown), ya que sufrir muchos episodios de estos puede generar burnout.
 
-Los sintomas de burnout son faciles de confundir con una depresión. Son:
-- [Disfunción ejecutiva](#disfunción-ejecutiva)
-- Irritabilidad
-- Ansiedad
-- Letargo
-- Cambios en la sensibilidad a la información sensorial
-- Perdida de capacidad comunicación escrita u oral. Mutismo.
+Los **síntomas de burnout **son fáciles de confundir con una depresión. Son:
+- [Disfunción ejecutiva](#disfunción-ejecutiva).
+- Irritabilidad.
+- Ansiedad.
+- Letargo.
+- Cambios en la sensibilidad a la información sensorial.
+- Pérdida de capacidad comunicación escrita u oral. Mutismo, volverse no verbal.
 - Aumento de la ocurrencia de shutdowns y meltdowns.
-- Dificultad para autorregular las emociones
-- Perdida temporal de capacidades cognitivas y memoria
-- Dificultad para hacer masking
-- Desrregulación de la temperatura corporal
-- Sentimiento de culpabilidad
-- Mayor rigidez mental
+- Dificultad para autorregular las emociones.
+- Pérdida temporal de capacidades cognitivas y memoria.
+- Dificultad para hacer masking.
+- Desrregulación de la temperatura corporal.
+- Sentimiento de culpabilidad.
+- Mayor rigidez mental.
 
 
 Los posibles factores que pueden producirlo son:
-- [**sobrecarga sensorial**](#sobrecarga-sensorial).
+- [**Sobrecarga sensorial**](#sobrecarga-sensorial).
 - Exceso de [**masking / enmascaramiento**](#masking)
 
 ## Protocolo
 Hay que seguir tres reglas principales para ayudar con un burnout:
-1. Si la persona es capaz de comunicarse, tener paciencia y esperar instrucciones de esta para saber que es lo que necesita.
+1. Si la persona es capaz de comunicarse, tener paciencia y **esperar instrucciones** de esta para saber que es lo que necesita.
 Es preferible escribir o usar lengua de signos si la persona no pudiera hablar.
-2. Si no, quitar aquellos elementos que pudieran estar generando la sobrecarga (como el capitalismo) y llevar a la persona a un lugar seguro, 
-preferiblemente a su casa. El espacio preferiblemente debería ser oscuro, silencioso y con la menor cantidad de estimulos posibles.
-Aparte ayuda mucho dejar el espacio limpio y ordenado, comida lista para calentar y dejar listas tareas de limpieza, colada, etc.
-3. Una vez que la persona está segura, permitirle descansar y no molestarle en lo posible para permitir la recuperación.
+2. Si no, **suprimir aquellos elementos que pudieran estar generando la sobrecarga **(_como el capitalismo_), **o alejar a la persona de ellos** y llevarla a un lugar seguro, 
+preferiblemente a su casa. El espacio debería tener la menor cantidad de estímulos posible, como un lugar oscuro y silencioso. Si no es posible desplazarse o suprimir los estímulos que la sobrecargan, se puede intentar aislar sensorialmente (por ejemplo, con tapones para los oídos o cascos de reducción de ruido).
+Aparte, ayuda mucho dejar el espacio limpio y ordenado, comida lista para calentar y dejar hechas tareas de limpieza, colada, etc.
+3. Una vez que la persona está segura, permitirle **descansar** y no molestarle en lo posible para permitir la recuperación.
 
 # Shutdown
-Se produce cuando existe una sobrecarga extrema o estrés intenso. Es una versión aumentada del burnout. 
+Un shutdown (que puede traducirse como "apagón sensorial") se produce cuando existe una sobrecarga extrema o estrés intenso. Es una versión aumentada y concentrada del burnout. 
 Es también un mecanismo de autorregulación. Se diferencia en que la persona pierde totalmente la capacidad de comunicarse, moverse, etc.
 No suelen ser tan previsibles como los burnout.
 
 ## Protocolo
-Igual que el del burnout.
-Se pone incapié en los problemas de comunicación.
+Igual que el del ([burnout](#Burnout)).
+Poner **hincapié en los problemas de comunicación**. Es útil tener a mano un móvil o papel y lápiz para comunicación escrita, unas tarjetitas para la comunicación básica, o poder comunicarse en lengua de signos.
 
 # Meltdown
-Crisis aguda que suele ir posterior a un shutdown o a un burnout.
-Es un mecanismo de autorregulación contrario al shutdown en el que se produce una "explosión" que se exterioriza para mostrar el malestar. 
+Un meltdown (que puede traducirse como "colapso" o "explosión sensorial") es una crisis aguda que suele acompañar a un shutdown o a un burnout.
+Es un mecanismo de autorregulación, pero, al contrario que el shutdown que es un "apagón", en el meltdown hay una "explosión" en la que se exterioriza el malestar para comunicarlo.
 Se sufre una sobrecarga mediante la cual se expresa la frustración que siente la persona.
 
 
 ## Protocolo
-Se realizaría el mismo protocolo que para el burnout una vez la persona se ha podido calmar.
-Hay que adaptarse según la persona para ver que necesita.
-Lo mas importante es entender que la persona necesita autorregularse y por lo tanto hay que dejarle expresar su frustración.
+Se realizaría el mismo protocolo que para el ([burnout](#Burnout), pero ya una vez la persona se ha podido calmar.
+Hay que adaptarse según la persona para ver qué necesita en un momento particular.
+Lo más importante es entender que la persona necesita autorregularse y por lo tanto hay que dejarle expresar su frustración.
+Si ves que la manera de expresar la frustración es autolesiva, intenta evitar que pueda hacerse daño o redirigir la manera en la que expresa su frustración (por ejemplo: en vez de golpear una pared, golpear un cojín). Es muy importante no reprimirlo, pero también velar por su seguridad en la medida de lo posible.
+
 
 # Glosario
 
-## Sobrecarga sensorial
-Al experimentar demasiados estimulos, el cerebro autista no es capaz de procesar tanta información y se bloquea para protegerse.
+## Disfunción ejecutiva
+Es la pérdida de capacidades para realizar cualquier tipo de tareas. Puede ser peligrosa para la salud, por la incapacidad de realizar tareas vitales.
+**Por ejemplo**: comer, prepararse la comida, ir a beber agua, tener higiene personal, levantarse de la cama/silla, comunicarse, limpiar, etc. Es también característica de la depresión y el TDAH.
 
 ## Masking
-El masking o enmascaramiento es la ocultación de los rasgos autistas unida a la imitación de los patrones neurotipicos.
-Esto lleva a un cansancio extra al monitorizar activamente el comportamiento para poder encajar socialmente.
+El masking o **enmascaramiento** es la ocultación de los rasgos autistas unida a la imitación de los patrones neurotipicos. Es un mecanismo que desarrollamos involuntariamente para evitar la discriminación y el sufrimiento que conlleva que te perciban como alguien "raro", con manías o que no sabe relacionarse bien.
+El enmascaramiento lleva a un **cansancio extra** en cada tarea de nuestro día a día en la que tengamos que monitorizar activamente nuestro comportamiento y el de otros para poder encajar socialmente, y puede conducir a burnouts, meltdowns y shutdowns.
 
-## Disfunción ejecutiva
-Es la perdida de capacidades para realizar cualquier tipo de tareas. Puede ser peligrosa para la salud.
-Ejemplos: Tener higiene personal, comer, levantarse de la cama/silla, comunicarse, limpieza, etc.
-
+## Sobrecarga sensorial
+Al experimentar demasiados estímulos, el cerebro autista no es capaz de procesar tanta información y se bloquea para protegerse.
