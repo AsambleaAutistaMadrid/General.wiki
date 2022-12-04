@@ -336,7 +336,7 @@ cerrados donde tiene un cierto control y le puede costar salir de ellos
 o cambiar esos mundos. La idea sería explicar que es lo que compone tu
 pequeño mundo y cómo interactúas con el mundo exterior a este.
 
-**Ejemplos** de patrones autistas: La literalidad en la
+**Ejemplos de patrones autistas**: La literalidad en la
 comunicación, la hiperfuncionalidad ejecutiva o la disfuncionalidad
 ejecutiva dependiendo del contexto, frustración al recibir interrupciones, el
 afecto intenso a objetos, memoria fotográfica; intereses fijos respecto
