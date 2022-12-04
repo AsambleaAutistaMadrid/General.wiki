@@ -14,7 +14,7 @@
 | [Principios y normas](Interno%3A-Principios-Manifiesto-Normas) |     |     |      |  :white_check_mark:    |    | Falta revisar norma de paradigma autista |
 | [Comunicado 8 de octubre](Comunicado-sobre-la-misautismia-en-la-concentración-autista-\[8-de-octubre-de-2022\]) |     |     |      | :white_check_mark:  |    |  Falta aclarar como señalar autistas/alistas  |
 |  [Asociaciones amigas](Interno%3A-Asociaciones-amigas)  | :white_check_mark:     |     |      |     |    |    |
-|  [Referencia sobre crisis autista](Recurso%3A-Referencia-sobre-crisis-autista) |     | :white_check_mark: |      | :white_check_mark:     |    |  Muy mejorable la escritura y el estilo. Faltan referencias y datos.  |
+|  [Referencia sobre crisis autista](Recurso%3A-Referencia-sobre-crisis-autistas-y-como-ayudar) |     | :white_check_mark: |      | :white_check_mark:     |    |  Muy mejorable la escritura y el estilo. Faltan referencias y datos.  |
 |  [Protocolo de la asamblea](Interno%3A-Propuesta-metodología-de-funcionamiento-asamblea) |     | :white_check_mark: |      | :white_check_mark:     |    |  Habría que revisar supongo. Había alguien encargade. |
 
 # Tareas de mantenimiento
