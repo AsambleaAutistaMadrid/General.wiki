@@ -1,4 +1,4 @@
-# [Pagina principal](./Home)
+# [Página principal](./Home)
 * # Recursos
     * [Referencia para crisis autista](./Recurso%3A-Referencia-para-crisis-autista)
     * [**Autodiagnostico**](./Recurso%3A-Autodiagnostico)
