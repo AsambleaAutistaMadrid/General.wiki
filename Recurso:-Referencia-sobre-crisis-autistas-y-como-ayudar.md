@@ -4,7 +4,7 @@ Sin embargo, **episodios concretos** (como mucho estrés por buscar trabajo o tr
 Lo ideal sería que una persona autista pudiera organizar su espacio, tiempo y planes al 100% para evitar los burnouts.
 Los burnouts están relacionados con los [shutdowns](#shutdown) y [meltdowns](#meltdown), ya que sufrir muchos episodios de estos puede generar burnout.
 
-Los **síntomas de burnout **son fáciles de confundir con una depresión. Son:
+Los **síntomas de burnout** son fáciles de confundir con una depresión. Son:
 - [Disfunción ejecutiva](#disfunción-ejecutiva).
 - Irritabilidad.
 - Ansiedad.
