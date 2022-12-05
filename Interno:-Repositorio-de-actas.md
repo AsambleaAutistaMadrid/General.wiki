@@ -1,3 +1,84 @@
+# Acta 4 diciembre 2022
+
+* Propuesta de creación de una página por comisión en la Wiki
+Se ha creado una sección llamada “Estado de las páginas” en la wiki.
+Cada comisión de la asamblea tendría su página propia de la wiki para
+gestionar e informar de los proyectos que le correspondan.
+Se ha acordado en consenso entre los asistentes, aunque se volverá a
+tratar en la siguiente asamblea, dada la importancia del punto.
+
+* Complejidad acceso a la wiki
+G., como portavoz de la Wiki, se ofrece para ayudar a acceder a la Wiki
+a quien lo necesite.
+
+* Facilitadores para las tareas
+Se propone la figura de los facilitadores para ayudar, especialmente a
+las personas nuevas en la asamblea, a empezar a moverse y a
+acostumbrarse a la misma, además de ayudar en la integración a nivel
+social.
+También podrá acompañarles si lo necesitan durante la propia tarea.
+Se ha aprobado por consenso.
+
+* Casos de falta de recursos humanos
+
+Se pide, en la medida de lo posible, planificar las nuevas actividades
+con tiempo y sólo si se dispone del número de personas necesarias para
+realizarlas.
+
+Por ello, se hace hincapié en los siguientes puntos:
+    -   No improvisar actividades, sobre todo las que puedan ser especialmente drenantes.
+    -   Se puede pedir ayuda fuera de la comisión si es posible y necesario.
+    -   Tener expectativas realistas e intentar no empezar cosas que no se
+     pueden cumplir.
+    -   Poner el autocuidado siempre por delante de las actividades.
+    -   Gestionar la frustración y no autofustigarse en caso de que no salga
+     una tarea adelante.
+Se ha aprobado por consenso.
+
+* Quejas sobre la participación
+Se ha encuestado a las personas participantes en la asamblea y se han
+obtenido las siguientes respuestas por consenso:
+```
+¿Hacemos suficiente por la asamblea?
+
+-   Si.
+
+¿La gente está suficientemente activa?
+
+-   Si.
+
+¿Cuál es el objetivo principal de la asamblea?
+
+-   Nuestro objetivo prioritario es crear comunidad y, en la medida de
+    lo posible, hacer activismo para defender nuestro derecho a
+    expresarnos como autistas.
+```
+
+Se propone pensar sobre cuáles son los hitos que queremos alcanzar como
+asamblea.
+
+Se ha acordado que no podemos tener como prioridad ser productivos y
+sacar cosas adelante por encima de la salud mental, ya que va en contra
+de los principios de la asamblea. Como objetivo principal deberemos
+tener en cuenta nuestra energía, capacidades y cuidarnos.
+
+Necesitamos convocar una asamblea de cuidados para debatir sobre esto
+último, ya que ha habido quejas, convocando a toda la gente implicada.
+Se ha aprobado por consenso.
+
+* Ideas para mejorar la asamblea
+Se ha abierto una ronda de propuestas para hacer mas amenas y/o
+divertidas las asambleas.
+    1.   Seguir usando y traer nuevos juguetes sensoriales.
+    1.   Posibilidad de quedar a jugar a algo antes de cada asamblea
+    (futbolín, Amongus, cartas, etc.).
+    1.  Socializar después de las asambleas quien quiera quedarse (tomar
+     algo, ir a un banco o a algún parque… etc.).
+    1.   Proponer más actividades de ocio no asamblearias.
+
+Se ha aprobado por consenso.
+
+
 # Acta 20 Noviembre 2022
 
 1. Organizacion de la asamblea:
