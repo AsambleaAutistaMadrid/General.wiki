@@ -17,3 +17,5 @@ Este documento es una herramienta escrita por la Asamblea Autista de Madrid para
 
 ## [Podcast en primera persona de experiencias de mujeres autistas adultas en castellano](https://www.rtve.es/play/audios/soy-mujer-soy-autista/):  
 Sentirse identificade con muchos de los aspectos que narran puede ser muy revelador para un autodiagnóstico
+
+## [Videos de difusión general de Mi cerebro atipico](https://www.youtube.com/@autismomicerebroatipico8549)
