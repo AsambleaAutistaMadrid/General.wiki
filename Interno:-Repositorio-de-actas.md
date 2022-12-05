@@ -20,11 +20,9 @@ También podrá acompañarles si lo necesitan durante la propia tarea.
 Se ha aprobado por consenso.
 
 * Casos de falta de recursos humanos
-
 Se pide, en la medida de lo posible, planificar las nuevas actividades
 con tiempo y sólo si se dispone del número de personas necesarias para
 realizarlas.
-
 Por ello, se hace hincapié en los siguientes puntos:
     -   No improvisar actividades, sobre todo las que puedan ser especialmente drenantes.
     -   Se puede pedir ayuda fuera de la comisión si es posible y necesario.
