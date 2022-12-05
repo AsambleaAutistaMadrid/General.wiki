@@ -5,7 +5,9 @@ Somos una asamblea no mixta ([solo autistas](#solo-autistas)), interseccional, a
 
 Hemos pensado que una wiki era una de las formas más accesibles de facilitar un montón de información para autistas hecha por autistas, puesto que estamos trabajando por crear recursos y documentación. Queremos de ir mas allá de lo establecido en el **modelo médico** de la discapacidad, y en particular del autismo (desde, por ejemplo, algunos enfoques de la antipsiquiatría o desde el modelo social de la discapacidad), y más allá del sistema alista de asociaciones, instituciones y familiares de autistas que no siempre representan los intereses de las personas autistas ni de sus familias.
 
-Si tienes **sospechas de que eres autista** puedes encontrar recursos muy interesantes en la [sección de autodiagnóstico](Recursos-de-autodiagnostico) que te pueden servir para encontrar información y ayuda por parte de la asamblea.   
+¿Quieres participar en nuestra comunidad online? => Entra en nuestros [grupos de apoyo](https://github.com/AsambleaAutistaMadrid/General/wiki/Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo) de Telegram. 
+
+Si tienes **sospechas de que eres autista** puedes encontrar recursos muy interesantes en la [sección de autodiagnóstico](Recursos-de-autodiagnostico) que te pueden servir para encontrar información y ayuda personalizada por parte de la asamblea.   
 
 Si quieres entrar a **formar parte de la asamblea**, pásate por el [grupo de bienvenida](https://t.me/+ZFzhsaTNQv4yOTA0). Aquí tienes las [**normas y principios de la asamblea**](Interno%3A-Manifiesto-de-principios-y-normas). Ofrecemos una bienvenida personalizada: te explicaremos lo necesario y te acompañaremos a tu primera asamblea. Deberías indicarnos tu preferencia de tratamiento de género (pronombres) y [**adaptaciones**](Interno%3A-Adaptaciones-disponibles-para-miembros) que pudieras necesitar. Nos aseguraremos de que alguien te reciba.
 - **Reuniones presenciales**: en CSOA La ferroviaria [Twitter](https://twitter.com/LaFerroviaria_)  
