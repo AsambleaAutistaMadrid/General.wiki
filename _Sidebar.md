@@ -15,10 +15,12 @@
     * [Protocolo sobre violencias y conflictos](./Interno%3A-Protocolo-sobre-violencias-y-conflictos)
     * [**Puntos del dia de la próxima asamblea**](./Interno%3A-Puntos-del-dia-próxima-asamblea)
     * [**Repositorio de actas**](./Interno%3A-Repositorio-de-actas)
-    * [Tutorial de Markdown (Lenguaje de edición de wiki)](./Interno%3A-Tutorial-de-Markdown-(Lenguaje-de-edición-de-wiki))
-    * [Tutorial de Telegram](./Interno%3A-Tutorial-de-Telegram)
-    * [Estado de tareas de la wiki](./Interno%3A-Estado-de-tareas-de-la-wiki)
-    * [Estado de tareas de diseño gráfico](./Interno%3A-Estado-de-tareas-de-diseño-gráfico)
+    * Tutoriales
+        * [Tutorial de Markdown (Lenguaje de edición de wiki)](./Interno%3A-Tutorial-de-Markdown-(Lenguaje-de-edición-de-wiki))
+        * [Tutorial de Telegram](./Interno%3A-Tutorial-de-Telegram)
+    * Comisiones
+        * [Estado de tareas de la wiki](./Interno%3A-Estado-de-tareas-de-la-wiki)
+        * [Estado de tareas de diseño gráfico](./Interno%3A-Estado-de-tareas-de-diseño-gráfico)
 * # Articulos
     * [Antipsiquiatria y autogestión de la neurodiversidad.](./Articulo%3A-Antipsiquiatria-y-autogestión-de-la-neurodiversidad.)
     * [El autismo explicado [Teoría del mundo intenso]](./Articulo%3A-El-autismo-explicado-[Teoría-del-mundo-intenso])
