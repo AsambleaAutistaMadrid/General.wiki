@@ -8,12 +8,16 @@ Hay versiones para:
  
 Puedes ir a tu tienda de apps en el movil o a la [web de Telegram](telegram.org)
 
-# Para participar en los canales de Telegram de la Asamblea
-Solo tienes que seguir en enlace de Telegram del grupo de bienvenida.  
-Si tienes Telegram instalado entrarás automáticamente en el grupo de bienvenida.  
-En el grupo de bienvenida se te informará de lo que necesites respecto a la primera asamblea, o se te redigirá al grupo de apoyo correspondiente.  
-Se debe abandonar el grupo de bienvenida despues de esta redirección.  
-Para poder entrar al canal oficial de la asamblea se debe firmar el [formulario de aceptación de las normas y principios](https://forms.gle/5FGvqwmB54erCSXK8) y se debe de haber asistido a una asamblea.  
+# Consejos
+1. Si estás en varios grupos de la Asamblea, te recomendamos que utilices una [**carpeta de chats**](https://t.me/TelegramTips/211). Se puede encontrar en Ajustes > Carpetas en los clientes de Telegram
+1. Agregar a contactos a la gente para poder llamarse entre si.
+1. Usar un nombre de usuario de telegram preferiblemente [Tutorial](https://t.me/TelegramTipsES/2)
+1. Usa encuestas para proponer eventos. Usamos las [**encuestas**](https://t.me/TelegramTips/207). Tienen que ser de respuesta múltiple y no anonimas.
+
+# Convenciones
+* Utilizamos los mensajes fijados para compartir los mensajes importantes o llamamientos cuando fuera necesario.
+* Para entrar o salir de una **comisión** es tan sencillo como entrar o salir del grupo de Telegram correspondiente.
+* Si tienes dudas de cualquier tipo, pregunta si es necesario en el grupo principal o pide a alguien (une facilitadore por ejemplo) que te explique lo que necesites. Es peor no saber que hacer o con quien hablar sobre un tema que causar problemas por hablar en el canal equivocado. Los mensajes siempre se pueden borrar, sin embargo las dudas no se pueden "desresolver".
 
 # Reglas de uso de los canales de Telegram
 Los grupos de Telegram están divididos por temas y regulados por cantidad de actividad permitida:
@@ -22,14 +26,6 @@ Los grupos de Telegram están divididos por temas y regulados por cantidad de ac
     * Cualquier debate debe realizarse en el canal apropiado, en caso de que no se haga se tomarán medidas.
 * Los asuntos de comisiones se deben resolver en **grupos de comisiones** y evitar los canales generales puesto que la gente tiene limitada energía para seguirlos.
 * Los **grupos expuestos al público** (Grupos de apoyo, etc) son de charla libre regulada por el tema del grupo.
-
-# Mecanismos y convenciones en los grupos de Telegram
-* Utilizamos los mensajes fijados para compartir los mensajes importantes o llamamientos cuando fuera necesario.
-* Para entrar o salir de una **comisión** es tan sencillo como entrar o salir del grupo de Telegram correspondiente.
-* Cuando quieras saber la cantidad de gente que estaría disponible para agendar un evento utiliza una [**encuesta de respuesta múltiple**](https://t.me/TelegramTips/207). Preferiblemente no son anónimas y evitan el uso de "encuestas" de copiar-pegar que son spam.
-* Si estás en varios grupos de la Asamblea, te recomendamos que utilices una [**carpeta de chats**](https://t.me/TelegramTips/211). Es muy útil para controlar los grupos en los que estás y en los que hay actividad de un vistazo. Aparte ayuda a separarlos del resto de chats. Se puede encontrar en Ajustes > Carpetas en los clientes de Telegram
-* Si tienes dudas de cualquier tipo, pregunta si es necesario en el grupo principal o pide a alguien (une facilitadore por ejemplo) que te explique lo que necesites. Es peor no saber que hacer o con quien hablar sobre un tema que causar problemas por hablar en el canal equivocado. Los mensajes siempre se pueden borrar, sin embargo las dudas no se pueden "desresolver".
-
 
 # Razones por las que usamos Telegram (en vez de WhatsApp u otros servicios)
 Es mas accesible que cualquier otro servicio. Las razones que nos importan:
