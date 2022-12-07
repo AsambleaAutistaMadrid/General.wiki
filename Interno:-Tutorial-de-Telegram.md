@@ -10,9 +10,9 @@ Puedes ir a tu tienda de apps en el movil o a la [web de Telegram](telegram.org)
 
 # Consejos
 1. Si estás en varios grupos de la Asamblea, te recomendamos que utilices una [**carpeta de chats**](https://t.me/TelegramTips/211). Se puede encontrar en Ajustes > Carpetas en los clientes de Telegram
-1. Agregar a contactos a la gente para poder llamarse entre si.
-1. Usar un nombre de usuario de telegram preferiblemente [Tutorial](https://t.me/TelegramTipsES/2)
 1. Usa encuestas para proponer eventos. Usamos las [**encuestas**](https://t.me/TelegramTips/207). Tienen que ser de respuesta múltiple y no anonimas.
+1. Usar un nombre de usuario de telegram preferiblemente [Tutorial](https://t.me/TelegramTipsES/2)
+1. Agregar a contactos a la gente para poder llamarse entre si.
 
 # Convenciones
 * Utilizamos los mensajes fijados para compartir los mensajes importantes o llamamientos cuando fuera necesario.
