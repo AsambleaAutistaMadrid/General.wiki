@@ -7,7 +7,7 @@ construir consensos fuertes.
 Este documento es por tanto, un manual de aproximación al modelo
 asambleario y una propuesta metodológica.
 
-# **EL CONSENSO**
+# Consenso
 
 El consenso es un acuerdo en el que todas las personas se ven
 representadas, ya que se trata de reformular las propuestas hasta que
@@ -54,7 +54,7 @@ colectiva.
 La construcción de consensos requiere poder abandonar una idea inicial
 en favor de la mejor idea colectiva posible.
 
-# **LA MODERACIÓN**
+# La moderáción
 
 Presentará los puntos del orden del día en el orden que se haya previsto
 y los tiempos para cada uno de ellos.
@@ -64,12 +64,12 @@ consenso es aquella que amplía el campo lógico de las propuestas para
 que incluya las críticas que se hayan encontrado a la propuesta. A
 menudo es suficiente con reformular una cuestión.
 
-# **LA FACILITACIÓN**
+# La facilitación
 
 Su función es la de sugerir propuestas de consenso a la moderación.
 Ayudar a la persona que modera a sintetizar y reformular las propuestas.
 
-# **TURNOS DE PALABRA**
+# Turnos de palabra
 
 Objetivo: ordenar las intervenciones, que no se repitan “palabras”,
 facilitar que todes puedan intervenir y agilizar el debate. Se tratará
@@ -77,14 +77,14 @@ de facilitar la participación de todes tratando de que no se copen los
 turnos por quienes tengan mayores habilidades comunicativas, priorizando
 a quienes aun no pudieron hablar.
 
-# **EL ACTA**
+# El acta
 
 Es el documento que recoge lo sucedido durante la asamblea. Incluye los
 puntos del orden del dia, las propuestas, argumentos, críticas, datos
 técnicos e informaciones utilizadas para tomar acuerdos…, de forma clara
 y veraz. También recogerá los acuerdos de forma fiel.
 
-# **PROPUESTA METODOLÓGICA**
+# Propuesta metodológica
 
 ## Preparación:
 
