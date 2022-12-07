@@ -8,13 +8,15 @@
     
     * [Psicologues recomendades](./Recurso%3A-Psicologues-recomendades)
 * # Interno
-    * [**Manifiesto de principios y normas**](./Interno%3A-Manifiesto-de-principios-y-normas)
-    * [Adaptaciones disponibles para miembros](./Interno%3A-Adaptaciones-disponibles-para-miembros)
+    * Documentos
+        * [**Manifiesto de principios y normas**](./Interno%3A-Manifiesto-de-principios-y-normas)
+        * [Adaptaciones disponibles para miembros](./Interno%3A-Adaptaciones-disponibles-para-miembros)
+        * [Protocolo sobre violencias y conflictos](./Interno%3A-Protocolo-sobre-violencias-y-conflictos)
     * [**Calendario asambleas y terapia**](./Interno%3A-Calendario-asambleas-y-terapia)
     * [Propuesta metodología de funcionamiento asamblea](./Interno%3A-Propuesta-metodología-de-funcionamiento-asamblea)
-    * [Protocolo sobre violencias y conflictos](./Interno%3A-Protocolo-sobre-violencias-y-conflictos)
-    * [**Puntos del dia de la próxima asamblea**](./Interno%3A-Puntos-del-dia-próxima-asamblea)
-    * [**Repositorio de actas**](./Interno%3A-Repositorio-de-actas)
+    * Asambleas generales
+        * [**Puntos del dia de la próxima asamblea**](./Interno%3A-Puntos-del-dia-próxima-asamblea)
+        * [**Repositorio de actas**](./Interno%3A-Repositorio-de-actas)
     * Tutoriales
         * [Tutorial de Markdown (Lenguaje de edición de wiki)](./Interno%3A-Tutorial-de-Markdown-(Lenguaje-de-edición-de-wiki))
         * [Tutorial de Telegram](./Interno%3A-Tutorial-de-Telegram)
