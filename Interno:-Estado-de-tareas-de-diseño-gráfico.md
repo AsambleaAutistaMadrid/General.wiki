@@ -5,7 +5,7 @@
 # Estado de las tareas activas
 | Enlace a la página  | Sin empezar| Primer borrador | En desarrollo | Pendiente de revisión | Terminadas | Comentario |
 | ------------------- | :-------: | :-------------: | :-----------: | :-------------------: | :---------: | :---------: |
-| Pegatinas (Diciembre) |  | :white_check_mark: |  |  |  | Buscar material de pegatina. Buscar donde imprimir. |
+| Pegatinas (Diciembre) |  | :white_check_mark: |  |  |  | Falta presupuesto para vinilo. Buscar material de pegatina. Buscar donde imprimir. |
 | Cartel Cena 23/12 | :white_check_mark: |  |  |  |  | Desarrollar información del cartel. |
 | Fanzine Alexitimia|     | :white_check_mark:  |     |     |    | Necesitamos contenido.  |
 | La bandera autisqueer | :white_check_mark: | | | | | Buscar materiales, referencias e inspiración. |
