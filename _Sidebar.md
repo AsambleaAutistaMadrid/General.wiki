@@ -1,4 +1,4 @@
-# [Página principal](./wiki)
+# [Página principal](./Home)
 * # Recursos
     * [Grupos de apoyo mutuo individual y colectivo](./Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo)
     * [Referencia sobre crisis autista y como ayudar](./Recurso%3A-Referencia-sobre-crisis-autistas-y-como-ayudar)
