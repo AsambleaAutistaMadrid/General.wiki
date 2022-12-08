@@ -1,4 +1,5 @@
 ## :calendar: [Link público al calendario de la asamblea](https://calendar.google.com/calendar/embed?src=asambleaautistamadrid%40gmail.com&ctz=Europe%2FMadrid)
+Pincha aquí para acceder a horarios y lugar.
 
 ## Agreganos a tu calendario de Google
 Para agregar el calendario de la asamblea a tu cuenta de google puedes ir a [Añadir calendario](https://calendar.google.com/calendar/u/0/r/settings/addcalendar) y pegar el email de la asamblea asambleaautistamadrid@gmail.com.
