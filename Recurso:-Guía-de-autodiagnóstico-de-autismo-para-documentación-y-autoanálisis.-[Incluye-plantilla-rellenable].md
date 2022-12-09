@@ -142,12 +142,7 @@ tienes” por varias razones:
      diagnóstico. De hecho esta herramienta seguirá siendo útil cada
      vez que cambien los manuales y pruebas de diagnóstico.
 
-![El espectro autista no es lineal](https://github.com/AsambleaAutistaMadrid/General/blob/4b33c634db67c1b5c14b9425930e6315d897b205/imagenes/guia-de-autodiagnostico/espectro-autista-no-lineal.jpeg)
-[<u>https://www.facebook.com/neurodiverletrasau/photos/pb.100063575712237.-2207520000../791956375569110/?type=3</u>](https://www.facebook.com/neurodiverletrasau/photos/pb.100063575712237.-2207520000../791956375569110/?type=3)
-
-Imagen 1. Texto:  
-Espectro Autista
-
+![Espectro Autista
 El espectro autista no es lineal,
 De poco autista a muy autista.  
 El espectro autista se ve así:
@@ -157,8 +152,9 @@ stimming/autorregulación, percepción, función ejecutiva, otros.
 Términos como “alto funcionamiento”, “bajo funcionamiento” y “Asperger”
 son dañinos y obsoletos.
 @NEURODIVERLETRAS ÂÛ Autism_sketches
-Fuente:
-[<u>https://www.facebook.com/neurodiverletrasau/</u>](https://www.facebook.com/neurodiverletrasau/)
+](https://github.com/AsambleaAutistaMadrid/General/blob/4b33c634db67c1b5c14b9425930e6315d897b205/imagenes/guia-de-autodiagnostico/espectro-autista-no-lineal.jpeg)
+
+Imagen 1. Fuente: [@NEURODIVERLETRAS ÂÛ](https://www.facebook.com/neurodiverletrasau) | [Imágen traducida](https://www.facebook.com/neurodiverletrasau/photos/pb.100063575712237.-2207520000../791956375569110/?type=3) | [Autism_sketches](https://www.instagram.com/autism_sketches/) | [Imágen original](https://www.instagram.com/p/Cb2ykmTM0TN/)  
 
 Dado que esta plantilla está orientada a personas adultas que sospechan
 que pueden ser autistas. Lo ideal es que sea rellenada por la persona
