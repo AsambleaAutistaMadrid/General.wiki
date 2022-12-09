@@ -26,3 +26,4 @@
  # Otras propuestas
 * Escribir tests propios de autodiagnostico
 * Hacer test de alexitimia usando el algoritmo de bisección.
+* Conseguir manuales para enseñar "lectura facil"
