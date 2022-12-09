@@ -453,7 +453,7 @@ neurotípica, notar que necesitas descansos después de tener una
 interacción larga con gente al haber usado tu energía haciendo “masking”
 y sentirse muy aliviade cuando puedes dejar de hacerlo.
 
-## Rasgos en la infancia/desarrollo 
+## Rasgos en la infancia/desarrollo [[Ir arriba]][1]
 > Recuerdos tuyos y de familiares y gente cercana del pasado
 
 Esto es lo que comúnmente en los diagnósticos se trata con la familia.
