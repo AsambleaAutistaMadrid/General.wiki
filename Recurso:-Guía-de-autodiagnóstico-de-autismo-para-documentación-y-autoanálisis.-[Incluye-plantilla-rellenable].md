@@ -454,23 +454,28 @@ interacción larga con gente al haber usado tu energía haciendo “masking”
 y sentirse muy aliviade cuando puedes dejar de hacerlo.
 
 ## Rasgos en la infancia/desarrollo [[Ir arriba]][1]
-> Recuerdos tuyos y de familiares y gente cercana del pasado
+> Recuerdos tuyos y de familiares y gente cercana del pasado. 
 
-Esto es lo que comúnmente en los diagnósticos se trata con la familia.
-Sería conveniente que tras identificar tus rasgos hicieras un recorrido
-por el pasado para ver en ocasiones donde los puedas identificar. Sería
-conveniente que hicieras entrevistas a tus familiares para preguntarles
-sobre esto. Especialmente a tus figuras de apego cercano y gente que
-haya estado realmente atenta a tu desarrollo.
+Comúnmente lo que aporta la familia a los procesos de diagnostico son sus  
+recuerdos e impresiones sobre tu comportamiento durante la vida.
+Sería conveniente que mientras estás identificando tus rasgos autistas 
+repasaras tus recuerdos del pasado para que veas como has cambiado o lo que has 
+aprendido en el proceso. Probablemente hayas aprendido a manejarte mucho en entornos
+alistas y ahora se te haya olvidado que quizá en el pasado no lo tenias tan fácil 
+o tuviste una epoca donde tenías problemas al respecto. Sería conveniente 
+que hicieras entrevistas a tus familiares para preguntarles sobre esto.  
+Especialmente a tus figuras de apego cercano y gente que haya estado **atenta de verdad**  
+a lo que te ha ido pasando en la vida y a tus dificultades pasadas.
 
-⚠ ️ Si no han prestado atención durante tu desarrollo o son hostiles,
-estate alerta. Podrían hacer más mal que bien en un proceso de
-diagnóstico oficial. Recomiendo que les hagas la entrevista antes de ir
-a diagnóstico y que incluyas sus aportaciones en la plantilla de rasgos
-autistas.
+⚠ ️ No recomiendo llevar a tus familiares a un proceso de diagnostico en los siguientes casos:
+* **NO** han prestado atención durante tu desarrollo 
+* Son hostiles a un posible diagnostico de autismo 
+* Propagan el odio hacia todo lo que no sea normativo
+
+Si cumplen cualquiera de los puntos anteriores, estate alerta. En un proceso de diagnóstico oficial podrían hacer más mal que bien. Por poner un análogo, es como llevar a un mal testigo a un juicio. Recomiendo que les hagas la entrevista antes de ir a diagnóstico y que incluyas sus aportaciones en la plantilla de rasgos autistas.
 
 ## Efectos en la vida diaria [[Ir arriba]][1]
-> Disrupciones generadas por tus características personales y cuanto de graves piensas que son.**
+> Cuanto crees que te afectan no ser alguien normative en la vida.
 
 Aquí habría que hacer un recorrido por los rasgos que puedas reconocer
 en tu línea vital y explicar cuáles son los efectos de la disrupción de
@@ -482,7 +487,8 @@ familiares, malestar general interno (problemas de estrés, depresión,
 etc.).
 
 ## Otros
-> Borrador
+> Borrador o cosas que no sepas donde poner
+
 Aquí entraría todo lo que no consigas poner en ninguna categoría de las
 anteriores pero creas que realmente es un rasgo autista o es una parte
 importante de tu vivencia como persona autista. Puedes usarlo de
