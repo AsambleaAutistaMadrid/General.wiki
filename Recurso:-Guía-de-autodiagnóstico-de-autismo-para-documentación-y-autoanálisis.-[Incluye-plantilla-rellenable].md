@@ -4,7 +4,7 @@ Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
 # Tabla de contenidos
 
 <!-- MarkdownTOC -->
-1. [Presentación:](#presentación-ir-arriba)
+1. [Presentación](#presentación-ir-arriba)
 1. [Planteamiento y objetivo de la guía:](#planteamiento-y-objetivo-de-la-guía-ir-arriba)
 1. [Glosario](#glosario-ir-arriba)
 1. [Apartados](#apartados-ir-arriba)
