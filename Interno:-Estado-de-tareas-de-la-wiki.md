@@ -24,6 +24,9 @@
 | Creación de sidebar |  |     |      |     |  :white_check_mark:  |   |
 
  # Otras propuestas
+* Pasar a audio la guía de autodiagnostico.
+* Adjuntar videos para ver mas en profundidad cosas de autodiagnostico
 * Escribir tests propios de autodiagnostico
 * Hacer test de alexitimia usando el algoritmo de bisección.
 * Conseguir manuales para enseñar "lectura facil"
+* Taller/Articulo de relaciones sanas (identificar narcisistas)
