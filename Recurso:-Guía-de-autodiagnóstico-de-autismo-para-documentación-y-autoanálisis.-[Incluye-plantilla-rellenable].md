@@ -89,7 +89,7 @@ tienes” por varias razones:
 
 -   **El autodiagnóstico es válido.**
 
--   Las pruebas diagnósticas intentan objetivizar el autismo, que es ya de por sí difícil de cuantificar. (Ver imagen 1 abajo)
+-   Las pruebas diagnósticas intentan objetivizar el autismo, que es ya de por sí difícil de cuantificar. [(Ver imagen 1 abajo)](#imagen-1)
  Dichas pruebas por lo general reducen el autismo a un sistema de
  puntos incrementales en función de lo disruptivo y atípico que sea el
  comportamiento. Esto a pesar de tener mucho sentido para revelar
@@ -142,6 +142,7 @@ tienes” por varias razones:
      diagnóstico. De hecho esta herramienta seguirá siendo útil cada
      vez que cambien los manuales y pruebas de diagnóstico.
 
+###### Imagen 1.
 ![Espectro Autista
 El espectro autista no es lineal,
 De poco autista a muy autista.  
@@ -154,7 +155,7 @@ son dañinos y obsoletos.
 @NEURODIVERLETRAS ÂÛ Autism_sketches
 ](https://github.com/AsambleaAutistaMadrid/General/blob/4b33c634db67c1b5c14b9425930e6315d897b205/imagenes/guia-de-autodiagnostico/espectro-autista-no-lineal.jpeg)
 
-Imagen 1. Fuente: [@NEURODIVERLETRAS ÂÛ](https://www.facebook.com/neurodiverletrasau) | [Imágen traducida](https://www.facebook.com/neurodiverletrasau/photos/pb.100063575712237.-2207520000../791956375569110/?type=3) | [Autism_sketches](https://www.instagram.com/autism_sketches/) | [Imágen original](https://www.instagram.com/p/Cb2ykmTM0TN/)  
+Fuente: [@NEURODIVERLETRAS ÂÛ](https://www.facebook.com/neurodiverletrasau) | [Imágen traducida](https://www.facebook.com/neurodiverletrasau/photos/pb.100063575712237.-2207520000../791956375569110/?type=3) | [Autism_sketches](https://www.instagram.com/autism_sketches/) | [Imágen original](https://www.instagram.com/p/Cb2ykmTM0TN/)  
 
 Dado que esta plantilla está orientada a personas adultas que sospechan
 que pueden ser autistas. Lo ideal es que sea rellenada por la persona
@@ -239,8 +240,6 @@ muy sabio, hacedle caso menos cuando os olvidais de hacerle caso.
 **Mas ejemplos**: A veces me siento mal y tengo que repasar los eventos del dia para ver cual es la causa.  
 Tambien puedo tener meltdowns sin saber por qué y me doy cuenta de que mi  
 ambiente es saturante y se produce misautismia hacia mi. 
-
-
 
 - ###   Comunicación no verbal
     > Tengo una comunicación muy diferente de la alista que mola mucho, parece muy rara a les neurotipiques.
