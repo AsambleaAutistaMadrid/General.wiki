@@ -28,7 +28,7 @@ Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
 1. [Plantillas rellenables](#plantillas-rellenables)
 <!-- /MarkdownTOC -->
 
-# Presentación
+# Presentación [[Ir arriba]][1]
 
 Si has llegado hasta aquí con la intención de buscar respuestas
 significa que hay una probabilidad altísima de que seas autista. Esta
@@ -62,7 +62,7 @@ maltrato que existe de parte del sistema capitalista y sus instituciones
 influencers, etc.) a toda la gente neurodivergente y/o discapacitada.
 Esta guía es una respuesta a eso.
 
-# Planteamiento y objetivo de la guía
+# Planteamiento y objetivo de la guía [[Ir arriba]][1]
 
 La idea de este documento es documentar todos los rasgos que se puedan
 interpretar como “divergentes a la norma” y autistas. Esto requiere
@@ -175,13 +175,13 @@ tiene mucho más poder a la hora de diagnosticar que las preguntas que
 puedan hacer en un proceso de diagnóstico oficial, que posiblemente no
 sea tan concreto, extenso y profundo.
 
-# Glosario
+# Glosario [[Ir arriba]][1]
 * **"Stimming"**: Autoestimulación, cosas que hacen les autistas para autorregularse
 * **NT**: Neurotipique, gente que no es neurodivergente
 * **ND**: Neurodivergente, Tu cerebro es diferente a lo habitual. Puede ser por desarrollo o de nacimiento.
 
-# **Apartados**   
-## Interacción/comunicación social atípica:
+# **Apartados** [[Ir arriba]][1]  
+## Interacción/comunicación social atípica
 > Todo lo que sea de relacionarse con gente.
   
 En esta sección se tratarán los puntos relacionados con toda interacción
@@ -189,7 +189,7 @@ social que no encaje y que provoque fricciones en todos los ámbitos
 relacionales. Familia, conocidos, extraños, grupos de interacción social
 intensa (amistad y pareja).
 
-###   Reciprocidad socio-emocional / empatía y alexitimia
+###   Reciprocidad socio-emocional / empatía y alexitimia [[Ir arriba]][1]
 > Todo lo de entender que pasa con la gente y que nos pasa a nosotres en general y que nos pasa a nosotres con la gente y a la gente con nosotres.
 
 Se deberían incluir aspectos como las manifestaciones atípicas de
@@ -256,7 +256,7 @@ que me parece representativo es Mark Zuckerberg el dueño de
 Meta/Facebook que es una persona muy conocida por esto, sin embargo es
 una persona autista y no es bien vista socialmente.
 
-- ###   Dificultad con amistades y relaciones
+- ### Dificultad con amistades y relaciones [[Ir arriba]][1]
     >Las dinámicas de grupo autistas son raras para alistas y estamos
     aquí para demostrarlo.
 
@@ -275,8 +275,8 @@ las cucharas de azúcar diarias. Hay actividades sociales o personas que
 pueden consumir la energía social muy rápido o incluso puede ayudar a
 conservar o generar esa energía.
 
--  ### Disidencias respecto a convenciones sociales
-    >La gente autista tiende a ser progre
+-  ### Disidencias respecto a convenciones sociales [[Ir arriba]][1]
+    >La gente autista tiende a ser progre o muy conservadora
 
 Aquí entraría un aspecto que no es muy comentado en las guías que son
 todos los aspectos que se consideran disidentes en la manera en la que
@@ -293,10 +293,12 @@ Aspectos que me parecen disidentes:
 -   Ser amable y honeste por sistema
 -   No tomar drogas de forma recreativa (Discutible)
 
-## Comportamientos y actividades restrictivas/repetitivas
+Hay un sector de la gente autista que por lo contrario es bastante conservadora. Si no no se explicaría que hubiera tanta gente boomer siendo tan egoista y que sin embargo les siguen costando las convenciones sociales. 
+
+## Comportamientos y actividades restrictivas/repetitivas [[Ir arriba]][1]
 > Relacionarse con une misme
 
-- ###  Autoestimulación / "Stimming"
+- ###  Autoestimulación / "Stimming" [[Ir arriba]][1]
 Toda actividad de autoestimulación que se produce cuando necesitas
 autorregulación. Puede ir desde movimientos del cuerpo tanto en una
 silla, de pie como tumbade. Las personas autistas se autoestimulan
@@ -313,7 +315,7 @@ creo que es normal autoestimularse hasta embotar los sentidos en algunos
 contextos y se puede unir a la procrastinación intensiva cuando no se ve
 une capaz de hacer acciones difíciles o costosas.
 
-- ### Comportamiento rígido y patrones de pensamiento atípicos y/o autistas.
+- ### Comportamiento rígido y patrones de pensamiento atípicos y/o autistas [[Ir arriba]][1]
      >Funciono A -\> B -\> C porque siempre me funciona y me cuesta no hacerlo.  
 
 Aquí pondremos todos los aspectos que consideremos extraños y es de las
@@ -344,7 +346,7 @@ etc.), necesidad de tener planes de escape para situaciones sociales,
 etc. Hay muchos más que se pueden buscar o leer fuera pero creo que es
 un buen resumen.
 
-- ### Ecolalias
+- ### Ecolalias [[Ir arriba]][1]
 Consisten en la repetición de palabras que se acaban de escuchar. Puede ser en una conversación, dichas por une misme, en películas, en audios, etc. siempre con componente sonoro. Normalmente, se repiten las últimas palabras que dice la otra persona en una conversación con el fin de generar una respuesta que es esperada por les alistas sin tener que hacer un esfuerzo comunicativo. Ejemplo:
 
 ```
@@ -365,7 +367,7 @@ Es el ejemplo más clásico, aunque la definición puede ser más amplia, por ej
 - Dar una respuesta parecida siempre a lo que te mandan para seguir el juego. Como responder a un sticker con otro del mismo pack, un gif en respuesta a otro gif, básicamente como haciendo eco. 
 
 
-- ### Intereses especiales
+- ### Intereses especiales [[Ir arriba]][1]
 
 La idea es desgranar tus intereses especiales y analizar de que manera
 los disfrutas si es posible, y reflexionar sobre qué diferencias ves
@@ -388,7 +390,7 @@ pueden ser personas (muchas veces esto asociado a una atracción
 romántica pero no siempre) (motivo por el cual también nos llaman
 obsesives).
 
-- ###  Problemas sensoriales
+- ###  Problemas sensoriales [[Ir arriba]][1]
 > Mucho estimulo, quiero tranquilidad en mis sentidos
 
 A veces pueden ser difíciles de sacar a la luz si no son muy disruptivos
@@ -397,7 +399,7 @@ reflexionar sobre cuáles son los estímulos más molestos. Por otra parte
 también puedes añadir tus pensamientos sobre los casos en los que
 piensas que sufres más que la gente normal.
 
-- ### Enfermedades, trastornos y condiciones conocidos 
+- ### Enfermedades, trastornos y condiciones conocidos [[Ir arriba]][1]
 >    Tengo enfermedades que parecen normales pero en realidad son posibles rasgos autistas.
 
 Hay bastantes enfermedades, trastornos y condiciones relacionadas con el
@@ -412,7 +414,7 @@ autismo.
 * Transtornos de ansiedad (Generalizada, etc)
 * Otras neurodivergencias.
 
--  ### Disfuncionalidad ejecutiva y/o funcionalidad atípica
+-  ### Disfuncionalidad ejecutiva y/o funcionalidad atípica [[Ir arriba]][1]
 > Se me da muy bien hacer este patrón A -\> B -\> C y encima tengo hiperfijación así que “hiperfunciono”. 
 > Pero se me da muy mal hacer este otro C -\> A -\> D -\> B, ayuda, me atasco y me "hipercuesta".
 
@@ -431,7 +433,7 @@ Me cuesta muchisimo limpiar la casa o simplemente hacer una tarea de 5 minutos y
 Olvido conscientemente de beber, comer y demás porque me cuesta levantarme de la silla si estoy muy muy cansade.
 Si me mandan tareas nuevas que no conozco o que me disgustan, tardo muchisimo mas tiempo.
 
-- ###  Enmascaramiento/Masking
+- ###  Enmascaramiento/Masking [[Ir arriba]][1]
 > Ocultar que tus cosas autistas al resto para poder sobrevivir.
 
 Por lo general toda persona neurodivergente tiene que utilizar
@@ -467,7 +469,7 @@ diagnóstico oficial. Recomiendo que les hagas la entrevista antes de ir
 a diagnóstico y que incluyas sus aportaciones en la plantilla de rasgos
 autistas.
 
-## Efectos en la vida diaria 
+## Efectos en la vida diaria [[Ir arriba]][1]
 > Disrupciones generadas por tus características personales y cuanto de graves piensas que son.**
 
 Aquí habría que hacer un recorrido por los rasgos que puedas reconocer
@@ -486,12 +488,12 @@ anteriores pero creas que realmente es un rasgo autista o es una parte
 importante de tu vivencia como persona autista. Puedes usarlo de
 borrador para reorganizarlo luego en donde veas conveniente.
 
-# Plantillas rellenables:
+# Plantillas rellenables [[Ir arriba]][1]
 ## Enlaces
 - [Formato Texto](https://github.com/AsambleaAutistaMadrid/General/blob/main/plantillas-autodiagnostico/plantilla.txt)
 - [Formato Word](https://github.com/AsambleaAutistaMadrid/General/blob/main/plantillas-autodiagnostico/plantilla-estilo-word.docx)
 
-## Plantilla lista para copiar y pegar
+## Plantilla lista para copiar y pegar [[Ir arriba]][1]
 ---
 ```
 ## Reciprocidad socio-emocional
@@ -539,3 +541,5 @@ borrador para reorganizarlo luego en donde veas conveniente.
 © 2022. Este documento está licenciado a Creative Commons con una
 licencia [**<u>CC
 BY-NC-SA</u>**](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+[1]: #tabla-de-contenidos
