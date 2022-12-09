@@ -1,4 +1,4 @@
-# Grupo de autodiagnóstico => ![Logo Telegram][1]
+# Grupo de autodiagnóstico => ![Logo Telegram][1] [[Telegram]](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo/#asesoramiento-al-autodiagnóstico--telegram) 
 En este grupo hacemos sesiones de autodiagnóstico guiado con los recursos de esta página.  
 Estas sesiones se realizan por videollamada principalmente por [Jitsi](https://meet.jit.si), que es un servicio de videollamadas. 
 * Si necesitaras que nos adaptásemos de cualquier manera, por favor, explícanos tu situación e intentaremos adaptarnos. 
