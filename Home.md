@@ -27,7 +27,7 @@ Que tengas un día muy tranquilo y pacífico. :)
     - [**Apoyo al autodiagnóstico**](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo#asesoramiento-al-autodiagnóstico--telegram): Para quien lo necesite o para quien le interese ayudar a otras personas que piensan que podrían ser autistas a salir de dudas (autodiagnóstico).
     - [**Apoyo laboral**](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo#asesoramiento-de-búsqueda-de-empleo--telegram): Busqueda de empleo, cv, petición de adaptaciones, demandas a empleadores, etc.
     - [**Apoyo y acompañamiento general**](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo#terapiatertulia-grupal-calendario): Solicitar apoyo en momentos que se necesite apoyo y refuerzo, acompañamientos a citas médicas, etc.
-* Internos
+* Internos (Requiere ser miembro)
     + **Grupo de debate interno** solo para miembros y también de **autodefensa autista**: por si hay que redactar cositas, sacar folletos autistas, fanzines, etc. y para señalar casos de bullying y maltrato a autistas. Lo usamos para formarnos también en comunidad.
     + La **asamblea general** que es donde coordinamos todo esto.
     - Aparte tenemos **comisiones** de wiki/IT, diseño gráfico, redes sociales, etc.
