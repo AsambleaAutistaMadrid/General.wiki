@@ -25,7 +25,9 @@ Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
     1. [Rasgos en la infancia/desarrollo](#rasgos-en-la-infanciadesarrollo-ir-arriba)
     1. [Efectos en la vida diaria](#efectos-en-la-vida-diaria-ir-arriba)
     1. [Otros](#otros-ir-arriba)
-1. [Plantillas rellenables](#plantillas-rellenables-ir-arriba)
+1. [Descargas](#descargas-ir-arriba)
+    1. [Guía de autodiagnóstico](#gu%C3%ADa-de-autodiagn%C3%B3stico-ir-arriba)
+    1. [Plantillas rellenables](#plantillas-rellenables-para-documentación-de-rasgos-ir-arriba)
 <!-- /MarkdownTOC -->
 
 # Presentación [[Ir arriba]][1]
@@ -186,7 +188,8 @@ sea tan concreto, extenso y profundo.
   
 En esta sección se tratarán los puntos relacionados con toda interacción
 social que no encaje y que provoque fricciones en todos los ámbitos
-relacionales. Familia, conocidos, extraños, grupos de interacción social
+relacionales. Fami
+lia, conocidos, extraños, grupos de interacción social
 intensa (amistad y pareja).
 
 ###   Reciprocidad socio-emocional / empatía y alexitimia [[Ir arriba]][1]
@@ -494,12 +497,18 @@ anteriores pero creas que realmente es un rasgo autista o es una parte
 importante de tu vivencia como persona autista. Puedes usarlo de
 borrador para reorganizarlo luego en donde veas conveniente.
 
-# Plantillas rellenables [[Ir arriba]][1]
-## Enlaces
-- [Formato Texto](https://github.com/AsambleaAutistaMadrid/General/blob/main/plantillas-autodiagnostico/plantilla.txt)
-- [Formato Word](https://github.com/AsambleaAutistaMadrid/General/blob/main/plantillas-autodiagnostico/plantilla-estilo-word.docx)
+# Descargas [[Ir arriba]][1]
+## Guía de autodiagnóstico [[Ir arriba]][1]
+- [Formato PDF (.pdf)]()
+- [Formato Word (.docx)]()
+- [Formato texto (.txt)]()
+## Plantillas rellenables para documentación de rasgos [[Ir arriba]][1]
+Estas plantillas sirven para documentar los rasgos autistas/no normativos.
+### Enlaces
+- [Formato Texto (.txt)](https://github.com/AsambleaAutistaMadrid/General/blob/main/plantillas-autodiagnostico/plantilla.txt)
+- [Formato Word (.docx)](https://github.com/AsambleaAutistaMadrid/General/blob/main/plantillas-autodiagnostico/plantilla-estilo-word.docx)
 
-## Plantilla lista para copiar y pegar [[Ir arriba]][1]
+### Plantilla lista para copiar y pegar [[Ir arriba]][1]
 ---
 ```
 ## Reciprocidad socio-emocional
