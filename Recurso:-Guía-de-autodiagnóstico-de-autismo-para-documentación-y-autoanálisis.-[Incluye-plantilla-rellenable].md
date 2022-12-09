@@ -241,7 +241,7 @@ muy sabio, hacedle caso menos cuando os olvidais de hacerle caso.
 Tambien puedo tener meltdowns sin saber por qué y me doy cuenta de que mi  
 ambiente es saturante y se produce misautismia hacia mi. 
 
-- ###   Comunicación no verbal
+- ###   Comunicación no verbal [[Ir arriba]][1]
     > Tengo una comunicación muy diferente de la alista que mola mucho, parece muy rara a les neurotipiques.
 
 Se deberían incluir los patrones atípicos que divergen de lo que se
