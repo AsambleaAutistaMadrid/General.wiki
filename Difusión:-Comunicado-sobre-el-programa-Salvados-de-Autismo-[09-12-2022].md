@@ -2,7 +2,7 @@
 
 ### \#SalvadosCapacitista \#SalvadosMisautista
 
-![Bingowiki](https://user-images.githubusercontent.com/108836642/206611272-587513e6-08e0-482a-bad1-e03422323d9c.png)
+![alt: Imagen de un bingo misautista, con 20 paneles y la advertencia de la peligrosidad de jugar con chupitos ya que puede terminar en ingreso hospitalario. Las paneles tachados: «Antes no sabía nada de autismo», «TEA», documental centrado en niñes, menos de un 30% de autistas hablando, «con autismo», una madre azul hablando por su hije autista, todes les psicólogues son alistas o no hay ningune autista, no saber lo que es alista y que ni se mencione el término, apoyan terapias horribles (ABA por ejemplo), se ha muerto el hijo por ser autista, infantilizar o tratarnos como angelitos, lo tratan como una desgracia para la familia o como una enfermedad, «Tiene autismo». Paneles sin tachar: hacer diferenciación entre austista y asperger, usar el azul como nuestro color, pieza de puzle, «Asperger», hablar de «grados» de autismo, mención o referencia al DSM-5 o al CIE-10, mención a algún libro escrito por une alista.](https://user-images.githubusercontent.com/108836642/206611272-587513e6-08e0-482a-bad1-e03422323d9c.png)
 
 Desinformación, la forma de tratar el autismo como una desgracia, la
 forma horrible de referirse a sus hijos, las terapias conductuales, la
