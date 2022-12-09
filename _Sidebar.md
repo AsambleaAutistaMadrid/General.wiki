@@ -31,3 +31,5 @@
     * [¿Me perjudica el diagnóstico para conseguir un trabajo?](./Articulo%3A-¿Me-perjudica-el-diagnóstico-para-conseguir-un-trabajo%3F)
 * # Difusión
     * [Comunicado sobre la misautismia en la concentración autista [8 de octubre de 2022]](./Difusión%3A-Comunicado-sobre-la-misautismia-en-la-concentración-autista-[8-de-octubre-de-2022])
+    * [Comunicado sobre salvados autismo 9/12/200](https://github.com/AsambleaAutistaMadrid/General/wiki/Difusi%C3%B3n:-Comunicado-sobre-el-programa-Salvados-de-Autismo-%5B09-12-2022%5D)
+
