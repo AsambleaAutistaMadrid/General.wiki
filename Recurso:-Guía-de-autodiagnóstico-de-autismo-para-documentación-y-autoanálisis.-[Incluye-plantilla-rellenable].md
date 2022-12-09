@@ -180,8 +180,8 @@ sea tan concreto, extenso y profundo.
 * **NT**: Neurotipique, gente que no es neurodivergente
 * **ND**: Neurodivergente, Tu cerebro es diferente a lo habitual. Puede ser por desarrollo o de nacimiento.
 
-# **Apartados** [[Ir arriba]][1]  
-## Interacción/comunicación social atípica
+# **Apartados**
+## Interacción/comunicación social atípica [[Ir arriba]][1]
 > Todo lo que sea de relacionarse con gente.
   
 En esta sección se tratarán los puntos relacionados con toda interacción
