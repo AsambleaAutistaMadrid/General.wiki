@@ -504,9 +504,8 @@ borrador para reorganizarlo luego en donde veas conveniente.
 - [Formato texto (.txt)]()
 ## Plantillas rellenables para documentación de rasgos [[Ir arriba]][1]
 Estas plantillas sirven para documentar los rasgos autistas/no normativos.
-### Enlaces
-- [Formato Texto (.txt)](https://github.com/AsambleaAutistaMadrid/General/blob/main/plantillas-autodiagnostico/plantilla.txt)
-- [Formato Word (.docx)](https://github.com/AsambleaAutistaMadrid/General/blob/main/plantillas-autodiagnostico/plantilla-estilo-word.docx)
+- [Plantilla en formato Texto (.txt)](https://github.com/AsambleaAutistaMadrid/General/blob/main/plantillas-autodiagnostico/plantilla.txt)
+- [Plantilla en formato Word (.docx)](https://github.com/AsambleaAutistaMadrid/General/blob/main/plantillas-autodiagnostico/plantilla-estilo-word.docx)
 
 ### Plantilla lista para copiar y pegar [[Ir arriba]][1]
 ---
