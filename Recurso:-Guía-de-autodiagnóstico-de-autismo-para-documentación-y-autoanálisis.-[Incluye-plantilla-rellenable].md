@@ -486,7 +486,7 @@ neurodivergente, problemas para conseguir trabajo (estable), problemas
 familiares, malestar general interno (problemas de estrés, depresión,
 etc.).
 
-## Otros
+## Otros [[Ir arriba]][1]
 > Borrador o cosas que no sepas donde poner
 
 Aquí entraría todo lo que no consigas poner en ninguna categoría de las
