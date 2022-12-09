@@ -25,9 +25,9 @@ tenemos autismo ni somos personas con autismo, **somos autistas y
 punto.** Esto lo sabrían si se hubiesen molestado en hacer el más mínimo
 estudio, documentación, investigación, lectura o entrevista de parte de
 gente autista. A modo de juego, hicimos un contador de todas las veces
-que se referían a nosotres con estos términos patologizantes: 27 veces
+que se referían a nosotres con estos términos patologizantes: **27 veces**
 dijeron «con autismo/tiene autismo», lo que equivale, de media, a
-decirlo una vez cada dos minutos. Una cifra atroz.
+decirlo **una vez cada dos minutos**. Una cifra atroz.
 
 La primera madre también menciona que su hijo «era un niño muy normal»,
 implicando que les autistas no somos normales. Otra forma patologizante
