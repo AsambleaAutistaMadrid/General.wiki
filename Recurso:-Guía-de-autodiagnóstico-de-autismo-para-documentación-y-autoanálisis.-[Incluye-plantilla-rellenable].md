@@ -459,7 +459,7 @@ y sentirse muy aliviade cuando puedes dejar de hacerlo.
 ## Rasgos en la infancia/desarrollo [[Ir arriba]][1]
 > Recuerdos tuyos y de familiares y gente cercana del pasado. 
 
-**ADVERTENCIA**: En los diagnosticos de autismo **NO** se necesitan informes ni entrevistas de ningún tipo de esta "gente de tu pasado" para poder ser válidos o siquiera hacerse. Caes en el riesgo de infantilización e podría llevar a invalidar tus rasgos autistas actuales y de que te den un diagnostico negativo por falta de pruebas. 
+:warning: **ADVERTENCIA**: En los diagnosticos de autismo **NO** se necesitan informes ni entrevistas de ningún tipo de esta "gente de tu pasado" para poder ser válidos o siquiera hacerse. Caes en el riesgo de infantilización e podría llevar a invalidar tus rasgos autistas actuales y de que te den un diagnostico negativo por falta de pruebas. 
 
 Es totalmente normal tener ciertas habilidades (alistas) trabajadas o ciertos rasgos autistas enmascarados, puesto que en el pasado posiblemente tuviste que superar dificultades. El hecho de haber trabajado en una habilidad (psicomotriz, social, etc) de forma consciente o forzada implica que hubo un proceso de desarrollo de habilidades para enmascarar tus rasgos y encajar mejor en la sociedad alista. Por lo tanto, en tu plantilla de autodiagnóstico deberían figurar todos los procesos de aprendizaje y enmascaramiento.
 
@@ -474,7 +474,7 @@ que hicieras entrevistas a tus familiares y otras personas de tu pásado para pr
 Especialmente a tus figuras de apego cercano y gente que haya estado **atenta de verdad**  
 a lo que te ha ido pasando en la vida y a tus dificultades pasadas.
 
-⚠ ️ No recomiendo llevar a tus familiares u otras personas del pasado a un proceso de diagnostico en los siguientes casos:
+:warning: No recomiendo llevar a tus familiares u otras personas del pasado a un proceso de diagnostico en los siguientes casos:
 * **NO** han prestado atención durante tu desarrollo 
 * Son hostiles a un posible diagnostico de autismo 
 * Propagan el odio hacia todo lo que no sea normativo
