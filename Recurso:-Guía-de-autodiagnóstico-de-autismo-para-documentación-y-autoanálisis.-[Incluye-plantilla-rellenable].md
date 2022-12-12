@@ -44,7 +44,7 @@ prepararse antes de un diagnóstico u obtener respuestas definitivas.
 
 Por otra parte no vas a recibir respuestas definitivas a no ser que:
 
-1.  Tengas mucha suerte y conozcas a personas de referencia (autistas
+1.  Tengas mucha suerte y conozcas a personas dwarning ️ No recomiendo llevar a tus familiares a un proceso de diagnostico en los siguientes casos:e referencia (autistas
      preferiblemente) que te apoyen y te acompañen.
 
 2.  Vayas pasando por diferentes profesionales hasta encontrar uno que
@@ -459,18 +459,22 @@ y sentirse muy aliviade cuando puedes dejar de hacerlo.
 ## Rasgos en la infancia/desarrollo [[Ir arriba]][1]
 > Recuerdos tuyos y de familiares y gente cercana del pasado. 
 
-Comúnmente lo que aporta la familia a los procesos de diagnostico son sus  
+**ADVERTENCIA**: En los diagnosticos de autismo **NO** se necesitan informes ni entrevistas de ningún tipo de esta "gente de tu pasado" para poder ser válidos o siquiera hacerse. Caes en el riesgo de infantilización e podría llevar a invalidar tus rasgos autistas actuales y de que te den un diagnostico negativo por falta de pruebas. 
+
+Es totalmente normal tener ciertas habilidades (alistas) trabajadas o ciertos rasgos autistas enmascarados, puesto que en el pasado posiblemente tuviste que superar dificultades. El hecho de haber trabajado en una habilidad (psicomotriz, social, etc) de forma consciente o forzada implica que hubo un proceso de desarrollo de habilidades para enmascarar tus rasgos y encajar mejor en la sociedad alista. Por lo tanto, en tu plantilla de autodiagnóstico deberían figurar todos los procesos de aprendizaje y enmascaramiento.
+
+Comúnmente lo que aporta la familia, tutores, orientadores, pediatras, etc; a los procesos de diagnostico son sus  
 recuerdos e impresiones sobre tu comportamiento durante la vida.
 Sería conveniente que mientras estás identificando tus rasgos autistas 
 repasaras tus recuerdos del pasado para que veas como has cambiado o lo que has 
 aprendido en el proceso. Probablemente hayas aprendido a manejarte mucho en entornos
 alistas y ahora se te haya olvidado que quizá en el pasado no lo tenias tan fácil 
 o tuviste una epoca donde tenías problemas al respecto. Sería conveniente 
-que hicieras entrevistas a tus familiares para preguntarles sobre esto.  
+que hicieras entrevistas a tus familiares y otras personas de tu pásado para preguntarles sobre esto.  
 Especialmente a tus figuras de apego cercano y gente que haya estado **atenta de verdad**  
 a lo que te ha ido pasando en la vida y a tus dificultades pasadas.
 
-⚠ ️ No recomiendo llevar a tus familiares a un proceso de diagnostico en los siguientes casos:
+⚠ ️ No recomiendo llevar a tus familiares u otras personas del pasado a un proceso de diagnostico en los siguientes casos:
 * **NO** han prestado atención durante tu desarrollo 
 * Son hostiles a un posible diagnostico de autismo 
 * Propagan el odio hacia todo lo que no sea normativo
