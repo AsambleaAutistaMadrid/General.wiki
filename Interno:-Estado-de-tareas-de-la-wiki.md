@@ -30,3 +30,4 @@
 * Hacer test de alexitimia usando el algoritmo de bisección.
 * Conseguir manuales para enseñar "lectura facil"
 * Taller/Articulo de relaciones sanas (identificar narcisistas)
+* "Convertir" la guia de autodx a mp3, mp4, mp5 o a los formatos mas accesibles posibles.
