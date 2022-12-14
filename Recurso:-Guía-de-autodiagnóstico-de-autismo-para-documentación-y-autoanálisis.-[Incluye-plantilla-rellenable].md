@@ -403,16 +403,17 @@ también puedes añadir tus pensamientos sobre los casos en los que
 piensas que sufres más que la gente normal.
 
 - ### Enfermedades, trastornos y condiciones conocidos [[Ir arriba]][1]
->    Tengo enfermedades que parecen normales pero en realidad son posibles rasgos autistas.
+>    Tengo enfermedades que parecen "normales" pero en realidad son posibles rasgos autistas.
 
 Hay bastantes enfermedades, trastornos y condiciones relacionadas con el
 autismo. 
 
 **Ejemplos**:
 * Dermatitis
-* problemas intestinales 
+* Problemas intestinales 
 * Desórdenes del sueño (sonambulismo, etc.)
 * Epilepsia
+* Prosopagnosia (Dificultad para recordar caras)
 * TOCs (Transtorno obsesivo compulsivo)
 * Transtornos de ansiedad (Generalizada, etc)
 * Otras neurodivergencias.
