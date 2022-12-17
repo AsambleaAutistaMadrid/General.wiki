@@ -1,6 +1,7 @@
 # Ideas de páginas pendientes de escribir
 * Manual/articulo de sexualidad neurodiversa o autista.
 * Manual interno para facilitar "entrevista" en entrada al grupo de Telegram de autodiagnostico.
+* Planificador autista para dia, semana, mes año.
 
 # Estado de las páginas
 <!-- Copia pega para editores markdown  -->
@@ -31,3 +32,4 @@
 * Conseguir manuales para enseñar "lectura facil"
 * Taller/Articulo de relaciones sanas (identificar narcisistas)
 * "Convertir" la guia de autodx a mp3, mp4, mp5 o a los formatos mas accesibles posibles.
+* Añadir presentaciones mejores de los articulos. Guía de estilo (Mas puntos, mas emojis, estructura, etc)
