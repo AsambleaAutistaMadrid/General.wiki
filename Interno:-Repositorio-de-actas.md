@@ -1,38 +1,20 @@
 # Acta 18 diciembre 2022
 
-# La Ferro: 
-
-No somos colectivo interno porque no somos del barrio sino de Madrid en general. No nos dejan establecer periódicamente las actividades, pero luego cuando lo pedimos para un día concreto nos dicen que "va a estar cerrado", sin ofrecerse a abrirnos. Jos se ofrece a ir cuando las asambleas de La Ferro sean los jueves.
-
+* La Ferro: No somos colectivo interno porque no somos del barrio sino de Madrid en general. No nos dejan establecer periódicamente las actividades, pero luego cuando lo pedimos para un día concreto nos dicen que "va a estar cerrado", sin ofrecerse a abrirnos. Jos se ofrece a ir cuando las asambleas de La Ferro sean los jueves.
 Propuesta de buscar sitios alternativos? Abrimos el debate en el grupo, mientras haga frio no tenemos mas alternativa que buscar otros Centros Sociales, luego podemos hacerlo en parques (Ar ofrece su terraza también) 
-
-# Comida Navidad:
-
-El cartel está listo y subido a RRSS, parece que va bien en la comisión y está encaminado. Au tiene postres veganos para el evento.
-
-# Testaferro para entidad sin ánimo de lucro
-
-# Acompañamiento y facilitación
-
+* Comida Navidad: El cartel está listo y subido a RRSS, parece que va bien en la comisión y está encaminado. Au tiene postres veganos para el evento.
+* Testaferro para entidad sin ánimo de lucro
+* Acompañamiento y facilitación
 Se arranca el proceso buscando voluntaries para mentorización y personas que necesiten esta figura de mentore/facilitadore
-
-# Objetivos del año que viene:
-
--Capacidad de diagnosticar¿? Crear protocolos, guías, etc 
-
--Entidad sin ánimo de lucro para poder recibir donativos privados 
-
--Apalancar la colaboración de personas que estén online para que su colaboración sea relevante ¿Grupos de apoyo? ¿Wiki? 
-
--Ir avanzando en recopilar en la Wiki la experiencia laboral en primera persona, dificultades, adaptaciones, hipersensibilidades, desregulaciones, etc
-
--Tener una página de Wiki que sea misión/visión/valores? Misión: Crear comunidad, visibilizar el autismo en Madrid Visión: conseguirlo a trevés del apoyo mutuo? Valores ya tenemos :)
-
--Tener protocolos para todo para que los nuevos puedan trabajar si no saben como hacerlo, que todo sea automático. Por ejemplo, el bot de bienvenida. Ponemos unos puntos que seguir cuando haya una bienvenida a la asamblea, al autodiagnóstico, etc.
-
--Mentorización/Facilitación de las nuevas personas que entren? De bienvenida o de tareas?
-
--Facilitar la visibilidad de lo que hacen las comisiones. Página de comisiones en la Wiki, cada una la suya (como participar, que están haciendo, ideas a futuro, etc). Están hechas la de diseño gráfico y la de wiki.  
+* Objetivos del año que viene:
+    - Capacidad de diagnosticar¿? Crear protocolos, guías, etc 
+    - Entidad sin ánimo de lucro para poder recibir donativos privados 
+    - Apalancar la colaboración de personas que estén online para que su colaboración sea relevante ¿Grupos de apoyo? ¿Wiki? 
+    - Ir avanzando en recopilar en la Wiki la experiencia laboral en primera persona, dificultades, adaptaciones, hipersensibilidades, desregulaciones, etc
+    - Tener una página de Wiki que sea misión/visión/valores? Misión: Crear comunidad, visibilizar el autismo en Madrid Visión: conseguirlo a trevés del apoyo mutuo? Valores ya tenemos :)
+    - Tener protocolos para todo para que los nuevos puedan trabajar si no saben como hacerlo, que todo sea automático. Por ejemplo, el bot de bienvenida. Ponemos unos puntos que seguir cuando haya una bienvenida a la asamblea, al autodiagnóstico, etc.
+    - Mentorización/Facilitación de las nuevas personas que entren? De bienvenida o de tareas?
+    - Facilitar la visibilidad de lo que hacen las comisiones. Página de comisiones en la Wiki, cada una la suya (como participar, que están haciendo, ideas a futuro, etc). Están hechas la de diseño gráfico y la de wiki.  
 
 # Acta 4 diciembre 2022
 
