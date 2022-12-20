@@ -1,9 +1,22 @@
 # Grupo de autodiagnóstico => ![Logo Telegram][1] [[Telegram]](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo/#asesoramiento-al-autodiagnóstico--telegram) 
-En este grupo hacemos sesiones de autodiagnóstico guiado con los recursos de esta página.  
-Estas sesiones se realizan por videollamada principalmente por [Jitsi](https://meet.jit.si), que es un servicio de videollamadas. 
-* Si necesitaras que nos adaptásemos de cualquier manera, por favor, explícanos tu situación e intentaremos adaptarnos. 
-* Pónnoslo fácil, puesto que tenemos energía límitada y hay poca gente actualmente dando este servicio. 
-* Lo ideal sería que nos dijeras primero una fecha y hora en la que puedas acceder a un espacio donde puedas tener una reunión de llamada de alrededor de 2 horas. 
+El grupo de Telegram de autodiagnostico es un lugar de discusión colectiva sobre rasgos autistas donde la gente se orienta en base a experiencias y apoyo mútuo entre miembros. Solamente es necesario entrar y comentar cualquier rasgo o experiencia que considereis y el propio grupo os dará respuesta. En algún momento les admins podrán intervenir aunque solo cuando tenemos tiempo. 
+
+## Sesiones de apoyo al autodiagnostico
+Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de rasgos autistas, experiencias y preparamos para diagnostico oficial. Se realizan en formato online y a veces se harán presencialmente. 
+* Las sesiones online se realizan por videollamada principalmente por el [Jitsi](https://meet.jit.si/Asamblea_Autista) de la asamblea y duran alrededor de dos horas.
+* En principio se hacen de forma pública y se permiten oyentes y preguntas.  
+* Si necesitaras que nos adaptásemos de cualquier manera, por favor, explícanos tu situación y haremos lo que podamos.
+* A les voluntaries de la asamblea hay que cuidarles, puesto que tenemos energía límitada y hay poca gente actualmente dando este servicio. 
+* Para organizar una sesión se debe pedir a la asamblea e intentará que haya alguien para las fechas/horas que mejor convengan. En principio se hacen encuestas por el grupo de Telegram. 
+
+Los diferentes modos que podemos utilizar en las sesiones de apoyo al autodiagnostico pueden ser diferentes según el caso:
+* A una persona iniciandose se le intentará hacer preguntas de diferentes posibilidades de rasgos autistas. Por lo general utilizamos los tests de rasgos autistas como herramienta para generar conversación al respecto.
+* A una persona que haya hecho algo de trabajo previo se repasará dicho trabajo. Esto se puede intentar utilizar como base para trabajar.
+    * Se puede intentar utilizar la plantilla de la guía de autodiagnostico para estructurar los diferentes rasgos.
+    * Se puede simplemente resolver dudas y explorar otras areas que se le puedan haber pasado y que sean importantes.
+* A una persona que tenga ya todo bastante trabajado, se le puede reafirmar simplemente y usar el espacio como lugar de discusión o reunión.
+Se puede hacer una combinación de estas según el momento pero son las principales dinamicas.
+Pero en todo caso, recomendamos leer la guía de autodiagnostico previo a participar en todo esto aunque no es requisito, puede ayudarte a aprovechar mas al haber hecho trabajo previo.
 
 # Lista de recursos
 ## [Guía de autodiagnóstico de autismo para documentación y autoanálisis](Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable])
