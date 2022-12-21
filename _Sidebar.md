@@ -24,12 +24,12 @@
     * Asambleas generales
         * [**Puntos del dia de la próxima asamblea**](./Interno%3A-Puntos-del-dia-próxima-asamblea)
         * [**Repositorio de actas**](./Interno%3A-Repositorio-de-actas)
-    * Tutoriales
-        * [Tutorial de Markdown (Lenguaje de edición de wiki)](./Interno%3A-Tutorial-de-Markdown-(Lenguaje-de-edición-de-wiki))
-        * [Tutorial de Telegram](./Interno%3A-Tutorial-de-Telegram)
     * Comisiones
         * [Estado de tareas de la wiki](./Interno%3A-Estado-de-tareas-de-la-wiki)
         * [Estado de tareas de diseño gráfico](./Interno%3A-Estado-de-tareas-de-diseño-gráfico)
+    * Tutoriales
+        * [Tutorial de Markdown (Lenguaje de edición de wiki)](./Interno%3A-Tutorial-de-Markdown-(Lenguaje-de-edición-de-wiki))
+        * [Tutorial de Telegram](./Interno%3A-Tutorial-de-Telegram)
 * # Difusión
     * [Comunicado sobre la misautismia en la concentración autista [8 de octubre de 2022]](./Difusión%3A-Comunicado-sobre-la-misautismia-en-la-concentración-autista-[8-de-octubre-de-2022])
     * [Comunicado sobre salvados autismo [9/12/2022]](https://github.com/AsambleaAutistaMadrid/General/wiki/Difusi%C3%B3n:-Comunicado-sobre-el-programa-Salvados-de-Autismo-%5B09-12-2022%5D)
