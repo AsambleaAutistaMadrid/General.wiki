@@ -4,4 +4,4 @@
 # Barcelona
 * **Assemblea Autista de Barcelona** -- [[Twitter]](https://twitter.com/ass_autista_bcn) - [[Instagram]](https://www.instagram.com/assembleautista_bcn) - ♾️Som una assemblea horitzontal, autogestionada i anticapacitista formada per autistes♾️
 # País Valencià
-* Assemblea Autista País Valencià -- [[Telegram]]([https://t.me/+Hp3DZrAeQaRlY2M0) - [[Twitter]](https://twitter.com/pv_ass_autista) - [[Instagram]](https://www.instagram.com/assembleaautista) - Autogestionada, No Mixta. Per a autistes (o amb dubtes) adults
+* Assemblea Autista País Valencià -- [[Telegram]](https://t.me/+Hp3DZrAeQaRlY2M0) - [[Twitter]](https://twitter.com/pv_ass_autista) - [[Instagram]](https://www.instagram.com/assembleaautista) - Autogestionada, No Mixta. Per a autistes (o amb dubtes) adults
