@@ -192,19 +192,24 @@ relacionales. Fami
 lia, conocidos, extraños, grupos de interacción social
 intensa (amistad y pareja).
 
-###   Reciprocidad socio-emocional / empatía y alexitimia [[Ir arriba]][1]
-> Todo lo de entender que pasa con la gente y que nos pasa a nosotres en general y que nos pasa a nosotres con la gente y a la gente con nosotres.
+### Reciprocidad socio-emocional / Empatía y alexitimia [[Ir arriba]][1]
+> ¿Te cuesta mucho saber que sientes? 
+> ¿Y saber lo que sienten les demás? 
+> ¿No suelen entender como o por qué sientes?
 
-Se deberían incluir aspectos como las manifestaciones atípicas de
-empatía y expresión e identificación de sentimientos propios. Por lo general, la gente autista se dice que suele tener mejores capacidades para reconocer patrones visuales o sociales en los que detectar ocasiones en las que una persona puede sufrir y sin embargo desde el punto de vista emocional le cuesta mas captar las señales. Sin embargo, una vez les autistas hemos confirmado dicho sufrimiento ajeno, suele haber una forma racional de ayudar a les demás. Ya sea mediante información relevante o mecanismos que a nosotres nos sirven para resolver dicho sufrimiento.
+Les autistas solemos tener problemas para identificar como nos sentimos por dentro. Esto sucede por las dificultades para procesar la información que nuestro cuerpo nos da respecto a como estamos por dentro. Esto sucede porque el sentido que se encarga de informarnos de nuestro estado interno nos satura y podemos tardar mas tiempo en procesarlo. Dicho sentido es el de la **interocepción** que nos informa del estado interno de múltiples partes del cuerpo. Gracias a este sentido sabemos si tenemos hambre, estamos tristes o si sentimos cualquier tipo de dolor (emocional o físico). El cuerpo dispone de receptores por todo el cuerpo que actuan como un sistema de alertas que captan cualquier problema. Los tipos de receptores captan sensaciones musculares, presión en articulaciones, temperatura, presión sanguínea, dolor, estado de cada órgano del cuerpo. 
+
+Como añadido a esto, es importante saber les autistas estamos muy influidos por nuestro sistema digestivo. Por lo cual, es muy importante atenderlo puesto que cuidarlo ayuda mucho a autorregularnos.
+
+Por la saturación producida por el sentido de la **interocepción** se produce la **alexitimia**, que como se le llama a nuestra dificultad para detectar cómo nos sentimos tanto fisiológicamente como emocionalmente. La gente autista tiene problemas para asociar sus emociones a conceptos. 
+
+En la plantilla se deberían incluir aspectos como las manifestaciones atípicas de empatía y expresión e identificación de sentimientos propios. Por lo general, la gente autista se dice que suele tener mejores capacidades para reconocer patrones visuales o sociales en los que detectar ocasiones en las que una persona puede sufrir y sin embargo desde el punto de vista emocional le cuesta mas captar las señales. Sin embargo, una vez les autistas hemos confirmado dicho sufrimiento ajeno, suele haber una forma racional de ayudar a les demás. Ya sea mediante información relevante o mecanismos que a nosotres nos sirven para resolver dicho sufrimiento.
 
 **Ejemplos**: Dificultad para entender los mensajes o las emociones ajenas ( que
 pueden convertirse con frecuencia en malentendidos), dificultad para
 expresar las emociones que puedan demostrar “activamente” empatía,
 racionalización de las emociones generalizada, aconsejar en base a nuestra experiencia y la percepción de la situación, etc.
 
-La **alexitimia** es una dificultad para detectar cómo nos sentimos
-fisiológicamente o emocionalmente (interocepción o sentir como se siente el interior de nuestro cuerpo). 
 
 **Ejemplos**: No percibir cuando tienes sed o hambre. Ayer mismo, hasta que no llegué a un espacio
 seguro y conocido (mi casa) no detecté mis ganas de ir al baño y de
