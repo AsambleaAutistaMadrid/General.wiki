@@ -39,7 +39,7 @@ que os puede ayudar mucho, especialmente si no sabéis por dónde empezar.
 Creemos que cualquier persona puede encontrar respuestas sin necesidad
 de que gente que no ha vivido en vuestra piel sea la dueña de vuestro
 proceso. Existe una falta estructural de recursos de diagnóstico y los
-tests simples de 100 preguntas tampoco son la mejor herramienta para
+pruebas simples de 100 preguntas tampoco son la mejor herramienta para
 prepararse antes de un diagnóstico u obtener respuestas definitivas.
 
 Por otra parte no vas a recibir respuestas definitivas a no ser que:
@@ -197,60 +197,39 @@ intensa (amistad y pareja).
 > ¿Y saber lo que sienten les demás? 
 > ¿No suelen entender como o por qué sientes?
 
-Les autistas solemos tener problemas para identificar como nos sentimos por dentro. Esto sucede por las dificultades para procesar la información que nuestro cuerpo nos da respecto a como estamos por dentro. Esto sucede porque el sentido que se encarga de informarnos de nuestro estado interno nos satura y podemos tardar mas tiempo en procesarlo. Dicho sentido es el de la **interocepción** que nos informa del estado interno de múltiples partes del cuerpo. Gracias a este sentido sabemos si tenemos hambre, estamos tristes o si sentimos cualquier tipo de dolor (emocional o físico). El cuerpo dispone de receptores por todo el cuerpo que actuan como un sistema de alertas que captan cualquier problema. Los tipos de receptores captan sensaciones musculares, presión en articulaciones, temperatura, presión sanguínea, dolor, estado de cada órgano del cuerpo. 
+Les autistas solemos tener problemas para identificar como nos sentimos por dentro. Esto sucede por las dificultades para procesar la información que nuestro cuerpo nos da respecto a como estamos por dentro. Esto sucede porque el sentido que se encarga de informarnos de nuestro estado interno nos satura y podemos tardar mas tiempo en procesarlo. Dicho sentido es el de la **interocepción** que nos informa del estado interno de múltiples partes del cuerpo. Gracias a este sentido sabemos si tenemos hambre, estamos tristes o si sentimos cualquier tipo de dolor (emocional o físico). El cuerpo dispone de receptores por todo el cuerpo que actuan como un sistema de alertas que captan cualquier problema. Los tipos de receptores captan sensaciones musculares, presión en articulaciones, temperatura, presión sanguínea, dolor, estado de cada órgano del cuerpo. Como añadido a esto, es importante saber les autistas estamos muy influides por nuestro sistema digestivo. Por lo cual, es muy importante atenderlo para autorregularnos mejor.
 
-Como añadido a esto, es importante saber les autistas estamos muy influidos por nuestro sistema digestivo. Por lo cual, es muy importante atenderlo puesto que cuidarlo ayuda mucho a autorregularnos.
+La **alexitimia** se define como la dificultad o incapacidad para detectar cómo nos sentimos tanto fisiológicamente como emocionalmente, por lo tanto nos cuesta mucho mas explicar nuestros sentimientos y sensaciones. 
 
-Por la saturación producida por el sentido de la **interocepción** se produce la **alexitimia**, que como se le llama a nuestra dificultad para detectar cómo nos sentimos tanto fisiológicamente como emocionalmente. La gente autista tiene problemas para asociar sus emociones a conceptos. 
+**Ejemplos**: No percibir cuando tienes sed o hambre. Ayer mismo, hasta que no llegué a un espacio seguro y conocido (mi casa) no detecté mis ganas de ir al baño y de beber agua a pesar de tener un gran dolor de cabeza. Sin embargo, la sensación de hambre, para mi, siempre es evidente.
 
-En la plantilla se deberían incluir aspectos como las manifestaciones atípicas de empatía y expresión e identificación de sentimientos propios. Por lo general, la gente autista se dice que suele tener mejores capacidades para reconocer patrones visuales o sociales en los que detectar ocasiones en las que una persona puede sufrir y sin embargo desde el punto de vista emocional le cuesta mas captar las señales. Sin embargo, una vez les autistas hemos confirmado dicho sufrimiento ajeno, suele haber una forma racional de ayudar a les demás. Ya sea mediante información relevante o mecanismos que a nosotres nos sirven para resolver dicho sufrimiento.
+Se dice que existe un problema de conexión entre las áreas del cerebro que se ocupan del procesamiento del lenguaje y el sentido de la **interocepción**, es decir de convertir sensaciones a palabras. Posiblemente cuando el sentido de la **interocepción** proporcione demasiada información o una información poco común, cueste mucho mas transformarlo a palabras o siquiera entenderlo.
 
-**Ejemplos**: Dificultad para entender los mensajes o las emociones ajenas ( que
-pueden convertirse con frecuencia en malentendidos), dificultad para
-expresar las emociones que puedan demostrar “activamente” empatía,
-racionalización de las emociones generalizada, aconsejar en base a nuestra experiencia y la percepción de la situación, etc.
+Como aclaración sobre la **empatía autista**, no tenemos menos empatía que las personas alista. Al contrario, podemos ser hiperempátiques, sin embargo existe una dificultad para expresarla de la manera habitual. Por lo general, la gente autista suele tener mejores capacidades para reconocer patrones visuales o sociales. Con lo cual se nos da mucho mejor detectar ocasiones en las que una persona puede sufrir y sin embargo no tenemos por que procesar esto de la forma alista, que es como automáticamente emocional. Sin embargo, cuando hemos puesto palabras y le hemos dado explicación (racional) a la emoción ajena, suele haber una forma racional de ayudar a les demás. Hacemos un esfuerzo consciente para entender y ayudar de la mejor manera a les demás, solemos dar información relevante o mecanismos que a nosotres nos sirven para resolver dicho sufrimiento.
 
+**Ejemplos**: 
+* Quedarse bloqueades ante una situación, no reaccionar de forma emocional ante una situación (conflictiva, triste, etc), no contagiarse de la emoción, preguntarnos que deberíamos sentir en la situación o plantearnos de que manera deberíamos demostrar nuestras emociones (consolar, enfadarnos, ignorar, etc). 
+* Dificultad para entender los mensajes o las emociones ajenas (que pueden convertirse con frecuencia en malentendidos), dificultad para expresar las emociones que puedan demostrar “activamente” empatía, racionalización de las emociones generalizada, aconsejar en base a nuestra experiencia y la percepción de la situación, etc.
+* No entender que alguien está triste hasta que llora, preguntar por cómo se siente alguien porque no entendeis su tono, 
+* No entender el concepto de “enamoramiento fisiológico” porque no habéis notado “el subidón” y acabáis pensando que no tenéis sentimientos porque no os enamoráis de la forma alista.
+* Vuestro cuerpo os "pide" acercaros o alejaros de alguien pero no sabéis por qué. Esto pasa cuando alguien realmente os hace estar agusto/disgusto y actuais por inercia, el cuerpo es muy sabio, hacedle caso menos cuando os olvidáis de hacerle caso.
+* Usar un “manual mental” para saber que hacer en caso según se presente cada emoción ajena o cada patrón de comunicación y frustrarse cuando las cosas no salen según los “manuales”. 
+* Que nos acusen de egoísmo al no comunicarnos de la forma alista y automáticamente "empática"/emocional frente a una situación de sufrimiento ajeno o un conflicto.
 
-**Ejemplos**: No percibir cuando tienes sed o hambre. Ayer mismo, hasta que no llegué a un espacio
-seguro y conocido (mi casa) no detecté mis ganas de ir al baño y de
-beber agua a pesar de tener un gran dolor de cabeza. Sin embargo, la
-sensación de hambre, para mi, siempre es evidente.
+En la **plantilla** querremos apuntar todas las manifestaciones atípicas de empatía, dificultades de expresión verbal e identificación de sentimientos propios. 
 
-Es habitual mezclar sensaciones con sentimientos, como unos hilos
-que no se pueden desenredar, **por ejemplo** estar incómodo en un sitio por
-hipersensibilidades no siempre es evidente, y puedes creer que estás
-enfadado con alguien cuando simplemente estás a disgusto en ese momento.
+Podríamos decir que otra cara de la **alexitimia** es que para nosotres es habitual mezclar sensaciones con sentimientos. Funcionan como unos hilos que no se pueden desenredar. 
 
-Al no detectar de forma clara sensaciones, sentimientos y mezclarlos,
-les autistas pueden no poner remedio a sus necesidades a tiempo, **por
-ejemplo** entrar en una espiral de confundir nerviosismo con hambre y
-pasar el día sin comer y con ansiedad. O no detectar que están tristes
-para conocer el origen y ponerle remedio hasta que es demasiado tarde,
-por ejemplo no alejarse de alguien que te trata mal hasta caer en
-depresión.
+Al no detectar de forma clara sensaciones, sentimientos y mezclarlos, a les autistas nos cuesta poner remedio a sus necesidades (fisiológicas, emocionales). 
 
-Lo que habría que documentar en la plantilla personal de autodiagnostico
- son las dificultades para socializar provocadas por la alexitimia. 
-Tanto por no identificar bien los sentimientos ajenos como no saber cómo
- nos sentimos respecto alguien o cuáles son nuestros propios sentimientos. 
-
-**Ejemplos**: No entender que alguien está triste hasta que llora, preguntar
-por cómo se siente alguien porque no entendeis su tono, no entender el
-concepto de “enamoramiento fisiológico” porque no habéis notado “el
-subidón” y pensar que no teneis sentimientos, usar un “manual mental”
-para saber que hacer en caso según se presente cada emoción ajena o cada
-patrón de comunicación y frustrarse cuando las cosas no salen según los
-“manuales”. Otra forma de expresarlo es que vuestro cuerpo os "pide"  
-acercaros o alejaros de alguien pero no sabeis por qué. Esto pasa cuando  
-alguien realmente os hace estar agusto/disgusto y actuais por inercia, el cuerpo es  
-muy sabio, hacedle caso menos cuando os olvidais de hacerle caso.
-
-**Mas ejemplos**: A veces me siento mal y tengo que repasar los eventos del dia para ver cual es la causa.  
-Tambien puedo tener meltdowns sin saber por qué y me doy cuenta de que mi  
-ambiente es saturante y se produce misautismia hacia mi. 
+**Ejemplos**:
+* Entrar en una espiral de confundir nerviosismo con hambre y pasar el día sin comer y con ansiedad. O no detectar que están tristes para conocer el origen y ponerle remedio hasta que es demasiado tarde, por ejemplo no alejarse de alguien que te trata mal hasta caer en depresión.
+* No darte cuenta de que estás incómode en una situación por unas hipersensibilidades (un ruido muy fuerte, contacto con una textura desagradable, etc)y confundirlo con un enfado (con alguien). Y que al retirar las cosas que te provocan ese desagrado se resuelva el problema.
+*  A veces me siento mal y tengo que repasar los eventos del dia para ver cual es la causa. 
+*  También puedo tener meltdowns sin saber por qué y me doy cuenta de que mi ambiente es saturante o que se produce misautismia hacia mi. 
 
 - ###   Comunicación no verbal [[Ir arriba]][1]
-    > Tengo una comunicación muy diferente de la alista que mola mucho, parece muy rara a les neurotipiques.
+    > Tengo una comunicación muy diferente de la alista que mola mucho, parece muy rara a les neurotípiques.
 
 Se deberían incluir los patrones atípicos que divergen de lo que se
 considera una comunicación “natural” según parámetros neurotípicos.
@@ -301,7 +280,7 @@ Aspectos que me parecen disidentes:
 -   Ser amable y honeste por sistema
 -   No tomar drogas de forma recreativa (Discutible)
 
-Hay un sector de la gente autista que por lo contrario es bastante conservadora. Si no no se explicaría que hubiera tanta gente boomer siendo tan egoista y que sin embargo les siguen costando las convenciones sociales. 
+Hay un sector de la gente autista que por lo contrario es bastante conservadora. Si no no se explicaría que hubiera tanta gente de la generación "boomer" siendo tan egoista y que sin embargo les siguen costando las convenciones sociales y siguen patrones de pensamiento autista.
 
 ## Comportamientos y actividades restrictivas/repetitivas [[Ir arriba]][1]
 > Relacionarse con une misme
@@ -366,14 +345,14 @@ Consisten en la repetición de palabras que se acaban de escuchar. Puede ser en 
 + Todo lo que digo.
 ```
 
-Es el ejemplo más clásico, aunque la definición puede ser más amplia, por ejemplo repetir conversaciones, canciones, sonidos (como zumbidos por ejemplo), repetición de pensamientos, etc. Les autistas que somos capaces de hacer masking no solemos identificarnos con la ecolalia, pues llega a ser un masking muy interiorizado si eres consciente de ello, sin embargo, si se prueba a conversar de esta forma podéis encontrarlo satisfactorio, o que os requiere menos cucharas, o que os permite generar una respuesta comunicativa a la vez que se piensan o hacen otras cosas. Además, puede ser una forma de autorregulación (stim). No hay que confundirlo con el lenguaje preformado en el que se dan respuestas también automáticas pero no son generadas a raíz de lo que se escucha o se ha estado escuchando, sino que suelen ser meditadas y requieren un mayor esfuerzo cognitivo a priori, a modo de pensar en posibles respuestas a determinadas situaciones en conversaciones, y luego realizarlas ya pensadas de forma más automática para satisfacer las demandas de respuesta del interlocutore.  
+Es el ejemplo más clásico, aunque la definición puede ser más amplia, por ejemplo repetir conversaciones, canciones, sonidos (como zumbidos por ejemplo), repetición de pensamientos, etc. Les autistas que somos capaces de hacer masking no solemos identificarnos con la ecolalia, pues llega a ser un masking muy interiorizado si eres consciente de ello, sin embargo, si se prueba a conversar de esta forma podéis encontrarlo satisfactorio, o que os requiere menos cucharas, o que os permite generar una respuesta comunicativa a la vez que se piensan o hacen otras cosas. Además, puede ser una forma de autorregulación (stim). No hay que confundirlo con el lenguaje preformado en el que se dan respuestas también automáticas pero no son generadas a raíz de lo que se escucha o se ha estado escuchando, sino que suelen ser meditadas y requieren un mayor esfuerzo cognitivo a priori, a modo de pensar en posibles respuestas a determinadas situaciones en conversaciones, y luego realizarlas ya pensadas de forma más automática para satisfacer las demandas de respuesta del interlocutore.
+
 **Otros ejemplos**: 
 - Escribir con las manos lo que se está escuchando como si estuvieses haciendo mecanografía
 - Repetir un sonido que te ha sobresaltado
 - Al mover un objeto repetitivamente, como balanceándolo (una puerta...) ir haciendo soniditos "wiiii, wiiii..."
 - Cuando una palabra te suena graciosa o chula la repites como saboreándola, o haces con ella una canción.
 - Dar una respuesta parecida siempre a lo que te mandan para seguir el juego. Como responder a un sticker con otro del mismo pack, un gif en respuesta a otro gif, básicamente como haciendo eco. 
-
 
 - ### Intereses especiales [[Ir arriba]][1]
 
@@ -408,7 +387,7 @@ también puedes añadir tus pensamientos sobre los casos en los que
 piensas que sufres más que la gente normal.
 
 - ### Enfermedades, trastornos y condiciones conocidos [[Ir arriba]][1]
->    Tengo enfermedades que parecen "normales" pero en realidad son posibles rasgos autistas.
+> Tengo enfermedades que parecen "normales" pero en realidad son posibles rasgos autistas.
 
 Hay bastantes enfermedades, trastornos y condiciones relacionadas con el
 autismo. 
