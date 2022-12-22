@@ -44,15 +44,9 @@ prepararse antes de un diagnóstico u obtener respuestas definitivas.
 
 Por otra parte no vas a recibir respuestas definitivas a no ser que:
 
-1.  Tengas mucha suerte y conozcas a personas dwarning ️ No recomiendo llevar a tus familiares a un proceso de diagnostico en los siguientes casos:e referencia (autistas
-     preferiblemente) que te apoyen y te acompañen.
+1.  Tengas mucha suerte y conozcas a personas de referencia (autistas preferiblemente) que te apoyen y te acompañen.
 
-2.  Vayas pasando por diferentes profesionales hasta encontrar uno que
-     escuche y que esté realmente bien informado, lo cual es muy
-     improbable, y en la mayoría de los casos van a cuestionarte sin ni
-     siquiera valorarte ni hacerte ningún tipo de test o entrevista,
-     cuando no directamente ejerciendo violencia institucional contra
-     ti y creándote un trauma, que es lo más frecuente.
+2.  Vayas pasando por diferentes profesionales hasta encontrar uno que escuche y que esté realmente bien informado, lo cual es muy improbable, y en la mayoría de los casos van a cuestionarte sin ni siquiera valorarte ni hacerte ningún tipo de test o entrevista, cuando no directamente ejerciendo violencia institucional contra ti y creándote un trauma, que es lo más frecuente.
 
 3.  Encuentres una manera autónoma de buscar respuestas que sea más
      fiable y barata.
