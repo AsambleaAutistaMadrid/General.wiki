@@ -38,8 +38,8 @@ guía fue creada con la idea de facilitar el autodiagnóstico y creemos
 que os puede ayudar mucho, especialmente si no sabéis por dónde empezar.
 Creemos que cualquier persona puede encontrar respuestas sin necesidad
 de que gente que no ha vivido en vuestra piel sea la dueña de vuestro
-proceso. Existe una falta estructural de recursos de diagnóstico y los
-pruebas simples de 100 preguntas tampoco son la mejor herramienta para
+proceso. Existe una falta estructural de recursos de diagnóstico y las
+pruebas de 10/100/600 preguntas tampoco son la mejor herramienta para
 prepararse antes de un diagnóstico u obtener respuestas definitivas.
 
 Por otra parte no vas a recibir respuestas definitivas a no ser que:
