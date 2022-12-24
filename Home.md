@@ -5,20 +5,22 @@ Somos una asamblea no mixta ([solo autistas](#solo-autistas)), interseccional, a
 
 Hemos pensado que una wiki era una de las formas más accesibles de facilitar un montón de información para autistas hecha por autistas, puesto que estamos trabajando por crear recursos y documentación. Queremos de ir mas allá de lo establecido en el **modelo médico** de la discapacidad, y en particular del autismo (desde, por ejemplo, algunos enfoques de la antipsiquiatría o desde el modelo social de la discapacidad), y más allá del sistema alista de asociaciones, instituciones y familiares de autistas que no siempre representan los intereses de las personas autistas ni de sus familias.
 
+Si quieres conocer nuestra realidad o conseguir maneras de poder sobrellevar la experiencia autista en un mundo neurotípico creemos que merece la pena que te des un tour por los **artículos** y los **recursos** de la wiki.
+
+
 # ¿Como participar?
 
-|  Necesidad | Acciones| 
-| ------------------- | :-------- |
+|  Tipo de participación | Acciones | 
+| ------------------- | :--------: |
 | ¿**Sospechas que eres autista**?<br/>¿Necesitas ayuda para afrontar procesos de diagnóstico?<br/>¿Necesitas reafirmación de tus rasgos autistas o de tu autodiagnóstico?<br/>¿Te gustaría que una comunidad autista con gente experta te ayudara a identificar tus rasgos y analizarlos? | Puedes encontrar recursos muy interesantes en la [sección de autodiagnóstico](Recurso%3A-Autodiagnóstico) que te pueden servir para encontrar información y ayuda personalizada por parte de la asamblea.<br/> Además puedes participar en nuestro [grupo de apoyo al autodiagnóstico](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo#asesoramiento-al-autodiagnóstico--telegram). |
-| ¿Quieres participar en nuestra **comunidad en línea** (Telegram) de autistas?<br/>¿Buscas ayuda de cualquier tipo?<br/>¿Te gustaría hacer terapia grupal **gratis**?<br/>?¿No encuentras sitio entre neurotípiques?| Entra en nuestros [grupos de apoyo](https://github.com/AsambleaAutistaMadrid/General/wiki/Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo) de Telegram. |
+| ¿Quieres participar en nuestra **comunidad en línea** (Telegram) de autistas?<br/>¿Buscas ayuda de cualquier tipo?<br/>¿Te gustaría hacer terapia grupal **gratis**?<br/>¿No encuentras sitio entre neurotípiques?| Entra en nuestros [grupos de apoyo](https://github.com/AsambleaAutistaMadrid/General/wiki/Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo) de Telegram. |
 | ¿Quieres hacer activismo?<br/>¿Quieres unirte a la asamblea o colaborar en algún aspecto concreto? | 1. Pásate por el [grupo de bienvenida](https://t.me/+ZFzhsaTNQv4yOTA0). <br/>2. Ofrecemos una bienvenida personalizada:<br/>&emsp;* Te explicaremos lo necesario para tu primera asamblea <br>&emsp;* Deberías indicarnos tu preferencia de tratamiento de género (pronombres) y [**adaptaciones**](Interno%3A-Adaptaciones-disponibles-para-miembros) que pudieras necesitar. <br/>&emsp;* Une facilitadore te acompañará a tu primera asamblea. <br/>3. Despues de tu primera asamblea (vayas presencialmente o telemáticamente) tendrás que firmar un formulario de aceptación de [**normas y principios de la asamblea**](Interno%3A-Manifiesto-de-principios-y-normas). <br/>4. Se te dará acceso a la asamblea como miembro. 
+| ¿Quieres enterarte de las cosas que hacemos?<br/>¿Quieres saber cuando es la próxima asamblea o apoyo mútuo? | Consulta nuestro [calendario](Interno%3A-Calendario-asambleas-y-terapia) para saber nuestras próximas actividades.|
 
+# Sobre las reuniones
 - **Reuniones presenciales**: en CSOA La ferroviaria [Twitter](https://twitter.com/LaFerroviaria_)  
 `Metro Delicias. Pl. Luca de Tena, 7, 28045 Madrid` => [Enlace en Google Maps](https://goo.gl/maps/DXqmqk9kvGT4Fpaq8)
 - **Reuniones online**: Usamos [JITSI](https://meet.jit.si/Asamblea_Autista) (Servicio de reuniones por videollamada de software libre). No es necesario tener una cuenta ni usar una dirección de correo, y es fácil de usar.
-- Consulta nuestro [calendario](Interno%3A-Calendario-asambleas-y-terapia) para saber nuestras próximas actividades.
-
-Si quieres conocer nuestra realidad o conseguir maneras de poder sobrellevar la experiencia autista en un mundo neurotípico creemos que merece la pena que te des un tour por los **artículos** y los **recursos** de la wiki.
 
 Que tengas un día muy tranquilo y pacífico. :)
 
