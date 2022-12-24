@@ -10,7 +10,7 @@ Si quieres conocer nuestra realidad o conseguir maneras de poder sobrellevar la 
 Que tengas un día muy tranquilo y pacífico. :)
 
 ## Nota importante para moviles
-Si usas un movil tienes la barra con los enlaces estructurados de la wiki en la parte inferior de la página 
+Si usas un movil tienes el menú con todos los enlaces de la wiki estructurados en la parte inferior de la página.
 
 # ¿Como participar?
 
