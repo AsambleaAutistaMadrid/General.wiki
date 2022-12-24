@@ -7,6 +7,7 @@ Hemos pensado que una wiki era una de las formas más accesibles de facilitar un
 
 Si quieres conocer nuestra realidad o conseguir maneras de poder sobrellevar la experiencia autista en un mundo neurotípico creemos que merece la pena que te des un tour por los **artículos** y los **recursos** de la wiki.
 
+Que tengas un día muy tranquilo y pacífico. :)
 
 # ¿Como participar?
 
@@ -21,8 +22,6 @@ Si quieres conocer nuestra realidad o conseguir maneras de poder sobrellevar la 
 - **Reuniones presenciales**: en CSOA La ferroviaria [Twitter](https://twitter.com/LaFerroviaria_)  
 `Metro Delicias. Pl. Luca de Tena, 7, 28045 Madrid` => [Enlace en Google Maps](https://goo.gl/maps/DXqmqk9kvGT4Fpaq8)
 - **Reuniones online**: Usamos [JITSI](https://meet.jit.si/Asamblea_Autista) (Servicio de reuniones por videollamada de software libre). No es necesario tener una cuenta ni usar una dirección de correo, y es fácil de usar.
-
-Que tengas un día muy tranquilo y pacífico. :)
 
 ![image](https://user-images.githubusercontent.com/108836642/187464496-2134d82d-ea7c-4679-be6e-1dc4f8cd4d33.png)
 
