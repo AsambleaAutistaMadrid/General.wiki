@@ -1,3 +1,62 @@
+# Acta 8 Enero 2023
+
+* **Qué hacemos con La Ferro**
+
+Problema: estamos cansades de que nos fastidien con tema llaves, reuniones, retrasos, etc. Asumimos que no nos van a dar la llave, y es agotador tener que estar pidiéndolo todo el rato, no sabemos gestionar esa incertidumbre. Seguiremos como estamos pero vamos buscando un plan B.
+
+* * **Ateneo La Maliciosa**: tiene wifi, superguay pero la participación es más difícil porque pertenece al grupo de Traficantes de Sueños, es más un "sitio oficial", pero sabemos que Pluma Diska ha podido participar sin problemas. Ampersand se encarga de preguntar.
+    * **La EKA**: No tiene mesitas ni wifi, pero sí sillas y baño con agua corriente. Tendría que ser un espacio en el que nos garantizase que se nos va a abrir y no tengamos que estar con la incertidumbre; eso son puntos a favor de la EKA.
+    * **Otros**: J se encarga de investigar otros sitos o preguntar a la **EKO de Carabanchel**. La Tabacalera y es otra opción. Se puede preguntar en centros cívicos, pero no suele haber cosas útiles para asambleas. CentroCentro es una opción un poco reguleras. Toni se encarga de investigar el **Centro Comunitario Casino de la Reina**. Para hacer uso de algunos espacios, es necesario constituirse como asociación. Eso es _un proceso_. 
+
+REQUISITOS _(entra música de Mary Poppins)_: debe ser dulce y amable, dejarnos entrar, tener un horario flexible y mobiliario asambleario, preferiblemente no tendríamos que estar preguntando todo el rato, y si tienen wifi pasable ya sería la rehostia.
+
+
+* **Evaluación comida de Navidad**
+
+En general se hace una valoración positiva, les asistentes parecían satisfeches y la comida se sirvió a tiempo; a pesar de que las dinámicas al principio no estaban muy organizadas.
+Ganancia bruta: ~32€. Como la mitad hay que dárselo a la Ferro, la ganancia neta para la asamblea serían: ~16€. ¿Nos compensa el esfuerzo? Parece que el tiempo ha diluido el objetivo original. Se sugiere que el objetivo era ofrecer un espacio seguro a la gente que no lo tenía en casa y crear una red de apoyo. Se valora que hemos conseguido esos objetivos. Eso sí, puede que haya que reevaluar lo de entregar la mitad de las ganancias.
+Ir sugiere que valoremos tener a unas **personas designadas que se encarguen de la COORDINACIÓN general para futuras actividades** (no comisiones), lo cual se aprueba para el futuro. 
+
+* **Excel de tesorería**
+
+J ha creado un Excel de tesorería que calcula gastos e ingresos de la asamblea (y quién los tiene o a quién se le debe dinero) automáticamente si introduces los datos en la celda adecuada. Tiene que editarlo alguien con acceso al correo.
+
+* **Encuentros que podrían organizarse de enero a junio**
+J sugiere hacer una fiesta del TEA por el día del TEA, que sería como una cafetada pero con tés e infusiones. Hay que plantear un objetivo concreto. Mucho jijí jajá pero han salido coordinadores: NR.
+
+
+* **Comisión de DIFUSIÓN**
+
+Alguien tiene que encargarse de Instagram. El objetivo básico es informar de las actividades de la asamblea. Como objetivos secundarios, tener presencia en redes, darnos a conocer para llegar a más gente y a otros colectivos y difundir el discurso de la asamblea contrarrestando el capacitista y misautista. Se pueden subir memes o, si hay gente que lo quiera proponer y hacer en la asamblea, publicaciones más serias, además de la difusión de eventos y compartir publicaciones o eventos interesantes para personas autistas o neurodivergentes. 
+
+J propone crear un grupo de difusión abierto al que toda la gente de la asamblea pueda dar ideas cuando las tenga, y después la comisión de difusión pueda publicar lo que quiera de esa tormenta de ideas. K crea el grupo y luego J lo cuelga en el tablón.
+
+
+* **Comisión de AUTODIAGNÓSTICO**
+
+Ahora mismo está solo J para autodiagnóstico, pero molaría tener apoyo, así que si alguien quiere aprender que hable con J. Iz estaría interesade.
+
+
+* **Dinamizar la colaboración de personas nuevas con alguien con más experiencia en la asamblea**
+
+La idea es que en la primera tarea que tengan que hacer las personas nuevas puedan tener a alguien de referencia para que les cuente las cosas o con quien poder hablar. Se han asignado "mentores".
+
+
+* **Formulario de asistencia presencial a la asamblea**
+
+El 27% no pueden los domingos a las 18. Dado que se tomó la decisión de poner este horario porque era cuando más gente podía con la condición de que si alguien no puede se cambiaba, no tiene sentido no probar a cambiarlo. Se sugiere **poner las asambleas entre semana en una ocasión y el domingo la siguiente**. Vamos a hacer una encuesta para comprobar la disponibilidad de los miembros de la asamblea, ya que si nos cambiamos de centro no tiene sentido intentar adaptarnos. Ampersand crea la encuesta en el grupo general de Telegram.
+
+
+* **Grupo de juegos y quedadas**
+
+Estaba cerrado, ahora está semiabierto, ¡albricias! Mirad el megapost de enlaces de Telegram, glorioso hijo de J.
+
+* **Donaciones a la Asamblea**
+
+Ya se hablará, cerramos asamblea.
+
+
+
 # Acta 18 diciembre 2022
 
 * La Ferro: No somos colectivo interno porque no somos del barrio sino de Madrid en general. No nos dejan establecer periódicamente las actividades, pero luego cuando lo pedimos para un día concreto nos dicen que "va a estar cerrado", sin ofrecerse a abrirnos. Jos se ofrece a ir cuando las asambleas de La Ferro sean los jueves.
