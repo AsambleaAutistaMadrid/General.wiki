@@ -2,6 +2,8 @@
 * Manual/articulo de sexualidad neurodiversa o autista.
 * Manual interno para facilitar "entrevista" en entrada al grupo de Telegram de autodiagnostico.
 * Planificador autista para dia, semana, mes año.
+* Manual para perfil sensorial
+* Mapa loko
 
 # Estado de las páginas
 <!-- Copia pega para editores markdown  -->
