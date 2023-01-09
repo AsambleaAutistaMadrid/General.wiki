@@ -23,6 +23,7 @@ El grupo de Telegram de autodiagnostico es un lugar de discusión colectiva sobr
 Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de rasgos autistas, experiencias y preparamos para diagnostico oficial. Se realizan en formato online y a veces se harán presencialmente. 
 * Las sesiones online se realizan por videollamada principalmente por el [Jitsi](https://meet.jit.si/Asamblea_Autista) de la asamblea y duran alrededor de dos horas.
 * En principio se hacen de forma pública y se permiten oyentes y preguntas. 
+* Calendario de sesiones: Se públican en el [calendario google de la asamblea](Interno%3A-Calendario-asambleas-y-terapia)
 * A les voluntaries de la asamblea hay que cuidarles, puesto que tenemos energía límitada y hay poca gente actualmente dando este servicio. 
 * [**Formulario para pedir sesiones**](https://docs.google.com/forms/d/e/1FAIpQLSdKHYrX2c-usQauHIap9z): Es importante pedirlo por aqui para organizar las sesiones. Si necesitaras que nos adaptásemos de cualquier manera, por favor, explícanos tu situación y haremos lo que podamos.
 
