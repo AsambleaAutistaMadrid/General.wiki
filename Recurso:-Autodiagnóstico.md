@@ -4,11 +4,11 @@ El grupo de Telegram de autodiagnostico es un lugar de discusión colectiva sobr
 ## Sesiones de apoyo al autodiagnostico
 Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de rasgos autistas, experiencias y preparamos para diagnostico oficial. Se realizan en formato online y a veces se harán presencialmente. 
 * Las sesiones online se realizan por videollamada principalmente por el [Jitsi](https://meet.jit.si/Asamblea_Autista) de la asamblea y duran alrededor de dos horas.
-* En principio se hacen de forma pública y se permiten oyentes y preguntas.  
-* Si necesitaras que nos adaptásemos de cualquier manera, por favor, explícanos tu situación y haremos lo que podamos.
+* En principio se hacen de forma pública y se permiten oyentes y preguntas. 
 * A les voluntaries de la asamblea hay que cuidarles, puesto que tenemos energía límitada y hay poca gente actualmente dando este servicio. 
-* Para organizar una sesión se debe pedir a la asamblea e intentará que haya alguien para las fechas/horas que mejor convengan. En principio se hacen encuestas por el grupo de Telegram. 
+* [**Formulario para pedir sesiones**](https://docs.google.com/forms/d/e/1FAIpQLSdKHYrX2c-usQauHIap9z): Es importante pedirlo por aqui para organizar las sesiones. Si necesitaras que nos adaptásemos de cualquier manera, por favor, explícanos tu situación y haremos lo que podamos.
 
+## Dinámicas de apoyo al autodiagnostico
 Los diferentes modos que podemos utilizar en las sesiones de apoyo al autodiagnostico pueden ser diferentes según el caso:
 * A una persona iniciandose se le intentará hacer preguntas de diferentes posibilidades de rasgos autistas. Por lo general utilizamos los tests de rasgos autistas como herramienta para generar conversación al respecto.
 * A una persona que haya hecho algo de trabajo previo se repasará dicho trabajo. Esto se puede intentar utilizar como base para trabajar.
