@@ -1,4 +1,20 @@
-# Grupo de autodiagnóstico => ![Logo Telegram][1] [[Telegram]](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo/#asesoramiento-al-autodiagnóstico--telegram) 
+# Lista de recursos
+* ## [Guía de autodiagnóstico de autismo para documentación y autoanálisis](Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable]). 
+    Este documento es una herramienta escrita por la Asamblea Autista de Madrid para el autoconocimiento y la recopilación de todos los rasgos "divergentes" o "autistas". 
+    - Permite adueñarse de la propia experiencia autista y evita depender de las conclusiones de profesionales probablemente neurotípiques.
+    - Permite facilitar mucho los diagnosticos "oficiales".
+    - Ayuda a no tener que explicar y recopilar mentalmente todos los rasgos autistas y puede usarse incluso de "diario autista". 
+ 
+***
+
+* ## [Diversos tests sobre autismo](https://embrace-autism.com/autism-tests/)
+
+* ## [Podcast en primera persona de experiencias de mujeres autistas adultas en castellano](https://www.rtve.es/play/audios/soy-mujer-soy-autista/):  
+Sentirse identificade con muchos de los aspectos que narran puede ser muy revelador para un autodiagnóstico
+
+* ## [Videos de difusión general de Mi cerebro atípico](https://www.youtube.com/@autismomicerebroatipico8549)
+
+## Link al grupo de Telegram de autodiagnóstico => ![Logo Telegram][1] [[Telegram]](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo/#asesoramiento-al-autodiagnóstico--telegram) 
 El grupo de Telegram de autodiagnostico es un lugar de discusión colectiva sobre rasgos autistas donde la gente se orienta en base a experiencias y apoyo mútuo entre miembros. Solamente es necesario entrar y comentar cualquier rasgo o experiencia que considereis y el propio grupo os dará respuesta. En algún momento les admins podrán intervenir aunque solo cuando tenemos tiempo. 
 
 ## Sesiones de apoyo al autodiagnostico
@@ -8,7 +24,7 @@ Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de r
 * A les voluntaries de la asamblea hay que cuidarles, puesto que tenemos energía límitada y hay poca gente actualmente dando este servicio. 
 * [**Formulario para pedir sesiones**](https://docs.google.com/forms/d/e/1FAIpQLSdKHYrX2c-usQauHIap9z): Es importante pedirlo por aqui para organizar las sesiones. Si necesitaras que nos adaptásemos de cualquier manera, por favor, explícanos tu situación y haremos lo que podamos.
 
-## Dinámicas de apoyo al autodiagnostico
+### Dinámicas de apoyo al autodiagnostico
 Los diferentes modos que podemos utilizar en las sesiones de apoyo al autodiagnostico pueden ser diferentes según el caso:
 * A una persona iniciandose se le intentará hacer preguntas de diferentes posibilidades de rasgos autistas. Por lo general utilizamos los tests de rasgos autistas como herramienta para generar conversación al respecto.
 * A una persona que haya hecho algo de trabajo previo se repasará dicho trabajo. Esto se puede intentar utilizar como base para trabajar.
@@ -18,19 +34,5 @@ Los diferentes modos que podemos utilizar en las sesiones de apoyo al autodiagno
 Se puede hacer una combinación de estas según el momento pero son las principales dinamicas.
 Pero en todo caso, recomendamos leer la guía de autodiagnostico previo a participar en todo esto aunque no es requisito, puede ayudarte a aprovechar mas al haber hecho trabajo previo.
 
-# Lista de recursos
-## [Guía de autodiagnóstico de autismo para documentación y autoanálisis](Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable])
-Este documento es una herramienta escrita por la Asamblea Autista de Madrid para el autoconocimiento y la recopilación de todos los rasgos "divergentes" o "autistas".  
-- Permite adueñarse de la propia experiencia autista y evita depender de las conclusiones de profesionales probablemente neurotípiques.
-- Permite facilitar mucho los diagnosticos "oficiales".
-- Ayuda a no tener que explicar y recopilar mentalmente todos los rasgos autistas y puede usarse incluso de "diario autista".  
-***
-
-## [Diversos tests sobre autismo](https://embrace-autism.com/autism-tests/)
-
-## [Podcast en primera persona de experiencias de mujeres autistas adultas en castellano](https://www.rtve.es/play/audios/soy-mujer-soy-autista/):  
-Sentirse identificade con muchos de los aspectos que narran puede ser muy revelador para un autodiagnóstico
-
-## [Videos de difusión general de Mi cerebro atípico](https://www.youtube.com/@autismomicerebroatipico8549)
 
 [1]: https://raw.githubusercontent.com/AsambleaAutistaMadrid/General/4b33c634db67c1b5c14b9425930e6315d897b205/imagen-asamblearia/telegram-logo-circle-32x32.png
