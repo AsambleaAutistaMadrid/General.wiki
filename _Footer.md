@@ -1,5 +1,5 @@
 Puedes comunicarte con nosotres y seguirnos en redes sociales en: 
-* ### **Telegram**: ![Telegram logo][1] [Grupo de bienvenida](https://t.me/+n22oVCHWVtVjMjM0) Si quieres participar en la asamblea, en los [grupos de apoyo](Recurso%3A-Apoyo-mutuo-individual-y-colectivo) o conocernos.
+* ### **Telegram**: ![Telegram logo][1] [Grupo de bienvenida](https://t.me/+ZFzhsaTNQv4yOTA0) Si quieres participar en la asamblea, en los [grupos de apoyo](Recurso%3A-Apoyo-mutuo-individual-y-colectivo) o conocernos.
 * ### **Twitter**: [@Asambleautista](https://twitter.com/Asambleautista)
 * ### **Instagram**: [@asambleautista](https://instagram.com/asambleautista).  
 * ### **Tiktok**: [@asambleautista](https://www.tiktok.com/@asambleautista).  
