@@ -16,7 +16,7 @@ Sentirse identificade con muchos de los aspectos que narran puede ser muy revela
 
 * [Videos de difusión general de Mi cerebro atípico](https://www.youtube.com/@autismomicerebroatipico8549)
 
-## Grupo de Telegram de autodiagnóstico => ![Logo Telegram][1] [[Telegram]](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo/#asesoramiento-al-autodiagnóstico--telegram) 
+## Grupo de Telegram de autodiagnóstico => ![Logo Telegram][1] [[Telegram]](https://t.me/+Dn1zHF63pPAxMmU0) 
 El grupo de Telegram de autodiagnostico es un lugar de discusión colectiva sobre rasgos autistas donde la gente se orienta en base a experiencias y apoyo mútuo entre miembros. Solamente es necesario entrar y comentar cualquier rasgo o experiencia que considereis y el propio grupo os dará respuesta. En algún momento les admins podrán intervenir aunque solo cuando tenemos tiempo. 
 
 # Sesiones de apoyo al autodiagnostico
