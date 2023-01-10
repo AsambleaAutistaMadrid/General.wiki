@@ -1,6 +1,6 @@
 # [Tabla de contenidos](#Tabla-de-contenidos)
 1. [Recursos de autodiagnóstico](#recursos-de-autodiagnóstico)
-1. [Grupo de Telegram de autodiagnóstico](#link-al-grupo-de-telegram-de-autodiagnóstico---telegram)
+1. [Grupo de Telegram de autodiagnóstico](#grupo-de-telegram-de-autodiagnóstico---telegram)
 1. [Sesiones de apoyo al autodiagnostico](#Sesiones-de-apoyo-al-autodiagnostico)
 
 # Recursos de autodiagnóstico
