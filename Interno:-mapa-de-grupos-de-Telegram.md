@@ -1,8 +1,9 @@
 ```mermaid
 flowchart TB
-    Bienvenida[Bienvenida: Tema restringido]-->Internos
-    Bienvenida[Bienvenida: Tema restringido]-->Externos
-    subgraph Externos[Externos: gente no miembro puede entrar]
+    Bienvenida[Grupo de bienvenida.\n Presentamos la asamblea y asesoramos a\n la gente para que encuentre lo que necesita]
+    Bienvenida-->Internos
+    Bienvenida-->Externos
+    subgraph Externos[Externos: Gente no miembro puede entrar]
     Autodiagnostico
     Laboral
     Apoyo-mutuo
