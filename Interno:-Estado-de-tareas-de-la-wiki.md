@@ -28,7 +28,7 @@
 * Revisión de **interacción/comunicación social atípica**. Faltan ejemplos. Muy escueto. Mezcla de temas. Mejor conexión entre oraciones.
 * Simplificación del lenguaje: "Objetivizar"
 * Revisión de los apartados de la plantilla
-* Añadir gente infradiagnosticada
+* Añadir gente infradiagnosticada y otras condiciones con las que se infradiagnostica
 
  # Otras propuestas
 * "Convertir" la guia de autodx a mp3, mp4, mp5 o a los formatos mas accesibles posibles.
