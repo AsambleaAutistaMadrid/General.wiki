@@ -4,10 +4,10 @@ flowchart TB
     Bienvenida-->Internos
     Bienvenida-->Externos
     subgraph Externos[Externos: Gente no miembro puede entrar]
-    Autodiagnostico
-    Laboral
-    Apoyo-mutuo
-    Juegos[Juegos: Requiere invitación, Tema libre]
+    Autodiagnostico[Autodiagnostico: Charla y organización de sesiones de apoyo]
+    Laboral[Apoyo laboral]
+    Apoyo-mutuo[Apoyo y acompañamiento mútuo]
+    Juegos[Juegos y quedadas Madrid: Requiere invitación. Tema libre]
     end
     Internos[Internos:\nSolo miembros y colaboradores]
     Internos-->Generales
@@ -17,9 +17,9 @@ flowchart TB
     Debate[Debate: Tema semilibre, discusiones de la asamblea]
     end
     subgraph Concretos[Comisiones]
-    Wiki
+    Wiki[Webs/Wiki]
     Difusion/RRSS
-    Diseno-grafico
+    Diseno-grafico[Diseño gráfico]
     Cuidados
     end
 ```
