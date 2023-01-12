@@ -6,6 +6,7 @@
 * Mapa loko
 * Misión/visión/valores? Misión: Crear comunidad, visibilizar el autismo en Madrid Visión: conseguirlo a trevés del apoyo mutuo? Valores ya tenemos :)
 * Enfermedades autistas y que hacer al respecto.
+* Cosas a tener en cuenta para pedir la discapacidad
 
 # Estado de las páginas
 <!-- Copia pega para editores markdown  -->
