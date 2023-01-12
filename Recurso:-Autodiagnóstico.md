@@ -29,11 +29,11 @@ Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de r
 
 ## Dinámicas de apoyo al autodiagnostico
 Los diferentes modos que podemos utilizar en las sesiones de apoyo al autodiagnostico pueden ser diferentes según el caso:
-* A una persona iniciandose se le intentará hacer preguntas de diferentes posibilidades de rasgos autistas. Por lo general utilizamos los tests de rasgos autistas como herramienta para generar conversación al respecto.
-* A una persona que haya hecho algo de trabajo previo se repasará dicho trabajo. Esto se puede intentar utilizar como base para trabajar.
+* A una persona **iniciandose** se le intentará hacer preguntas de diferentes posibilidades de rasgos autistas. Por lo general utilizamos los tests de rasgos autistas como herramienta para generar conversación al respecto.
+* A una persona **con algo de trabajo previo** se repasará dicho trabajo. Esto se puede intentar utilizar como base para trabajar.
     * Se puede intentar utilizar la plantilla de la guía de autodiagnostico para estructurar los diferentes rasgos.
     * Se puede simplemente resolver dudas y explorar otras areas que se le puedan haber pasado y que sean importantes.
-* A una persona que tenga ya todo bastante trabajado, se le puede reafirmar simplemente y usar el espacio como lugar de discusión o reunión.
+* A una persona que tenga ya todo **bastante trabajado**, se le puede reafirmar simplemente y usar el espacio como lugar de discusión o reunión.
 Se puede hacer una combinación de estas según el momento pero son las principales dinamicas.
 Pero en todo caso, recomendamos leer la guía de autodiagnostico previo a participar en todo esto aunque no es requisito, puede ayudarte a aprovechar mas al haber hecho trabajo previo.
 
