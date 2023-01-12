@@ -4,7 +4,8 @@
 * Planificador autista para dia, semana, mes año.
 * Manual para perfil sensorial
 * Mapa loko
-* Página de Wiki que sea misión/visión/valores? Misión: Crear comunidad, visibilizar el autismo en Madrid Visión: conseguirlo a trevés del apoyo mutuo? Valores ya tenemos :)
+* Misión/visión/valores? Misión: Crear comunidad, visibilizar el autismo en Madrid Visión: conseguirlo a trevés del apoyo mutuo? Valores ya tenemos :)
+* Enfermedades autistas y que hacer al respecto.
 
 # Estado de las páginas
 <!-- Copia pega para editores markdown  -->
