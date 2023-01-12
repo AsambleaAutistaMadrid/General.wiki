@@ -177,10 +177,11 @@ Hay un sector de la gente autista que por lo contrario es bastante conservadora.
 Toda actividad de autoestimulación que se produce cuando necesitas autorregulación. Puede ir desde movimientos del cuerpo tanto en una silla, de pie como tumbade. Las personas autistas se autoestimulan cuando no existe un plan a seguir y no hay una concentración total sobre este como cuando durante un plan que requiere bastante concentración hay capacidad mental y necesidad de estimularse.
 
 **Ejemplos**: 
-* Manipular objetos con las manos
-* Hacer juegos mentales como búsqueda de patrones o contar números, moverse hacia los lados, reclinarse en la silla, masturbarse,
-* Repetir alguna acción estimulativa, zapear entre diferentes webs (por ejemplo: redes sociales, juegos, etc.) o canales de multimedia. 
+* Manipular objetos con las manos (bolis, juguetes, etc)
+* Andar por una habitación cuando llevas mucho tiempo sentade, tensionar los musculos, morderte los mofletes, crujirte los huesos, mover la lengua de forma repetitiva, moverse hacia los lados, reclinarse en la silla, masturbarse.
+* Hacer juegos mentales como búsqueda de patrones o contar números.
 * Autoestimularse hasta embotar los sentidos en algunos contextos y unido a la procrastinación intensiva cuando no se ve une capaz de hacer acciones difíciles o costosas. 
+* Zapear entre diferentes webs (por ejemplo: redes sociales, juegos, etc.) o canales de multimedia. 
 
 - ### Comportamiento rígido y patrones de pensamiento atípicos y/o autistas [[Ir arriba]][1]
      >Funciono A -\> B -\> C porque siempre me funciona y me cuesta no hacerlo.  
