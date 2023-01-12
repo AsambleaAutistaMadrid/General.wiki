@@ -4,17 +4,15 @@
 1. [Sesiones de apoyo al autodiagnostico](#Sesiones-de-apoyo-al-autodiagnostico)
 
 # Recursos de autodiagnóstico
-* [Guía de autodiagnóstico de autismo para documentación y autoanálisis](Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable]). 
+* :book: [Guía de autodiagnóstico de autismo para documentación y autoanálisis](Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable]). 
     Este documento es una herramienta escrita por la Asamblea Autista de Madrid para el autoconocimiento y la recopilación de todos los rasgos "divergentes" o "autistas". 
     - Permite adueñarse de la propia experiencia autista y evita depender de las conclusiones de profesionales probablemente neurotípiques.
     - Permite facilitar mucho los diagnosticos "oficiales".
     - Ayuda a no tener que explicar y recopilar mentalmente todos los rasgos autistas y puede usarse incluso de "diario autista". 
-* [Diversos tests sobre autismo](https://embrace-autism.com/autism-tests/)
-
-* [Podcast en primera persona de experiencias de mujeres autistas adultas en castellano](https://www.rtve.es/play/audios/soy-mujer-soy-autista/):  
+* :ballot_box_with_check: [Diversos tests sobre autismo](https://embrace-autism.com/autism-tests/)
+* :person_curly_hair: [Podcast en primera persona de experiencias de mujeres autistas adultas en castellano](https://www.rtve.es/play/audios/soy-mujer-soy-autista/):  
 Sentirse identificade con muchos de los aspectos que narran puede ser muy revelador para un autodiagnóstico
-
-* [Videos de difusión general de Mi cerebro atípico](https://www.youtube.com/@autismomicerebroatipico8549)
+* :movie_camera: [Videos de difusión general de Mi cerebro atípico](https://www.youtube.com/@autismomicerebroatipico8549)
 
 ## Grupo de Telegram de autodiagnóstico => ![Logo Telegram][1] [[Telegram]](https://t.me/+Dn1zHF63pPAxMmU0) 
 El grupo de Telegram de autodiagnostico es un lugar de discusión colectiva sobre rasgos autistas donde la gente se orienta en base a experiencias y apoyo mútuo entre miembros. Solamente es necesario entrar y comentar cualquier rasgo o experiencia que considereis y el propio grupo os dará respuesta. En algún momento les admins podrán intervenir aunque solo cuando tenemos tiempo. 
