@@ -1,0 +1,7 @@
+* [Grupos de apoyo mutuo individual y colectivo](./Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo)
+* [Referencia sobre crisis autista y como ayudar](./Recurso%3A-Referencia-sobre-crisis-autistas-y-como-ayudar)
+* [**Autodiagnóstico**](./Recurso%3A-Autodiagnóstico)
+    * [**Guía de autodiagnóstico de autismo**](./Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable])
+* [Diagnostico](./Recurso%3A-Diagnostico) 
+* [Psicologues recomendades](./Recurso%3A-Psicologues-recomendades)
+* [Asociaciones amigas](./Recurso%3A-Asociaciones-amigas)
