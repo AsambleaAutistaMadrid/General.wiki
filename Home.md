@@ -25,21 +25,9 @@ Si usas un movil tienes el menú con todos los enlaces de la wiki estructurados 
 # Sobre las reuniones
 - **Reuniones presenciales**: en CSOA La ferroviaria [Twitter](https://twitter.com/LaFerroviaria_)  
 `Metro Delicias. Pl. Luca de Tena, 7, 28045 Madrid` => [Enlace en Google Maps](https://goo.gl/maps/DXqmqk9kvGT4Fpaq8)
-- **Reuniones online**: Usamos [JITSI](https://meet.jit.si/Asamblea_Autista) (Servicio de reuniones por videollamada de software libre). No es necesario tener una cuenta ni usar una dirección de correo, y es fácil de usar.
+- **Reuniones online**: Usamos [JITSI](https://meet.jit.si/Asamblea_Autista) (Servicio de reuniones por videollamada de software libre). No es necesario tener una cuenta ni usar una dirección de correo, y es bastante accesible.
 
 ![image](https://user-images.githubusercontent.com/108836642/187464496-2134d82d-ea7c-4679-be6e-1dc4f8cd4d33.png)
-
-# Grupos
-[Pincha aquí](Interno%3A-mapa-de-grupos-de-Telegram) para ver gráficamente nuestros grupos de Telegram
-* [Externos](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo)
-    + [**Apoyo mutuo entre autistas**](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo#apoyo-y-acompañamiento-general--telegram): Nos reunimos el tercer domingo de cada mes para contarnos cositas a modo de "terapia".
-    - [**Apoyo al autodiagnóstico**](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo#asesoramiento-al-autodiagnóstico--telegram): Para quien lo necesite o para quien le interese ayudar a otras personas que piensan que podrían ser autistas a salir de dudas (autodiagnóstico).
-    - [**Apoyo laboral**](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo#asesoramiento-de-búsqueda-de-empleo--telegram): Busqueda de empleo, cv, petición de adaptaciones, demandas a empleadores, etc.
-    - [**Apoyo y acompañamiento general**](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo#terapiatertulia-grupal-calendario): Solicitar apoyo en momentos que se necesite apoyo y refuerzo, acompañamientos a citas médicas, etc.
-* Internos (Requiere ser miembro)
-    + **Grupo de debate interno** solo para miembros y también de **autodefensa autista**: por si hay que redactar cositas, sacar folletos autistas, fanzines, etc. y para señalar casos de bullying y maltrato a autistas. Lo usamos para formarnos también en comunidad.
-    + La **asamblea general** que es donde coordinamos todo esto.
-    - Aparte tenemos **comisiones** de wiki/IT, diseño gráfico, redes sociales, etc.
 
 # Actividades
 * Escribimos **articulos y recursos accesibles** por y para autistas que no siguen el paradigma del modelo médico.
@@ -51,7 +39,6 @@ Si usas un movil tienes el menú con todos los enlaces de la wiki estructurados 
 + Estamos intentando sacar **merchandising** (pegatinas, banderas, chapas, etc) rollo orgullo autista, para compartir con la comunidad.
 - Estamos pensando en **organizar el día del orgullo autista**.
 
-
 # Solo autistas
 Se puede asistir a la asamblea si:
 * Eres autista **en cuestionamiento** o **tienes dudas razonables** de si podrías serlo. Las dudas se van mas rápido cuando te relacionas con autistas y haces inmersión total en el tema. :smiley_cat: 
@@ -61,3 +48,16 @@ Se puede asistir a la asamblea si:
 No se puede asistir si no eres autista. Incluso en los siguientes casos:
 * Eres profesional de algún tipo de disciplina relacionada, excepto quizá si te hemos invitado a titulo personal para algo concreto.
 * Eres familiar o vínculo cercano de alguien autista.
+
+# Grupos
+[Pincha aquí](Interno%3A-mapa-de-grupos-de-Telegram) para ver gráficamente nuestros grupos de Telegram
+* [Externos](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo)
+    + [**Apoyo mutuo entre autistas**](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo#apoyo-y-acompañamiento-general--telegram): Nos reunimos el tercer domingo de cada mes para contarnos cositas a modo de "terapia".
+    - [**Apoyo al autodiagnóstico**](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo#asesoramiento-al-autodiagnóstico--telegram): Para quien lo necesite o para quien le interese ayudar a otras personas que piensan que podrían ser autistas a salir de dudas (autodiagnóstico).
+    - [**Apoyo laboral**](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo#asesoramiento-de-búsqueda-de-empleo--telegram): Busqueda de empleo, cv, petición de adaptaciones, demandas a empleadores, etc.
+    - [**Apoyo y acompañamiento general**](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo#terapiatertulia-grupal-calendario): Solicitar apoyo en momentos que se necesite apoyo y refuerzo, acompañamientos a citas médicas, etc.
+* Internos (Requiere ser miembro)
+    + **Grupo de debate interno** solo para miembros y también de **autodefensa autista**: por si hay que redactar cositas, sacar folletos autistas, fanzines, etc. y para señalar casos de bullying y maltrato a autistas. Lo usamos para formarnos también en comunidad.
+    + La **asamblea general** que es donde coordinamos todo esto.
+    - Aparte tenemos **comisiones** de wiki/IT, diseño gráfico, redes sociales, difusión/RRSS, etc.
+
