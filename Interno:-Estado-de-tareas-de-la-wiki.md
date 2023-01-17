@@ -32,7 +32,7 @@
 * Simplificación del lenguaje: "Objetivizar"
 * Revisión de los apartados de la plantilla
 * Añadir gente infradiagnosticada y otras condiciones con las que se infradiagnostica
-* Añadir baremos para medir hiperfijaciones. (Espacio de cosas que no son hiperfijaciones, disrupcion social, dificultad social, etc)
+* Añadir baremos para medir hiperfijaciones. (Espacio de cosas que no son hiperfijaciones, disrupcion social, dificultad social, vinculo con lo que te gusta, etc)
 * Comunicación verbal (a ver que hay)
 
  # Otras propuestas
