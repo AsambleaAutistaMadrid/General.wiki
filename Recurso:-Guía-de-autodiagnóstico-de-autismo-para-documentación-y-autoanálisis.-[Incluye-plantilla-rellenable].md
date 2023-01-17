@@ -181,6 +181,7 @@ Toda actividad de autoestimulación que se produce cuando necesitas autorregulac
 * Hacer juegos mentales como búsqueda de patrones o contar números.
 * Autoestimularse hasta embotar los sentidos en algunos contextos y, unido a la procrastinación intensiva, cuando no se ve une capaz de hacer acciones difíciles o costosas. 
 * Zapear entre diferentes webs (por ejemplo: redes sociales, juegos, etc.) o canales de multimedia. 
+* Moverse al ritmo de la música
 
 - ### Comportamiento rígido y patrones de pensamiento atípicos y/o autistas [[Ir arriba]][1]
      >Funciono A -\> B -\> C porque siempre me funciona y me cuesta no hacerlo.  
