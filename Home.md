@@ -1,11 +1,9 @@
 # ¡Bienvenida/Bienvenido/Bienvenide!  :rainbow_flag: :infinity: :sparkles:
 
-Has llegado a la wiki de la Asamblea autista de Madrid.   
-Somos una asamblea no mixta ([solo autistas](#solo-autistas)), interseccional, anticapacitista, LGTBIAQ+ friendly que está intentando darle una vuelta a toda nuestra problemática y luchar por nuestros derechos. Puedes ver aquí nuestros [grupos](#Grupos) y nuestras [actividades](#Actividades).
+Has llegado a la wiki de la Asamblea autista de Madrid. Somos una **asamblea no mixta** ([solo autistas](#solo-autistas)), interseccional, anticapacitista, LGTBIAQ+ friendly que está intentando darle una vuelta a toda nuestra problemática y luchar por nuestros derechos. Puedes ver aquí nuestros [grupos](#Grupos) y nuestras [actividades](#Actividades). Queremos de ir mas allá de lo establecido en el [**modelo médico de la discapacidad**](https://es.wikipedia.org/wiki/Modelo_m%C3%A9dico_en_psicopatolog%C3%ADa), del sistema alista de asociaciones, instituciones y familiares de autistas, que no siempre representan los intereses de las personas autistas ni de sus familias. Queremos hacerlo desde el autismo con algunos enfoques de la antipsiquiatría o con el [**modelo social de la discapacidad**](https://es.wikipedia.org/wiki/Modelo_social_de_la_discapacidad).
 
-Hemos pensado que una wiki era una de las formas más accesibles de facilitar un montón de información para autistas hecha por autistas, puesto que estamos trabajando por crear recursos y documentación. Queremos de ir mas allá de lo establecido en el **modelo médico** de la discapacidad, y en particular del autismo (desde, por ejemplo, algunos enfoques de la antipsiquiatría o desde el modelo social de la discapacidad), y más allá del sistema alista de asociaciones, instituciones y familiares de autistas que no siempre representan los intereses de las personas autistas ni de sus familias.
-
-Si quieres conocer nuestra realidad o conseguir maneras de poder sobrellevar la experiencia autista en un mundo neurotípico creemos que merece la pena que te des un tour por los **artículos** y los **recursos** de la wiki.
+## Sobre la wiki
+Hemos pensado que una wiki era una de las formas más accesibles de facilitar un montón de información para autistas hecha por autistas, puesto que estamos trabajando por crear recursos y documentación. Si quieres conocer nuestra realidad o conseguir maneras de poder sobrellevar la experiencia autista en un mundo neurotípico creemos que merece la pena que te des un tour por los **artículos** y los **recursos** de la wiki.
 
 Que tengas un día muy tranquilo y pacífico. :)
 
@@ -30,7 +28,7 @@ Si usas un movil tienes el menú con todos los enlaces de la wiki estructurados 
 ![image](https://user-images.githubusercontent.com/108836642/187464496-2134d82d-ea7c-4679-be6e-1dc4f8cd4d33.png)
 
 # Actividades
-* Escribimos **articulos y recursos accesibles** por y para autistas que no siguen el paradigma del modelo médico.
+* Escribimos **articulos y recursos accesibles** por y para autistas que no siguen el modelo médico de la discapacidad.
 * Estamos elaborando nuestros propios métodos y **herramientas de autodiagnóstico** de forma accesible y gratuita.
     * Hacemos **sesiones de apoyo a autodiagnóstico** gratuitas. 
 - **Charlas de concienciación** sobre autismo en centros sociales.
