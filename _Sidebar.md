@@ -7,7 +7,7 @@
     * [Diagnostico](./Recurso%3A-Diagnostico) 
     * [Psicologues recomendades](./Recurso%3A-Psicologues-recomendades)
     * [Asociaciones amigas](./Recurso%3A-Asociaciones-amigas)
-* # Articulos
+* # [Articulos](Indice%3A-Artículos)
     * [**Antipsiquiatria** y autogestión de la neurodiversidad.](./Articulo%3A-Antipsiquiatria-y-autogestión-de-la-neurodiversidad.)
     * [El **autismo explicado** [Teoría del mundo intenso]](./Articulo%3A-El-autismo-explicado-[Teoría-del-mundo-intenso])
     * [Mistificación de la experiencia en **psiquiatría**](./Articulo%3A-Mistificación-de-la-experiencia-en-psiquiatría)
