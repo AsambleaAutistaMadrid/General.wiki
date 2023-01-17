@@ -32,6 +32,8 @@
 * Simplificación del lenguaje: "Objetivizar"
 * Revisión de los apartados de la plantilla
 * Añadir gente infradiagnosticada y otras condiciones con las que se infradiagnostica
+* Añadir baremos para medir hiperfijaciones. (Espacio de cosas que no son hiperfijaciones, disrupcion social, dificultad social, etc)
+* Comunicación verbal (a ver que hay)
 
  # Otras propuestas
 * "Convertir" la guia de autodx a mp3, mp4, mp5 o a los formatos mas accesibles posibles.
