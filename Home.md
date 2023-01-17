@@ -30,6 +30,7 @@ Si usas un movil tienes el menú con todos los enlaces de la wiki estructurados 
 ![image](https://user-images.githubusercontent.com/108836642/187464496-2134d82d-ea7c-4679-be6e-1dc4f8cd4d33.png)
 
 # Grupos
+[Pincha aquí](Interno%3A-mapa-de-grupos-de-Telegram) para ver gráficamente nuestros grupos de Telegram
 * [Externos](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo)
     + [**Apoyo mutuo entre autistas**](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo#apoyo-y-acompañamiento-general--telegram): Nos reunimos el tercer domingo de cada mes para contarnos cositas a modo de "terapia".
     - [**Apoyo al autodiagnóstico**](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo#asesoramiento-al-autodiagnóstico--telegram): Para quien lo necesite o para quien le interese ayudar a otras personas que piensan que podrían ser autistas a salir de dudas (autodiagnóstico).
@@ -41,11 +42,15 @@ Si usas un movil tienes el menú con todos los enlaces de la wiki estructurados 
     - Aparte tenemos **comisiones** de wiki/IT, diseño gráfico, redes sociales, etc.
 
 # Actividades
+* Escribimos **articulos y recursos accesibles** por y para autistas que no siguen el paradigma del modelo médico.
+* Estamos elaborando nuestros propios métodos y **herramientas de autodiagnóstico** de forma accesible y gratuita.
+    * Hacemos **sesiones de apoyo a autodiagnóstico** gratuitas. 
 - **Charlas de concienciación** sobre autismo en centros sociales.
-+ **Talleres adaptados** a autistas con cualquier limitación en el futuro.
-- Seguramente ayudemos a **organizar el día del orgullo autista** aunque para eso queda mucho aún.
-+ Estamos intentando sacar **merchandising** (pegatinas, banderas, chapas, etc) rollo orgullo autista, para compartir con la comunidad.
 - Estamos intentando hacer **quedadas (ocio) entre autistas** en Madrid.
++ Hacemos**talleres adaptados** a autistas con cualquier limitación.
++ Estamos intentando sacar **merchandising** (pegatinas, banderas, chapas, etc) rollo orgullo autista, para compartir con la comunidad.
+- Estamos pensando en **organizar el día del orgullo autista**.
+
 
 # Solo autistas
 Se puede asistir a la asamblea si:
