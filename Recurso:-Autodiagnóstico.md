@@ -1,7 +1,12 @@
 # [Tabla de contenidos](#Tabla-de-contenidos)
+1. [Anucios](#anuncios)
 1. [Grupo de Telegram de autodiagnóstico](#grupo-de-telegram-de-autodiagnóstico---telegram)
 1. [Recursos de autodiagnóstico](#recursos-de-autodiagnóstico)
 1. [Sesiones de apoyo al autodiagnostico](#Sesiones-de-apoyo-al-autodiagnóstico)
+
+# Anuncios
+- [**Necesidades de la comisión interna de autodiagnóstico**] 
+    - Se necesita gente para apoyar en el autodiagnóstico. Gente con interés en el autismo para hacer sesiónes de apoyo. Hablar con les admins del grupo de autodiagnostico.
 
 # Grupo de Telegram de autodiagnóstico => ![Logo Telegram][1] [[Telegram]](https://t.me/+Dn1zHF63pPAxMmU0) 
 El grupo de Telegram de autodiagnóstico es un lugar de **discusión colectiva sobre rasgos autistas** donde la gente comparte experiencias y se apoya mutuamente. Entrad y comentad cualquier rasgo o experiencia que os parezca y el propio grupo os apoyará. Les admins intervendrán aunque de forma limitada según nuestros horarios y energías.
