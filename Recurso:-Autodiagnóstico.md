@@ -1,7 +1,10 @@
 # [Tabla de contenidos](#Tabla-de-contenidos)
-1. [Recursos de autodiagnóstico](#recursos-de-autodiagnóstico)
 1. [Grupo de Telegram de autodiagnóstico](#grupo-de-telegram-de-autodiagnóstico---telegram)
+1. [Recursos de autodiagnóstico](#recursos-de-autodiagnóstico)
 1. [Sesiones de apoyo al autodiagnostico](#Sesiones-de-apoyo-al-autodiagnostico)
+
+## Grupo de Telegram de autodiagnóstico => ![Logo Telegram][1] [[Telegram]](https://t.me/+Dn1zHF63pPAxMmU0) 
+El grupo de Telegram de autodiagnóstico es un lugar de **discusión colectiva sobre rasgos autistas** donde la gente comparte experiencias y se apoya mutuamente. Entrad y comentad cualquier rasgo o experiencia que os parezca y el propio grupo os apoyará. Les admins intervendrán aunque de forma limitada según nuestros horarios y energías.
 
 # Recursos de autodiagnóstico
 * :book: [Guía de autodiagnóstico de autismo para documentación y autoanálisis](Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable]). 
@@ -15,8 +18,6 @@
 Sentirse identificade con muchos de los aspectos que narran puede ser muy revelador para un autodiagnóstico
 * :movie_camera: [Videos de difusión general de Mi cerebro atípico](https://www.youtube.com/@autismomicerebroatipico8549)
 
-## Grupo de Telegram de autodiagnóstico => ![Logo Telegram][1] [[Telegram]](https://t.me/+Dn1zHF63pPAxMmU0) 
-El grupo de Telegram de autodiagnóstico es un lugar de **discusión colectiva sobre rasgos autistas** donde la gente comparte experiencias y se apoya mutuamente. Entrad y comentad cualquier rasgo o experiencia que os parezca y el propio grupo os apoyará. Les admins intervendrán aunque de forma limitada según nuestros horarios y energías.
 
 # Sesiones de apoyo al autodiagnóstico
 Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de rasgos autistas, experiencias y preparamos para diagnóstico oficial. Se realizan en formato online y a veces se harán presencialmente. 
