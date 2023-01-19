@@ -1,5 +1,5 @@
 # Introducción
-Muches autistas conservan en su vocabulario la etiqueta original con la que fueron denominades por primera vez, y para muches de nosotres, cuando nos detectaron como autistas hace años, la denominación que figura en el diagnóstico o que pronunció el profesional al evaluarnos fue S.A. (síndrome de Asperger). Esto ocurre incluso hoy en día porque ejercen *muchos profesionales cuyo vocabulario y formación está desactualizada*.
+Muches autistas conservan en su vocabulario la etiqueta original con la que fueron denominades por primera vez, y para muches de nosotres, cuando nos detectaron como autistas hace años, la denominación que figura en el diagnóstico o que pronunció el profesional al evaluarnos fue S.A. (síndrome de Asperger). Esto ocurre incluso hoy en día porque ejercen **muchos profesionales cuyo vocabulario y formación está desactualizada**.
 
 Sin embargo, la etiqueta ya no existe en el DSM-5, uno de los principales manuales de referencia. Este no es el único motivo que puede llevarnos a abandonar esta denominación, dado que "honrar" al propio médico usando su nombre puede resultar espinoso.
 
