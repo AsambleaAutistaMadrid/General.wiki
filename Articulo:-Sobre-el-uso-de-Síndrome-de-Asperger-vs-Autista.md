@@ -2,8 +2,8 @@
 1. [Cambio de criterio en el DSM](#Cambio-de-criterio-en-el-DSM)
 1. [Sobre Hans Asperger](#Sobre-Hans-Asperger)
 1. [La problemática de su uso independientemente de Hans Asperger](#La-problemática-de-su-uso-independientemente-de-Hans-Asperger)
-1. [¿Hay algún **motivo a favor de utilizar síndrome de asperger** en algún contexto?](#hay-algún-motivo-a-favor-de-utilizar-síndrome-de-asperger-en-algún-contexto)
-1. [Conclusión: la denominación síndrome de asperger hoy en día](#Conclusión-la-denominación-síndrome-de-asperger-hoy-en-día)
+1. [¿Hay algún motivo a favor de utilizar síndrome de Asperger en algún contexto?](#hay-algún-motivo-a-favor-de-utilizar-síndrome-de-asperger-en-algún-contexto)
+1. [Conclusión: la denominación Síndrome de Asperger hoy en día](#Conclusión-la-denominación-síndrome-de-asperger-hoy-en-día)
 
 # Introducción
 Muches autistas conservan en su vocabulario la etiqueta original con la que fueron denominades por primera vez, y para muches de nosotres, cuando nos detectaron como autistas hace años, la denominación que figura en el diagnóstico o que pronunció el profesional al evaluarnos fue Síndrome de Asperger. Esto ocurre incluso hoy en día porque ejercen **muchos profesionales cuyo vocabulario y formación está desactualizada**.
