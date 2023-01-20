@@ -87,6 +87,8 @@ Dado que esta plantilla está orientada a personas adultas que sospechan que pue
 * **NT**: Neurotípique, gente que no es neurodivergente
 * **ND**: Neurodivergente, tu cerebro es diferente a lo habitual. Puede ser por desarrollo o de nacimiento.
 
+![imagen](https://user-images.githubusercontent.com/8699204/213766131-cd024ca1-291e-4df5-bf5b-e211c9a9fbdd.png)
+
 # **Apartados** [[Ir arriba]][1]
 ## Interacción/comunicación social atípica [[Ir arriba]][1]
 > Todo lo que sea de relacionarse con gente.
