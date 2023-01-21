@@ -235,6 +235,10 @@ La idea es desgranar tus intereses especiales y analizar de qué manera los disf
 > Mucho estímulo, quiero tranquilidad en mis sentidos
 
 A veces pueden ser difíciles de sacar a la luz si no son muy disruptivos, pero deberías desgranar todos tus problemas con los cinco sentidos y reflexionar sobre cuáles son los estímulos más molestos. Por otra parte, también puedes añadir tus pensamientos sobre los casos en los que piensas que sufres más que la gente normal. 
+
+- ### Compulsiones y TOC
+Las compulsiones son conductas que se dan a raíz de pensamientos intrusivos que generan malestar y angustia, por tanto, suponen un comportamiento evitativo e inhabilitante. El hecho de que clínicamente se denomine "obsesiones" a esos pensamientos angustiantes, hace que muchas veces se confunda TOC y Autismo, ya que las hiperfijaciones, las rutinas restrictivas y los intereses intensos (profundos, especiales, restringidos...) también son considerados "obsesiones". El concepto de obsesión está estigmatizado socialmente y se consideran conductas a corregir, pero lo realmente peligroso para la salud mental es compulsionar, ya que la evitación supone dejar de exponerse a situaciones conflictivas.  La diferencia radica en que las hiperfijaciones, rutinas e intereses NO suponen peligro para la persona, sino que son conductas necesarias para el bienestar de la persona autista. Asimismo, no podemos olvidar que existen las co-ocurrencias de TOC y compulsiones, por lo que una persona autista puede presentar compulsiones y en unas ocasiones estará actuando en base a sus rasgos, y en otras ocasiones estará "compulsionando". En conclusión, que una persona tenga TOCs no invalida que sea autista en ningún caso y además, en caso de co-ocurrencia es recomendable que aprenda a identificar los rasgos de sus compulsiones.
+
 - ### Enfermedades, trastornos y condiciones conocidos [[Ir arriba]][1]
 
 > Tengo enfermedades que parecen "normales" pero en realidad son posibles rasgos autistas.
