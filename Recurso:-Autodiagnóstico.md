@@ -9,7 +9,7 @@
     - Se necesita gente para apoyar en el autodiagnóstico. Gente con interés en el autismo para hacer sesiónes de apoyo. Hablar con les admins del grupo de autodiagnostico.
 
 # Grupo de Telegram de autodiagnóstico => ![Logo Telegram][1] [[Telegram]](https://t.me/+Dn1zHF63pPAxMmU0) 
-El grupo de Telegram de autodiagnóstico es un lugar de **discusión colectiva sobre rasgos autistas** donde la gente comparte experiencias y se apoya mutuamente. Entrad y comentad cualquier rasgo o experiencia que os parezca y el propio grupo os apoyará. Les admins intervendrán aunque de forma limitada según nuestros horarios y energías.
+El grupo de Telegram de autodiagnóstico es un lugar de **discusión colectiva sobre rasgos autistas** donde la gente comparte experiencias y se apoya mutuamente. Entrad y comentad cualquier rasgo o experiencia que os parezca y el propio grupo os apoyará. Para entrar solo es necesario tener una sospecha de ser autista y/o buscar explorar la posibilidad. Les admins intervendrán aunque de forma limitada según nuestros horarios y energías.
 
 # Recursos de autodiagnóstico
 * :book: [Guía de autodiagnóstico de autismo para documentación y autoanálisis](Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable]). 
