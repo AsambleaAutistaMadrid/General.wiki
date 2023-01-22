@@ -1,4 +1,5 @@
 # Ideas de páginas pendientes de escribir
+* Página de asamblea general explicando lo que hacemos y cual es el procedimiento.
 * Manual/articulo de sexualidad neurodiversa o autista.
 * Manual interno para facilitar "entrevista" en entrada al grupo de Telegram de autodiagnostico.
 * Planificador autista para dia, semana, mes año.
