@@ -73,7 +73,10 @@ El grupo ha crecido mucho y hay lista de espera a pesar de que se está haciendo
 
 El protocolo de autodiagnóstico lo está haciendo Dan para que pueda seguirse cuando se realicen sesiones, y puede ser orientativo para cuando se realicen 
 
-Es muy beneficioso que las sesiones estén centrades en una persona y son públicas para quien quiera estar
+Es muy beneficioso que las sesiones estén centrades en una persona y son públicas para quien quiera estar, así la persona que es el foco se siente validada
+Se propone hacer sesiones de apoyo al autodiagnóstico duales o grupales para ayudar a la gente a venir a la gente acompañade.
+
+Dejamos abierto que las personas puedan venir en grupos o parejas a autodiagnosticarse dependiendo del caso. El protocolo ha de ser adaptativo al caso 
 
 # Acta 8 Enero 2023
 
