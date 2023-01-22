@@ -33,7 +33,47 @@ Canal público llamado Asamblea Autista Madrid que es exterior y público y que 
 
 Se pueden hacer grupos con subgrupos con un único link de grupos internos y un único link con grupos externos con subgrupos. Ya no hay mínimo de usuarios. Puede ser un poco lio, a ver si nos adaptamos, Jorg lo prueba
 
+## Discord
 
+Se puede dinamizar un poco para canalizar la actividad social y nos da la opción de tener topics y conversaciones de voz 
+
+## Nuevo calendario de asambleas
+
+Las reuniones deberían alternarse entre Miércoles y Domingo. Establecemos 18:30 de forma provisional pero se votará en Telegram y hay que cambiarlo todo antes del próximo miércoles 1 que sería el primer miercoles. PetaZ edita los calendarios de Google y analógicos. Habría que advertir también a La Ferro 
+
+Las sesiones de apoyo quedan igual, el último domingo de cada mes
+
+## Tiktok
+
+Hemos superado mil seguidores y ya podemos hacer directos en TikTok y mucha gente no es de Madrid porque no identifican que es una asamblea ni el activismo que realizamos
+
+PetaZ se pondrá también con insta, están Auri, Dani y neurorandom. PetaZ estará en los directos de Tiktok
+
+En Tiktok la gente puede hacer regalos de stickers y se puede monetizar a través de donaciones, para lo cual habría que mercantilizarlo/entibiar el mensaje, se pueden monetizar saludos etc aunque podemos mantenernos haciendo directos interesantes sin mas. Intentemos no pervertir nuestras redes y seguir teniendo un contenido relacionado con el activismo y significativo y los donativos que lleguen llegan sin que 
+
+## Wiki
+
+Ideas de nuevos artículos, se habla en comisión. Toda la información que queráis añadir se puede debatir en grupo de debate y concretar en el grupo de Wiki. 
+
+## Actualizar protocolo violencias y comisión de cuidados
+
+Hay que añadir roles, dinámicas, etc y hay un borrador de propuesta que se concretará en próximas asambleas y grupo de debate
+
+Tenemos una comisión de cuidados que en situaciones de conflicto puede activarse, lo llevan Kiw y Ari, se habla con todes les implicades, se lidia con problemas internos etc para solucionar las cosas de forma amable. Ver y PetaZ están interesades en formar parte de la comisión de cuidados y pueden hablar con Ari de integrarse en el grupo
+
+## Cambio de Centro social
+
+El tema llaves es una pesadilla, La Ferro no es accesible en ese sentido, pero nosotres podríamos ser mas proactives en implicarnos con La Ferro. No organizan las cosas con tiempo, no avisan con tiempo no organizan bien
+
+Quizá podemos dedicar esfuerzos a buscar otros espacios pero siempre en la línea de Centros Sociales, fuera de asociaciones que nos tutoricen y sean paternalistas. Se crea comisión para ver alternativas, incluso centros del ayuntamiento y lugares públicos, aunque eso a nosotros nos hace perder la atención. En Leganés existen centros juveniles con aulas etc
+
+## Autodiagnóstico
+
+El grupo ha crecido mucho y hay lista de espera a pesar de que se está haciendo casi un autodiagnóstico al día. Jorg está formando a otras personas, y todes somos bienvenides a ayudar
+
+El protocolo de autodiagnóstico lo está haciendo Dan para que pueda seguirse cuando se realicen sesiones, y puede ser orientativo para cuando se realicen 
+
+Es muy beneficioso que las sesiones estén centrades en una persona y son públicas para quien quiera estar
 
 # Acta 8 Enero 2023
 
