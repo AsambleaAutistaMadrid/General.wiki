@@ -1,3 +1,40 @@
+# Acta 22 Enero 2023
+
+## Sistema puntos del dia
+
+Actualmente buscar los chats con "#punto"
+
+Editamos el mismo mensaje para cada asamblea con los puntos del día
+
+## Llamada con Asamblea Autista Barcelona
+
+Ío ha tenido una llamada de una persona de la asamblea de Barcelona para intercambiar experiencias, colaborar, comentar
+¿Llamada de portavoces?
+
+Jos dice que Autista de la Hostia dice que tienen reuniones en las que podríamos unirnos por videollamada
+
+Se acepta que vamos a acudir e Ío va a contestarle diciendo que aceptamos hablar con ellos e igual acuden algunas personas como representantes en lugar de dejarlo abierto al randomismo. PetaZ dice que puede y se encarga, Jorg e Ío le pueden ayudar
+
+## Ideas día del TEA
+
+Evento mamarracho de "feliz no cumpleaños" e irónico. Test de personalidad según el tipo de te, hay un google docs que os podéis leer
+
+Se debería crear un grupo adhoc con une coordinadore y se ofrece neurorandom, que propone un micro abierto, se termina de perfilar el evento y se deciden fechas etc en el grupo. Se propone 18 de Febrero como fecha del evento y tenerlo cerrado todo el 11 de Febrero 
+
+## Formulario feedback actividades
+
+Jorg propone un formulario de feefback que puede ser por RRSS, como una pregunta en insta o un folleto en papel o un google forms. Lo estará haciendo Dan 
+
+## Canal de Telegram
+
+Canal público llamado Asamblea Autista Madrid que es exterior y público y que aparece en búsquedas, con un único mensaje fijado con todos nuestros grupos enlazados. El tablón de anuncios actual es privado e interno a miembros de la asamblea. Jorg lo gestiona
+
+## Convertir grupos a temas
+
+Se pueden hacer grupos con subgrupos con un único link de grupos internos y un único link con grupos externos con subgrupos. Ya no hay mínimo de usuarios. Puede ser un poco lio, a ver si nos adaptamos, Jorg lo prueba
+
+
+
 # Acta 8 Enero 2023
 
 * **Qué hacemos con La Ferro**
