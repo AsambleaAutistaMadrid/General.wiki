@@ -9,6 +9,7 @@
 * Enfermedades autistas y que hacer al respecto.
 * Cosas a tener en cuenta para pedir la discapacidad
 * Falsos diagnosticos y fallos comunes al diagnosticar a autistas.
+* Como prepararte para un diagnóstico
 
 # Estado de las páginas
 <!-- Copia pega para editores markdown  -->
