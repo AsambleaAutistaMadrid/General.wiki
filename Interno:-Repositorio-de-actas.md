@@ -1,82 +1,55 @@
 # Acta 22 Enero 2023
 
-* ## Sistema puntos del dia
+* **Sistema puntos del dia**: Actualmente buscar los chats con "#punto". Editamos el mismo mensaje para cada asamblea con los puntos del día
+* **Llamada con Asamblea Autista Barcelona**: 
+    * Ío ha tenido una llamada de una persona de la asamblea de Barcelona para intercambiar experiencias, colaborar, comentar 
+    *¿Llamada de portavoces? 
+    * Jos dice que Autista de la Hostia dice que tienen reuniones en las que podríamos unirnos por videollamada
+    * Se acepta que vamos a acudir e Ío va a contestarle diciendo que aceptamos hablar con ellos e igual acuden algunas personas como representantes en lugar de dejarlo abierto al randomismo. PetaZ dice que puede y se encarga, JK e Ío le pueden ayudar
+* **Ideas día del TEA**:
+    * Evento mamarracho de "feliz no cumpleaños" e irónico. 
+    * Test de personalidad según el tipo de te, hay un google docs que os podéis leer. 
+    * Se debería crear un grupo adhoc con une coordinadore y se ofrece neurorandom, que propone un micro abierto, se termina de perfilar el evento y se deciden fechas etc en el grupo. 
+    * Se propone 18 de Febrero como fecha del evento y tenerlo cerrado todo el 11 de Febrero.
 
-Actualmente buscar los chats con "#punto"
+* **Formulario feedback actividades**: JK propone un formulario de feefback que puede ser por RRSS, como una pregunta en insta o un folleto en papel o un google forms. Lo estará haciendo Dan
 
-Editamos el mismo mensaje para cada asamblea con los puntos del día
+* **Canal de Telegram**: Canal público llamado Asamblea Autista Madrid que es exterior y público y que aparece en búsquedas, con un único mensaje fijado con todos nuestros grupos enlazados. El tablón de anuncios actual es privado e interno a miembros de la asamblea. JK lo gestiona
 
-* ## Llamada con Asamblea Autista Barcelona
+* **Convertir grupos a temas**: Se pueden hacer grupos con subgrupos con un único link de grupos internos y un único link con grupos externos con subgrupos. Ya no hay mínimo de usuarios. Puede ser un poco lio, a ver si nos adaptamos, JK lo prueba
 
-Ío ha tenido una llamada de una persona de la asamblea de Barcelona para intercambiar experiencias, colaborar, comentar
-¿Llamada de portavoces?
-
-Jos dice que Autista de la Hostia dice que tienen reuniones en las que podríamos unirnos por videollamada
-
-Se acepta que vamos a acudir e Ío va a contestarle diciendo que aceptamos hablar con ellos e igual acuden algunas personas como representantes en lugar de dejarlo abierto al randomismo. PetaZ dice que puede y se encarga, JK e Ío le pueden ayudar
-
-* ## Ideas día del TEA
-
-Evento mamarracho de "feliz no cumpleaños" e irónico. Test de personalidad según el tipo de te, hay un google docs que os podéis leer
-
-Se debería crear un grupo adhoc con une coordinadore y se ofrece neurorandom, que propone un micro abierto, se termina de perfilar el evento y se deciden fechas etc en el grupo. Se propone 18 de Febrero como fecha del evento y tenerlo cerrado todo el 11 de Febrero 
-
-* ## Formulario feedback actividades
-
-JK propone un formulario de feefback que puede ser por RRSS, como una pregunta en insta o un folleto en papel o un google forms. Lo estará haciendo Dan 
-
-* ## Canal de Telegram
-
-Canal público llamado Asamblea Autista Madrid que es exterior y público y que aparece en búsquedas, con un único mensaje fijado con todos nuestros grupos enlazados. El tablón de anuncios actual es privado e interno a miembros de la asamblea. JK lo gestiona
-
-* ## Convertir grupos a temas
-
-Se pueden hacer grupos con subgrupos con un único link de grupos internos y un único link con grupos externos con subgrupos. Ya no hay mínimo de usuarios. Puede ser un poco lio, a ver si nos adaptamos, JK lo prueba
-
-* ## Discord
-
+* **Discord**
 Se puede dinamizar un poco para canalizar la actividad social y nos da la opción de tener topics y conversaciones de voz 
 
-* ## Nuevo calendario de asambleas
+* **Nuevo calendario de asambleas**
+    * Las reuniones deberían alternarse entre Miércoles y Domingo. 
+    * Establecemos 18:30 de forma provisional pero se votará en Telegram y hay que cambiarlo todo antes del próximo miércoles 1 que sería el primer miercoles. PetaZ edita los calendarios de Google y analógicos. Habría que advertir también a La Ferro.
+    * Las sesiones de apoyo quedan igual, el último domingo de cada mes
 
-Las reuniones deberían alternarse entre Miércoles y Domingo. Establecemos 18:30 de forma provisional pero se votará en Telegram y hay que cambiarlo todo antes del próximo miércoles 1 que sería el primer miercoles. PetaZ edita los calendarios de Google y analógicos. Habría que advertir también a La Ferro 
-
-Las sesiones de apoyo quedan igual, el último domingo de cada mes
-
-* ## Tiktok
-
-Hemos superado mil seguidores y ya podemos hacer directos en TikTok y mucha gente no es de Madrid porque no identifican que es una asamblea ni el activismo que realizamos
-
-PetaZ se pondrá también con insta, están Auri, Dani y neurorandom. PetaZ estará en los directos de Tiktok
-
-En Tiktok la gente puede hacer regalos de stickers y se puede monetizar a través de donaciones, para lo cual habría que mercantilizarlo/entibiar el mensaje, se pueden monetizar saludos etc aunque podemos mantenernos haciendo directos interesantes sin mas. Intentemos no pervertir nuestras redes y seguir teniendo un contenido relacionado con el activismo y significativo y los donativos que lleguen llegan sin que 
-
-* ## Wiki
-
+* **Tiktok**: 
+    * Hemos superado mil seguidores y ya podemos hacer directos en TikTok y mucha gente no es de Madrid porque no identifican que es una asamblea ni el activismo que realizamos.
+    * PetaZ se pondrá también con insta, están Auri, Dani y neurorandom. PetaZ estará en los directos de Tiktok
+    * En Tiktok la gente puede hacer regalos de stickers y se puede monetizar a través de donaciones, para lo cual habría que mercantilizarlo/entibiar el mensaje, se pueden monetizar saludos etc aunque podemos mantenernos haciendo directos interesantes sin mas. Intentemos no pervertir nuestras redes y seguir teniendo un contenido relacionado con el activismo y significativo y los donativos que lleguen llegan sin que (???)
+* Wiki:
 Ideas de nuevos artículos, se habla en comisión. Toda la información que queráis añadir se puede debatir en grupo de debate y concretar en el grupo de Wiki. 
 
-* ## Actualizar protocolo violencias y comisión de cuidados
+* **Actualizar protocolo violencias y comisión de cuidados**
+    * Hay que añadir roles, dinámicas, etc y hay un borrador de propuesta que se concretará en próximas asambleas y grupo de debate.
+    * Tenemos una comisión de cuidados que en situaciones de conflicto puede activarse, lo llevan Kiw y Ari, se habla con todes les implicades, se lidia con problemas internos etc para solucionar las cosas de forma amable.
+    * Ver y PetaZ están interesades en formar parte de la comisión de cuidados y pueden hablar con Ari de integrarse en el grupo
 
-Hay que añadir roles, dinámicas, etc y hay un borrador de propuesta que se concretará en próximas asambleas y grupo de debate
+* **Cambio de Centro social**: 
+    * El tema llaves es una pesadilla, La Ferro no es accesible en ese sentido, pero nosotres podríamos ser mas proactives en implicarnos con La Ferro. No organizan las cosas con tiempo, no avisan con tiempo no organizan bien.
+    * Quizá podemos dedicar esfuerzos a buscar otros espacios pero siempre en la línea de Centros Sociales, fuera de asociaciones que nos tutoricen y sean paternalistas. 
+    * Se crea comisión para ver alternativas, incluso centros del ayuntamiento y lugares públicos, aunque eso a nosotros nos hace perder la atención. En Leganés existen centros juveniles con aulas etc
 
-Tenemos una comisión de cuidados que en situaciones de conflicto puede activarse, lo llevan Kiw y Ari, se habla con todes les implicades, se lidia con problemas internos etc para solucionar las cosas de forma amable. Ver y PetaZ están interesades en formar parte de la comisión de cuidados y pueden hablar con Ari de integrarse en el grupo
-
-* ## Cambio de Centro social
-
-El tema llaves es una pesadilla, La Ferro no es accesible en ese sentido, pero nosotres podríamos ser mas proactives en implicarnos con La Ferro. No organizan las cosas con tiempo, no avisan con tiempo no organizan bien
-
-Quizá podemos dedicar esfuerzos a buscar otros espacios pero siempre en la línea de Centros Sociales, fuera de asociaciones que nos tutoricen y sean paternalistas. Se crea comisión para ver alternativas, incluso centros del ayuntamiento y lugares públicos, aunque eso a nosotros nos hace perder la atención. En Leganés existen centros juveniles con aulas etc
-
-* ## Autodiagnóstico
-
-El grupo ha crecido mucho y hay lista de espera a pesar de que se está haciendo casi un autodiagnóstico al día. JK está formando a otras personas, y todes somos bienvenides a ayudar
-
-El protocolo de autodiagnóstico lo está haciendo Dan para que pueda seguirse cuando se realicen sesiones, y puede ser orientativo para cuando se realicen 
-
-Es muy beneficioso que las sesiones estén centrades en una persona y son públicas para quien quiera estar, así la persona que es el foco se siente validada
-Se propone hacer sesiones de apoyo al autodiagnóstico duales o grupales para ayudar a la gente a venir a la gente acompañade.
-
-Dejamos abierto que las personas puedan venir en grupos o parejas a autodiagnosticarse dependiendo del caso. El protocolo ha de ser adaptativo al caso 
+* **Autodiagnóstico**
+    * El grupo ha crecido mucho y hay lista de espera a pesar de que se está haciendo casi un autodiagnóstico cada dos dias. 
+    * JK está formando a otras personas, y todes somos bienvenides a ayudar
+    * El protocolo de autodiagnóstico lo está haciendo Dan para que pueda seguirse cuando se realicen sesiones, y puede ser orientativo para cuando se realicen 
+    * Es muy beneficioso que las sesiones estén centrades en una persona y son públicas para quien quiera estar, así la persona que es el foco se siente validada
+    * Se propone hacer sesiones de apoyo al autodiagnóstico duales o grupales para ayudar a la gente a venir a la gente acompañade.
+    * Dejamos abierto que las personas puedan venir en grupos o parejas a autodiagnosticarse dependiendo del caso. El protocolo ha de ser adaptativo al caso
 
 # Acta 8 Enero 2023
 
@@ -85,7 +58,7 @@ Dejamos abierto que las personas puedan venir en grupos o parejas a autodiagnost
 Problema: estamos cansades de que nos fastidien con tema llaves, reuniones, retrasos, etc. Asumimos que no nos van a dar la llave, y es agotador tener que estar pidiéndolo todo el rato, no sabemos gestionar esa incertidumbre. Seguiremos como estamos pero vamos buscando un plan B.
 
 * * **Ateneo La Maliciosa**: tiene wifi, superguay pero la participación es más difícil porque pertenece al grupo de Traficantes de Sueños, es más un "sitio oficial", pero sabemos que Pluma Diska ha podido participar sin problemas. Ampersand se encarga de preguntar.
-    * **La EKA**: No tiene mesitas ni wifi, pero sí sillas y baño con agua corriente. Tendría que ser un espacio en el que nos garantizase que se nos va a abrir y no tengamos que estar con la incertidumbre; eso son puntos a favor de la EKA.
+    * **La EKO**: No tiene mesitas ni wifi, pero sí sillas y baño con agua corriente. Tendría que ser un espacio en el que nos garantizase que se nos va a abrir y no tengamos que estar con la incertidumbre; eso son puntos a favor de la EKO.
     * **Otros**: J se encarga de investigar otros sitos o preguntar a la **EKO de Carabanchel**. La Tabacalera y es otra opción. Se puede preguntar en centros cívicos, pero no suele haber cosas útiles para asambleas. CentroCentro es una opción un poco reguleras. Toni se encarga de investigar el **Centro Comunitario Casino de la Reina**. Para hacer uso de algunos espacios, es necesario constituirse como asociación. Eso es _un proceso_. 
 
 REQUISITOS _(entra música de Mary Poppins)_: debe ser dulce y amable, dejarnos entrar, tener un horario flexible y mobiliario asambleario, preferiblemente no tendríamos que estar preguntando todo el rato, y si tienen wifi pasable ya sería la rehostia.
