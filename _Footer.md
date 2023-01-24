@@ -1,5 +1,5 @@
 Puedes comunicarte con nosotres y seguirnos en redes sociales en: 
-* ### **Telegram**: ![Telegram logo][1] [Canal de bienvenida](https://t.me/asambleautistamadrid): Para participar o comunicarte
+* ### **Telegram**: ![Telegram logo][1] [Canal de bienvenida](https://t.me/asambleautistamadrid): Para participar o comunicarte con nosotres
 * ### **Twitter**: [@Asambleautista](https://twitter.com/Asambleautista)
 * ### **Instagram**: [@asambleautista](https://instagram.com/asambleautista).  
 * ### **Tiktok**: [@asambleautista](https://www.tiktok.com/@asambleautista).  
