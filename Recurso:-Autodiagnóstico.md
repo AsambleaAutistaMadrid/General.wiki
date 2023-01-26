@@ -39,7 +39,7 @@ Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de r
         1. Soy autista y puedo explicar por qué pero tengo algo/bastante de síndrome del impostor
         1. No tengo absolutamente ninguna duda y he eliminado el síndrome del impostor.
     1. ¿De que me gustaría hablar en la sesión? (Dudas sobre rasgos y cosas autistas)
-    1. ¿Cuales son tus mayores bloqueos para poder autodiagnósticarte como autista?
+    1. ¿Cuales son tus mayores bloqueos para poder autodiagnosticarte como autista?
 
 ## Dinámicas de apoyo al autodiagnóstico
 Los diferentes modos que podemos utilizar en las sesiones de apoyo al autodiagnóstico pueden variar según el caso:
