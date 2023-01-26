@@ -32,11 +32,11 @@ Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de r
 * :spoon: A les voluntaries de la asamblea hay que cuidarles, puesto que tenemos energía limitada y hay poca gente actualmente dando este servicio. 
 * :outbox_tray: [**Formulario para pedir sesiones**](https://forms.gle/mFDyKPA2FT4CY1898): Es importante pedirlo por aquí para organizar las sesiones. Si necesitaras que nos adaptásemos de cualquier manera, por favor, explícanos tu situación y haremos lo que podamos.
 * :memo: Trae las siguientes preguntas respondidas antes de la sesión:
-    1. ¿En qué punto de identificación como autista estás?
+    1. ¿En qué punto de identificación como autista estás? Siendo estos:
         1. Me noto que soy diferente al resto pero no entiendo que pasa
         1. Puedo identificarme algunas cosas de persona autista y ando muy perdide
-        1. Puedo decir que soy autista pero no se cómo razonarlo del todo y me siento muy insegure de estar inventandomelo o autosugestionandome
-        1. Soy autista y puedo explicar por qué pero tengo algo/bastante de sindrome del impostor
+        1. Puedo decir que soy autista pero no se cómo razonarlo del todo y me siento muy insegure de estar inventándomelo o autosugestionándome
+        1. Soy autista y puedo explicar por qué pero tengo algo/bastante de síndrome del impostor
         1. No tengo absolutamente ninguna duda y he eliminado el síndrome del impostor.
     1. ¿De que me gustaría hablar en la sesión? (Dudas sobre rasgos y cosas autistas)
     1. ¿Cuales son tus mayores bloqueos para poder autodiagnósticarte como autista?
