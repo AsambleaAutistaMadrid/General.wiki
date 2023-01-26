@@ -31,7 +31,7 @@ Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de r
 * :calendar: **Calendario de sesiones**: Se publican en el [calendario google de la asamblea](Interno%3A-Calendario-asambleas-y-terapia)
 * :spoon: A les voluntaries de la asamblea hay que cuidarles, puesto que tenemos energía limitada y hay poca gente actualmente dando este servicio. 
 * :outbox_tray: [**Formulario para pedir sesiones**](https://forms.gle/mFDyKPA2FT4CY1898): Es importante pedirlo por aquí para organizar las sesiones. Si necesitaras que nos adaptásemos de cualquier manera, por favor, explícanos tu situación y haremos lo que podamos.
-* :memo: Trae las siguientes preguntas respondidas antes de la sesión:
+* :memo: Trae las siguientes **preguntas respondidas** y a ser posible redactadas en un documento digital antes de la sesión:
     1. ¿En qué punto de identificación como autista estás? Siendo estos:
         1. Me noto que soy diferente al resto pero no entiendo que pasa
         1. Puedo identificarme algunas cosas de persona autista y ando muy perdide
