@@ -173,18 +173,21 @@ test@email.com
 ## **Formato de texto**
 - Negrita: **Ejemplo 1** __Ejemplo 2__  =>  `**Ejemplo 1**` o `__Ejemplo 2__`
 - Cursiva: _texto en cursiva_  => `*Ejemplo 1*` o `_Ejemplo 2_`
-- Tachado: ~Ejemplo 1~ => `~Ejemplo 1~`
+- Tachado: ~Ejemplo tachado~ => `~Ejemplo tachado~`
+- Subrayado <u>Ejemplo subrayado</u> => `<u>Ejemplo subrayado</u>` o `<ins>Ejemplo subrayado</ins>`
 - Monoespaciado: `Ejemplo 1` => \`Ejemplo 1\`
 - Parrafo monoespaciado:  
 >\`\`\`  
 >Ejemplo 1  
 >\`\`\` 
 
->Resultado:  
+Resultado:  
 >```
 >Ejemplo 1
 >Ejemplo 2
 >```
+- Introducir nueva en lugares que no lo permita de la manera habitual `<br/>` => 
+Linea de arriba <br/> Linea de abajo 
 
 - Emojis: `:+1: :pager: :100:` => :+1: :pager: :100:  
 Si escribes `:` en el editor de github, te salen sugerencias.  
