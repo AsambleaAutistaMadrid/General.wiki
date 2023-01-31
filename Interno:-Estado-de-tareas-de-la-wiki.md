@@ -37,6 +37,7 @@
 * Añadir baremos para medir hiperfijaciones. (Espacio de cosas que no son hiperfijaciones, disrupcion social, dificultad social, vinculo con lo que te gusta, duelo, etc)
 * Comunicación verbal (a ver que hay)
 * Dificultad con amistades y relaciones. Hablar sobre los patrones alistas.  [QUE TAL](https://susananeridasuarezblog.wordpress.com/2019/10/04/que-tal/)
+* cara autista, expresión facial autista, etc
 
  # Otras propuestas
 * "Convertir" la guia de autodx a mp3, mp4, mp5 o a los formatos mas accesibles posibles.
