@@ -10,6 +10,7 @@
 * Cosas a tener en cuenta para pedir la discapacidad
 * Falsos diagnosticos y fallos comunes al diagnosticar a autistas.
 * Como prepararte para un diagnóstico
+* Articulo sobre el sindrome del cuidador en cuidadores autistas, no en cuidadores de autistas.
 
 # Estado de las páginas
 <!-- Copia pega para editores markdown  -->
