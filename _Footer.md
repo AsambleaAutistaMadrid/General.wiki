@@ -3,6 +3,7 @@ Puedes comunicarte con nosotres y seguirnos en redes sociales en:
 * ### **Twitter**: [@Asambleautista](https://twitter.com/Asambleautista)
 * ### **Instagram**: [@asambleautista](https://instagram.com/asambleautista).  
 * ### **Tiktok**: [@asambleautista](https://www.tiktok.com/@asambleautista).  
+* ### **Discord**: [Enlace al servidor](https://discord.gg/jxnWxKuJ)
 
 ![Logo de la asamblea autista de Madrid](https://github.com/Autiasamblea/Autiasamblea/blob/b722cc5ddd267d9090683ce92ad208c7f9ab8db1/logo-asamblea-autista.jpg)
 
