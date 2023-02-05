@@ -252,7 +252,7 @@ nuestra observación tiene suficientes indicios de que hay grandes divergencias
 con respecto a los de la **norma social** y cuadran con suficientes rasgos
 autistas,  nuestras observaciones deberían ser considerados válidas para poder considerarse autista.
 
-# ¿Quien debe rellenar esta guía?
+## ¿Quien debe rellenar esta guía?
 Dado que esta plantilla está orientada a personas adultas que sospechan que
 pueden ser autistas. La tiene que rellenar **la persona que va a
 diagnosticarse**. Es también importante que se impliquen y colaboren personas de
