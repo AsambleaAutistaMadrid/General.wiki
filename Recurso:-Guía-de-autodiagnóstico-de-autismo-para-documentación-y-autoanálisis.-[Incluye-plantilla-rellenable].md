@@ -551,7 +551,7 @@ Estas plantillas sirven para documentar los rasgos autistas/no normativos.
 ---
 
 
-© 2022. Este documento está licenciado a Creative Commons con una
+© 2022-2023. Este documento está licenciado a Creative Commons con una
 licencia [**<u>CC
 BY-NC-SA</u>**](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
