@@ -1,3 +1,22 @@
+# Acta 1 Febrero 2023
+
+* **Canal de Telegram**: GK ha creado un canal con todos los enlaces de la asamblea al que solo se puede entrar desde el grupo, nueva forma de tenerlo todo agrupado.
+
+* **Cambio de sede**: L comenta que se ha hablado con la Tabacalera, y uno de los inconvenientes que presenta es la ausencia de internet. Se propone una opción sobre el tema internet, pero se descarta.
+
+* **Convertir grupos Telegram a temas**: No se toma una decisión sobre este posible cambio debido a que éramos pocos asistentes, y se trata de un cambio importante. Hay que pensar ventajas y desventajas, no está claro si se producirá el cambio.
+
+* **Presentación del protocolo de gestión de conflictos**: Escuchamos audio de V sobre el protocolo, la comisión de cuidados iba a debatir sobre ello.
+
+* **Día del TEA**: Fecha límite para decidir si el evento es viable 11 de Febrero. GK comenta que ese día se decidirá si se cancela o no. 
+
+* **Taller plan de emergencia en casos de burnout/meltdown/etc**: Finalidad: Ayudar a la gente a realizar su propio plan de emergencia personalizado. L se compromete a preguntar e intentar juntar a gente voluntaria para llevarlo a cabo. 
+
+* **Encuentro Dia del Cerebro en Barcelona**:
+   - Se va a realizar 1 llamada con Asamblea Autista de Barcelona (P se encarga)
+   - Autiblog está hablando con Ío para concretar una reunión.
+   - Día del cerebro 16-19 de marzo (GK les preguntó con finalidad de obtener más información y concretar. Espera respuesta)
+
 # Acta 22 Enero 2023
 
 * **Sistema puntos del dia**: Actualmente buscar los chats con "#punto". Editamos el mismo mensaje para cada asamblea con los puntos del día
