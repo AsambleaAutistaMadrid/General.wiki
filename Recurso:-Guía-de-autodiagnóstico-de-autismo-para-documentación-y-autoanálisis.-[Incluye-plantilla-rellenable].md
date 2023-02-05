@@ -33,16 +33,59 @@ Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
 
 # Presentación [[Ir arriba]][1]
 
-Si has llegado hasta aquí con la intención de buscar respuestas significa que hay una probabilidad altísima de que seas autista. Esta guía fue creada con la idea de facilitar el autodiagnóstico y creemos que os puede ayudar mucho, especialmente si no sabéis por dónde empezar. Creemos que cualquier persona puede encontrar respuestas sin necesidad de que gente que no ha vivido en vuestra piel sea la dueña de vuestro proceso. Existe una falta estructural de recursos de diagnóstico y las pruebas de 10/100/600 preguntas tampoco son la mejor herramienta para prepararse antes de un diagnóstico u obtener respuestas definitivas. 
-Por otra parte no vas a recibir respuestas definitivas a no ser que:
+Si has llegado hasta aquí con la intención de buscar respuestas significa que hay una probabilidad altísima de que seas autista. Esta guía fue creada con la idea de facilitar el autodiagnóstico y creemos que os puede ayudar mucho, especialmente si no sabéis por dónde empezar. Creemos que cualquier persona puede decidir si es autista o no sin necesidad de que otra gente opine al respecto. El proceso de diagnosticarse como autista en la mayoría de los casos no es tan simple como sentarse durante horas frente a profesionales y esperar que con eso baste, sino la persona interesada debe implicarse muy activamente. Por eso hemos creado esta guía para facilitaros la vida y que tengáis información actualizada, fiable y compilada por autistas y para autistas. 
 
-1.  Tengas mucha suerte y conozcas a personas de referencia (autistas preferiblemente) que te apoyen y te acompañen.
-
-2.  Vayas pasando por diferentes profesionales hasta encontrar uno que escuche y que esté realmente bien informado, lo cual es muy improbable, y en la mayoría de los casos van a cuestionarte sin siquiera valorarte ni hacerte ningún tipo de test o entrevista, cuando no directamente ejerciendo violencia institucional contra ti y creándote un trauma, que es lo más frecuente.
-
-3.  Encuentres una manera autónoma de buscar respuestas que sea más fiable y barata.
+Actualmente autodiagnosticarse es un infierno para mucha gente porque no existen prácticamente recursos de autodiagnóstico fiables mas allá de las pruebas de entre diez y cientos de preguntas de respuesta múltiple, generalmente creadas por alistas. Dichas pruebas no ayudan a prepararse para un diagnóstico oficial o siquiera para autodiagnosticarse porque: 
+* Están plagadas de prejuicios hacia autistas y se basan en estereotipos dañinos
+* No dan información mas allá de generalizaciones y números arbitrarios para describir tus rasgos autistas 
+* No dan mucha información cualitativa ni se acompañan de fuentes de información sobre los rasgos en paralelo
+* No consideran otras neurodivergencias, traumas y condiciones. Prácticamente nunca consideran el enmascaramiento de los rasgos ("masking"), lo cual hace que las puntuaciones sean mas bajas cuando la persona no ha empezado su proceso de autodiagnóstico y autodescubrimiento.
 
 Somos un colectivo con un 80-96% de paro y que no puede permitirse perder más autonomía por el alto grado de intromisión, capacitismo y maltrato que existe por parte del sistema capitalista y sus instituciones (familias, editoriales, profesionales de la mente, gobiernos, alistas influencers, etc.) a toda la gente neurodivergente y/o discapacitada. Esta guía es una respuesta a eso.
+
+## Vías de (auto)diagnosticarse
+Lo más importante, el diagnóstico oficial pasando por el sistema médico NO ES NECESARIO para poder considerarte autista.
+
+Las vías para poder afirmarse autista sin dudas y eliminar el síndrome del impostor son complicadas de navegar. Hay varias vías:
+1.  La primera, la manera "oficial" consiste en que pruebes con el sistema médico, que es el único que puede darte diagnóstico "oficial". En esta vía, la gente normalmente es que van pasando por diferentes profesionales hasta que consiguen encontrar uno que escuche y si tienen verdadera suerte que esté realmente bien informado, lo cual es muy improbable puesto que el autismo se suele enseñar mal, documentar mal e investigar mal. Generalmente la violencia de este sistema y de sus seguidores tiene como características:
+	* Cuestionarte y hacer valoraciones arbitrarias basadas en prejuicios
+	* Negarte la posibilidad de ser autista sin siquiera valorarte ni hacerte ningún tipo de prueba o entrevista
+	* Contradicen tu narrativa: No escucharte e invalidarte incluso cuando les das una lista rasgos claramente autistas y ver como rebajan su importancia/relevancia
+	* Acabar cuestionandote tu experiencia vital y tus rasgos y entrar en crisis por la falta de apoyo y de refuerzo positivo
+	* Acabar necesitando de diferentes valoraciones de diferentes profesionales
+      y tener que buscar sin parar porque sientes que no te toman en serio. 
+	* Tener un diagnóstico oficial generalmente requiere de muchos recursos económicos y es
+      considerado un privilegio de clase. 
+    * Crear traumas en el proceso de diagnóstico por los puntos anteriores
+	* Imposibilidad de tener adaptaciones **con** o sin un diagnóstico oficial
+      por capacitismo. Les neurotípiques suelen mostrarse contraries a
+      la accesibilidad por su odio hacia la gente discapacitada y a la gente con
+      funcionalidad diversa. 
+	* Que los agentes intermediarios del proceso (psicólogues, psiquiatras, etc) de diagnóstico ejerzan su poder sobre
+      si tienes derecho a tener adaptaciones mediante los informes de diagnóstico. De estos informes depende que recibas ayudas 
+	  tanto económicas como sociales, adaptaciones, etc. Si no hacen informes suficientemente extensos no quedan oficializadas tus dificultades
+      y tus necesidades de apoyo. Indirectamente pueden acabar siendo dueñes de tu capacidad para
+      sobrevivir en el sistema. 
+	* Y lo más importante: a pesar de tener un diagnóstico oficial de autismo, las
+      adaptaciones no tienen por qué llegar ni la violencia recibida cesar. 
+	  Puede incluso puede volverse en tu contra, puesto que la gente neurotípica
+      tiene muchos prejuicios respecto a la gente autista y disca que les llevan a
+      maltratarnos como asumirte como disfuncional, dudar de nuestro diagnóstico,
+      asociarnos con personajes de ficción "autistas", dar refuerzo positivo por
+      no aparentar tener disfunción ejecutiva, etc.
+1.  La segunda vía implica que tengas personas de referencia (autistas
+    preferiblemente) que te apoyen, aconsejen y acompañen en el
+    proceso. Requiere de mucha suerte y aunque no es una mala vía, las personas
+    deberían estar algo formadas para recomendarte cosas como: 
+	* Formas de investigar sobre tus rasgos autistas
+	* Lugares donde recibir ayuda profesional y diagnosticarte oficialmente (si
+    lo deseas)
+	* Requisitos para prepararte para un reconocimiento de la discapacidad, etc. 
+	Son muchos datos y se necesita de tener mucha formación para acompañarte en
+	esta clase de procesos por lo que tampoco es exactamente una vía fácil. 
+1.  La vía que te presentamos en esta guía: La idea es que encuentres una manera
+    autónoma de buscar respuestas que no requiera de tantísima burocracia,
+    energía y que sea más fiable y por supuesto barata.
 
 # Planteamiento y objetivo de la guía [[Ir arriba]][1]
  La idea de este documento es documentar todos los rasgos que se puedan interpretar como “divergentes a la norma” y autistas. Esto requiere identificar qué es la norma social y qué es lo que hacemos en nuestras interacciones y comportamientos. En nuestro caso autista hay muchos aspectos típicos que se pueden identificar. Para evaluar los rasgos propios y diferenciarlos de la norma, habría que hacer una valoración que dependerá de la intensidad, frecuencia y cantidad en la que estos se den en la persona. Si todos los rasgos en conjunto acaban siendo lo suficientemente intensos, deberían ser considerados válidos para considerarse autista.
