@@ -21,7 +21,7 @@ Para agregar el calendario de la asamblea a tu cuenta de Google puedes ir a [Añ
 
 ## Calendario en imágenes
 * Circulo verde :green_circle: =>  Asambleas generales
-* Circulo naranja :orange_circle: =>  Sesión de terapia grutal/Apoyo mutuo
+* Circulo naranja :orange_circle: =>  Sesión de terapia grupal/Apoyo mutuo
 <!-- Hecho con https://www.timeanddate.com/calendar/custom.html -->
 ![imagen](https://user-images.githubusercontent.com/8699204/216834433-8c40ee38-994e-4628-9cfa-345b5a9153f3.png)
 ![imagen](https://user-images.githubusercontent.com/8699204/216835742-e320af5b-9bcd-4e23-86bf-ec2cb05b262f.png)
