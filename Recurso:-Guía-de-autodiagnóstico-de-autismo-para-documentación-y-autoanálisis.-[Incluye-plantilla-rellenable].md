@@ -48,49 +48,87 @@ Somos un colectivo con un 80-96% de paro y que no puede permitirse perder más a
 ## Vías de (auto)diagnosticarse [[Ir arriba]][1]
 Lo más importante, el diagnóstico oficial pasando por el sistema médico NO ES NECESARIO para poder considerarte autista.
 
-Las vías para poder afirmarse autista sin dudas y eliminar el síndrome del impostor son complicadas de navegar. Hay varias vías:
-1.  La primera, la manera "oficial" consiste en que pruebes con el sistema médico, que es el único que puede darte diagnóstico "oficial". En esta vía, la gente normalmente es que van pasando por diferentes profesionales hasta que consiguen encontrar uno que escuche y si tienen verdadera suerte que esté realmente bien informado, lo cual es muy improbable puesto que el autismo se suele enseñar mal, documentar mal e investigar mal. Generalmente la violencia de este sistema y de sus seguidores tiene como características:
-	* Cuestionarte y hacer valoraciones arbitrarias basadas en prejuicios
-	* Negarte la posibilidad de ser autista sin siquiera valorarte ni hacerte ningún tipo de prueba o entrevista
-	* Contradicen tu narrativa: No escucharte e invalidarte incluso cuando les das una lista rasgos claramente autistas y ver como rebajan su importancia/relevancia
-	* Acabar cuestionandote tu experiencia vital y tus rasgos y entrar en crisis por la falta de apoyo y de refuerzo positivo
-	* Acabar necesitando de diferentes valoraciones de diferentes profesionales
-      y tener que buscar sin parar porque sientes que no te toman en serio. 
-	* Tener un diagnóstico oficial generalmente requiere de muchos recursos económicos y es
-      considerado un privilegio de clase. 
-    * Crear traumas en el proceso de diagnóstico por los puntos anteriores
-	* Imposibilidad de tener adaptaciones **con** o sin un diagnóstico oficial
+Las vías para poder afirmarse autista sin dudas y eliminar el síndrome del
+impostor son complicadas de navegar. Hay varias vías:
+
+1.  La primera, la manera "oficial" consiste en que pruebes con el sistema
+    médico, que es el único que puede darte diagnóstico "oficial". En esta vía,
+    la gente normalmente es que van pasando por diferentes profesionales hasta
+    que consiguen encontrar uno que escuche y si tienen verdadera suerte que
+    esté realmente bien informado, lo cual es muy improbable puesto que el
+    autismo se suele enseñar mal, documentar mal e investigar mal. Generalmente
+    la violencia de este sistema y de sus seguidores tiene como características:
+
+	* **Cuestionarte** y hacer valoraciones arbitrarias basadas en prejuicios
+	* Negarte la posibilidad de ser autista **sin siquiera valorarte** ni hacerte ningún tipo de prueba o entrevista
+	* **Contradicen tu narrativa**: No te escuchan y te invalidan incluso cuando les das una lista rasgos claramente autistas y ver como rebajan su importancia/relevancia
+	* Hacen que **acabes cuestionando tu experiencia vital** y tus rasgos y entrar en crisis por la falta de apoyo y de refuerzo positivo
+	* Hacen  que tener un diagnóstico oficial generalmente requiera de **muchos
+      recursos económicos** por sistema y es considerado un **privilegio** de
+      clase. Hacen que acabes necesitando de diferentes valoraciones de
+      diferentes profesionales y tener que buscar sin parar porque sientes que no te toman en serio. 
+    * Te crean **traumas** en el proceso de diagnóstico por los puntos anteriores
+	* Te **niegan adaptaciones** <ins>**con**</ins> o sin un **diagnóstico oficial**
       por capacitismo. Les neurotípiques suelen mostrarse contraries a
       la accesibilidad por su odio hacia la gente discapacitada y a la gente con
       funcionalidad diversa. 
-	* Que los agentes intermediarios del proceso (psicólogues, psiquiatras, etc) de diagnóstico ejerzan su poder sobre
-      si tienes derecho a tener adaptaciones mediante los informes de diagnóstico. De estos informes depende que recibas ayudas 
-	  tanto económicas como sociales, adaptaciones, etc. Si no hacen informes suficientemente extensos no quedan oficializadas tus dificultades
+	* Los "**intermediarios**" (psicólogues, psiquiatras, etc) del proceso de diagnóstico 
+	pueden llegar a **ejercer su poder** sobre si tienes derecho a
+      tener adaptaciones mediante los **informes de diagnóstico**. De estos informes depende que recibas ayudas 
+	  tanto económicas como sociales, adaptaciones, etc. Si no hacen informes
+	suficientemente extensos y detallados no quedan oficializadas tus dificultades
       y tus necesidades de apoyo. Indirectamente pueden acabar siendo dueñes de tu capacidad para
-      sobrevivir en el sistema. 
-	* Y lo más importante: a pesar de tener un diagnóstico oficial de autismo, las
-      adaptaciones no tienen por qué llegar ni la violencia recibida cesar. 
-	  Puede incluso puede volverse en tu contra, puesto que la gente neurotípica
+      sobrevivir en el sistema capitalista.
+	* Y lo más importante: Tener un **diagnóstico oficial** de autismo <ins>**no te
+      garantiza**</ins> tener adaptaciones ni **dejar de recibir violencia** por parte
+      del sistema. Puede incluso puede volverse en tu contra, especialmente si en algún
+      momento pasas por hospitales o centros de salud mental. La gente neurotípica
       tiene muchos prejuicios respecto a la gente autista y disca que les llevan a
-      maltratarnos como asumirte como disfuncional, dudar de nuestro diagnóstico,
-      asociarnos con personajes de ficción "autistas", dar refuerzo positivo por
-      no aparentar tener disfunción ejecutiva, etc.
+      maltratarnos:
+	  
+	  * Asumirte como disfuncional, con discapacidad intelectual, frágil, etc.
+	  * Dudar de nuestro diagnóstico por enmascarar bien o no parecernos a personajes de ficción "autistas".
+	  * Darnos refuerzo positivo por no aparentar tener disfunción ejecutiva o
+        por enmascarar bien.
+		
 1.  La segunda vía implica que tengas personas de referencia (autistas
     preferiblemente) que te apoyen, aconsejen y acompañen en el
     proceso. Requiere de mucha suerte y aunque no es una mala vía, las personas
-    deberían estar algo formadas para recomendarte cosas como: 
-	* Formas de investigar sobre tus rasgos autistas
-	* Lugares donde recibir ayuda profesional y diagnosticarte oficialmente (si
-    lo deseas)
-	* Requisitos para prepararte para un reconocimiento de la discapacidad, etc. 
+    deberían estar **muy formadas** para recomendarte cosas como: 
+	
+    * Formas de investigar sobre tus rasgos autistas.
+    * Lugares donde recibir ayuda profesional y diagnosticarte oficialmente (si
+    lo deseas).
+    * Requisitos para prepararte para un reconocimiento de la discapacidad, etc. 
+	
 	Son muchos datos y se necesita de tener mucha formación para acompañarte en
-	esta clase de procesos por lo que tampoco es exactamente una vía fácil. 
-1.  La vía que te presentamos en esta guía: La idea es que encuentres una manera
-    autónoma de buscar respuestas que no requiera de tantísima burocracia,
-    energía y que sea más fiable y por supuesto barata.
+	esta clase de procesos por lo que tampoco es exactamente una vía fácil. Por
+	otra parte, hay muchísima información errónea, poco accesible (en inglés), 
+	y criterios desactualizados que en ocasiones hacen mas mal que bien. Suelen
+	estar mal explicadas:
+	
+	* Ecolálias
+	* Enfermedades, transtornos y condiciones asociadas al autismo
+	* La autoestimulación ("stimming") y sus diferentes formas
+	* En general todo está mal explicado y representado
+	
+1.  <ins>La vía que te presentamos en esta guía</ins>: Nuestra idea es ofrecerte
+    una manera autónoma de buscar respuestas que no requiera de tantísima burocracia,
+    energía y que sea más fiable y por supuesto <ins>**gratis**<ins>. 
 
 ## Crítica a los procesos de diagnóstico [[Ir arriba]][1]
-Por lo general la idea tradicional del diagnóstico es evaluar cuán grandes son las disrupciones que genera tu neurodivergencia junto al resto de tus características personales. Para la gente alista, si no son lo suficientemente disruptivas o estereotípicas es probable que las pruebas diagnósticas que se utilizan para diagnosticar no te clasifiquen como autista. Les alistas que hacen diagnósticos y las pruebas diagnósticas como el ADOS-2, no son para nada tus aliades ni la mejor manera de medir si eres autista, y tampoco la “cantidad de autismo que tienes” por varias razones:
+Por lo general, en los diagnósticos oficiales se evalúa lo disruptivas que son
+tus características personales generadas especificamente por tu neurodivergencia
+y se intenta separar lo que pudiera no estar causado por esta. Si la persona que
+ te evalúa es neurotípica, tendrán que:
+
+* Tener bastante experiencia tratando con gente autista
+* Salirse de lo que se enseña en los libros (DSM, ICE, etc)
+* Fijarse mucho en los detalles
+
+  puesto que no suelen ser tan perceptives como nosotres ni
+tampoco sabrán lo que tendrán que ver. Por lo tanto, si
+tus rasgos autistas no les parecen lo suficientemente disruptivos o estereotípicos es probable que su diagnóstico no sea correcto. Las pruebas que se utilizan para diagnosticar no te clasifiquen como autista. Les alistas que hacen diagnósticos y las pruebas diagnósticas como el ADOS-2, no son para nada tus aliades ni la mejor manera de medir si eres autista, y tampoco la “cantidad de autismo que tienes” por varias razones:
 
 -   **No necesitas que une profesional te diagnostique** **para poder considerarte autista.**
 
@@ -293,13 +331,13 @@ Las compulsiones son conductas que se dan a raíz de pensamientos intrusivos que
 Hay bastantes enfermedades, trastornos y condiciones relacionadas con el autismo. 
 
 **Ejemplos**:
-* Dermatitis
 * Problemas intestinales 
+* Dermatitis
 * Desórdenes del sueño (sonambulismo, etc.)
 * Epilepsia
 * Prosopagnosia (dificultad para recordar caras)
 * TOC (trastorno obsesivo compulsivo)
-* Trastornos de ansiedad (generalizada, etc.)
+* Trastornos de ansiedad (generalizada, etc.), "depresión", etc
 * Bruxismo/Dolencias musculares en la cara
 * Otras neurodivergencias.
 
