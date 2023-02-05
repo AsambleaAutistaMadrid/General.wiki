@@ -23,6 +23,7 @@ Para agregar el calendario de la asamblea a tu cuenta de Google puedes ir a [Añ
 * Circulo verde :green_circle: =>  Asambleas generales
 * Circulo naranja :orange_circle: =>  Sesión de terapia grupal/Apoyo mutuo
 <!-- Hecho con https://www.timeanddate.com/calendar/custom.html -->
-![Calendario primer semestre](https://user-images.githubusercontent.com/8699204/216849158-c4612f3a-ad81-41ef-89ce-6481d402f848.png)
-![imagen](https://user-images.githubusercontent.com/8699204/216835742-e320af5b-9bcd-4e23-86bf-ec2cb05b262f.png)
+![Calendario primer semestre 2023](https://user-images.githubusercontent.com/8699204/216849158-c4612f3a-ad81-41ef-89ce-6481d402f848.png)
+![Calendario segundo semestre 2023](https://user-images.githubusercontent.com/8699204/216849249-2c522990-2754-4c2a-995b-0c5c2846ddf7.png)
+
 
