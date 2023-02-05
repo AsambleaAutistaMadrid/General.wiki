@@ -1,15 +1,15 @@
 # Presentación
 Este calendario servirá para los eventos de la asamblea.
-* Asambleas generales
-* Sesiones de apoyo mútuo
+* Asambleas generales Cada dos semanas aproximadamente. Iterando entre miércoles y domingo. 
+* Sesiones de apoyo mutuo: Último domingo de cada mes o penúltimo si colisiona con una asamblea
 * Eventos concretos (Quedadas, reuniones, etc)
 
-## :calendar: [Link público al calendario de la asamblea](https://calendar.google.com/calendar/embed?src=asambleaautistamadrid%40gmail.com&ctz=Europe%2FMadrid)
+## :calendar: [Enlace al calendario público de la asamblea](https://calendar.google.com/calendar/embed?src=asambleaautistamadrid%40gmail.com&ctz=Europe%2FMadrid)
 Pincha aquí para acceder a horarios y lugar.
 
-## Agreganos a tu calendario de Google
-Tendrás los eventos actualizados directamente y en tiempo real. Si hubiera cancelaciones o cambios es mas facil para enterarse. 
-Para agregar el calendario de la asamblea a tu cuenta de google puedes ir a [Añadir calendario](https://calendar.google.com/calendar/u/0/r/settings/addcalendar) y pegar el email de la asamblea asambleaautistamadrid@gmail.com.
+## Agréganos a tu calendario de Google
+Tendrás los eventos actualizados directamente y en tiempo real. Si hubiera cancelaciones o cambios es mas fácil para enterarse. 
+Para agregar el calendario de la asamblea a tu cuenta de Google puedes ir a [Añadir calendario](https://calendar.google.com/calendar/u/0/r/settings/addcalendar) y pegar el email de la asamblea asambleaautistamadrid@gmail.com.
 
 ![Añadir calendario en google. Pega el email de la asamblea](https://user-images.githubusercontent.com/8699204/204400067-a7913168-2ec4-40b1-bd98-60ca80143488.png)
 
