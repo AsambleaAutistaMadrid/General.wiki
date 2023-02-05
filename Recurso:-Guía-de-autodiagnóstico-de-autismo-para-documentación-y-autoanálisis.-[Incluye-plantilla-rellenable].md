@@ -5,6 +5,8 @@ Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
 
 <!-- MarkdownTOC -->
 1. [Presentación](#presentación-ir-arriba)
+    1. [Vías de (auto)diagnosticarse](#vías-de-autodiagnosticarse-ir-arriba)
+    1. [Crítica a los procesos de diagnóstico](#crítica-a-los-procesos-de-diagnóstico-ir-arriba)
 1. [Planteamiento y objetivo de la guía](#planteamiento-y-objetivo-de-la-guía-ir-arriba)
 1. [Glosario](#glosario-ir-arriba)
 1. [Apartados](#apartados-ir-arriba)
@@ -43,7 +45,7 @@ Actualmente autodiagnosticarse es un infierno para mucha gente porque no existen
 
 Somos un colectivo con un 80-96% de paro y que no puede permitirse perder más autonomía por el alto grado de intromisión, capacitismo y maltrato que existe por parte del sistema capitalista y sus instituciones (familias, editoriales, profesionales de la mente, gobiernos, alistas influencers, etc.) a toda la gente neurodivergente y/o discapacitada. Esta guía es una respuesta a eso.
 
-## Vías de (auto)diagnosticarse
+## Vías de (auto)diagnosticarse [[Ir arriba]][1]
 Lo más importante, el diagnóstico oficial pasando por el sistema médico NO ES NECESARIO para poder considerarte autista.
 
 Las vías para poder afirmarse autista sin dudas y eliminar el síndrome del impostor son complicadas de navegar. Hay varias vías:
@@ -87,9 +89,7 @@ Las vías para poder afirmarse autista sin dudas y eliminar el síndrome del imp
     autónoma de buscar respuestas que no requiera de tantísima burocracia,
     energía y que sea más fiable y por supuesto barata.
 
-# Planteamiento y objetivo de la guía [[Ir arriba]][1]
- La idea de este documento es documentar todos los rasgos que se puedan interpretar como “divergentes a la norma” y autistas. Esto requiere identificar qué es la norma social y qué es lo que hacemos en nuestras interacciones y comportamientos. En nuestro caso autista hay muchos aspectos típicos que se pueden identificar. Para evaluar los rasgos propios y diferenciarlos de la norma, habría que hacer una valoración que dependerá de la intensidad, frecuencia y cantidad en la que estos se den en la persona. Si todos los rasgos en conjunto acaban siendo lo suficientemente intensos, deberían ser considerados válidos para considerarse autista.
-
+## Crítica a los procesos de diagnóstico [[Ir arriba]][1]
 Por lo general la idea tradicional del diagnóstico es evaluar cuán grandes son las disrupciones que genera tu neurodivergencia junto al resto de tus características personales. Para la gente alista, si no son lo suficientemente disruptivas o estereotípicas es probable que las pruebas diagnósticas que se utilizan para diagnosticar no te clasifiquen como autista. Les alistas que hacen diagnósticos y las pruebas diagnósticas como el ADOS-2, no son para nada tus aliades ni la mejor manera de medir si eres autista, y tampoco la “cantidad de autismo que tienes” por varias razones:
 
 -   **No necesitas que une profesional te diagnostique** **para poder considerarte autista.**
@@ -123,6 +123,9 @@ son dañinos y obsoletos.
 ](https://github.com/AsambleaAutistaMadrid/General/blob/4b33c634db67c1b5c14b9425930e6315d897b205/imagenes/guia-de-autodiagnostico/espectro-autista-no-lineal.jpeg)
 
 Fuente: [@NEURODIVERLETRAS ÂÛ](https://www.facebook.com/neurodiverletrasau) | [Imágen traducida](https://www.facebook.com/neurodiverletrasau/photos/pb.100063575712237.-2207520000../791956375569110/?type=3) | [Autism_sketches](https://www.instagram.com/autism_sketches/) | [Imágen original](https://www.instagram.com/p/Cb2ykmTM0TN/)  
+
+# Planteamiento y objetivo de la guía [[Ir arriba]][1]
+ La idea de este documento es documentar todos los rasgos que se puedan interpretar como “divergentes a la norma” y autistas. Esto requiere identificar qué es la norma social y qué es lo que hacemos en nuestras interacciones y comportamientos. En nuestro caso autista hay muchos aspectos típicos que se pueden identificar. Para evaluar los rasgos propios y diferenciarlos de la norma, habría que hacer una valoración que dependerá de la intensidad, frecuencia y cantidad en la que estos se den en la persona. Si todos los rasgos en conjunto acaban siendo lo suficientemente intensos, deberían ser considerados válidos para considerarse autista.
 
 Dado que esta plantilla está orientada a personas adultas que sospechan que pueden ser autistas. Lo ideal es que sea rellenada por la persona que va a diagnosticarse, pero pueden colaborar otras personas de confianza o bajo la supervisión de la persona que se va a diagnosticar. Es importante que refleje la realidad de esta persona y no tanto las percepciones ajenas puesto que pueden llevar a conclusiones erróneas o a añadir información falsa. Considero que es mucho más eficaz el diagnóstico de autismo si una persona ha conseguido rellenar este papel, puesto que proporciona a la persona la propiedad de su proceso de diagnóstico y el control sobre este. Aparte de que no requiere de introspección constante para responder a las preguntas y le ayuda a tener su realidad más fresca y escrita en un documento. Todo lo que se escribe sobre este documento tiene mucho más poder a la hora de diagnosticar que las preguntas que puedan hacer en un proceso de diagnóstico oficial, que posiblemente no sea tan concreto, extenso y profundo. 
 
