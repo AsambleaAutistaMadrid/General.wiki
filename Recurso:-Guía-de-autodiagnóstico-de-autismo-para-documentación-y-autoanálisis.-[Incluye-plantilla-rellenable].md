@@ -8,6 +8,9 @@ Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
     1. [Vías de (auto)diagnosticarse](#vías-de-autodiagnosticarse-ir-arriba)
     1. [Crítica a los procesos de diagnóstico](#crítica-a-los-procesos-de-diagnóstico-ir-arriba)
 1. [Planteamiento y objetivo de la guía](#planteamiento-y-objetivo-de-la-guía-ir-arriba)
+    1. [¿Como evaluar nuestros rasgos?](#como-evaluar-nuestros-rasgos)
+    1. [¿Quien debe rellenar esta guía?](#quien-debe-rellenar-esta-guía)
+    1. [Ventajas de rellenar la plantilla de autodiagnóstico](#ventajas-de-rellenar-la-plantilla-de-autodiagnóstico)
 1. [Glosario](#glosario-ir-arriba)
 1. [Apartados](#apartados-ir-arriba)
     1. [Interacción/comunicación social atípica](#interaccióncomunicación-social-atípica-ir-arriba)
@@ -485,7 +488,7 @@ Comúnmente lo que aporta la familia, tutores, orientadores, pediatras, etc.; a 
 * Propagan el odio hacia todo lo que no sea normativo
 
 Si cumplen cualquiera de los puntos anteriores, estate alerta. En un proceso de diagnóstico oficial podrían hacer más mal que bien. Por poner una analogía, es como llevar a un mal testigo a un juicio. Recomiendo que les hagas la entrevista antes de ir a diagnóstico y que incluyas sus aportaciones en la plantilla de rasgos autistas.
-
+https://github.com/AsambleaAutistaMadrid/General/wiki/Recurso%3A-Gu%C3%ADa-de-autodiagn%C3%B3stico-de-autismo-para-documentaci%C3%B3n-y-autoan%C3%A1lisis.-%5BIncluye-plantilla-rellenable%5D/_edit#como-evaluar-nuestros-rasgos
 ## Efectos en la vida diaria [[Ir arriba]][1]
 > Cuanto crees que te afectan no ser alguien normativo en la vida.
 
