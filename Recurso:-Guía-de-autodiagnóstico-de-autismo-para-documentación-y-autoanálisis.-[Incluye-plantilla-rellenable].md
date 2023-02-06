@@ -9,7 +9,7 @@ Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
     1. [Crítica a los procesos de diagnóstico](#crítica-a-los-procesos-de-diagnóstico-ir-arriba)
 1. [Planteamiento y objetivo de la guía](#planteamiento-y-objetivo-de-la-guía-ir-arriba)
     1. [¿Como evaluar nuestros rasgos?](#como-evaluar-nuestros-rasgos)
-    1. [¿Quien debe rellenar esta guía?](#quien-debe-rellenar-esta-guía)
+    1. [¿Quien debe rellenar la plantilla de autodiagnóstico?](#quien-debe-rellenar-la-plantilla-de-autodiagnóstico)
     1. [Ventajas de rellenar la plantilla de autodiagnóstico](#ventajas-de-rellenar-la-plantilla-de-autodiagnóstico)
 1. [Glosario](#glosario-ir-arriba)
 1. [Apartados](#apartados-ir-arriba)
@@ -255,7 +255,7 @@ nuestra observación tiene suficientes indicios de que hay grandes divergencias
 con respecto a los de la **norma social** y cuadran con suficientes rasgos
 autistas,  nuestras observaciones deberían ser considerados válidas para poder considerarse autista.
 
-## ¿Quien debe rellenar esta guía?
+## ¿Quien debe rellenar la plantilla de autodiagnóstico?
 Dado que esta plantilla está orientada a personas adultas que sospechan que
 pueden ser autistas. La tiene que rellenar **la persona que va a
 diagnosticarse**. Es también importante que se impliquen y colaboren personas de
