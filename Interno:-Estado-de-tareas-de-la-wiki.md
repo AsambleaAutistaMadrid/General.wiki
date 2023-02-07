@@ -40,6 +40,7 @@
 * Dificultad con amistades y relaciones. Hablar sobre los patrones alistas.  [QUE TAL](https://susananeridasuarezblog.wordpress.com/2019/10/04/que-tal/)
 * cara autista, expresión facial autista, etc
 * Añadir información sobre la co-ocurrencia entre Autismo + TDAH: mismas situaciones que se viven por diferentes rasgos, similitudes y diferencias, etc.
+* Considerar glosario a pie de página para definiciones largas (?)
 
  # Otras propuestas
 * "Convertir" la guia de autodx a mp3, mp4, mp5 o a los formatos mas accesibles posibles.
