@@ -3,10 +3,12 @@
 Has llegado a la wiki de la Asamblea autista de Madrid. Somos una **asamblea no mixta** <ins>**solo autistas y en cuestionamiento**</ins> ([<ins>Aclaración</ins>](#solo-autistas)), interseccional, anticapacitista, LGTBIAQ+ friendly que está intentando darle una vuelta a toda nuestra problemática y luchar por nuestros derechos. Puedes ver aquí nuestros [grupos](#Grupos) y nuestras [actividades](#Actividades). Queremos de ir mas allá de lo establecido en el [**modelo médico de la discapacidad**](https://es.wikipedia.org/wiki/Modelo_m%C3%A9dico_en_psicopatolog%C3%ADa), del sistema alista de asociaciones, instituciones y familiares de autistas, que no siempre representan los intereses de las personas autistas ni de sus familias. Queremos hacerlo desde el autismo con algunos enfoques de la antipsiquiatría o con el [**modelo social de la discapacidad**](https://es.wikipedia.org/wiki/Modelo_social_de_la_discapacidad).
 
 ## Nuestras redes
-* ### **Telegram**: ![Telegram logo](https://raw.githubusercontent.com/AsambleaAutistaMadrid/General/4b33c634db67c1b5c14b9425930e6315d897b205/imagen-asamblearia/telegram-logo-circle-32x32.png) [Canal de bienvenida](https://t.me/asambleautistamadrid): Para participar o comunicarte con nosotres
-* ### **Twitter**: ![twitter32](https://user-images.githubusercontent.com/8699204/216101625-353e2966-b34c-4eb7-a21e-e9f2c08a9075.png)[@Asambleautista](https://twitter.com/Asambleautista)
-* ### **Instagram**: ![instagram32](https://user-images.githubusercontent.com/8699204/216101552-8867d25b-4008-4cf5-a864-eb5c59958244.png) [@asambleautista](https://instagram.com/asambleautista).  
-* ### **Tiktok**: ![tiktok32](https://user-images.githubusercontent.com/8699204/216102220-559c6748-d858-4b5a-ac0d-2b0fdb75efff.png)[@asambleautista](https://www.tiktok.com/@asambleautista).  
+|  Red social | Link | Contexto |
+| ------------------- | -------- | -------- |
+| **Telegram** | ![Telegram logo](https://raw.githubusercontent.com/AsambleaAutistaMadrid/General/4b33c634db67c1b5c14b9425930e6315d897b205/imagen-asamblearia/telegram-logo-circle-32x32.png) [Canal de bienvenida](https://t.me/asambleautistamadrid) | Para participar o comunicarte con nosotres |
+| **Twitter**| ![twitter32](https://user-images.githubusercontent.com/8699204/216101625-353e2966-b34c-4eb7-a21e-e9f2c08a9075.png)[@Asambleautista](https://twitter.com/Asambleautista) | |
+| **Instagram**| ![instagram32](https://user-images.githubusercontent.com/8699204/216101552-8867d25b-4008-4cf5-a864-eb5c59958244.png) [@asambleautista](https://instagram.com/asambleautista). | |
+| **Tiktok**| ![tiktok32](https://user-images.githubusercontent.com/8699204/216102220-559c6748-d858-4b5a-ac0d-2b0fdb75efff.png)[@asambleautista](https://www.tiktok.com/@asambleautista). |  |
 
 # ¿Como participar?
 Hay muchos niveles de participación y siempre puedes entrar simplemente a mirar y luego tomar iniciativa cuando quieras.
