@@ -38,13 +38,17 @@ Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
 
 # Presentación [[Ir arriba]][1]
 
-Si has llegado hasta aquí con la intención de buscar respuestas significa que hay una probabilidad altísima de que seas autista. Esta guía fue creada con la idea de facilitar el autodiagnóstico y creemos que os puede ayudar mucho, especialmente si no sabéis por dónde empezar. Creemos que cualquier persona puede decidir si es autista o no sin necesidad de que otra gente opine al respecto. El proceso de diagnosticarse como autista en la mayoría de los casos no es tan simple como sentarse durante horas frente a profesionales y esperar que con eso baste, sino la persona interesada debe implicarse muy activamente. Por eso hemos creado esta guía para facilitaros la vida y que tengáis información actualizada, fiable y compilada por autistas y para autistas. 
+Si has llegado hasta aquí con la intención de buscar respuestas significa que hay una <ins>probabilidad altísima de que seas autista</ins>. Esta guía fue creada con la idea de facilitar el autodiagnóstico y creemos que os puede ayudar mucho, especialmente si no sabéis por dónde empezar. Creemos que cualquier persona puede decidir si es autista o no sin necesidad de que otra gente opine al respecto. El proceso de diagnosticarse como autista en la mayoría de los casos no es tan simple como sentarse durante horas frente a profesionales y esperar que con eso baste, sino la persona interesada debe implicarse muy activamente para que se le perciba correctamente. Por eso hemos creado esta guía para **facilitaros la vida** y que tengáis información actualizada, fiable y compilada <ins>**por autistas y para autistas**</ins>. 
 
 Actualmente autodiagnosticarse es un infierno para mucha gente porque no existen prácticamente recursos de autodiagnóstico fiables mas allá de las pruebas de entre diez y cientos de preguntas de respuesta múltiple, generalmente creadas por alistas. Dichas pruebas no ayudan a prepararse para un diagnóstico oficial o siquiera para autodiagnosticarse porque: 
-* Están plagadas de prejuicios hacia autistas y se basan en estereotipos dañinos
-* No dan información mas allá de generalizaciones y números arbitrarios para describir tus rasgos autistas 
-* No dan mucha información cualitativa ni se acompañan de fuentes de información sobre los rasgos en paralelo
-* No consideran otras neurodivergencias, traumas y condiciones. Prácticamente nunca consideran el enmascaramiento de los rasgos ("masking"), lo cual hace que las puntuaciones sean mas bajas cuando la persona no ha empezado su proceso de autodiagnóstico y autodescubrimiento.
+* Están plagadas de **prejuicios** hacia autistas y se basan en **estereotipos** dañinos
+* No dan información mas allá de generalizaciones y números **arbitrarios** para describir tus rasgos autistas 
+* No dan mucha información cualitativa ni se acompañan de fuentes de información sobre los rasgos para conocer los siguientes pasos a seguir.
+* No consideran factores importantes como: 
+    * Otras neurodivergencias, traumas y condiciones. 
+    * El enmascaramiento de los rasgos ("masking")
+
+    Lo cual hace que las puntuaciones sean mas bajas cuando la persona no ha empezado su proceso de autodiagnóstico y autodescubrimiento.
 
 Somos un colectivo con un 80-96% de paro y que no puede permitirse perder más autonomía por el alto grado de intromisión, capacitismo y maltrato que existe por parte del sistema capitalista y sus instituciones (familias, editoriales, profesionales de la mente, gobiernos, alistas influencers, etc.) a toda la gente neurodivergente y/o discapacitada. Esta guía es una respuesta a eso.
 
