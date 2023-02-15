@@ -1,8 +1,8 @@
-| Lugar | Nombre | Redes sociales | Descripción |
+| Lugar | Nombre | Enlaces y redes sociales | Descripción |
 | ----- | ------ | --------------------- | ----------- |
 | Madrid | **Colectivo Loko** | ![logo instagram][2] [[Instagram]](https://www.instagram.com/colectivoloko) | Grupito formado por personas locas, neurodivergentes, diskas y en kuestionamiento. |
 | Madrid | **Pluma diska** | ![logo instagram][2] [[Instagram]](https://www.instagram.com/plumadiska) | Colectivo no-mixto de peñi diska-kuir de Madriz. Arriba la siesta y la purpu, abajo el capacitismo y la policía. |
-| Barcelona | **Assemblea Autista de Barcelona** | ![logo twitter][1] [[Twitter]](https://twitter.com/ass_autista_bcn) <br/> ![logo instagram][2] [[Instagram]](https://www.instagram.com/assembleautista_bcn) | ♾️Som una assemblea horitzontal, autogestionada i anticapacitista formada per autistes♾️. |
+| Barcelona | **Assemblea Autista de Barcelona** | ![logo twitter][1] [[Twitter]](https://twitter.com/ass_autista_bcn)<br/>![logo instagram][2] [[Instagram]](https://www.instagram.com/assembleautista_bcn) | ♾️Som una assemblea horitzontal, autogestionada i anticapacitista formada per autistes♾️. |
 | País Valencià | **Assemblea Autista País Valencià** | ![logo Telegram][3] [[Telegram]](https://t.me/+Hp3DZrAeQaRlY2M0) <br/> ![logo twitter][1] [[Twitter]](https://twitter.com/pv_ass_autista) <br/> ![logo instagram][2] [[Instagram]](https://www.instagram.com/assembleaautista) | Autogestionada, No Mixta. Per a autistes (o amb dubtes) adults. |
 
 [1]: https://user-images.githubusercontent.com/8699204/216101625-353e2966-b34c-4eb7-a21e-e9f2c08a9075.png
