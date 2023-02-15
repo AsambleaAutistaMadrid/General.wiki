@@ -4,7 +4,7 @@ Este calendario servirá para los eventos de la asamblea.
 * Sesiones de apoyo mutuo: Último domingo de cada mes o penúltimo si colisiona con una asamblea
 * Eventos concretos (Quedadas, reuniones, etc)
 
-## :calendar: [Enlace al calendario público de la asamblea](https://calendar.google.com/calendar/embed?src=asambleaautistamadrid%40gmail.com&ctz=Europe%2FMadrid)
+## :calendar: [Enlace al calendario Google público de la asamblea](https://calendar.google.com/calendar/embed?src=asambleaautistamadrid%40gmail.com&ctz=Europe%2FMadrid)
 Pincha aquí para acceder a horarios y lugar.
 
 ## Agréganos a tu calendario de Google
