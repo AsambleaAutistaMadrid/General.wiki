@@ -20,6 +20,7 @@ Para entrar solo es **necesario** tener una **sospecha de ser autista** y/o quer
     - Permite facilitar mucho los diagnósticos "oficiales".
     - Ayuda a no tener que explicar y recopilar mentalmente todos los rasgos autistas y puede usarse incluso de "diario autista".
     * Tiene unas plantillas rellenables al final para escribir todos tus rasgos autistas.
+* :link: [Articulo de la asamblea sobre crisis autistas](Recurso%3A-Referencia-sobre-crisis-autistas-y-como-ayudar)
 * :ballot_box_with_check: [Diversos tests sobre autismo](https://embrace-autism.com/autism-tests/)
 * :person_curly_hair: [Podcast en primera persona de experiencias de mujeres autistas adultas en castellano](https://www.rtve.es/play/audios/soy-mujer-soy-autista/):  
 Sentirse identificade con muchos de los aspectos que narran puede ser muy revelador para un autodiagnóstico
