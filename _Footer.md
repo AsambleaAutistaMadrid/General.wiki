@@ -1,5 +1,5 @@
 Puedes comunicarte con nosotres y seguirnos en redes sociales en: 
-|  Red social | Link | Contexto |
+|  Red social | Enlaces | Contexto |
 | ------------------- | -------- | -------- |
 | **Telegram** | ![Telegram logo](https://raw.githubusercontent.com/AsambleaAutistaMadrid/General/4b33c634db67c1b5c14b9425930e6315d897b205/imagen-asamblearia/telegram-logo-circle-32x32.png) [Canal de bienvenida](https://t.me/asambleautistamadrid) | Para participar o comunicarte con nosotres |
 | **Twitter**| ![twitter32](https://user-images.githubusercontent.com/8699204/216101625-353e2966-b34c-4eb7-a21e-e9f2c08a9075.png) [@Asambleautista](https://twitter.com/Asambleautista) | |
