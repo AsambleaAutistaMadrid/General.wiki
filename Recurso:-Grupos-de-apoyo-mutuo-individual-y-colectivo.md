@@ -5,7 +5,7 @@ Cualquier autista puede acudir.
 # Enlaces
 | ![Logo de Telegram][1] Grupos de Telegram  | Enlace | Descripción |
 | ------------------ | ------ | -------- |
-| Apoyo y acompañamiento general | [[Telegram]](https://t.me/+1ys4QaWi0jMxMWY0) | Sirve para pedir ayuda en los siguientes casos: <br/>- Para pedir acompañamiento a citas de salud (en Madrid generalmente). <br/>- Solicitar apoyo en momentos que se necesite apoyo y refuerzo. <br/>
+| Apoyo y acompañamiento general | [[Telegram]](https://t.me/+7mYMARvZmkJhZDRk) | Sirve para pedir ayuda en los siguientes casos: <br/>- Para pedir acompañamiento a citas de salud (en Madrid generalmente). <br/>- Solicitar apoyo en momentos que se necesite apoyo y refuerzo. <br/>
 | Asesoramiento al autodiagnóstico | [[Telegram]](https://t.me/+Dn1zHF63pPAxMmU0) | El tema de este grupo es **rasgos autistas/ND**, **procesos de diagnóstico**, etc. <br/> Cualquiera que esté en proceso de (auto)diagnóstico de autismo puede pedir asesoramiento. <br/> Además se hacen **sesiones de resolución de dudas y de refuerzo** por (video)llamada.|
 | Asesoramiento de búsqueda de empleo | [[Telegram]](https://t.me/+TrNj7d1ZXlVlMzdk) | Para autistas que necesiten ayuda para rellenar el **currículum** y con **entrevistas de trabajo**.|
 
