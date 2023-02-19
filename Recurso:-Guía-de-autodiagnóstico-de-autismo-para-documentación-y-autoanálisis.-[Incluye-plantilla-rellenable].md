@@ -536,7 +536,7 @@ Estas plantillas sirven para documentar los rasgos autistas/no normativos.
 ---
 ## Comportamientos y actividades restrictivas/repetitivas
 
-* ### Stimming
+* ### Autoestimulación / Stimming
 
 * ### Comportamiento rígido y patrones de pensamiento atípicos y/o autistas
 
