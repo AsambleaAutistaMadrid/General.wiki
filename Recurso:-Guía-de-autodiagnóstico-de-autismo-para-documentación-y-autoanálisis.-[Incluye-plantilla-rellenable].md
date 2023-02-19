@@ -544,8 +544,6 @@ Estas plantillas sirven para documentar los rasgos autistas/no normativos.
 
 * ### Ecolalias
 
-* ### Dificultades de interocepción fisiológica
-
 * ### Problemas sensoriales
 
 * ### Enfermedades, trastornos, condiciones conocidas
