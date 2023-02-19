@@ -1,7 +1,7 @@
 
 # Acta 19 Febrero 2023
 <ins>**Boicotear el 2 de abril a Autismo España**</ins> por apropiación de lucha
-Se nos comenta que Autismo España quiere hacer una campaña en la que utilizará el color azul y el símbolo del infinito :infinity: , que representan su machismo y la infantilización (azul=niño, rosa=niña) con las que nos estigmatizan socialmente. El simbolo infinito :infinity: representa la neurodivergencia, el infinito :infinity: dorado representa al autismo porque Au es el simbolo del oro (Au-tismo).  
+Se nos comenta que Autismo España quiere hacer una campaña en la que utilizará estereotipos dañinos como el color azul :large_blue_circle: junto al símbolo del infinito :infinity: , que representan su machismo y la infantilización (azul=niño, rosa=niña) con las que nos estigmatizan socialmente. El simbolo infinito :infinity: representa la neurodivergencia, el infinito :infinity: dorado representa al autismo porque Au es el simbolo del oro (Au-tismo).  
 - Se propone comunicarse con todos los niveles. Comunicarse con las federaciones
  autonómicas y a la cúpula y que se vean presionados para cambiar los símbolos que
 representan al autismo.
