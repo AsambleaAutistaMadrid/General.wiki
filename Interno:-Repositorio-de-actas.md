@@ -38,7 +38,7 @@ interesantes. Como psicologues, interpretes de ILSE, primeros auxilios, etc...)
 
 <ins>**Comisión de cuidados**</ins>
 Se hace público un proceso de mediación interno entre dos personas de la
-asamblea, J e Í. Por su mala gestión por parte de Í, nos han vetado del Día del
+asamblea, J e Í. Por la mala gestión de Í, nos han vetado del Día del
 Cerebro en Barcelona, un congreso donde se presentarán proyectos de
 activismo autista de toda España. Se ha llegado a la
 conclusión de que Í. suplantó a la comisión de cuidados de la Asamblea Autista
