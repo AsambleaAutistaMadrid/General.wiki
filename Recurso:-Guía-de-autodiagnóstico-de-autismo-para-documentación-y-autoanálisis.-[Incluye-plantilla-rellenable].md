@@ -523,7 +523,7 @@ Estas plantillas sirven para documentar los rasgos autistas/no normativos.
 ```
 ## Reciprocidad socio-emocional
 
-* ### Reciprocidad socio-emocional / empatía y alexitimia. Muestras de empatía atípica.
+* ### Muestras de empatía atípica.
 
 * ### Alexitimia y dificultades con la interocepción (fisiológica y emocional)
 
