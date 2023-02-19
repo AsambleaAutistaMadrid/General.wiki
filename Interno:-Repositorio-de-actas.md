@@ -10,7 +10,7 @@ representan al autismo.
 - Hacer una comisión para realizar el evento para que se organice todo por ese
   grupo.
   
-<ins>**Llaves de la Ferro**</ins>
+<ins>**Llaves de la Ferro**</ins>: 
 Conseguir las llaves requiere burocracia con la ferro porque no tenemos llaves
 propias. La Ferro no se ha decidido a darnoslas.
 - El otro día nos dieron unas llaves equivocadas.
@@ -20,8 +20,10 @@ propias. La Ferro no se ha decidido a darnoslas.
 <ins>**Análisis del micro abierto**</ins>
 Muy buen feedback en redes, parece que a la gente le ha gustado mucho y se han involucrado
 bastante.
+
 **Cosas a mejorar**: 
-- La gestión de las llaves. 
+- La gestión de las llaves. La Ferro nos dió llaves equivocadas y hubo que utilizar contactos
+ fuera de la Ferro y pudimos hacer el evento por suerte.
 - Hacer una prueba de sonido la próxima vez.
 - Buscar vasos que no sean de plástico.
 - Costó mucho arrancar, para otra vez podríamos hacer una lista de gente para
