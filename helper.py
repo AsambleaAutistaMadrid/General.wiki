@@ -113,5 +113,5 @@ if __name__ == "__main__":
                     replaces[link] = new_link
                 if new_link:
                     md = md.replace(link, new_link)
-            f.seek(0)
-            f.writelines(md)
+                    f.seek(0)
+                    f.writelines(md)

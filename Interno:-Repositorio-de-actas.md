@@ -1,6 +1,6 @@
 
-# 19 Febrero 2023
-</ins>**Boicotear el 2 de abril a Autismo España**</ins> por apropiación de lucha
+# Acta 19 Febrero 2023
+<ins>**Boicotear el 2 de abril a Autismo España**</ins> por apropiación de lucha
 Se nos comenta que Autismo España quiere hacer una campaña en la que utilizará el color azul y el símbolo infinito.
 - Se propone comunicarse con todos los niveles. Comunicarse con las federaciones
  autonómicas y a la cúpula y que se vean presionados para cambiar los símbolos que
@@ -65,7 +65,6 @@ Pendientes para la siguiente asamblea:
 * **Robo a un youtuber autista a punta de pistola**
 * **1 de mayo**
 * **Gestión de conflictos de citas de calendario**
-
 
 # Acta 1 Febrero 2023
 
