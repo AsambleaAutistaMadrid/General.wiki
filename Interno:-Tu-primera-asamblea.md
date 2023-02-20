@@ -1,0 +1,21 @@
+# Proceso de entrada
+1. Es recomendable que te pases por nuestro [grupo de bienvenida](https://t.me/asambleautistamadrid) para facilitar la comunicación pero no es necesario. Lo usamos como vía de comunicación hasta que entras a nuestros grupos internos.
+2. Por el grupo de bienvenida ofrecemos una bienvenida personalizada:
+    * Te explicaremos lo necesario para tu primera asamblea.
+    * Respondemos a tus dudas 
+    * Deberías indicarnos tu preferencia de tratamiento de género (pronombres) y [**adaptaciones**](Interno%3A-Adaptaciones-disponibles-para-miembros) que pudieras necesitar.
+    * Tienes derecho a que une facilitadore te acompañe a tu primera asamblea para apoyarte y tener una persona de referencia a quien preguntar.
+
+## Antes de la primera asamblea
+Se recomienda ir media hora antes de iniciar la asamblea (telemáticamente en la sala de la llamada o presencialmente en la puerta de nuestro lugar de reuniones) para recibir una presentación por parte de les miembros.
+
+## Durante la asamblea
+Se te debería asignar una persona de referencia para acompañarte en el proceso.
+* Tendrás tu primere amigue :)
+* Responderá tus dudas en privado.
+* Te explicará las dinámicas.
+* Te aconsejará en la manera de hacer las tareas.
+
+## Después de tu primera asamblea 
+1. Tendrás que firmar un [formulario de aceptación](https://forms.gle/5FGvqwmB54erCSXK8) de [**normas y principios de la asamblea**](Interno%3A-Manifiesto-de-principios-y-normas). 
+2. Se te dará acceso a los grupos internos asamblea como miembro.
