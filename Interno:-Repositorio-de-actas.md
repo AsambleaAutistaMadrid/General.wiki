@@ -38,6 +38,8 @@ B nos pone en contacto con una asociación que tiene bastantes recursos
 interesantes. Como psicologues, interpretes de ILSE, primeros auxilios, etc...)
 [DACREPO SALUD ASOCIACIÓN](https://www.instagram.com/dacreprosalud)
 
+** Punto de cuidados (Pendiente de públicar)**
+<!--
 <ins>**Comisión de cuidados**</ins>
 Se hace público un proceso de mediación interno entre dos personas de la
 asamblea, J e Í. Por la mala gestión de Í, nos han vetado del Día del
@@ -60,6 +62,7 @@ Hay que averiguar los correos de la organización, escribirles y esperar (máxim
 3 días), si nadie contesta o no nos escuchan sacar comunicado.
 <ins>**En el caso de que fracase la desescalada del conflicto**</ins>: Se propone hacer un
 comunicado sobre el problema sin detallar mucho sobre el proceso interno.
+-->
 
 Pendientes para la siguiente asamblea:
 * **Ley de diagnósticos nueva** Is. hará un  para la próxima asamblea.
