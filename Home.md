@@ -1,7 +1,17 @@
 # ¡Bienvenida/Bienvenido/Bienvenide!  :rainbow_flag: :infinity: :sparkles:
 
-Has llegado a la wiki de la Asamblea autista de Madrid. Somos una **asamblea no mixta** <ins>**solo autistas y en cuestionamiento**</ins> ([<ins>Aclaración</ins>](#solo-autistas)), interseccional, anticapacitista, LGTBIAQ+ friendly que está intentando darle una vuelta a toda nuestra problemática y luchar por nuestros derechos. Puedes ver aquí nuestros [grupos](#Grupos) y nuestras [actividades](#Actividades). Queremos de ir mas allá de lo establecido en el [**modelo médico de la discapacidad**](https://es.wikipedia.org/wiki/Modelo_m%C3%A9dico_en_psicopatolog%C3%ADa), del sistema alista de asociaciones, instituciones y familiares de autistas, que no siempre representan los intereses de las personas autistas ni de sus familias. Queremos hacerlo desde el autismo con algunos enfoques de la antipsiquiatría o con el [**modelo social de la discapacidad**](https://es.wikipedia.org/wiki/Modelo_social_de_la_discapacidad).
+Has llegado a la wiki de la Asamblea autista de Madrid. </br>
+Nuestra asamblea es: 
+- **No mixta** <ins>**solo autistas y en cuestionamiento**</ins> ([<ins>Aclaración</ins>](#solo-autistas))
+- Interseccional 
+- LGTBIAQ+ friendly
+- Anticapacitista
 
+Nuestro **objetivo** es luchar por los derechos de les autistas y ser una herramienta en la que pueda apoyarse la gente que lo necesite. 
+ 
+Para ello estamos intentando pensar en nuestra problemática y crear **herramientas para la comunidad**. Somos crítiques con el [**modelo médico de la discapacidad**](https://es.wikipedia.org/wiki/Modelo_m%C3%A9dico_en_psicopatolog%C3%ADa) que utilizan desde el sistema neurotípico conformado por asociaciones, instituciones y familiares de autistas que no siempre representan los intereses de les autistas ni de sus familias. Para responder a esto, utilizamos enfoques de la [antipsiquiatría](https://es.wikipedia.org/wiki/Antipsiquiatr%C3%ADa) y del [**modelo social de la discapacidad**](https://es.wikipedia.org/wiki/Modelo_social_de_la_discapacidad).
+
+Puedes ver aquí nuestros [grupos](#Grupos) y nuestras [actividades](#Actividades).
 ## Nuestras redes
 |  Red social | Enlace | Contexto |
 | ------------------- | -------- | -------- |
@@ -45,16 +55,6 @@ Si usas un movil tienes el menú con todos los enlaces de la wiki estructurados 
 + Estamos intentando sacar **merchandising** (pegatinas, banderas, chapas, etc) rollo orgullo autista, para compartir con la comunidad.
 - Estamos pensando en **organizar el día del orgullo autista**.
 
-# Solo autistas
-Se puede asistir a la asamblea si:
-* Eres autista **en cuestionamiento** o **tienes dudas razonables** de si podrías serlo. Las dudas se van mas rápido cuando te relacionas con autistas y haces inmersión total en el tema. :smiley_cat: 
-* Eres autista **con autodiagnóstico** es decir, lo tienes bastante claro. 
-* Estás diagnosticade.
-
-No se puede asistir si no eres autista. Incluso en los siguientes casos:
-* Eres profesional de algún tipo de disciplina relacionada, excepto quizá si te hemos invitado a titulo personal para algo concreto.
-* Eres familiar o vínculo cercano de alguien autista.
-
 # Grupos
 [Pincha aquí](Interno%3A-mapa-de-grupos-de-Telegram) para ver gráficamente nuestros grupos de Telegram
 * [Externos](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo)
@@ -67,3 +67,12 @@ No se puede asistir si no eres autista. Incluso en los siguientes casos:
     + La **asamblea general** que es donde coordinamos todo esto.
     - Aparte tenemos **comisiones** de wiki/IT, diseño gráfico, redes sociales, difusión/RRSS, etc.
 
+# Solo autistas
+Se puede asistir a la asamblea si:
+* Eres autista **en cuestionamiento** o **tienes dudas razonables** de si podrías serlo. Las dudas se van mas rápido cuando te relacionas con autistas y haces inmersión total en el tema. :smiley_cat: 
+* Eres autista **con autodiagnóstico** es decir, lo tienes bastante claro. 
+* Estás diagnosticade.
+
+No se puede asistir si no eres autista. Incluso en los siguientes casos:
+* Eres profesional de algún tipo de disciplina relacionada, excepto quizá si te hemos invitado a titulo personal para algo concreto.
+* Eres familiar o vínculo cercano de alguien autista.
