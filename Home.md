@@ -57,10 +57,9 @@ Que tengas un día muy tranquilo y pacífico. :)
 
 # Grupos
 Nuestro [mapa de grupos de Telegram](Interno%3A-mapa-de-grupos-de-Telegram)
-* [Externos](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo)
+* [Externos](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo): Apoyo mutuo, autodiagnóstico y apoyo laboral. 
 * Internos (Requiere ser miembro)
-    + La **asamblea general** que es donde coordinamos todo esto.
-    + Coordinamos desde ahi actividades como redactar textos, hacer publicidad, para señalar casos de misautismia y maltrato a autistas, etc 
+    + Coordinamos desde ahi actividades como redactar textos, publicar sobre autismo, señalar casos de misautismia y maltrato a autistas, etc 
     + Aparte tenemos **comisiones** de wiki/IT, diseño gráfico, redes sociales, difusión/RRSS, etc.
 
 # Solo autistas
