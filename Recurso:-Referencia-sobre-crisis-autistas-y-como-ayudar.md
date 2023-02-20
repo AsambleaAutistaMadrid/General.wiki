@@ -28,7 +28,7 @@ Los posibles factores que pueden producirlo son:
 Hay que seguir tres reglas principales para ayudar con un burnout:
 1. Si la persona es capaz de comunicarse, tener paciencia y **esperar instrucciones** de esta para saber qué es lo que necesita.
 Es preferible escribir o usar lengua de signos si la persona no pudiera hablar.
-2. Si no, **suprimir aquellos elementos que pudieran estar generando la sobrecarga** (_como el capitalismo_), **o alejar a la persona de ellos** y llevarla a un lugar seguro, preferiblemente a su casa. El espacio debería tener la menor cantidad de estímulos posible, como un lugar oscuro y silencioso. Si no es posible desplazarse o suprimir los estímulos que la sobrecargan, se puede intentar aislar sensorialmente (por ejemplo, con tapones para los oídos o cascos de reducción de ruido).
+2. Si no, **suprimir aquellos elementos que pudieran estar generando la sobrecarga** (_como el capitalismo_), **o alejar a la persona de ellos** y llevarla a un lugar seguro, preferiblemente a su casa. El espacio debería tener la menor cantidad de estímulos posible, como un lugar oscuro, silencioso y sin olores/olores que sepas que no le saturan. Si no es posible desplazarse o suprimir los estímulos que la sobrecargan, se puede intentar aislar sensorialmente (por ejemplo, con tapones para los oídos o cascos de reducción de ruido).
 Aparte, ayuda mucho dejar el espacio limpio y ordenado, comida lista para calentar y dejar hechas tareas de limpieza, colada, etc.
 3. Una vez que la persona está segura, permitirle **descansar** y no molestarle en lo posible para permitir la recuperación.
 
