@@ -20,6 +20,9 @@ Puedes ver aquí nuestros [grupos](#Grupos) y nuestras [actividades](#Actividade
 | **Instagram**| ![instagram32](https://user-images.githubusercontent.com/8699204/216101552-8867d25b-4008-4cf5-a864-eb5c59958244.png) [@asambleautista](https://instagram.com/asambleautista). | |
 | **Tiktok**| ![tiktok32](https://user-images.githubusercontent.com/8699204/216102220-559c6748-d858-4b5a-ac0d-2b0fdb75efff.png)[@asambleautista](https://www.tiktok.com/@asambleautista). |  |
 
+## Nota importante para moviles
+Si usas un movil tienes el menú con todos los enlaces de la wiki estructurados en la parte inferior de la página.
+
 # ¿Como participar?
 Hay muchos niveles de participación y siempre puedes entrar simplemente a mirar y luego tomar iniciativa cuando quieras.
 |  Tipo de participación | Acciones | 
@@ -34,9 +37,6 @@ Hay muchos niveles de participación y siempre puedes entrar simplemente a mirar
 Hemos pensado que una wiki era una de las formas más accesibles de facilitar un montón de información para autistas hecha por autistas, puesto que estamos trabajando por crear recursos y documentación. Si quieres conocer nuestra realidad o conseguir maneras de poder sobrellevar la experiencia autista en un mundo neurotípico creemos que merece la pena que te des un tour por los [**artículos**](Índice%3A-Artículos) y los  [**recursos**](Índice%3A-Recursos) de la wiki.
 
 Que tengas un día muy tranquilo y pacífico. :)
-
-## Nota importante para moviles
-Si usas un movil tienes el menú con todos los enlaces de la wiki estructurados en la parte inferior de la página.
 
 # Sobre las reuniones
 - **Reuniones presenciales**: en CSOA La ferroviaria [Twitter](https://twitter.com/LaFerroviaria_)  
