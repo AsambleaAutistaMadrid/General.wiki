@@ -38,7 +38,8 @@ B nos pone en contacto con una asociación que tiene bastantes recursos
 interesantes. Como psicologues, interpretes de ILSE, primeros auxilios, etc...)
 [DACREPO SALUD ASOCIACIÓN](https://www.instagram.com/dacreprosalud)
 
-** Punto de cuidados (Pendiente de públicar)**
+**Punto de cuidados (Pendiente de públicar)**
+
 <!--
 <ins>**Comisión de cuidados**</ins>
 Se hace público un proceso de mediación interno entre dos personas de la
