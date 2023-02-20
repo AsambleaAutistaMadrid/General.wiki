@@ -16,6 +16,7 @@
     * [¿Me perjudica el diagnóstico para **conseguir un trabajo**?](./Articulo%3A-¿Me-perjudica-el-diagnóstico-para-conseguir-un-trabajo%3F)
 * # Interno
     * [**Calendario asambleas y terapia**](./Interno%3A-Calendario-asambleas-y-terapia)
+    * [**Tu primera asamblea**](./Interno%3A-Tu-primera-asamblea)
     * Documentos
         * [**Manifiesto de principios y normas**](./Interno%3A-Manifiesto-de-principios-y-normas)
         * [Adaptaciones disponibles para miembros](./Interno%3A-Adaptaciones-disponibles-para-miembros)
