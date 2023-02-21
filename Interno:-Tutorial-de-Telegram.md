@@ -9,7 +9,7 @@ Hay versiones para:
 Puedes ir a tu tienda de apps en el movil o a la [web de Telegram](telegram.org)
 
 # Consejos
-1. Si estás en varios grupos de la Asamblea, te recomendamos que utilices las carpetas de chats. [**[Tutorial carpetas]**](https://t.me/TelegramTipsES/108)  
+1. Si estás en varios grupos de la Asamblea, te recomendamos que <ins>**utilices las carpetas de chats**</ins>. [**[Tutorial carpetas]**](https://t.me/TelegramTipsES/108)  
 Se puede encontrar en `Ajustes > Carpetas` en los clientes de Telegram.
 1. Formatea tu texto para mejorar accesibilidad. Usa **spoiler** para textos sensibles. [**[Tutorial formateo]**](https://t.me/TelegramTipsES/43) [**[Tutorial spoiler]**](https://t.me/TelegramTipsES/205)
 1. Usa encuestas para proponer eventos. Usamos las encuestas. [**[Tutorial encuestas]**](https://t.me/TelegramTipsES/72). Tienen que ser de respuesta múltiple y no anonimas.
