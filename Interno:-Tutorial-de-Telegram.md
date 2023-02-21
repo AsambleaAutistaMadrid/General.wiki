@@ -1,19 +1,19 @@
 # Instalación
-Para instalar Telegram necesitarás tener un teléfono o un ordenador.
+Para instalar `Telegram` necesitarás tener un teléfono o un ordenador.
 Es totalmente compatible e independiente del teléfono.
 Hay versiones para:
 * Android e Ios
 * Aplicación de escritorio para Windows/Mac/Linux
 * Cliente web Telegram webK y webZ
  
-Puedes ir a tu tienda de apps en el movil o a la [web de Telegram](telegram.org)
+Puedes ir a tu tienda de apps en el móvil o a la [web de Telegram](telegram.org)
 
 # Consejos
 1. Si estás en varios grupos de la Asamblea, te recomendamos que <ins>**utilices las carpetas de chats**</ins>. [**[Tutorial carpetas]**](https://t.me/TelegramTipsES/108)  
-Se puede encontrar en `Ajustes > Carpetas` en los clientes de Telegram.
+Se puede encontrar en `Ajustes > Carpetas` en los clientes de `Telegram`.
 1. Formatea tu texto para mejorar accesibilidad. Usa **spoiler** para textos sensibles. [**[Tutorial formateo]**](https://t.me/TelegramTipsES/43) [**[Tutorial spoiler]**](https://t.me/TelegramTipsES/205)
-1. Usa encuestas para proponer eventos. Usamos las encuestas. [**[Tutorial encuestas]**](https://t.me/TelegramTipsES/72). Tienen que ser de respuesta múltiple y no anonimas.
-1. Usar un nombre de usuario de telegram preferiblemente [**[Tutorial]**](https://t.me/TelegramTipsES/2)
+1. Usa encuestas para proponer eventos. Usamos las encuestas. [**[Tutorial encuestas]**](https://t.me/TelegramTipsES/72). Tienen que ser de respuesta múltiple y no anónimas.
+1. Usar un nombre de usuario de `Telegram` preferiblemente [**[Tutorial alias]**](https://t.me/TelegramTipsES/2)
 1. Agregar a contactos a quien consideres para poder hacer llamada sin problemas y facilitar la comunicación.
 
 # Convenciones
