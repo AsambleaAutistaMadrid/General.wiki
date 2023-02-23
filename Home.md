@@ -1,9 +1,9 @@
 # Tabla de contenidos
 1. [Bienvenida](#bienvenidabienvenidobienvenide--rainbow_flag-infinity-sparkles)
-1. [¿Como participar?](#¿Como-participar?)
+1. [¿Como participar?](#Como-participar)
 1. [Sobre la wiki](#Sobre-la-wiki)
 1. [Sobre las reuniones](#Sobre-las-reuniones)
-1. [¿Que hacemos?](#¿Que-hacemos?)
+1. [¿Que hacemos?](#que-hacemos)
     * [Grupos](#Grupos)
     * [Actividades](#Actividades)
 
