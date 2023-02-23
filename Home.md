@@ -10,8 +10,10 @@ Nuestra asamblea es:
 Nuestro **objetivo** es luchar por los derechos de les autistas y ser una herramienta en la que pueda apoyarse la gente que lo necesite. 
  
 Para ello estamos intentando pensar en nuestra problemática y crear **herramientas para la comunidad**. Somos crítiques con el [**modelo médico de la discapacidad**](https://es.wikipedia.org/wiki/Modelo_m%C3%A9dico_en_psicopatolog%C3%ADa) que utilizan desde el sistema neurotípico conformado por asociaciones, instituciones y familiares de autistas que no siempre representan los intereses de les autistas ni de sus familias. Para responder a esto, utilizamos enfoques de la [antipsiquiatría](https://es.wikipedia.org/wiki/Antipsiquiatr%C3%ADa) y del [**modelo social de la discapacidad**](https://es.wikipedia.org/wiki/Modelo_social_de_la_discapacidad).
+Puedes ver aquí [lo que hacemos](#que-hacemos)
 
-Puedes ver aquí nuestros [grupos](#Grupos) y nuestras [actividades](#Actividades).
+:warning: No somos una **asociación**, es decir, no recibimos subvenciones ni favores del estado, ni por tanto estamos atades a sus requisitos (muchas veces capacitistas), nos autogestionamos libremente.
+
 ## Nuestras redes
 |  Red social | Enlace | Contexto |
 | ------------------- | -------- | -------- |
@@ -30,7 +32,7 @@ Hay muchos niveles de participación y siempre puedes entrar simplemente a mirar
 | :calendar: ¿Quieres enterarte de **nuestros eventos**?<br/>&emsp;-Asambleas generales<br/>&emsp;-Sesiones de apoyo mutuo o de apoyo al autodiagnóstico<br/>&emsp;-Fiestas, kafetadas, etc | Consulta nuestro [calendario](Interno%3A-Calendario-asambleas-y-terapia)|
 | :infinity: :memo: ¿**Sospechas que pudieras ser autista**?<br/>&emsp;- ¿Necesitas ayuda para afrontar procesos de (auto)diagnóstico?<br/>&emsp;- ¿Necesitas reafirmación, comprensión o acompañamiento?<br/>&emsp;- ¿Necesitas ayuda para conocer, identificar y analizar tus rasgos autistas? | Pásate por la [**sección de autodiagnóstico**](Recurso%3A-Autodiagnóstico).<br/>Nuestra **comunidad autista** con voluntaries expertes te ayudarán.|
 | :earth_africa: ¿Quieres participar en nuestra **comunidad autista para autistas**?<br/>&emsp;- ¿Buscas ayuda de cualquier tipo?<br/>&emsp;- ¿Te gustaría hacer <ins>**terapia grupal gratis**</ins>?<br/>&emsp;- ¿No encuentras sitio entre neurotípiques?| Entra en nuestros [grupos de apoyo](https://github.com/AsambleaAutistaMadrid/General/wiki/Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo) de Telegram. |
-| :rainbow_flag: :infinity: :sparkles: :fire: :axe: ¿Quieres hacer <ins>**activismo autista**</ins>?<br/>¿Quieres colaborar o desarrollar un **proyecto nuevo**?.  | Pásate por una asamblea general <ins>**sin compromiso**</ins>.<br/>Aqui puedes ver como funcionaría [tu primera asamblea](Interno%3a-Tu-primera-asamblea). |
+| :rainbow_flag: :infinity: :sparkles: :fire: :axe: ¿Quieres hacer <ins>**activismo autista**</ins>?<br/>¿Quieres colaborar o desarrollar un **proyecto nuevo**?| Pásate por una asamblea general <ins>**sin compromiso**</ins>.<br/>Aqui puedes ver como funcionaría [tu primera asamblea](Interno%3a-Tu-primera-asamblea). |
 | :question: ¿No tienes claro como participar o es tienes cualquier duda? | Pásate por el [grupo de bienvenida](https://t.me/asambleautistamadrid).|
 
 ## Sobre la wiki
@@ -45,22 +47,26 @@ Que tengas un día muy tranquilo y pacífico. :)
 
 ![image](https://user-images.githubusercontent.com/108836642/187464496-2134d82d-ea7c-4679-be6e-1dc4f8cd4d33.png)
 
-# Actividades
-* Escribimos **articulos y recursos accesibles** por y para autistas que no siguen el modelo médico de la discapacidad.
-* Estamos elaborando nuestros propios métodos y **herramientas de autodiagnóstico** de forma accesible y gratuita.
-    * Hacemos **sesiones de apoyo a autodiagnóstico** gratuitas. 
-- **Charlas de concienciación** sobre autismo en centros sociales.
-- Estamos intentando hacer **quedadas (ocio) entre autistas** en Madrid.
-+ Hacemos **talleres adaptados** a autistas con cualquier limitación.
-+ Estamos intentando sacar **merchandising** (pegatinas, banderas, chapas, etc) rollo orgullo autista, para compartir con la comunidad.
-- Estamos pensando en **organizar el día del orgullo autista**.
+# ¿Que hacemos?
+¿Para qué sirve una asamblea autista? ¿Qué hacemos? ¿En qué ayudamos?
 
-# Grupos
+## Grupos
 Nuestro [mapa de grupos de Telegram](Interno%3A-mapa-de-grupos-de-Telegram)
-* [Externos](Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo): Apoyo mutuo, autodiagnóstico y apoyo laboral. 
-* Internos (Requiere ser miembro)
-    + Coordinamos desde ahi actividades como redactar textos, publicar sobre autismo, señalar casos de misautismia y maltrato a autistas, etc 
-    + Aparte tenemos **comisiones** de wiki/IT, diseño gráfico, redes sociales, difusión/RRSS, etc.
+
+1. :infinity: **Grupo de autodiagnóstico**: Estamos haciendo nuestra propia guía de autodiagnóstico, puedes venir a repasarla con nosotres o a resolver cualquier duda que tengas sobre autismo con otres autistas. Ayuda mucho con el síndrome del impostor pues podéis conocer y compartir experiencias con otres autistas lo cual es muy positivo.
+1. :hammer_and_wrench: **Grupo de asesoramiento laboral**: Desde la asamblea autista otres compas autistas te pueden ayudar a enfocar tu curriculum, entrevistas de trabajo, dudas sobre discapacidad, etc.
+1. :people_holding_hands: **Grupo de apoyo mutuo y acompañamiento**: Sobre todo para quién tenga citas con salud mental o general y tenga miedo de recibir violencia psiquiátrica, pero también en cualquier situación que se necesite apoyo o acompañamiento, podéis pedirla a nuestro grupo de apoyo mutuo.
+1. :sos: **Grupo de terapia gratuito**: Es un grupo donde compartir experiencias y vivencias con otres autistas. Aparte de que ayuda a no sentirte sole e indefense. Reivindicamos que la terapía debería ser gratuita y no ser carísima como en algunas asociaciones y que no necesitamos a profesionales para juntarnos a charlar y apoyarnos.
+
+## Actividades
+
+1. :brain: **Charlas de concienciación** sobre el tema desde una perspectiva anticapacitista y por la neurodiversidad, en centros sociales, universidades y dónde nos dejen vaya.
+1. :teacher: **Talleres** para autistas verbales y no verbales adaptados (por ejemplo, lengua de signos, oratoria, etc.): es una de nuestras propuestas que aún tienen que salir adelante (faltan compis).
+1. :game_die: :space_invader: **Quedadas** de ocio, micros abiertos, juegos, etc. por y para autistas. Gratuita.
+1. :scroll: :writing_hand: Hacer y recopilar **información sobre autismo**, anticapacitista, hecha por autistas, accesible, gratuita y con el paradigma de la neurodiversidad.
+1. :crossed_swords: **Organizar jornadas de protesta** y reivindicación ante la misautismia siempre que lo veamos necesario, sean actos online, presenciales, denuncias, en casos concretos o en general. En definitiva, autodefensa autista.
+1. :rainbow_flag:  Estamos intentando sacar **artículos** de activismo autista como: pegatinas, banderas, fanzines, chapas, etc. para compartir con la comunidad.
+1. :loudspeaker: **Servir como plataforma** abierta para llevar a cabo cualquier **propuesta de activismo** autista, de forma que dicha propuesta pueda contar con recursos y con compas autistas dispuestes a ayudar.
 
 # Solo autistas
 Se puede asistir a la asamblea o participar en los siguientes casos:
