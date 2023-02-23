@@ -1,5 +1,4 @@
 # Tabla de contenidos
-    * [Protocolo](#Protocolo)
 * [Shutdown](#Shutdown)
     * [Protocolo](#Protocolo)
 * [Meltdown](#Meltdown)
