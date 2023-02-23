@@ -1,3 +1,12 @@
+# Tabla de contenidos
+1. [Bienvenida](#bienvenidabienvenidobienvenide--rainbow_flag-infinity-sparkles)
+1. [¿Como participar?](#¿Como-participar?)
+1. [Sobre la wiki](#Sobre-la-wiki)
+1. [Sobre las reuniones](#Sobre-las-reuniones)
+1. [¿Que hacemos?](#¿Que-hacemos?)
+    * [Grupos](#Grupos)
+    * [Actividades](#Actividades)
+
 # ¡Bienvenida/Bienvenido/Bienvenide!  :rainbow_flag: :infinity: :sparkles:
 
 Has llegado a la wiki de la Asamblea autista de Madrid. </br>
@@ -40,7 +49,7 @@ Hemos pensado que una wiki era una de las formas más accesibles de facilitar un
 
 Que tengas un día muy tranquilo y pacífico. :)
 
-# Sobre las reuniones
+## Sobre las reuniones
 - **Reuniones presenciales**: en CSOA La ferroviaria [Twitter](https://twitter.com/LaFerroviaria_)  
 `Metro Delicias. Pl. Luca de Tena, 7, 28045 Madrid` => [Enlace en Google Maps](https://goo.gl/maps/DXqmqk9kvGT4Fpaq8)
 - **Reuniones online**: Usamos [JITSI](https://meet.jit.si/Asamblea_Autista) (Servicio de reuniones por videollamada de software libre). No es necesario tener una cuenta ni usar una dirección de correo, y es bastante accesible.
