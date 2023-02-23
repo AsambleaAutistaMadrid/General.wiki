@@ -1,3 +1,14 @@
+# Tabla de contenidos
+    * [Protocolo](#Protocolo)
+* [Shutdown](#Shutdown)
+    * [Protocolo](#Protocolo)
+* [Meltdown](#Meltdown)
+    * [Protocolo](#Protocolo)
+* [Glosario](#Glosario)
+    * [Disfunción ejecutiva](#Disfunción-ejecutiva)
+    * [Masking](#Masking)
+    * [Sobrecarga sensorial](#Sobrecarga-sensorial)
+
 # Burnout
 Por lo general, la sociedad neurotípica genera un **_burnout_ (un desgaste o agotamiento)** crónico por su dificultad para vivir en ella.
 Sin embargo, **episodios concretos** (como mucho estrés por buscar trabajo o tras una temporada de exámenes) pueden generar un **burnout agudo** para el que una persona autista puede requerir que se adapten a ella temporalmente para ayudarle a sobrellevarlo, por lo que es un **mecanismo de autorregulación**.
