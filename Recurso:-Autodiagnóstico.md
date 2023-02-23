@@ -32,14 +32,12 @@ Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de r
 | Dato | Descripción |
 | ---- | ----------- |
 | :reunion: **Lugar** | Se realizan por nuestra [sala de videollamada permanente](https://meet.jit.si/Asamblea_Autista) en Jitsi. En algunos casos se harán presencialmente pero serán excepcionales. |
-| :watch: **Duración**| Duran alrededor de dos horas. |
+| :watch: **Duración**| Alrededor de dos horas. |
 | :classical_building: **Asistentes** | Si no es inconveniente, se hacen de **forma pública**, es decir se permiten oyentes y preguntas.|
-| :calendar: **Fechas**| Se publican en el [calendario google de la asamblea](Interno%3A-Calendario-asambleas-y-terapia)
-| :outbox_tray: **Pedir sesiones**| [Rellena este formulario](https://forms.gle/mFDyKPA2FT4CY1898). Es para organizar las sesiones y pedir las adaptaciones necesarias.|
+| :calendar: **Fechas**| Se publican en el [calendario google de la asamblea](Interno%3A-Calendario-asambleas-y-terapia). |
+| :outbox_tray: **Pedir sesiones**| [Rellena este formulario](https://forms.gle/mFDyKPA2FT4CY1898). Es para organizar las sesiones y pedir las adaptaciones necesarias. Se organizan cuando les voluntaries tienen disponibilidad horaria y cucharas :spoon: . |
 
-:spoon: A les voluntaries de la asamblea hay que cuidarles, puesto que tenemos energía limitada y hay poca gente actualmente dando este 
-servicio. 
-
+## Preparar antes de la sesión
 * :memo: Trae las siguientes **preguntas respondidas** y a ser posible redactadas en un documento digital antes de la sesión:
     1. ¿En qué punto de identificación como autista estás? Siendo estos:
         1. Me noto que soy diferente al resto pero no entiendo que pasa
