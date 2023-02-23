@@ -29,12 +29,15 @@ Sentirse identificade con muchos de los aspectos que narran puede ser muy revela
 
 # Sesiones de apoyo al autodiagnóstico
 Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de rasgos autistas, experiencias y preparamos para diagnóstico oficial. 
-* :reunion: **Lugar**: Se realizan por nuestra [sala de videollamada permanente](https://meet.jit.si/Asamblea_Autista) en Jitsi. En algunos casos se harán presencialmente pero serán excepcionales.
-* :watch: **Duración**: Duran alrededor de dos horas.
-* :classical_building: Si no es inconveniente, se hacen de **forma pública**, es decir se permiten oyentes y preguntas. 
-* :calendar: **Fechas**: Se publican en el [calendario google de la asamblea](Interno%3A-Calendario-asambleas-y-terapia)
-* :outbox_tray: **Pedir sesiones**: [Rellena este formulario](https://forms.gle/mFDyKPA2FT4CY1898). Es para organizar las sesiones y pedir las adaptaciones necesarias.
-* :spoon: A les voluntaries de la asamblea hay que cuidarles, puesto que tenemos energía limitada y hay poca gente actualmente dando este 
+| Dato | Descripción |
+| ---- | ----------- |
+| :reunion: **Lugar** | Se realizan por nuestra [sala de videollamada permanente](https://meet.jit.si/Asamblea_Autista) en Jitsi. En algunos casos se harán presencialmente pero serán excepcionales. |
+| :watch: **Duración**| Duran alrededor de dos horas. |
+| :classical_building: **Asistentes** | Si no es inconveniente, se hacen de **forma pública**, es decir se permiten oyentes y preguntas.|
+| :calendar: **Fechas**| Se publican en el [calendario google de la asamblea](Interno%3A-Calendario-asambleas-y-terapia)
+| :outbox_tray: **Pedir sesiones**| [Rellena este formulario](https://forms.gle/mFDyKPA2FT4CY1898). Es para organizar las sesiones y pedir las adaptaciones necesarias.|
+
+:spoon: A les voluntaries de la asamblea hay que cuidarles, puesto que tenemos energía limitada y hay poca gente actualmente dando este 
 servicio. 
 
 * :memo: Trae las siguientes **preguntas respondidas** y a ser posible redactadas en un documento digital antes de la sesión:
