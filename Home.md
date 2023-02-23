@@ -1,11 +1,11 @@
 # Tabla de contenidos
 1. [Bienvenida](#bienvenidabienvenidobienvenide--rainbow_flag-infinity-sparkles)
 1. [¿Como participar?](#Como-participar)
-1. [Sobre la wiki](#Sobre-la-wiki)
-1. [Sobre las reuniones](#Sobre-las-reuniones)
 1. [¿Que hacemos?](#que-hacemos)
     * [Grupos](#Grupos)
     * [Actividades](#Actividades)
+1. [Sobre la wiki](#Sobre-la-wiki)
+1. [Sobre las reuniones](#Sobre-las-reuniones)
 
 # ¡Bienvenida/Bienvenido/Bienvenide!  :rainbow_flag: :infinity: :sparkles:
 
@@ -44,18 +44,6 @@ Hay muchos niveles de participación y siempre puedes entrar simplemente a mirar
 | :rainbow_flag: :infinity: :sparkles: :fire: :axe: ¿Quieres hacer <ins>**activismo autista**</ins>?<br/>¿Quieres colaborar o desarrollar un **proyecto nuevo**?| Pásate por una asamblea general <ins>**sin compromiso**</ins>.<br/>Aqui puedes ver como funcionaría [tu primera asamblea](Interno%3a-Tu-primera-asamblea). |
 | :question: ¿No tienes claro como participar o es tienes cualquier duda? | Pásate por el [grupo de bienvenida](https://t.me/asambleautistamadrid).|
 
-## Sobre la wiki
-Hemos pensado que una wiki era una de las formas más accesibles de facilitar un montón de información para autistas hecha por autistas, puesto que estamos trabajando por crear recursos y documentación. Si quieres conocer nuestra realidad o conseguir maneras de poder sobrellevar la experiencia autista en un mundo neurotípico creemos que merece la pena que te des un tour por los [**artículos**](Índice%3A-Artículos) y los  [**recursos**](Índice%3A-Recursos) de la wiki.
-
-Que tengas un día muy tranquilo y pacífico. :)
-
-## Sobre las reuniones
-- **Reuniones presenciales**: en CSOA La ferroviaria [Twitter](https://twitter.com/LaFerroviaria_)  
-`Metro Delicias. Pl. Luca de Tena, 7, 28045 Madrid` => [Enlace en Google Maps](https://goo.gl/maps/DXqmqk9kvGT4Fpaq8)
-- **Reuniones online**: Usamos [JITSI](https://meet.jit.si/Asamblea_Autista) (Servicio de reuniones por videollamada de software libre). No es necesario tener una cuenta ni usar una dirección de correo, y es bastante accesible.
-
-![image](https://user-images.githubusercontent.com/108836642/187464496-2134d82d-ea7c-4679-be6e-1dc4f8cd4d33.png)
-
 # ¿Que hacemos?
 ¿Para qué sirve una asamblea autista? ¿Qué hacemos? ¿En qué ayudamos?
 
@@ -76,6 +64,16 @@ Nuestro [mapa de grupos de Telegram](Interno%3A-mapa-de-grupos-de-Telegram)
 1. :crossed_swords: **Organizar jornadas de protesta** y reivindicación ante la misautismia siempre que lo veamos necesario, sean actos online, presenciales, denuncias, en casos concretos o en general. En definitiva, autodefensa autista.
 1. :rainbow_flag:  Estamos intentando sacar **artículos** de activismo autista como: pegatinas, banderas, fanzines, chapas, etc. para compartir con la comunidad.
 1. :loudspeaker: **Servir como plataforma** abierta para llevar a cabo cualquier **propuesta de activismo** autista, de forma que dicha propuesta pueda contar con recursos y con compas autistas dispuestes a ayudar.
+
+## Sobre la wiki
+Hemos pensado que una wiki era una de las formas más accesibles de facilitar un montón de información para autistas hecha por autistas, puesto que estamos trabajando por crear recursos y documentación. Si quieres conocer nuestra realidad o conseguir maneras de poder sobrellevar la experiencia autista en un mundo neurotípico creemos que merece la pena que te des un tour por los [**artículos**](Índice%3A-Artículos) y los  [**recursos**](Índice%3A-Recursos) de la wiki.
+
+## Sobre las reuniones
+- **Reuniones presenciales**: en CSOA La ferroviaria [Twitter](https://twitter.com/LaFerroviaria_)  
+`Metro Delicias. Pl. Luca de Tena, 7, 28045 Madrid` => [Enlace en Google Maps](https://goo.gl/maps/DXqmqk9kvGT4Fpaq8)
+- **Reuniones online**: Usamos [JITSI](https://meet.jit.si/Asamblea_Autista) (Servicio de reuniones por videollamada de software libre). No es necesario tener una cuenta ni usar una dirección de correo, y es bastante accesible.
+
+![image](https://user-images.githubusercontent.com/108836642/187464496-2134d82d-ea7c-4679-be6e-1dc4f8cd4d33.png)
 
 # Solo autistas
 Se puede asistir a la asamblea o participar en los siguientes casos:
