@@ -4,6 +4,7 @@
 2. Por el grupo de bienvenida ofrecemos una bienvenida personalizada:
     * Te explicaremos lo necesario para tu primera asamblea.
     * Respondemos a tus dudas 
+3. Si quieres venir, primero puedes revisar [el calendario](Interno%3A-Calendario-asambleas-y-terapia). Generalmente habrá algún mensaje recordatorio para avisar de cuando es la próxima asamblea.
 
 ## 2. Justo antes de la asamblea
 Se recomienda ir media hora antes de iniciar la asamblea (telemáticamente en la sala de la llamada o presencialmente en la puerta de nuestro lugar de reuniones) para recibir una presentación por parte de les miembros.
