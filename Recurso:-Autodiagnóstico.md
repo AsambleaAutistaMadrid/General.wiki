@@ -29,11 +29,14 @@ Sentirse identificade con muchos de los aspectos que narran puede ser muy revela
 
 # Sesiones de apoyo al autodiagnóstico
 Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de rasgos autistas, experiencias y preparamos para diagnóstico oficial. Se realizan en formato online y a veces se harán presencialmente. 
-* :reunion: Las sesiones online se realizan por videollamada principalmente por el [Jitsi](https://meet.jit.si/Asamblea_Autista) de la asamblea y duran alrededor de dos horas.
-* :classical_building: En principio se hacen de forma pública y se permiten oyentes y preguntas. 
-* :calendar: **Calendario de sesiones**: Se publican en el [calendario google de la asamblea](Interno%3A-Calendario-asambleas-y-terapia)
-* :spoon: A les voluntaries de la asamblea hay que cuidarles, puesto que tenemos energía limitada y hay poca gente actualmente dando este servicio. 
-* :outbox_tray: [**Formulario para pedir sesiones**](https://forms.gle/mFDyKPA2FT4CY1898): Es importante pedirlo por aquí para organizar las sesiones. Si necesitaras que nos adaptásemos de cualquier manera, por favor, explícanos tu situación y haremos lo que podamos.
+* :reunion: **Lugar**: Se realizan por nuestra [sala de videollamada permanente](https://meet.jit.si/Asamblea_Autista) en Jitsi 
+* :watch: **Duración**: Duran alrededor de dos horas.
+* :classical_building: Si no es inconveniente, se hacen de **forma pública**, es decir se permiten oyentes y preguntas. 
+* :calendar: **Fechas**: Se publican en el [calendario google de la asamblea](Interno%3A-Calendario-asambleas-y-terapia)
+* :outbox_tray: **Pedir sesiones**: [Rellena este formulario](https://forms.gle/mFDyKPA2FT4CY1898). Es para organizar las sesiones y pedir las adaptaciones necesarias.
+* :spoon: A les voluntaries de la asamblea hay que cuidarles, puesto que tenemos energía limitada y hay poca gente actualmente dando este 
+servicio. 
+
 * :memo: Trae las siguientes **preguntas respondidas** y a ser posible redactadas en un documento digital antes de la sesión:
     1. ¿En qué punto de identificación como autista estás? Siendo estos:
         1. Me noto que soy diferente al resto pero no entiendo que pasa
