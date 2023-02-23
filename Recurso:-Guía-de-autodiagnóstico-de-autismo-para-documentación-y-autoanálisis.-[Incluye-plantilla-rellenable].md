@@ -513,6 +513,8 @@ Aquí entraría todo lo que no consigas poner en ninguna categoría de las anter
 - [Formato PDF (.pdf)](https://github.com/AsambleaAutistaMadrid/General/raw/main/guia-de-autodiagnostico/descargas/guia-descargable/guia-de-autodiagnostico.pdf)
 - [Formato Word (.docx)](https://github.com/AsambleaAutistaMadrid/General/raw/main/guia-de-autodiagnostico/descargas/guia-descargable/guia-de-autodiagnostico.docx)
 - [Formato texto (.txt)](https://github.com/AsambleaAutistaMadrid/General/raw/main/guia-de-autodiagnostico/descargas/guia-descargable/guia-de-autodiagnostico.txt)
+- [Formato libro digital (.epub)](https://github.com/AsambleaAutistaMadrid/General/raw/main/guia-de-autodiagnostico/descargas/guia-descargable/guia-de-autodiagnostico.epub)
+
 ## Plantillas rellenables para documentación de rasgos [[Ir arriba]][1]
 Estas plantillas sirven para documentar los rasgos autistas/no normativos.
 - [Plantilla en formato Texto (.txt)](https://github.com/AsambleaAutistaMadrid/General/blob/main/plantillas-autodiagnostico/plantilla.txt)
