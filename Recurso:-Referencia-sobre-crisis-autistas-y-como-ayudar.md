@@ -1,8 +1,10 @@
 # Tabla de contenidos
+* [Burnout](#Burnout)
+    * [Protocolo](#Protocolo-1)
 * [Shutdown](#Shutdown)
-    * [Protocolo](#Protocolo)
+    * [Protocolo](#Protocolo-2)
 * [Meltdown](#Meltdown)
-    * [Protocolo](#Protocolo)
+    * [Protocolo](#Protocolo-3)
 * [Glosario](#Glosario)
     * [Disfunción ejecutiva](#Disfunción-ejecutiva)
     * [Masking](#Masking)
