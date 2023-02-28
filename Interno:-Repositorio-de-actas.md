@@ -38,31 +38,6 @@ B nos pone en contacto con una asociación que tiene bastantes recursos
 interesantes. Como psicologues, interpretes de ILSE, primeros auxilios, etc...)
 [DACREPO SALUD ASOCIACIÓN](https://www.instagram.com/dacreprosalud)
 
-<!--
-<ins>**Comisión de cuidados**</ins>
-Se hace público un proceso de mediación interno entre dos personas de la
-asamblea, J e Í. Por la mala gestión de Í, nos han vetado del Día del
-Cerebro en Barcelona, un congreso donde se presentarán proyectos de
-activismo autista de toda España. Se ha llegado a la
-conclusión de que Í. suplantó a la comisión de cuidados de la Asamblea Autista
-de Madrid frente al colectivo organizador del evento, encabezado por Autiblog
-que nos ha bloqueado de todas las redes sociales. Se comenta que Autiblog e Í.
-son amigues y por lo tanto ha tomado partido en nuestro proceso de mediación y
-ha aplicado su protocolo antiviolencia sobre une de nuestres miembros y al resto
-de la asamblea.
-
-Existe un malestar dentro de la asamblea respecto a Í. Han salido varias
-personas a hablar de su experiencia personal y nos pareció que tenía un largo
-historial de mala actitud con les compañeres.
-
-Se va a insistir en la comunicación con las partes implicadas, escribir a
-Autiblog o al resto de organizadores para pedir explicaciones.
-Hay que averiguar los correos de la organización, escribirles y esperar (máximo
-3 días), si nadie contesta o no nos escuchan sacar comunicado.
-<ins>**En el caso de que fracase la desescalada del conflicto**</ins>: Se propone hacer un
-comunicado sobre el problema sin detallar mucho sobre el proceso interno.
--->
-
 Pendientes para la siguiente asamblea:
 * **Ley de diagnósticos nueva** Is. hará un  para la próxima asamblea.
 * **reprobación de Aces in STEM y de Núñez Feijoo por misautismia**
