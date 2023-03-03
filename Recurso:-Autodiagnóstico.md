@@ -40,11 +40,11 @@ Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de r
 ## Preparar antes de la sesión
 :memo: Trae las siguientes **preguntas respondidas** y a ser posible redactadas en un documento digital antes de la sesión:
 1. ¿En qué punto de identificación como autista estás? Siendo estos:
-    1. Me noto que soy diferente al resto pero no entiendo que pasa
-    1. Puedo identificarme algunas cosas de persona autista y ando muy perdide
-    1. Puedo decir que soy autista pero no se cómo razonarlo del todo y me siento muy insegure de estar inventándomelo o autosugestionándome
-    1. Soy autista y puedo explicar por qué pero tengo algo/bastante de síndrome del impostor
-    1. No tengo absolutamente ninguna duda y he eliminado el síndrome del impostor.
+    1. :red_circle: Me noto que soy diferente al resto pero no entiendo que pasa
+    1. :orange_circle: Puedo identificarme algunas cosas de persona autista y ando muy perdide
+    1. :yellow_circle: Puedo decir que soy autista pero no se cómo razonarlo del todo y me siento muy insegure de estar inventándomelo o autosugestionándome
+    1. :green_circle: Soy autista y puedo explicar por qué pero tengo algo/bastante de síndrome del impostor
+    1. :infinity: No tengo absolutamente ninguna duda y he eliminado el síndrome del impostor.
 1. ¿De que me gustaría hablar en la sesión? (Dudas sobre rasgos y cosas autistas)
 1. ¿Cuales son tus mayores bloqueos para poder autodiagnosticarte como autista?
 
