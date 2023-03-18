@@ -1,3 +1,99 @@
+# Acta 1 Marzo 2023
+<ins>**Ley de discapacidad de octubre 2022 [[Enlace]](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-17105)**</ins>
+
+Hay alguien está investigando el nuevo baremo, que entra en vigor el 18 de abril de 2023. Se comenta que puede facilitar el
+reconocimiento de discapacidad y se propone hacer artículos y publicaciones en
+RRSS relacionadas incluyendo:
+
+* Experiencias personales.
+* Procedimientos, papeles necesarios, burocracia, etc.
+
+Se propone:
+
+* Difundir un formulario para preguntar por experiencias de reconocimiento de discapacidad. 
+* Hacer una propuesta en la siguiente asamblea.
+
+<ins>**Casos de misautismia/violencia**</ins>
+* **Caso 1**: Comentan episodios de misautismia y violencia en grupos de
+  AceInSTEM (grupo de gente Arro-Ace en la ciencia) y otros grupos NB.
+* **Caso 2**: A. Nuñez Feijoo utilizo autista como insulto y luego se disculpó a 
+asociaciones de adres duplicando el insulto.
+* **Caso 3**: Robo a youtuber autista.
+Se propone:
+
+* Un post señalándoles públicamente.
+* Vídeos criticándolo
+* En el caso 1: Que la persona afectada escriba un comunicado para difusión.
+
+<ins>**Cambios en el calendario**</ins>
+* Se **solapan las asambleas con apoyo mutuo** algunos días. 
+	Se ha propuesto adelantar el Apoyo Mutuo un Domingo antes que el de la Asamblea porque se han definido como prioritarias.
+* Se propone **retirar las asambleas de los Miércoles** y volver a los Domingos
+porque viene mas gente. 
+	Hay gente que le beneficia que alguna de las asambleas no sean un Domingo.
+	Se hará una encuesta en el grupo para apoyar la propuesta.
+	
+<ins>**Información sensible en las actas públicas**</ins>
+Se plantea si los actas deben de ser públicas en github para evitar conflictos y
+por privacidad.
+Se comenta que por las iniciales se puede intuir por gente que ha estado por la asamblea, y se encuentre en exposición publica.
+La idea de tener las actas públicas es la transparencia.
+
+**Propuestas**:
+
+* Que no sean públicas, para que no hagan cosas en nuestra contra.
+* Embargo del acta (No publicar hasta pasado la fecha de realización)
+* Generar alias aleatorios.
+* Utilizar un formulario para pedir permiso para acceder a las actas.
+* Que se publiquen solamente en Telegram en privado.
+* Censurar los puntos sensibles del acta solo en el acta pública.
+* Pensar en donde se puede tener un acta privada y en los temas que no se
+  deberían publicar.
+  
+Se deja pendiente para la próxima asamblea, no se ha llegado a ningúna conclusión.
+
+<ins>**Telegram. Miembros inactives.**</ins>
+Se habla de como gestionar a la gente que está inactiva por preocupación ante si
+son afines o no. Hay perfiles que estarán inactivos por episodios de burnout,
+depresión, etc y hay que tener cuidado de como hacerlo sin invitar a la gente a
+marcharse.
+
+**Propuestas**
+
+* Expulsar de los grupos a la gente que no "reaccione" (pulgar arriba, etc) a un
+  mensaje y readmitir si dan señales de vida después.
+* Preguntar en privado a la gente que no se ha conectado en meses, bajo riesgo
+  de reporte de la cuenta de Telegram, para saber como están y darles la opción
+  de volver mas tarde con los enlaces correspondientes.
+
+**Extra**: Se comenta que hay un exceso de actividad y mensajes en los canales de la
+asamblea y que eso puede ser saturante.
+
+
+<ins>**Sesiones de cuidados**</ins>
+Desde la comisión de cuidados se propone hacer sesiones de cuidados de vez en cuando.
+Poner temas, como estilos de comunicación , conflicto, por discord o dinámicas para favorecer la cohesión
+Se aprueba la idea.
+
+<ins>**Presencialidad de sesiones y asambleas**</ins>
+Han habido quejas de que la gente no se avisaba con antelación de la asistencia
+a las asambleas.
+Queda alguien encargade de hacer una encuesta con 2 dias de antelación para saber quien asiste presencial u online.
+
+<ins>**Grupo de Telegram de comisiones**</ins>
+Se propone hacer un grupo de Telegram por temas con todas las comisiones excepto
+de cuidados.
+
+**Argumentos**
+No hay consenso de si hacer esto.
+Las comisiones podrán ver el contenido del resto.
+Los bots no funcionan tan bien en los grupos por temas.
+
+Se aprueba hacer una prueba sin tomar decisiones permanentes.
+
+<ins>**Participación de miembros en AAM**</ins>
+No ha habido polémica.
+
 
 # Acta 19 Febrero 2023
 <ins>**Boicotear el 2 de abril a Autismo España**</ins> por apropiación de lucha
