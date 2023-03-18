@@ -1,5 +1,5 @@
 # Acta 1 Marzo 2023
-<ins>**Ley de discapacidad de octubre 2022 [[Enlace]](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-17105)**</ins>
+**<ins>Ley de discapacidad de octubre 2022</ins>** [[Enlace]](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-17105)
 
 Hay alguien está investigando el nuevo baremo, que entra en vigor el 18 de abril de 2023. Se comenta que puede facilitar el
 reconocimiento de discapacidad y se propone hacer artículos y publicaciones en
@@ -19,6 +19,7 @@ Se propone:
 * **Caso 2**: A. Nuñez Feijoo utilizo autista como insulto y luego se disculpó a 
 asociaciones de adres duplicando el insulto.
 * **Caso 3**: Robo a youtuber autista.
+
 Se propone:
 
 * Un post señalándoles públicamente.
@@ -52,13 +53,13 @@ La idea de tener las actas públicas es la transparencia.
   
 Se deja pendiente para la próxima asamblea, no se ha llegado a ningúna conclusión.
 
-<ins>**Telegram. Miembros inactives.**</ins>
+<ins>**Telegram. Miembros inactives.**</ins>  
 Se habla de como gestionar a la gente que está inactiva por preocupación ante si
 son afines o no. Hay perfiles que estarán inactivos por episodios de burnout,
 depresión, etc y hay que tener cuidado de como hacerlo sin invitar a la gente a
 marcharse.
 
-**Propuestas**
+**Propuestas**:
 
 * Expulsar de los grupos a la gente que no "reaccione" (pulgar arriba, etc) a un
   mensaje y readmitir si dan señales de vida después.
@@ -70,17 +71,17 @@ marcharse.
 asamblea y que eso puede ser saturante.
 
 
-<ins>**Sesiones de cuidados**</ins>
+<ins>**Sesiones de cuidados**</ins>  
 Desde la comisión de cuidados se propone hacer sesiones de cuidados de vez en cuando.
 Poner temas, como estilos de comunicación , conflicto, por discord o dinámicas para favorecer la cohesión
 Se aprueba la idea.
 
-<ins>**Presencialidad de sesiones y asambleas**</ins>
+<ins>**Presencialidad de sesiones y asambleas**</ins> 
 Han habido quejas de que la gente no se avisaba con antelación de la asistencia
 a las asambleas.
 Queda alguien encargade de hacer una encuesta con 2 dias de antelación para saber quien asiste presencial u online.
 
-<ins>**Grupo de Telegram de comisiones**</ins>
+<ins>**Grupo de Telegram de comisiones**</ins>  
 Se propone hacer un grupo de Telegram por temas con todas las comisiones excepto
 de cuidados.
 
@@ -91,7 +92,7 @@ Los bots no funcionan tan bien en los grupos por temas.
 
 Se aprueba hacer una prueba sin tomar decisiones permanentes.
 
-<ins>**Participación de miembros en AAM**</ins>
+<ins>**Participación de miembros en AAM**</ins>  
 No ha habido polémica.
 
 
