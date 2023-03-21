@@ -20,11 +20,7 @@ Para agregar el calendario de la asamblea a tu cuenta de Google puedes ir a [Añ
 * [Link para agregar el calendario a aplicaciones (.ics)](https://calendar.google.com/calendar/ical/asambleaautistamadrid%40gmail.com/public/basic.ics)
 
 # Calendario en imágenes 
-[DESACTUALIZADO, PENDIENTE por cambio de miercoles a domingos, próxima asamblea sigue siendo miercoles]
 * Circulo verde :green_circle: =>  Asambleas generales
 * Circulo naranja :orange_circle: =>  Sesión de terapia grupal/Apoyo mutuo
 <!-- Hecho con https://www.timeanddate.com/calendar/custom.html -->
-![Calendario primer semestre 2023](https://user-images.githubusercontent.com/8699204/216849158-c4612f3a-ad81-41ef-89ce-6481d402f848.png)
-![Calendario segundo semestre 2023](https://user-images.githubusercontent.com/8699204/216849249-2c522990-2754-4c2a-995b-0c5c2846ddf7.png)
-
-
+![Calendario 2023](https://user-images.githubusercontent.com/8699204/226756652-da4f216e-ba98-47c7-a6c3-9b61b2849482.png)
