@@ -12,7 +12,7 @@
 | Galicia | Asamblea Autista Galicia | Pendiente | Pendiente |
 | Asturias | Asamblea Autista Asturias | Pendiente | Pendiente |
 | Castilla y León | Asamblea Autista Castilla y Leon | Pendiente | Pendiente |
-| Sevilla | Asamblea Autista Sevilla | Pendiente | Pendiente |
+
 
 [1]: https://user-images.githubusercontent.com/8699204/216101625-353e2966-b34c-4eb7-a21e-e9f2c08a9075.png
 [2]: https://user-images.githubusercontent.com/8699204/216101552-8867d25b-4008-4cf5-a864-eb5c59958244.png
