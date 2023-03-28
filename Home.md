@@ -45,7 +45,7 @@ Hay muchos niveles de participación y siempre puedes entrar simplemente a mirar
 | Autodiagnóstico <br/> :infinity: :memo: |  ¿**Sospechas que pudieras ser autista**?<br/>&emsp;- ¿Necesitas ayuda para afrontar procesos de (auto)diagnóstico?<br/>&emsp;- ¿Necesitas reafirmación, comprensión o acompañamiento?<br/>&emsp;- ¿Necesitas ayuda para conocer, identificar y analizar tus rasgos autistas? | Pásate por la [**sección de autodiagnóstico**](Recurso%3A-Autodiagnóstico).<br/>Nuestra **comunidad autista** con voluntaries expertes te ayudarán.|
 | Comunidad :earth_africa: |  ¿Quieres participar en nuestra **comunidad autista para autistas**?<br/>&emsp;- ¿Buscas ayuda de cualquier tipo?<br/>&emsp;- ¿Te gustaría hacer <ins>**terapia grupal gratis**</ins>?<br/>&emsp;- ¿No encuentras sitio entre neurotípiques?| Entra en nuestros [grupos de apoyo](https://github.com/AsambleaAutistaMadrid/General/wiki/Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo) de Telegram. |
 | Activismo <br/> :rainbow_flag: :infinity: :sparkles: :fire: :axe: |  ¿Quieres hacer <ins>**activismo autista**</ins>?<br/>¿Quieres colaborar o desarrollar un **proyecto nuevo**?| Pásate por una asamblea general <ins>**sin compromiso**</ins>.<br/>Aqui puedes ver como funcionaría [tu primera asamblea](Interno%3a-Tu-primera-asamblea). |
-| Dudas :question: | :question: ¿No tienes claro como participar o es tienes cualquier duda? | Pásate por el [grupo de bienvenida](https://t.me/asambleautistamadrid).|
+| Dudas :question: | ¿No tienes claro como participar o es tienes cualquier duda? | Pásate por el [grupo de bienvenida](https://t.me/asambleautistamadrid).|
 
 # ¿Que hacemos?
 ¿Para qué sirve una asamblea autista? ¿Qué hacemos? ¿En qué ayudamos?
