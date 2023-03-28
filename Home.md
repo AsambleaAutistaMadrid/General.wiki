@@ -11,10 +11,11 @@
 
 Has llegado a la wiki de la Asamblea autista de Madrid. </br>
 Nuestra asamblea es: 
-- **No mixta** <ins>**solo autistas y en cuestionamiento**</ins> ([<ins>Aclaración</ins>](#solo-autistas))
+- **Por autistas y para autistas** (<ins>**y gente en cuestionamiento**</ins>) ([<ins>Aclaración</ins>](#solo-autistas))
 - Interseccional 
 - LGTBIAQ+ friendly
 - Anticapacitista
+- Autogestionada
 
 Nuestro **objetivo** es luchar por los derechos de les autistas y ser una herramienta en la que pueda apoyarse la gente que lo necesite. 
  
