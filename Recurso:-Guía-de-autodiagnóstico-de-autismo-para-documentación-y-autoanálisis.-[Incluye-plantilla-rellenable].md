@@ -497,7 +497,7 @@ Comúnmente lo que aporta la familia, tutores, orientadores, pediatras, etc.; a 
 * Propagan el odio hacia todo lo que no sea normativo
 
 Si cumplen cualquiera de los puntos anteriores, estate alerta. En un proceso de diagnóstico oficial podrían hacer más mal que bien. Por poner una analogía, es como llevar a un mal testigo a un juicio. Recomiendo que les hagas la entrevista antes de ir a diagnóstico y que incluyas sus aportaciones en la plantilla de rasgos autistas.
-https://github.com/AsambleaAutistaMadrid/General/wiki/Recurso%3A-Gu%C3%ADa-de-autodiagn%C3%B3stico-de-autismo-para-documentaci%C3%B3n-y-autoan%C3%A1lisis.-%5BIncluye-plantilla-rellenable%5D/_edit#como-evaluar-nuestros-rasgos
+
 ## Efectos en la vida diaria [[Ir arriba]][1]
 > Cuanto crees que te afectan no ser alguien normativo en la vida.
 
