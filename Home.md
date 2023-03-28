@@ -24,12 +24,14 @@ Puedes ver aquí [lo que hacemos](#que-hacemos)
 :warning: No somos una **asociación**, es decir, no recibimos subvenciones ni favores del estado, ni por tanto estamos atades a sus requisitos (muchas veces capacitistas), nos autogestionamos libremente.
 
 ## Nuestras redes
-|  Red social | Enlace | Contexto |
+|  Nombre | Enlace | Contexto |
 | ------------------- | -------- | -------- |
 | **Telegram** | ![Telegram logo](https://raw.githubusercontent.com/AsambleaAutistaMadrid/General/4b33c634db67c1b5c14b9425930e6315d897b205/imagen-asamblearia/telegram-logo-circle-32x32.png) [Canal de bienvenida](https://t.me/asambleautistamadrid) | Para participar o comunicarte con nosotres |
 | **Twitter**| ![twitter32](https://user-images.githubusercontent.com/8699204/216101625-353e2966-b34c-4eb7-a21e-e9f2c08a9075.png) [@Asambleautista](https://twitter.com/Asambleautista) | |
 | **Instagram**| ![instagram32](https://user-images.githubusercontent.com/8699204/216101552-8867d25b-4008-4cf5-a864-eb5c59958244.png) [@asambleautista](https://instagram.com/asambleautista). | |
 | **Tiktok**| ![tiktok32](https://user-images.githubusercontent.com/8699204/216102220-559c6748-d858-4b5a-ac0d-2b0fdb75efff.png)[@asambleautista](https://www.tiktok.com/@asambleautista). |  |
+| **Otros colectivos/asambleas** | :link: [Asociaciones amigas](#Recurso%3A-Asociaciones-amigas) | Lista de otras asociaciones disca y asambleas autistas |
+
 
 ## Nota importante para moviles
 Si usas un movil tienes el menú con todos los enlaces de la wiki estructurados en la parte inferior de la página.
