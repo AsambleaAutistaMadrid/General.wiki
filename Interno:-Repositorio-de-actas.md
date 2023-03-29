@@ -1,30 +1,28 @@
 # Acta 19 Marzo 2023
 
-* 1. Falta de claridad en objetivos asamblearios.: 
-Se comenta que existen contradicciones y fallta de objetivos claros en la asamblea:
-* Respecto a construir comunidad. ¿De que manera/tipo construimos esa comunidad? 
-* Sobre las formas de hacer activismo. Definir el tipo de activismo que estamos realizando como asamblea. 
-* Se ve importante definir mejor qué tipo de comunidad/colectivo somos.
+1. <ins>**Falta de claridad en objetivos asamblearios**</ins>
 
-Se propone:
+    Se comenta que existen contradicciones y fallta de objetivos claros en la asamblea:
+    * Respecto a construir comunidad. ¿De que manera/tipo construimos esa comunidad? 
+    * Sobre las formas de hacer activismo. Definir el tipo de activismo que estamos realizando como asamblea. 
+    * Se ve importante definir mejor qué tipo de comunidad/colectivo somos.
 
-* Crear/establecer objetivos/protocolos para futuras asambleas, a corto/largo plazo (por ejem con una hoja de ruta) 
-* Mejorar los puntos que pudieran estar fallando de la organización de la asamblea
-* Replantearse las contradicciones presentadas
-Sin embargo no hay consenso y se debatirá por el grupo de debate hasta que tengamos una propuesta mas concreta y consensuada.
+    Se propone:
 
-* 2. Evento 2 de abril de 2023.
-**Link de la organización del evento: [PEDIR EN COMISION]
+    * Crear/establecer objetivos/protocolos para futuras asambleas, a corto/largo plazo (por ejem con una hoja de ruta) 
+    * Mejorar los puntos que pudieran estar fallando de la organización de la asamblea
+    * Replantearse las contradicciones presentadas
+    Sin embargo no hay consenso y se debatirá por el grupo de debate hasta que tengamos una propuesta mas concreta y consensuada.
 
-Se comentó lo que haremos durante el evento del 2 de abril de 2023. 
+2. <ins>**Evento 2 de abril de 2023**</ins>
 
-* Se propone: Apoyar con materiales. Se pide mayor participación porque se necesitan mas gente para colaborar.
+    **Link de la organización del evento: [PEDIR EN COMISION]
+    Se comentó lo que haremos durante el evento del 2 de abril de 2023. 
+    * Se propone: Apoyar con materiales. Se pide mayor participación porque se necesitan mas gente para colaborar.
 
-* 3. Revisión del calendario de asambleas. Volver a los domingos
-
-Se acuerda volver al domingo tras las conclusiones sacadas de las encuestas por Telegram.
-
-La próxima asamblea se deja en el miercoles 29 justo antes.
+3. <ins>**Revisión del calendario de asambleas. Volver a los domingos**</ins>
+    Se acuerda volver al domingo tras las conclusiones sacadas de las encuestas por Telegram.
+    La próxima asamblea se deja en el miercoles 29 justo antes.
 
 # Acta 1 Marzo 2023
 **<ins>Ley de discapacidad de octubre 2022</ins>** [[Enlace]](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-17105)
