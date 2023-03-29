@@ -1,3 +1,54 @@
+# Acta 29 Marzo 2023
+
+1. <ins>**2 de abril**</ins>
+	
+	Se han hecho bastantes avances y trabajo al respecto. (infografías,
+    organización, ideas, etc) 
+    Se comentan las actividades que se van a realizar el 2 de abril.
+	Se hará:
+	
+	* Una concentración en Cuesta de Moyano a las 12h con un puesto informativo. (Tenemos permiso de concentración)
+	* El taller de "Insubordinando el autismo" a las 16 en la Ferro.
+	* Un directo en instagram a las 17h y posiblemente en tiktok.
+
+	Hemos conseguido el proyector y la mesa plegable y se necesitaría fotocopiar
+	el comunicado, se busca voluntarie. **Faltan tablets** Se necesitaría hacer
+	quizá pegatinas y pensar en como atraer a la gente. Hemos dicho de llevar la
+	pancarta grande de la asamblea tiene que ir a [LUGAR] a recogerlas, se busca
+	voluntarie para recoger las pancartas.
+	
+2. <ins>**Sobre la comunidad autista**</ins>
+    Se comenta que existe un grupo de coordinadora formado por gente de
+    comunidad autista, asambleas autistas y se habla de si mantener la
+    colaboración para el dia del orgullo autista (18 de junio). Hay buena
+    participación pero tampoco se lanzan.
+3. <ins>**Dinámicas de asamblea**</ins>
+    Se habla de:
+	* Dinámicas de toma de decisiones que no se basen exclusivamente en procesos
+	online
+	* Que principalmente se deberían madurar las propuestas e ideas en los
+    grupos  online pequeños y por secciones/comisiones antes de presentarlos en
+    la asamblea. Se considera que es un proceso costoso que puede saturar
+    a la gente y debería cuidarse la manera de hacerlo para cuidar las cucharas
+    y para no saturar la asamblea. 
+	* Anotar las decisiones tomadas online en las actas antes de las asambleas.
+	
+4. <ins>**Decisiones tomadas online previamente**</ins>
+	Sobre el punto de dinámicas de asamblea ha acordado:
+	* Repasar el acta anterior antes de las actas y hacer sesiones para quien lo
+      necesite para ponerse al dia.
+	* Que el objetivo de la asamblea sería luchar contra la misautismia
+      sobretodo mediante la comunidad, haciendo herramientas y también
+      participando en acciones.
+	* Apuntar en los estatutos los objetivos de la asamblea de forma indefinida
+	  puesto que los objetivos específicos se van decidiendo 
+	  en la asamblea según diversos factores: Momento del año, 
+	  disponibilidad de les compas, autocuidados, fuerzas que hay, intereses 
+	  que tengamos, etc. 
+	* Hacer mas guías y protocolos sobre organización y funcionamiento cuando haya
+      cucharas y cuando se vea necesario.
+		
+
 # Acta 19 Marzo 2023
 
 1. <ins>**Falta de claridad en objetivos asamblearios**</ins>
