@@ -27,7 +27,7 @@
 	* Dinámicas de toma de decisiones que no se basen exclusivamente en procesos
 	online
 	* Que principalmente se deberían madurar las propuestas e ideas en los
-    grupos  online pequeños y por secciones/comisiones antes de presentarlos en
+    grupos online o presenciales pequeños o por secciones/comisiones antes de presentarlos en
     la asamblea. Se considera que es un proceso costoso que puede saturar
     a la gente y debería cuidarse la manera de hacerlo para cuidar las cucharas
     y para no saturar la asamblea. 
