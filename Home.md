@@ -1,15 +1,20 @@
+<h1 align="center">
+<img alt="logo-asamblea-autista" src="https://user-images.githubusercontent.com/8699204/228946416-4e37b874-e92d-4480-a749-a91d614b250f.png">
+Asamblea autista de Madrid :rainbow_flag: :infinity: :sparkles:
+</h1>
+
 # Tabla de contenidos
-1. [Bienvenida](#bienvenidabienvenidobienvenide--rainbow_flag-infinity-sparkles)
+1. [Bienvenida](#bienvenidabienvenidobienvenide)
 1. [¿Como participar?](#Como-participar)
 1. [¿Que hacemos?](#que-hacemos)
     * [Grupos](#Grupos)
     * [Actividades](#Actividades)
 1. [Sobre la wiki](#Sobre-la-wiki)
 1. [Sobre las reuniones](#Sobre-las-reuniones)
+ 
+---
 
-# ¡Bienvenida/Bienvenido/Bienvenide!  :rainbow_flag: :infinity: :sparkles:
-
-Has llegado a la wiki de la Asamblea autista de Madrid. </br>
+# ¡Bienvenida/Bienvenido/Bienvenide!  
 Nuestra asamblea es: 
 - **Por autistas y para autistas** (<ins>**y gente en cuestionamiento**</ins>) ([<ins>Aclaración</ins>](#solo-autistas))
 - Interseccional 
@@ -23,6 +28,8 @@ Para ello estamos intentando pensar en nuestra problemática y crear **herramien
 Puedes ver aquí [lo que hacemos](#que-hacemos)
 
 :warning: No somos una **asociación**, es decir, no recibimos subvenciones ni favores del estado, ni por tanto estamos atades a sus requisitos (muchas veces capacitistas), nos autogestionamos libremente.
+
+---
 
 ## Nuestras redes
 |  Nombre | Enlace | Contexto |
