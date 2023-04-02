@@ -38,7 +38,7 @@ Puedes ver aquí [lo que hacemos](#que-hacemos)
 | **Twitter**| ![twitter32](https://user-images.githubusercontent.com/8699204/216101625-353e2966-b34c-4eb7-a21e-e9f2c08a9075.png) [@Asambleautista](https://twitter.com/Asambleautista) | |
 | **Instagram**| ![instagram32](https://user-images.githubusercontent.com/8699204/216101552-8867d25b-4008-4cf5-a864-eb5c59958244.png) [@asambleautista](https://instagram.com/asambleautista). | |
 | **Tiktok**| ![tiktok32](https://user-images.githubusercontent.com/8699204/216102220-559c6748-d858-4b5a-ac0d-2b0fdb75efff.png)[@asambleautista](https://www.tiktok.com/@asambleautista). |  |
-| **Otros colectivos/asambleas** | :link: [Asociaciones amigas](#Recurso%3A-Asociaciones-amigas) | Lista de otras asociaciones disca y asambleas autistas |
+| **Otros colectivos/asambleas** | :link: [Asociaciones amigas](Recurso%3A-Asociaciones-amigas) | Lista de otras asociaciones disca y asambleas autistas |
 
 
 ## Nota importante para moviles
