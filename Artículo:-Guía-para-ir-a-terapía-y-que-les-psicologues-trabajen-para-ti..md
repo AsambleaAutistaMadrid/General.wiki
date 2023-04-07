@@ -1,4 +1,5 @@
-Lo establecido como socialmente correcto es que si tenemos un problema que pensamos que puede requerir apoyo psicológico:
+# Presentación
+Lo establecido como socialmente correcto es que si en algún momento queremos acudir a une psicologue, psiquiatra, etc es que:
 
 1. Vayamos a alguien que esté especializado en el tema 
 2. Tengamos varias sesiones para ver si conectamos con elle y finalmente veamos si nos viene bien ese terapeuta. 
@@ -12,4 +13,5 @@ Esto es problemático puesto que es bien sabido que no suele ser el caso y que e
 * "Tu familia considera que eres normal, por lo tanto no creo que seas neurodivergente", cuando se ponen a las familias de por medio pueden acabar negando nuestra realidad puesto que buscan la manera de evitar diagnósticarnos como neurodivergentes. Tambien puede ser para manipularnos para que sigamos su terapia "mágica" que te acabará llevando a la ruina mental probablemente.
 * "Eres une vague, no es bueno que estés de noche haciendo cosas, normal que el mundo esté en contra tuya si tu estás contra el mundo, eres pesade/cansine/etc", pueden juzgarnos, insultarnos si tenemos disfuncionalidad ejecutiva o simplemente por funcionar de la forma a la que que tu mente neurodivergente le va bien.
 
-Por lo tanto una serie de preguntas o exigencias
+# Preguntas y exigencias relevantes 
+
