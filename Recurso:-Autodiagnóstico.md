@@ -35,7 +35,7 @@ Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de r
 | :watch: **Duración**| Alrededor de dos horas. |
 | :classical_building: **Asistentes** | Se permiten oyentes y preguntas del público, excepto si pide hacerla en privado. |
 | :calendar: **Fechas**| Se publican en el [calendario google de la asamblea](Interno%3A-Calendario-asambleas-y-terapia). |
-| :outbox_tray: **Pedir sesiones**| [Rellena este formulario](https://forms.gle/mFDyKPA2FT4CY1898). Es para organizar las sesiones y pedir las adaptaciones necesarias. <br/> Se organizan cuando les voluntaries tienen disponibilidad horaria y cucharas :spoon: . |
+| :outbox_tray: **Pedir sesiones**| Hay que rellenar [este formulario](https://forms.gle/mFDyKPA2FT4CY1898).<br/> Es para organizar las sesiones y pedir las adaptaciones necesarias.<br/>Se organizan cuando les voluntaries tienen disponibilidad horaria y cucharas :spoon:. |
 
 ## Preparar antes de la sesión
 
