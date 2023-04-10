@@ -15,11 +15,11 @@ Para entrar solo es **necesario** tener una **sospecha de ser autista** y/o quer
 
 # Recursos de autodiagnóstico
 * :book: [Guía de autodiagnóstico de autismo para documentación y autoanálisis](Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable]). 
-    Este documento es una herramienta escrita por la Asamblea Autista de Madrid para el autoconocimiento y la recopilación de todos los rasgos "divergentes" o "autistas". 
+    Este documento es una herramienta escrita por la Asamblea Autista de Madrid para **facilitar el autoconocimiento** y la **recopilación de todos los rasgos** "divergentes" o "autistas". 
     - Permite adueñarse de la propia experiencia autista y evita depender de las conclusiones de profesionales probablemente neurotípiques.
-    - Permite facilitar mucho los diagnósticos "oficiales".
+    - Facilita mucho los diagnósticos "oficiales".
     - Ayuda a no tener que explicar y recopilar mentalmente todos los rasgos autistas y puede usarse incluso de "diario autista".
-    * Tiene unas plantillas rellenables al final para escribir todos tus rasgos autistas.
+    * Tiene una **plantilla rellenable** al final para que recopiles todos tus rasgos autistas.
 * :link: [Articulo de la asamblea sobre crisis autistas](Recurso%3A-Referencia-sobre-crisis-autistas-y-como-ayudar)
 * :ballot_box_with_check: [Diversos tests sobre autismo](https://embrace-autism.com/autism-tests/)
 * :person_curly_hair: [Podcast en primera persona de experiencias de mujeres autistas adultas en castellano](https://www.rtve.es/play/audios/soy-mujer-soy-autista/):  
