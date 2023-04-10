@@ -38,6 +38,7 @@ Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de r
 | :outbox_tray: **Pedir sesiones**| [Rellena este formulario](https://forms.gle/mFDyKPA2FT4CY1898). Es para organizar las sesiones y pedir las adaptaciones necesarias. Se organizan cuando les voluntaries tienen disponibilidad horaria y cucharas :spoon: . |
 
 ## Preparar antes de la sesión
+
 :memo: Trae las siguientes **preguntas respondidas** y a ser posible redactadas en un documento digital antes de la sesión:
 1. ¿En qué punto de identificación como autista estás? Siendo estos:
     1. :red_circle: Me noto que soy diferente al resto pero no entiendo que pasa
@@ -47,6 +48,9 @@ Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de r
     1. :infinity: No tengo absolutamente ninguna duda y he eliminado el síndrome del impostor.
 1. ¿De que me gustaría hablar en la sesión? (Dudas sobre rasgos y cosas autistas)
 1. ¿Cuales son tus mayores bloqueos para poder autodiagnosticarte como autista?
+
+:heavy_plus_sign: **(Opcional)** Llevar rellena la plantilla de autodiagnóstico adjunta a la guía de autodiagnóstico.
+
 
 ## Dinámicas de apoyo al autodiagnóstico
 Los diferentes modos que podemos utilizar en las sesiones de apoyo al autodiagnóstico pueden variar según el caso:
