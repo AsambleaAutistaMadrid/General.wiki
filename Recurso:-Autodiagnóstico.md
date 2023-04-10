@@ -31,11 +31,11 @@ Sentirse identificade con muchos de los aspectos que narran puede ser muy revela
 Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de rasgos autistas, experiencias y preparamos para diagnóstico oficial. 
 | Dato | Descripción |
 | ---- | ----------- |
-| :reunion: **Lugar** | Se realizan por nuestra [sala de videollamada permanente](https://meet.jit.si/Asamblea_Autista) en Jitsi. En algunos casos se harán presencialmente pero serán excepcionales. |
+| :reunion: **Lugar** | Se realizan por nuestra [sala de videollamada permanente](https://meet.jit.si/Asamblea_Autista) en Jitsi. <br/> En algunos casos se harán presencialmente pero serán excepcionales. |
 | :watch: **Duración**| Alrededor de dos horas. |
-| :classical_building: **Asistentes** | Si no es inconveniente, se hacen de **forma pública**, es decir se permiten oyentes y preguntas.|
+| :classical_building: **Asistentes** | Se permiten oyentes y preguntas del público, excepto si pide hacerla en privado. |
 | :calendar: **Fechas**| Se publican en el [calendario google de la asamblea](Interno%3A-Calendario-asambleas-y-terapia). |
-| :outbox_tray: **Pedir sesiones**| [Rellena este formulario](https://forms.gle/mFDyKPA2FT4CY1898). Es para organizar las sesiones y pedir las adaptaciones necesarias. Se organizan cuando les voluntaries tienen disponibilidad horaria y cucharas :spoon: . |
+| :outbox_tray: **Pedir sesiones**| [Rellena este formulario](https://forms.gle/mFDyKPA2FT4CY1898). Es para organizar las sesiones y pedir las adaptaciones necesarias. <br/> Se organizan cuando les voluntaries tienen disponibilidad horaria y cucharas :spoon: . |
 
 ## Preparar antes de la sesión
 
