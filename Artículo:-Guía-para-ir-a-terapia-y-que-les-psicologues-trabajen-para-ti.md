@@ -1,4 +1,4 @@
-# Presentación
+# Sobre ir a terapia
 Lo socialmente aceptado cuando queremos acudir a une psicologue, psiquiatra, etc es que:
 
 1. Vayamos a alguien que esté especializado en el tema.
