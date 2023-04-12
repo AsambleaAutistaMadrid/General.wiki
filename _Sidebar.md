@@ -8,7 +8,7 @@
     * [Psicologues recomendades](./Recurso%3A-Psicologues-recomendades)
     * [Asociaciones amigas](./Recurso%3A-Asociaciones-amigas)
 * # [Artículos](Índice%3A-Artículos)
-    * [**Antipsiquiatria** y autogestión de la neurodiversidad.](./Articulo%3A-Antipsiquiatria-y-autogestión-de-la-neurodiversidad.)
+    * [**Antipsiquiatria** y autogestión de la neurodiversidad](./Articulo%3A-Antipsiquiatria-y-autogestión-de-la-neurodiversidad)
     * [El **autismo explicado** [Teoría del mundo intenso]](./Articulo%3A-El-autismo-explicado-[Teoría-del-mundo-intenso])
     * [Mistificación de la experiencia en **psiquiatría**](./Articulo%3A-Mistificación-de-la-experiencia-en-psiquiatría)
     * [Productos culturales hechos por autistas](./Articulo%3A-Productos-culturales-hechos-por-autistas)
