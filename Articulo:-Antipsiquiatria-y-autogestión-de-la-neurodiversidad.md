@@ -1,3 +1,27 @@
+# Tabla de contenidos
+* [Demencia social](#Demencia-social)
+* [Dogmas](#Dogmas)
+        * [Beneficio económico en la toma de decisiones](#Beneficio-económico-en-la-toma-de-decisiones)
+        * [Libertad individual](#Libertad-individual)
+        * [Alienación autoritaria](#Alienación-autoritaria)
+        * [La creencia en la autoridad](#La-creencia-en-la-autoridad)
+* [Mecanismos de adaptación a la alienación social](#Mecanismos-de-adaptación-a-la-alienación-social)
+        * [Racionalizaciones irracionales](#Racionalizaciones-irracionales)
+        * [Negación de las persecuciones reales. La paranoia.](#Negación-de-las-persecuciones-reales.-La-paranoia.)
+        * [Busqueda de chivos expiatorios ](#Busqueda-de-chivos-expiatorios)
+        * [La ilusión de alternativas](#La-ilusión-de-alternativas)
+        * [La conformidad automática](#La-conformidad-automática)
+        * [Conclusión sobre los mecanismos de la alienación](#Conclusión-sobre-los-mecanismos-de-la-alienación)
+* [Bases de la psiquiatría y psicología. Lo patológico.](#Bases-de-la-psiquiatría-y-psicología.-Lo-patológico.)
+        * [El sistema cientifico al servicio de mercado](#El-sistema-cientifico-al-servicio-de-mercado)
+        * [Patologizar la diferencia](#Patologizar-la-diferencia)
+        * [Ejemplos de patologización](#Ejemplos-de-patologización)
+                * [Ejemplo con el veganismo](#Ejemplo-con-el-veganismo)
+                * [Ejemplo con el autismo](#Ejemplo-con-el-autismo)
+        * [Crítica a la antipsiquiatría](#Crítica-a-la-antipsiquiatría)
+* [Construir desde lo neurodiverso](#Construir-desde-lo-neurodiverso)
+* [Notas finales](#Notas-finales)
+
 # Presentación
 La antipsiquiatría es un término acuñado por David Cooper en los años 60 para describir los movimientos que surgían en contra las instituciones psiquiátricas, y al mismo tiempo, utilizado para crear un marco teórico crítico con la psiquiatría.
 	
