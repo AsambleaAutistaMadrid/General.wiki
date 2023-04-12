@@ -98,7 +98,7 @@ Andrea Gil (nutricionista): "Las principales opciones alimentarias que son susce
 “Es un trastorno poco conocido. Comienza como un inocente intento por mejorar la calidad de la alimentación, pero con el tiempo aparecen las obsesiones sobre qué se debe comer y qué está totalmente prohibido“, explica Juana Poulisis, psiquiatra y autora del libro Los nuevos trastornos alimentarios.
 “Tenemos un montón de pacientes que vienen con la idea de que son veganas o vegetarianas, pero te vas dando cuenta de que es más un trastorno alimentario encubierto que una filosofía de vida por la poca flexibilidad que tienen” Fundación La Casita
 
-## Ejemplo con el veganismo
+### Ejemplo con el veganismo
 De esta forma, quedan las personas veganas/vegetarianas patologizadas como padecientes de un tipo de TCA (trastorno de conducta alimentaria), con las razones de que son poco asertivas (que es la forma refinada de catalogar de síntoma a aquellas personas con convicciones éticas y que se atrevan a defenderlas), poco empáticas (por no inclinarse y ceder ante opiniones normativas, molestando al resto de la sociedad), perfeccionismo y obsesión (por no querer matar a ningún animal ni contruibuir económicamente a ello) e hipermoralidad (pues lo habitual en la población general es el egoísmo). Es decir, se toma como referencia de verdad aquello que mayoritariamente piensa o hace la sociedad, mientras que el resto de comportamientos y acciones han de ser patologizados y tratados. Convirtiéndose así, la supuesta ciencia psiquiátrica, en herramienta de control social, de homogeneización forzada del pensamiento y de estigmatización a quienes no proceden a ello con el agravante de estar erigida como autoridad del conocimiento humano.
 
 ### Ejemplo con el autismo
