@@ -12,6 +12,7 @@ Esto es problemático puesto que es bien sabido que no suele ser el caso y que e
 * "¿Te parece si hacemos **ABA** o una terapia conductual similar?" Muchos creen que necesitamos un arreglo de forma conductual suprimiendo nuestros impulsos y rasgos neurodivergentes lo cual es tremendamente violento.
 * "No creo que seas neurodivergente porque tienes amigos, trabajo y tu familia dice que eres normal", usan sus prejuicios sobre nosotres y aparte utilizan a la familia como instrumento para invalidarnos a pesar de que las familias son parte del sistema opresivo edadista. Tambien puede ser para manipularnos para que sigamos su terapia "mágica" que te acabará llevando a la ruina mental probablemente.
 * "Eres une vague, no es bueno que estés de noche haciendo cosas, normal que el mundo esté en contra tuya si tu estás contra el mundo, eres pesade/cansine/etc", pueden juzgarnos, insultarnos si tenemos disfuncionalidad ejecutiva o simplemente por funcionar de la forma a la que que tu mente neurodivergente le va bien.
+* Haz "inserte terapia random que le recetan a todo el mundo sin apenas escucharle". Ejemplos: mindfullness, deporte, etc.
 
 # Pon límites
 Límites que puedes poner y que sacarlos pueden revelar muy rápidamente si los terapeutas están de tu parte o no:
