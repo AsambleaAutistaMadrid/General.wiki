@@ -365,6 +365,7 @@ Aspectos que me parecen disidentes:
 -   No ser individualista, pensar en el bien común y buscar la justicia
 -   No ser cisgénero o no asumir como natural el género impuesto
 -   Formar parte del colectivo LGTBIAQ+
+-   Tener una relación poco normativa con la sexualidad.
 -   No ser una persona religiosa o ser antirreligiosa. También tener una religión o modelo de creencias alternativa a tu medida. (Paganismo, etc.)
 -   Estar en contra de la monogamia o no entenderla como algo natural
 -   Ser vegane
