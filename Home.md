@@ -44,6 +44,10 @@ Puedes ver aquí [lo que hacemos](#que-hacemos)
 ## Nota importante para moviles
 Si usas un movil tienes el menú con todos los enlaces de la wiki estructurados en la parte inferior de la página.
 
+## Sobre la wiki
+Hemos pensado que una wiki era una de las formas más accesibles de facilitar un montón de información para autistas hecha por autistas, puesto que estamos trabajando por crear recursos y documentación. Si quieres conocer nuestra realidad o conseguir maneras de poder sobrellevar la experiencia autista en un mundo neurotípico creemos que merece la pena que te des un tour por los [**artículos**](Índice%3A-Artículos) y los  [**recursos**](Índice%3A-Recursos) de la wiki.
+
+
 # ¿Como participar?
 Hay muchos niveles de participación y siempre puedes entrar simplemente a mirar y luego tomar iniciativa cuando quieras.
 | Palabra clave |  Tipo de participación | Acciones | 
@@ -74,14 +78,6 @@ Nuestro [mapa de grupos de Telegram](Interno%3A-mapa-de-grupos-de-Telegram)
 1. :crossed_swords: **Organizar jornadas de protesta** y reivindicación ante la misautismia siempre que lo veamos necesario, sean actos online, presenciales, denuncias, en casos concretos o en general. En definitiva, autodefensa autista.
 1. :rainbow_flag:  Estamos intentando sacar **artículos** de activismo autista como: pegatinas, banderas, fanzines, chapas, etc. para compartir con la comunidad.
 1. :loudspeaker: **Servir como plataforma** abierta para llevar a cabo cualquier **propuesta de activismo** autista, de forma que dicha propuesta pueda contar con recursos y con compas autistas dispuestes a ayudar.
-
-## Sobre la wiki
-Hemos pensado que una wiki era una de las formas más accesibles de facilitar un montón de información para autistas hecha por autistas, puesto que estamos trabajando por crear recursos y documentación. Si quieres conocer nuestra realidad o conseguir maneras de poder sobrellevar la experiencia autista en un mundo neurotípico creemos que merece la pena que te des un tour por los [**artículos**](Índice%3A-Artículos) y los  [**recursos**](Índice%3A-Recursos) de la wiki.
-
-## Sobre las reuniones
-- **Reuniones presenciales**: en CSOA La ferroviaria [Twitter](https://twitter.com/LaFerroviaria_)  
-`Metro Delicias. Pl. Luca de Tena, 7, 28045 Madrid` => [Enlace en Google Maps](https://goo.gl/maps/DXqmqk9kvGT4Fpaq8)
-- **Reuniones online**: Usamos [JITSI](https://meet.jit.si/Asamblea_Autista) (Servicio de reuniones por videollamada de software libre). No es necesario tener una cuenta ni usar una dirección de correo, y es bastante accesible.
 
 ![image](https://user-images.githubusercontent.com/108836642/187464496-2134d82d-ea7c-4679-be6e-1dc4f8cd4d33.png)
 
