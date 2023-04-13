@@ -4,7 +4,8 @@
 | El último domingo de cada mes (o penúltimo si coincidiera con asamblea) [:calendar: Enlace al calendario](Interno%3A-Calendario-asambleas-y-terapia#calendar-enlace-al-calendario-p%C3%BAblico-de-la-asamblea) | Generalmente son [presenciales y online](#Lugares-de-reunión) generalmente salvo que se de aviso por Telegram de lo contrario. | Terapia de grupo gratis para compartir experiencias, preocupaciones, etc. Cualquier autista puede acudir. 
 
 # Lugares de reunión
-- :house: **Presenciales**: Se celebran en ![logo de twitter][2] [CSOA La ferroviaria](https://twitter.com/LaFerroviaria_) `Metro Delicias. Pl. Luca de Tena, 7, 28045 Madrid` [[Google Maps]](https://goo.gl/maps/DXqmqk9kvGT4Fpaq8)
+- :house: **Presenciales**: Se celebran en CSOA La ferroviaria `Metro Delicias. Pl. Luca de Tena, 7, 28045 Madrid` [[Google Maps]](https://goo.gl/maps/DXqmqk9kvGT4Fpaq8)
+    * ![logo de twitter][2][@LaFerroviaria_](https://twitter.com/LaFerroviaria_)
 - :earth_africa: **Por internet**: Usamos [JITSI](https://meet.jit.si/Asamblea_Autista) (Servicio de reuniones por videollamada de software libre). No es necesario tener una cuenta ni usar una dirección de correo.
 
 # Enlaces
