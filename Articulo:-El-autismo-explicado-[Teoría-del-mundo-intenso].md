@@ -1,4 +1,5 @@
-En primer lugar decir que el autismo es muy complejo, se cree que hay una variedad de entre 600 y 1.200 genes diferentes en una persona autista, y estamos muy lejos de conocerlos a fondo por lo que todo lo que se diga es teorizar.  
+# Presentación
+El autismo es muy complejo, se cree que hay una variedad de entre 600 y 1.200 genes diferentes en una persona autista, y estamos muy lejos de conocerlos a fondo por lo que todo lo que se diga es teorizar.  
 
 <p align="center">
     <img alt="Meme de cerebro iluminado" src="https://github.com/AsambleaAutistaMadrid/General/raw/main/imagenes/teoria-del-mundo-intenso/pp%2C504x498-pad%2C600x600%2Cf8f8f8.jpg"> 
@@ -6,6 +7,7 @@ En primer lugar decir que el autismo es muy complejo, se cree que hay una varied
 
 Sin embargo, sí que se conocen procesos clave que pueden explicar muchos de los rasgos autistas y permiten hacer hipótesis con sentido sobre las interacciones que pueden estar sucediendo en un cerebro autista.
 
+# Teoría del mundo intenso
 Empezando por lo básico, tenemos a las neuronas y a la glía. Las neuronas tienes 3 partes básicas:\
 - Citoplasma o cuerpo.
 - Axón: una única prolongación larga.
@@ -72,8 +74,10 @@ Este tipo de teoría sobre interneuronas y su relación con las neuronas piramid
 Mientras que en el caso de la esquizofrenia lo que parece que se altera según los estudios es la producción de neurotransmisores (GABA) y receptores ya en fases más avanzadas de la vida.
 También se han demostrado diferencias en cuanto a los canales iónicos que regulan el impulso nervioso, sumado a la diferente migración, poda, diferente glía e interneuronas tenemos un cerebro neurodivergente (autista).
 
+# Crítica a otras teorías
 Otras hipótesis hablan de malfuncionamiento de los núcleos basales y/o del lóbulo frontal, pero esto puede explicarse fácilmente con lo anteriormente dicho, ya que en estas estructuras también sucede todo lo anteriormente mencionado. Estas hipótesis son de hecho sesgadas y capacitistas, ya que se basan en aquello que encuentran más patólogico en autistas; quién ve más patológico la disfunción ejecutiva habla de que malfunciona el lóbulo frontal, quién hace lo propio con la descoordinación motora y dificultad para el habla, lo achaca al malfuncionamiento de los núcleos basales, olvidándose de todo lo demás. El espectro tan amplio del autismo, y los rasgos evidentes que existen ajenos a estas estructuras, hacen que estas hipótesis carezcan de valor y deban quedar atrás. En cambio, la teoría del mundo intenso abarca todo el funcionamiento neuronal y con ello se puede encontrar explicación a todos los rasgos.
 
 Estas hipótesis son simplistas y similares a otras que suelen hacerse en psiquiatría, como la de que la depresión es una falta de serotonina, y todas aquellas hipótesis que hablaban de desequilibrios neuroquímicos que generaban enfermedades mentales y nunca fueron demostradas. Incluso la enfermedad de Parkinson que es la que más se asemeja a este tipo de hipótesis, luego en realidad es más compleja, intervienen varias estructuras cerebrales y neurotransmisores y el aporte del neurotransmisor que falta (dopamina) no siempre es eficaz. De este modo, nuestra recomendación es buscar la verdad en hipótesis que abarquen toda la complejidad que supone el autismo, y no en hipótesis simplistas impulsadas por la inmediatez y necesidad de fabricación de fármacos de las industrias farmacéuticas.
 
+# Conclusión
 En resumen, la teoría o hipótesis del mundo intenso, la cual hemos expuesto aquí, además de suponer una mayor complejidad y abarcar todo el sistema nervioso, concuerda con los estudios ciéntificos que se han hecho, y no hay ningún estudio que la desmienta. Esperamos que os haya gustado.
