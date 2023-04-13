@@ -3,10 +3,10 @@
 1. [Sobre Hans Asperger](#Sobre-Hans-Asperger)
 	1. [Posicionamiento político de Hans Asperger (según el libro de Herwig Czech)](#Posicionamiento-político-de-Hans-Asperger-según-el-libro-de-Herwig-Czech)
 		1. [Formas en las que Hans Asperger intentó lavar su imágen personal](#Formas-en-las-que-Hans-Asperger-intentó-lavar-su-imágen-personal)
-1. [Sobre sus terapias conductistas (ABA o similar)](#Sobre-sus-terapias-conductistas-ABA-o-similar)
-	1. [Lo que pasaba si el ABA "funcionaba"](#Lo-que-pasaba-si-el-ABA-funcionaba)
-	1. [Lo que pasaba si el ABA no "funcionaba"](#Lo-que-pasaba-si-el-ABA-no-funcionaba)
-	1. [¿Asperger o autista?](#Asperger-o-autista)
+    1. [Sobre sus terapias conductistas (ABA o similar)](#Sobre-sus-terapias-conductistas-ABA-o-similar)
+	    1. [Lo que pasaba si el ABA "funcionaba"](#Lo-que-pasaba-si-el-ABA-funcionaba)
+	    1. [Lo que pasaba si el ABA no "funcionaba"](#Lo-que-pasaba-si-el-ABA-no-funcionaba)
+	    1. [¿Asperger o autista?](#Asperger-o-autista)
 1. [La problemática del diagnóstico de "Síndrome de Asperger" en la actualidad](#La-problemática-del-diagnóstico-de-Síndrome-de-Asperger-en-la-actualidad)
 	1. [Supremacía Asperger](#Supremacía-Asperger)
 	1. [¿Hay algún motivo a favor de utilizar Síndrome de Asperger en algún contexto?](#¿Hay-algún-motivo-a-favor-de-utilizar-síndrome-de-asperger-en-algún-contexto?)
@@ -43,14 +43,14 @@ Este constructo barato de "Hans Asperger héroe antinazi" tiene dos enclenques p
 
 * **"Salvó" a muches niñes de la eugenesia racial**: Aquí la cosa se vuelve turbia, porque efectivamente **separó a las personas neurodiversas entre productivas e improductivas**. En un contexto de escasez de mano de obra, su diagnóstico distinguía entre le niñe que se podía recuperar como obrere para el Tercer Reich y le niñe que era enviade al sanatorio/orfanato. Su unidad trabajaba tanto con niñes con gran dependencia cuyas características se evidenciaban nada más nacer como con niñes que enviaban desde las escuelas o las familias porque les calificaban como conflictives, maleducades, violentes, ensimismades, extremadamente reservades, etc. Llegó a tratar a una adolescente judía a la que calificó de "paranoica" porque estaba obsesionada con la persecución de sus familiares. 
 
-# Sobre sus terapias conductistas (ABA o similar)
-## Lo que pasaba si el ABA "funcionaba"
+## Sobre sus terapias conductistas (ABA o similar)
+### Lo que pasaba si el ABA "funcionaba"
 La "contribución" de Hans Asperger se limitaba a realizar una serie de **terapias que hoy llamaríamos de conversión ABA** para que les niñes fuesen **educables, maleables, obedientes**, se comunicasen de forma verbal y fuesen independientes a la hora de gestionar su propia higiene y realizar sus propias tareas rutinarias para así poder ser empleables. Evidentemente, se enorgullecía y presentaba como casos de éxito aquelles niñes que llegaban a su unidad sin expresión verbal, con una interacción social muy limitada y sin destacar en la escuela, y pasado un tiempo empezaban a desarrollar sus habilidades verbales, sociales y de aprendizaje, lectura y atención, sobre todo aquellos que, acorde a las notas de Hans Asperger presentaban "rasgos valiosos", por ejemplo, una gran facilidad para resolver problemas matemáticos, incluso aquellos avanzados para su edad. Su terapia, por tanto, se centraba en dar pautas a estes niñes que calificaba de **"alto funcionamiento"** para que "compensasen su falta de adaptación intuitiva social mediante su intelecto". Es decir, condicionaba el "valor social" y el "pronóstico positivo" de les niñes a su consecución de un enmascaramiento/"masking" suficientemente bueno. A eses niñes se les devolvía a su familia, a su colegio. 
 
-## Lo que pasaba si el ABA no "funcionaba"
+### Lo que pasaba si el ABA no "funcionaba"
 La gran pregunta que surge es qué pasaba con les niñes que no conseguían esta "adaptación" y ese "progreso" o que, directamente, eran descartados de ser tratados por sus características. Hans Asperger enviaba a estes niñes a las instituciones correspondientes. En algunos casos eran **orfanatos clásicos donde sufrían desnutrición, maltrato y abusos sexuales**. En otros casos, **se les esterilizaba, medicaba, encerraba y se les sometía a todo tipo de violencias y torturas psiquiátricas institucionales**. Y el peor de los casos era cuando se les enviaba a centros en los que se practicaba la **eugenesia racial**, y se encontraban como destino la "eutanasia".
 
-## ¿Asperger o autista?
+### ¿Asperger o autista?
 Cabe destacar que Hans Asperger utilizaba el diagnóstico "autístico" aplicado a muchos de les niñes que trataba. A dicho diagnóstico le añadía valoraciones relacionadas con las capacidades intelectuales del individuo, fuesen, según sus propias palabras, "muy limitadas" o "excepcionales". Fue después cuando se empezó a diagnosticar como "autistas" a las personas que Hans Asperger hubiese enviado a la muerte y como "síndrome de Asperger" a las personas que Hans hubiese "salvado".
 
 # La problemática del diagnóstico de "Síndrome de Asperger" en la actualidad
