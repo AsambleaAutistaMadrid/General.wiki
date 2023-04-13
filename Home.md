@@ -91,4 +91,5 @@ Tenemos una barra  con todos los enlaces de la wiki estructurados por categoría
 Aparte puedes darle a "pages" para encontrar todas las páginas y tiene un buscador de texto.
 
 ## ¿Por qué usar una wiki?
-Hemos pensado que una wiki era una de las formas más accesibles de facilitar un montón de información para autistas hecha por autistas, puesto que estamos trabajando por crear recursos y documentación. Si quieres conocer nuestra realidad o conseguir maneras de poder sobrellevar la experiencia autista en un mundo neurotípico creemos que merece la pena que te des un tour por los [**artículos**](Índice%3A-Artículos) y los  [**recursos**](Índice%3A-Recursos) de la wiki.
+Hemos pensado que una wiki era una de las formas más accesibles para lectores y editores de distribuir un montón de información para autistas hecha por autistas, puesto que estamos trabajando por crear recursos y documentación. Si quieres conocer nuestra realidad o conseguir maneras de poder sobrellevar la experiencia autista en un mundo neurotípico creemos que merece la pena que te des un tour por los [**artículos**](Índice%3A-Artículos) y los  [**recursos**](Índice%3A-Recursos) de la wiki.
+Conocemos los límites que tiene este formato de web y estamos trabajando en maneras de que sea mas fácil de leer y de escribir contenido.
