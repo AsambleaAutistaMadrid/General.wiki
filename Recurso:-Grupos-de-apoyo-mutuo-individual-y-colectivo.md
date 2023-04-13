@@ -1,6 +1,11 @@
 # Sesiónes de terapia/tertulia grupal
-El último domingo de cada mes ([ver calendario](Interno%3A-Calendario-asambleas-y-terapia#calendar-enlace-al-calendario-p%C3%BAblico-de-la-asamblea)) tendremos una terapia de grupo para compartir experiencias, preocupaciones, etc.
-Cualquier autista puede acudir.
+| Fecha | Lugar | Descripción |
+| ----- | ----- | ---------- |
+| El último domingo de cada mes (o penúltimo si coincidiera con asamblea) [:calendar: Enlace al calendario](Interno%3A-Calendario-asambleas-y-terapia#calendar-enlace-al-calendario-p%C3%BAblico-de-la-asamblea) | Generalmente son [presenciales y online](#Lugares-de-reunión) generalmente salvo que se de aviso por Telegram de lo contrario. | Terapia de grupo gratis para compartir experiencias, preocupaciones, etc. Cualquier autista puede acudir. 
+
+# Lugares de reunión
+- **Presenciales**: Se celebran en ![logo de twitter][2] [CSOA La ferroviaria](https://twitter.com/LaFerroviaria_) `Metro Delicias. Pl. Luca de Tena, 7, 28045 Madrid` [[Google Maps]](https://goo.gl/maps/DXqmqk9kvGT4Fpaq8)
+- **Por internet**: Usamos [JITSI](https://meet.jit.si/Asamblea_Autista) (Servicio de reuniones por videollamada de software libre). No es necesario tener una cuenta ni usar una dirección de correo.
 
 # Enlaces
 | Propósito del grupo  | Enlace | Descripción |
@@ -10,3 +15,4 @@ Cualquier autista puede acudir.
 | Asesoramiento de búsqueda de empleo | ![Logo de Telegram][1] [[Enlace a Telegram]](https://t.me/+TrNj7d1ZXlVlMzdk) | Para autistas que necesiten ayuda para rellenar el **currículum** y con **entrevistas de trabajo**.|
 
 [1]: https://raw.githubusercontent.com/AsambleaAutistaMadrid/General/4b33c634db67c1b5c14b9425930e6315d897b205/imagen-asamblearia/telegram-logo-circle-32x32.png
+[2]: https://user-images.githubusercontent.com/8699204/216101625-353e2966-b34c-4eb7-a21e-e9f2c08a9075.png
