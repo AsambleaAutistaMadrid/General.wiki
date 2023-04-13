@@ -4,7 +4,13 @@
 2. Por el grupo de bienvenida ofrecemos una bienvenida personalizada:
     * Te explicaremos lo necesario para tu primera asamblea.
     * Respondemos a tus dudas 
-3. Si quieres venir, primero puedes revisar :calendar: [el calendario](Interno%3A-Calendario-asambleas-y-terapia). Generalmente habrá algún mensaje recordatorio para avisar de cuando es la próxima asamblea.
+3. Si quieres asistir a una asamblea, primero puedes revisar :calendar: [el calendario](Interno%3A-Calendario-asambleas-y-terapia). Generalmente habrá algún mensaje recordatorio para avisar de cuando es la próxima asamblea.
+
+### Sobre las reuniones
+Las asambleas son tanto presenciales como online generalmente salvo que se de aviso por Telegram:
+- **Reuniones presenciales**: en CSOA La ferroviaria [Twitter](https://twitter.com/LaFerroviaria_)  
+`Metro Delicias. Pl. Luca de Tena, 7, 28045 Madrid` => [Enlace en Google Maps](https://goo.gl/maps/DXqmqk9kvGT4Fpaq8)
+- **Reuniones online**: Usamos [JITSI](https://meet.jit.si/Asamblea_Autista) (Servicio de reuniones por videollamada de software libre). No es necesario tener una cuenta ni usar una dirección de correo, y es bastante accesible.
 
 ## 2. Justo antes de la asamblea
 Se recomienda ir media hora antes de asistir a vuestra primera asamblea (telemáticamente en la sala de la llamada o presencialmente en la puerta de nuestro lugar de reuniones) para recibir una presentación por parte de les miembros.
