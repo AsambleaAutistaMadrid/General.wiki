@@ -5,16 +5,16 @@ Asamblea autista de Madrid :rainbow_flag: :infinity: :sparkles:
 
 # Tabla de contenidos
 1. [Bienvenida](#bienvenidabienvenidobienvenide)
-1. [¿Como participar?](#Como-participar)
-1. [¿Que hacemos?](#que-hacemos)
+1. [¿Como participar?](#Como-participar-ir-arriba)
+1. [¿Que hacemos?](#que-hacemos-ir-arriba)
     * [Grupos](#Grupos)
     * [Actividades](#Actividades)
-1. [Sobre la wiki](#Sobre-la-wiki) 
+1. [Preguntas frecuentes](#preguntas-frecuentes-ir-arriba) 
 ---
 
 # ¡Bienvenida/Bienvenido/Bienvenide!  
 Nuestra asamblea es: 
-- **Por autistas y para autistas** (<ins>**y gente en cuestionamiento**</ins>) ([<ins>Aclaración</ins>](#solo-autistas))
+- **Por autistas y para autistas** (<ins>**y gente en cuestionamiento**</ins>) ([<ins>Aclaración</ins>](#puedo-participar-sin-diagnósticosi-soy-familiar-profesional-etc))
 - Interseccional 
 - LGTBIAQ+ friendly
 - Anticapacitista
@@ -23,12 +23,12 @@ Nuestra asamblea es:
 Nuestro **objetivo** es luchar por los derechos de les autistas y ser una herramienta en la que pueda apoyarse la gente que lo necesite. 
  
 Para ello estamos intentando pensar en nuestra problemática y crear **herramientas para la comunidad**. Somos crítiques con el [**modelo médico de la discapacidad**](https://es.wikipedia.org/wiki/Modelo_m%C3%A9dico_en_psicopatolog%C3%ADa) que utilizan desde el sistema neurotípico conformado por asociaciones, instituciones y familiares de autistas que no siempre representan los intereses de les autistas ni de sus familias. Para responder a esto, utilizamos enfoques de la [antipsiquiatría](https://es.wikipedia.org/wiki/Antipsiquiatr%C3%ADa) y del [**modelo social de la discapacidad**](https://es.wikipedia.org/wiki/Modelo_social_de_la_discapacidad).
-Puedes ver aquí [lo que hacemos](#que-hacemos)
 
-:warning: No somos una **asociación**, es decir, no recibimos subvenciones ni favores del estado, ni por tanto estamos atades a sus requisitos (muchas veces capacitistas), nos autogestionamos libremente.
+Puedes ver aquí [las cosas que hacemos](#que-hacemos).
+
+:warning: <ins>No somos una **asociación**</ins>, es decir, no recibimos subvenciones ni favores del estado, ni por tanto estamos atades a sus requisitos (muchas veces capacitistas), nos autogestionamos libremente.
 
 ---
-
 ## Nuestras redes
 |  Nombre | Enlace | Contexto |
 | ------------------- | -------- | -------- |
@@ -38,7 +38,9 @@ Puedes ver aquí [lo que hacemos](#que-hacemos)
 | **Tiktok**| ![tiktok32](https://user-images.githubusercontent.com/8699204/216102220-559c6748-d858-4b5a-ac0d-2b0fdb75efff.png)[@asambleautista](https://www.tiktok.com/@asambleautista). |  |
 | **Otros colectivos/asambleas** | :link: [Asociaciones amigas](Recurso%3A-Asociaciones-amigas) | Lista de otras asociaciones disca y asambleas autistas |
 
-# ¿Como participar?
+---
+
+# ¿Como participar? [[Ir arriba]](#tabla-de-contenidos)
 Hay muchos niveles de participación y siempre puedes entrar simplemente a mirar y luego tomar iniciativa cuando quieras.
 | Palabra clave |  Tipo de participación | Acciones | 
 | :-------------: | ---------------------- | -------- |
@@ -48,7 +50,7 @@ Hay muchos niveles de participación y siempre puedes entrar simplemente a mirar
 | Activismo <br/> :rainbow_flag: :infinity: :sparkles: :fire: :axe: |  ¿Quieres hacer <ins>**activismo autista**</ins>?<br/>¿Quieres colaborar o desarrollar un **proyecto nuevo**?| Pásate por una asamblea general <ins>**sin compromiso**</ins>.<br/>Aqui puedes ver como funcionaría [tu primera asamblea](Interno%3a-Tu-primera-asamblea). |
 | Dudas :question: | ¿No tienes claro como participar o es tienes cualquier duda? | Pásate por el [grupo de bienvenida](https://t.me/asambleautistamadrid).|
 
-# ¿Que hacemos?
+# ¿Que hacemos? [[Ir arriba]](#tabla-de-contenidos)
 ¿Para qué sirve una asamblea autista? ¿Qué hacemos? ¿En qué ayudamos?
 
 ## Grupos
@@ -71,7 +73,8 @@ Nuestro [mapa de grupos de Telegram](Interno%3A-mapa-de-grupos-de-Telegram)
 
 ![image](https://user-images.githubusercontent.com/108836642/187464496-2134d82d-ea7c-4679-be6e-1dc4f8cd4d33.png)
 
-# Solo autistas
+# Preguntas frecuentes [[Ir arriba]](#tabla-de-contenidos)
+## ¿Puedo participar sin diagnóstico?¿Si soy familiar, profesional, etc?
 Se puede asistir a la asamblea o participar en los siguientes casos:
 * Eres autista **en cuestionamiento** o **tienes dudas razonables** de si podrías serlo. Las dudas se van mas rápido cuando te relacionas con autistas y haces inmersión total en el tema. :smiley_cat:
 * Eres autista **con autodiagnóstico** es decir, lo tienes bastante claro.
@@ -81,10 +84,8 @@ No se puede asistir ni participar si no eres autista. Ejemplos:
 * Eres profesional de algún tipo de disciplina relacionada, salvo quizá que sea por invitación a titulo personal.
 * Eres familiar o vínculo cercano de alguien autista pero no eres autista ni sospechas serlo.
 
-## Nota importante para moviles
+## ¿Como ver la barra de navegación?
 Si usas un movil tienes el menú con todos los enlaces de la wiki estructurados en la parte inferior de la página.
 
-## Sobre la wiki
+## ¿Por qué usar una wiki?
 Hemos pensado que una wiki era una de las formas más accesibles de facilitar un montón de información para autistas hecha por autistas, puesto que estamos trabajando por crear recursos y documentación. Si quieres conocer nuestra realidad o conseguir maneras de poder sobrellevar la experiencia autista en un mundo neurotípico creemos que merece la pena que te des un tour por los [**artículos**](Índice%3A-Artículos) y los  [**recursos**](Índice%3A-Recursos) de la wiki.
-
-
