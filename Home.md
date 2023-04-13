@@ -9,9 +9,7 @@ Asamblea autista de Madrid :rainbow_flag: :infinity: :sparkles:
 1. [¿Que hacemos?](#que-hacemos)
     * [Grupos](#Grupos)
     * [Actividades](#Actividades)
-1. [Sobre la wiki](#Sobre-la-wiki)
-1. [Sobre las reuniones](#Sobre-las-reuniones)
- 
+1. [Sobre la wiki](#Sobre-la-wiki) 
 ---
 
 # ¡Bienvenida/Bienvenido/Bienvenide!  
@@ -39,14 +37,6 @@ Puedes ver aquí [lo que hacemos](#que-hacemos)
 | **Instagram**| ![instagram32](https://user-images.githubusercontent.com/8699204/216101552-8867d25b-4008-4cf5-a864-eb5c59958244.png) [@asambleautista](https://instagram.com/asambleautista). | |
 | **Tiktok**| ![tiktok32](https://user-images.githubusercontent.com/8699204/216102220-559c6748-d858-4b5a-ac0d-2b0fdb75efff.png)[@asambleautista](https://www.tiktok.com/@asambleautista). |  |
 | **Otros colectivos/asambleas** | :link: [Asociaciones amigas](Recurso%3A-Asociaciones-amigas) | Lista de otras asociaciones disca y asambleas autistas |
-
-
-## Nota importante para moviles
-Si usas un movil tienes el menú con todos los enlaces de la wiki estructurados en la parte inferior de la página.
-
-## Sobre la wiki
-Hemos pensado que una wiki era una de las formas más accesibles de facilitar un montón de información para autistas hecha por autistas, puesto que estamos trabajando por crear recursos y documentación. Si quieres conocer nuestra realidad o conseguir maneras de poder sobrellevar la experiencia autista en un mundo neurotípico creemos que merece la pena que te des un tour por los [**artículos**](Índice%3A-Artículos) y los  [**recursos**](Índice%3A-Recursos) de la wiki.
-
 
 # ¿Como participar?
 Hay muchos niveles de participación y siempre puedes entrar simplemente a mirar y luego tomar iniciativa cuando quieras.
@@ -90,3 +80,11 @@ Se puede asistir a la asamblea o participar en los siguientes casos:
 No se puede asistir ni participar si no eres autista. Ejemplos:
 * Eres profesional de algún tipo de disciplina relacionada, salvo quizá que sea por invitación a titulo personal.
 * Eres familiar o vínculo cercano de alguien autista pero no eres autista ni sospechas serlo.
+
+## Nota importante para moviles
+Si usas un movil tienes el menú con todos los enlaces de la wiki estructurados en la parte inferior de la página.
+
+## Sobre la wiki
+Hemos pensado que una wiki era una de las formas más accesibles de facilitar un montón de información para autistas hecha por autistas, puesto que estamos trabajando por crear recursos y documentación. Si quieres conocer nuestra realidad o conseguir maneras de poder sobrellevar la experiencia autista en un mundo neurotípico creemos que merece la pena que te des un tour por los [**artículos**](Índice%3A-Artículos) y los  [**recursos**](Índice%3A-Recursos) de la wiki.
+
+
