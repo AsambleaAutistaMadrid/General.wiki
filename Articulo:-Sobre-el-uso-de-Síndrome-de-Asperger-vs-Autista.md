@@ -1,16 +1,16 @@
 # Tabla de contenidos
-* [Cambio de criterio en el DSM](#Cambio-de-criterio-en-el-DSM)
-* [Sobre Hans Asperger](#Sobre-Hans-Asperger)
-	* [Posicionamiento político de Hans Asperger (según el libro de Herwig Czech)](#Posicionamiento-político-de-Hans-Asperger-según-el-libro-de-Herwig-Czech)
-		* [Formas en las que Hans Asperger intentó lavar su imágen personal](#Formas-en-las-que-Hans-Asperger-intentó-lavar-su-imágen-personal)
-* [Sobre sus terapias conductistas (ABA o similar)](#Sobre-sus-terapias-conductistas-ABA-o-similar)
-	* [Lo que pasaba si el ABA "funcionaba"](#Lo-que-pasaba-si-el-ABA-funcionaba)
-	* [Lo que pasaba si el ABA no "funcionaba"](#Lo-que-pasaba-si-el-ABA-no-funcionaba)
-	* [¿Asperger o autista?](#Asperger-o-autista)
-* [La problemática del diagnóstico de "Síndrome de Asperger" en la actualidad](#La-problemática-del-diagnóstico-de-Síndrome-de-Asperger-en-la-actualidad)
-	* [Supremacía Asperger](#Supremacía-Asperger)
-	* [¿Hay algún motivo a favor de utilizar Síndrome de Asperger en algún contexto?](#¿Hay-algún-motivo-a-favor-de-utilizar-síndrome-de-asperger-en-algún-contexto?)
-* [Conclusión](#Conclusión)
+1. [Cambio de criterio en el DSM](#Cambio-de-criterio-en-el-DSM)
+1. [Sobre Hans Asperger](#Sobre-Hans-Asperger)
+	1. [Posicionamiento político de Hans Asperger (según el libro de Herwig Czech)](#Posicionamiento-político-de-Hans-Asperger-según-el-libro-de-Herwig-Czech)
+		1. [Formas en las que Hans Asperger intentó lavar su imágen personal](#Formas-en-las-que-Hans-Asperger-intentó-lavar-su-imágen-personal)
+1. [Sobre sus terapias conductistas (ABA o similar)](#Sobre-sus-terapias-conductistas-ABA-o-similar)
+	1. [Lo que pasaba si el ABA "funcionaba"](#Lo-que-pasaba-si-el-ABA-funcionaba)
+	1. [Lo que pasaba si el ABA no "funcionaba"](#Lo-que-pasaba-si-el-ABA-no-funcionaba)
+	1. [¿Asperger o autista?](#Asperger-o-autista)
+1. [La problemática del diagnóstico de "Síndrome de Asperger" en la actualidad](#La-problemática-del-diagnóstico-de-Síndrome-de-Asperger-en-la-actualidad)
+	1. [Supremacía Asperger](#Supremacía-Asperger)
+	1. [¿Hay algún motivo a favor de utilizar Síndrome de Asperger en algún contexto?](#¿Hay-algún-motivo-a-favor-de-utilizar-síndrome-de-asperger-en-algún-contexto?)
+1. [Conclusión](#Conclusión)
 
 # Introducción
 Muches autistas conservan en su vocabulario la etiqueta original con la que fueron denominades por primera vez, y para muches de nosotres, cuando nos detectaron como autistas hace años, la denominación que figura en el diagnóstico o que pronunció el profesional al evaluarnos fue Síndrome de Asperger. Esto ocurre incluso hoy en día porque ejercen **muchos profesionales cuyo vocabulario y formación está desactualizada**.
