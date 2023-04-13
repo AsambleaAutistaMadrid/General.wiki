@@ -84,8 +84,11 @@ No se puede asistir ni participar si no eres autista. Ejemplos:
 * Eres profesional de algún tipo de disciplina relacionada, salvo quizá que sea por invitación a titulo personal.
 * Eres familiar o vínculo cercano de alguien autista pero no eres autista ni sospechas serlo.
 
-## ¿Como ver la barra de navegación?
-Si usas un movil tienes el menú con todos los enlaces de la wiki estructurados en la parte inferior de la página.
+## ¿Como navegar por la wiki?
+Tenemos una barra  con todos los enlaces de la wiki estructurados por categorías para encontrarlos rápidamente.
+:iphone: Si usas un movil la tendrás en la parte inferior de la página.
+:computer: Si usas un ordenador la barra está a la derecha.
+Aparte puedes darle a "pages" para encontrar todas las páginas y tiene un buscador de texto.
 
 ## ¿Por qué usar una wiki?
 Hemos pensado que una wiki era una de las formas más accesibles de facilitar un montón de información para autistas hecha por autistas, puesto que estamos trabajando por crear recursos y documentación. Si quieres conocer nuestra realidad o conseguir maneras de poder sobrellevar la experiencia autista en un mundo neurotípico creemos que merece la pena que te des un tour por los [**artículos**](Índice%3A-Artículos) y los  [**recursos**](Índice%3A-Recursos) de la wiki.
