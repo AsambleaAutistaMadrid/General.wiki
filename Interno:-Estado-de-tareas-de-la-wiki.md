@@ -43,6 +43,7 @@
 * Considerar glosario a pie de página para definiciones largas (?)
 * Aclaración sobre lenguaje médico
 * Añadir razones para rigidez
+* Cambiar "Sensorialidad"
 
  # Otras propuestas
 * "Convertir" la guia de autodx a mp3, mp4, mp5 o a los formatos mas accesibles posibles.
