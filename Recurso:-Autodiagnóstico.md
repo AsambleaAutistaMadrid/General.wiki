@@ -36,7 +36,7 @@ Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de r
 | :classical_building: **Asistentes** | Se permiten oyentes y preguntas del público, excepto si pide hacerla en privado. |
 | :calendar: **Fechas**| Se publican en el [calendario google de la asamblea](Interno%3A-Calendario-asambleas-y-terapia). |
 | :outbox_tray: **Pedir sesiones**| Hay que rellenar [este formulario](https://forms.gle/mFDyKPA2FT4CY1898).<br/> Es para organizar las sesiones y pedir las adaptaciones necesarias.<br/>Se organizan cuando les voluntaries tienen disponibilidad horaria y cucharas :spoon:. |
-| :inbox_tray: Opiniones/Agradecimientos/Quejas | [Formulario](https://forms.gle/xKAPvHu8gM5MZuPr8) para aportar tu opinion. |
+| :inbox_tray: **Opiniones/Agradecimientos/Quejas** | [Formulario](https://forms.gle/xKAPvHu8gM5MZuPr8) para aportar tu opinión. |
 
 ## Preparar antes de la sesión
 
