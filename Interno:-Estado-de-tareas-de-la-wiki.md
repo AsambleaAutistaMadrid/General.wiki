@@ -44,6 +44,7 @@
 * Aclaración sobre lenguaje médico
 * Añadir razones para rigidez
 * Cambiar "Sensorialidad"
+* Sabores intensos o suaves. Desarrollar diferentes sentidos.
 
  # Otras propuestas
 * "Convertir" la guia de autodx a mp3, mp4, mp5 o a los formatos mas accesibles posibles.
