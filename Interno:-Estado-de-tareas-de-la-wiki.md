@@ -41,6 +41,7 @@
 * cara autista, expresión facial autista, etc
 * Añadir información sobre la co-ocurrencia entre Autismo + TDAH: mismas situaciones que se viven por diferentes rasgos, similitudes y diferencias, etc.
 * Considerar glosario a pie de página para definiciones largas (?)
+* Aclaración sobre lenguaje médico
 
  # Otras propuestas
 * "Convertir" la guia de autodx a mp3, mp4, mp5 o a los formatos mas accesibles posibles.
