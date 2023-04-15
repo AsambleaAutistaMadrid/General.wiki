@@ -15,6 +15,7 @@
     * [Sobre el uso de **Síndrome de Asperger** vs autista](./Articulo%3A-Sobre-el-uso-de-Síndrome-de-Asperger-vs-Autista)
     * [¿Me perjudica el diagnóstico para **conseguir un trabajo**?](./Articulo%3A-¿Me-perjudica-el-diagnóstico-para-conseguir-un-trabajo%3F)
     * [Guía para ir a terapia y que les psicologues trabajen para ti](Artículo%3A-Guía-para-ir-a-terapia-y-que-les-psicologues-trabajen-para-ti)
+    * [Sobre la autoestimulación(stimming) y su función fisiológica](./Art%C3%ADculo%3A-Sobre-la-autoestimulaci%C3%B3n-(stimming)-y-su-funci%C3%B3n-fisiol%C3%B3gica)
 * # Interno
     * [**Calendario asambleas y terapia**](./Interno%3A-Calendario-asambleas-y-terapia)
     * [**Tu primera asamblea**](./Interno%3A-Tu-primera-asamblea)
