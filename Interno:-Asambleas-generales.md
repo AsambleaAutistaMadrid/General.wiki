@@ -29,18 +29,16 @@
 	
     Se han hecho bastantes avances y trabajo al respecto. (infografías,
     organización, ideas, etc) 
-    Se comentan las actividades que se van a realizar el 2 de abril.
-	Se hará:
-	
-	* Una concentración en Cuesta de Moyano a las 12h con un puesto informativo. (Tenemos permiso de concentración)
-	* El taller de "Insubordinando el autismo" a las 16 en la Ferro.
-	* Un directo en instagram a las 17h y posiblemente en tiktok.
+    Se comentan las actividades que se van a realizar el 2 de abril. Se hará:
+    * Una concentración en Cuesta de Moyano a las 12h con un puesto informativo. (Tenemos permiso de concentración)
+    * El taller de "Insubordinando el autismo" a las 16 en la Ferro.
+    * Un directo en instagram a las 17h y posiblemente en tiktok.
 
-	Hemos conseguido el proyector y la mesa plegable y se necesitaría fotocopiar
-	el comunicado, se busca voluntarie. **Faltan tablets** Se necesitaría hacer
-	quizá pegatinas y pensar en como atraer a la gente. Hemos dicho de llevar la
-	pancarta grande de la asamblea tiene que ir a [LUGAR] a recogerlas, se busca
-	voluntarie para recoger las pancartas.
+    Hemos conseguido el proyector y la mesa plegable y se necesitaría fotocopiar
+    el comunicado, se busca voluntarie. **Faltan tablets** Se necesitaría hacer
+    quizá pegatinas y pensar en como atraer a la gente. Hemos dicho de llevar la
+    pancarta grande de la asamblea tiene que ir a [LUGAR] a recogerlas, se busca
+    voluntarie para recoger las pancartas.
 	
 2. <ins>**Sobre la comunidad autista**</ins>
 
