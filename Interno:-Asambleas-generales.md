@@ -1,4 +1,4 @@
-# Plantilla de acta
+# Plantilla de acta (markdown)
 ```
 # Acta Fecha
 1. <ins>**Primer punto en negrita y subrayado**</ins>
@@ -20,9 +20,7 @@
     * Una cosa
     * Dos cosa
 
-    **Conclusión**
-
-    Se concluye en que, ..... etc.
+    Conclusión: Se concluye en que, ..... etc.
 ```
 # Ejemplo de acta
 ## Acta 29 Marzo 2023
