@@ -1,29 +1,11 @@
 # Puntos del día 
+Elementos a incluir:
+* Puntos pendientes de anteriores asambleas
+* Propuestas "activas": Si vienes a la asamblea, anota aquí cualquier idea que tengas y que quieras venir a la asamblea a comentarlas
+* Propuestas "Pasivas": Si no vienes a la asamblea, anota aquí cualquier idea/comentario que quieras que se trate en la asamblea pero no puedas aportar por no poder acudir o por no poder expresarte en ese momento por cualquier motivo
 
-# Pendiente de anteriores asambleas
-
----
-
-
-
-# Propuestas "activas" (Vienes a la asamblea)
-## Anota aqui cualquier idea que tengas y que quieras venir a la asamblea a comentarlas
-
----
----
-
-# Propuestas "pasivas" (No vienes a la asamblea)
-## Anota aquí cualquier idea/comentario que quieras que se trate en la asamblea pero no puedas aportar por no poder acudir o por no poder expresarte en ese momento por cualquier motivo
-
-Vacio
-
--------
--------
--------
-
-
-# Plantilla de puntos del dia
-## Puntos del dia:
+# Ideas para incluir en los puntos del dia
+## Puntos del dia
 1. Preguntas y comentarios sobre la organización de la asamblea: 
     1. Sobre la coordinación con la Ferro (llaves, ir a su asamblea). 
 	1. Coordinación con otros colectivos.
