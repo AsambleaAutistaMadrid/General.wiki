@@ -3,7 +3,7 @@
 # Acta Fecha
 1. <ins>**Primer punto en negrita y subrayado**</ins>
 
-    **Resumen explicativo del punto**
+    Resumen explicativo del punto
 
     Secciones "Se comenta, se propone, se decide"
 
