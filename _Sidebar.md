@@ -24,7 +24,7 @@
         * [Adaptaciones disponibles para miembros](./Interno%3A-Adaptaciones-disponibles-para-miembros)
         * [Protocolo sobre violencias y conflictos](./Interno%3A-Protocolo-sobre-violencias-y-conflictos)
         * [Propuesta metodología de funcionamiento asamblea](./Interno%3A-Propuesta-metodología-de-funcionamiento-asamblea)
-    * Asambleas generales
+    * [Asambleas generales](./Interno%3A-Asambleas-generales)
         * [**Puntos del dia de la próxima asamblea**](./Interno%3A-Puntos-del-dia-próxima-asamblea)
         * [**Repositorio de actas**](./Interno%3A-Repositorio-de-actas)
     * Comisiones
