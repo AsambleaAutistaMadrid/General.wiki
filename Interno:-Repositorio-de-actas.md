@@ -12,7 +12,7 @@
 
     * **Propuestas** 
         - Hacer una hoja de ruta sobre la organización 
-            - Realizar guías/protocolos respecto a la organización/funcionamiento: guía de moderación
+        - Realizar guías/protocolos respecto a la organización/funcionamiento: guía de moderación
 
     Se pasa a grupo de debate.
 
