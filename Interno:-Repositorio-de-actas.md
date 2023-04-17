@@ -4,17 +4,17 @@
 
     Se propone hacer un formulario para preguntar las necesidades y estado anímico para ayudar a que les miembros identifiquen sus necesidades.
 
-    Pendiente:
-    **Necesidades actuales**
-    - Visibilizar las acciones que están vigentes 
+    - Pendiente:
+        * **Necesidades actuales**
+            - Visibilizar las acciones que están vigentes 
 
-    **Propuestas** 
-    - Hacer una hoja de ruta sobre la organización 
-    - Realizar guías/protocolos respecto a la organización/funcionamiento: guía de moderación
+        * **Propuestas** 
+            - Hacer una hoja de ruta sobre la organización 
+            - Realizar guías/protocolos respecto a la organización/funcionamiento: guía de moderación
 
     Se pasa a grupo de debate.
 
-<ins>**Evaluación 2 abril**</ins>
+1. <ins>**Evaluación 2 abril**</ins>
 
     Se comenta que fue un 10/10
     Se propone (para futuros eventos):
