@@ -4,13 +4,15 @@
 
     Se propone hacer un formulario para preguntar las necesidades y estado anímico para ayudar a que les miembros identifiquen sus necesidades.
 
- Pendiente:
+    Pendiente:
+
     * **Necesidades actuales**
+            
         - Visibilizar las acciones que están vigentes 
 
     * **Propuestas** 
         - Hacer una hoja de ruta sobre la organización 
-        - Realizar guías/protocolos respecto a la organización/funcionamiento: guía de moderación
+            - Realizar guías/protocolos respecto a la organización/funcionamiento: guía de moderación
 
     Se pasa a grupo de debate.
 
@@ -33,7 +35,7 @@
    * Crear una ronda emocional para ver cómo estamos anímicamente antes de las asambleas. 
    * Preguntar antes de comenzar la asamblea sobre si alguien necesita ayuda de forma hablada, por escrito o por encuesta.
     Se propone crear una ronda en la que se comente rápidamente. 
-* Colgar recordatorios tres dias antes en el Tablón de anuncios con recordatorio programado con llaves, encuesta, etc.
+    * Colgar recordatorios tres dias antes en el Tablón de anuncios con recordatorio programado con llaves, encuesta, etc.
 
 1. <ins>**Cuidados generales tras eventos y campañas**</ins>
 
@@ -45,11 +47,11 @@
 
 1. <ins>**1 de mayo**</ins>
 
-Se hace propuesta de un manifiesto de denuncia de las situaciones de empleo/desempleo en el trabajo para gente de autismo
-Se hablará en el grupo de trabajo
-Se propone crítica sobre el horario 8 horas normativo y sobre el trabajo en general.
+     Se hace propuesta de un manifiesto de denuncia de las situaciones de empleo/desempleo en el trabajo para gente de autismo
+    Se hablará en el grupo de trabajo
+     Se propone crítica sobre el horario 8 horas normativo y sobre el trabajo en general.
  
-**Pendiente**
+1. **Pendiente**
 * Rotación de cuidados
 * Organización de actividades de ocio
 * Merch pegatinas/enganchinas
