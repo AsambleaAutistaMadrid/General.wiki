@@ -1,6 +1,7 @@
 # Acta 16 Abril 2023
 
 1. <ins>**Revisión de necesidades/propuestas de la asamblea**</ins>
+
     Se propone hacer un formulario para preguntar las necesidades y estado anímico para ayudar a que les miembros identifiquen sus necesidades.
 
     Pendiente:
@@ -14,6 +15,7 @@
     Se pasa a grupo de debate.
 
 <ins>**Evaluación 2 abril**</ins>
+
     Se comenta que fue un 10/10
     Se propone (para futuros eventos):
     * Se podría haber mejorado la organización y repartir las tareas.
@@ -22,9 +24,11 @@
      * Recabar/Hablar a toda la gente disponible en el momento en el que se va a crear el evento y ver quién quiere hacer qué y como.
 
 1. <ins>**Discord privado**</ins>
+
     Se va a crear/organizar con roles para tener una seccion privada.
 
 1. <ins>**Propuesta de ronda emocional**</ins>
+
    Se propone:
    * Crear una ronda emocional para ver cómo estamos anímicamente antes de las asambleas. 
    * Preguntar antes de comenzar la asamblea sobre si alguien necesita ayuda de forma hablada, por escrito o por encuesta.
@@ -32,15 +36,18 @@
 * Colgar recordatorios tres dias antes en el Tablón de anuncios con recordatorio programado con llaves, encuesta, etc.
 
 1. <ins>**Cuidados generales tras eventos y campañas**</ins>
+
     Se decide hacer un formulario para preguntar por nuestro estado de ánimo y por nuestras necesidades.
 
 1. <ins>**Documental de autismo**</ins>
+
     Se aprueba que se use el nombre de la asamblea en un documental donde participarán miembros.
 
-#punto día se trabajó 1 de mayo 
+1. <ins>**1 de mayo**</ins>
+
 Se hace propuesta de un manifiesto de denuncia de las situaciones de empleo/desempleo en el trabajo para gente de autismo
 Se hablará en el grupo de trabajo
-Se propone crítica sobre el horario 8 horas normativo.
+Se propone crítica sobre el horario 8 horas normativo y sobre el trabajo en general.
  
 **Pendiente**
 * Rotación de cuidados
