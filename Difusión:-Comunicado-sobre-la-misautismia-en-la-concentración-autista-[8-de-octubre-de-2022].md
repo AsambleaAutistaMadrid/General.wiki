@@ -23,18 +23,18 @@ Asamblea Autista de Madrid
 
 # Programa [:middle_finger: => no es autista]
 
-- 16:15 - 16:20 BIENVENIDA *Patricia Bárcena* :middle_finger: ([@autistaenpracticas](https://www.instagram.com/autistaenpracticas/))
+- 16:15 - 16:20 BIENVENIDA *Patricia Bárcena* ([@autistaenpracticas](https://www.instagram.com/autistaenpracticas/))
 - 16:25 - 16:30 AUTISMO NO HABLANTE video de Ido Kedar y lectura de *Mar Ramos*:middle_finger: ([@mar.ramos.sanz](https://www.instagram.com/mar.ramos.sanz/))
 - 16.35 AUTISMO ADULTO. PERCEPCIONES ENMASCARADAS. Beatriz de Caralt ([@bea_caralt](https://www.instagram.com/bea_caralt/))
-- 16:40 AUTISMO Y MUJERES *Patricia Bárcena*:middle_finger: ([@autistaenpracticas](https://www.instagram.com/autistaenpracticas/))
+- 16:40 AUTISMO Y MUJERES *Patricia Bárcena* ([@autistaenpracticas](https://www.instagram.com/autistaenpracticas/))
 - 16:40 DIAGNÓSTICO TARDÍO. Sara Codina ([@mujeryautista](https://www.instagram.com/mujeryautista/))
 - 16:50 SOCIO SANITARIO *Aina Pellicer*:middle_finger: ([@palabritadeenfermera](https://www.instagram.com/palabritadeenfermera/)) más vídeo de *Daniel Millán López* :middle_finger: ([@danielmillanlopez](https://www.instagram.com/danielmillanlopez/))
 - 17:00 SALUD MENTAL Laura Jurado ([@lauraautismoysaludmental](https://www.instagram.com/lauraautismoysaludmental/))
 - 17:10 EMPLEO *Mar Ramos*:middle_finger: ([@mar.ramos.sanz](https://www.instagram.com/mar.ramos.sanz/)) basado en el testimonio de David Fuente ([@soyaspieyque](https://www.instagram.com/soyaspieyque/) )
 - 17:20 EDUCACIÓN Patricia Bárcena y *Cristina*:middle_finger: ([@autistaenpracticas](https://www.instagram.com/autistaenpracticas/) y [@planea__educa](https://www.instagram.com/planea__educa/))
 - 17:30 BULLYING: Video en primera persona (Ana)
-- 17:35 CONCLUSIONES: CREANDO UNIÓN *Patricia Bárcena*:middle_finger: ([@autistaenpracticas](https://www.instagram.com/autistaenpracticas/))
+- 17:35 CONCLUSIONES: CREANDO UNIÓN *Patricia Bárcena* ([@autistaenpracticas](https://www.instagram.com/autistaenpracticas/))
 
 NOTA: Con la colaboración especial desde la azotea del hotel Riu de *Noemí Navarro* :middle_finger: [@noemimisma](https://www.instagram.com/noemimisma/) y *Natalia* :middle_finger:  [@crecer_contigo](https://www.instagram.com/crecer_contigo/)
 
-ORGANIZAN: *Patricia Bárcena*:middle_finger:, Marta García, Laura Jurado, *Geraldine Litmanovich*:middle_finger:, *Aina Pellicer*:middle_finger: y *Mar Ramos*:middle_finger:.
+ORGANIZAN: *Patricia Bárcena*, Marta García, Laura Jurado, *Geraldine Litmanovich*:middle_finger:, *Aina Pellicer*:middle_finger: y *Mar Ramos*:middle_finger:.
