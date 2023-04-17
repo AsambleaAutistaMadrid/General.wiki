@@ -1,7 +1,5 @@
 # Acta 16 Abril 2023
 
-# Acta 16 de abril 2023
-
 1. <ins>**Revisión de necesidades/propuestas de la asamblea**</ins>
     Se propone hacer un formulario para preguntar las necesidades y estado anímico para ayudar a que les miembros identifiquen sus necesidades.
 
