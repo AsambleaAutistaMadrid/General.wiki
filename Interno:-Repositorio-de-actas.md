@@ -41,6 +41,9 @@
 
     Se decide hacer un formulario para preguntar por nuestro estado de ánimo y por nuestras necesidades.
 
+1. <ins>**Formulario de feedback externo**</ins>
+    Se notifica/aprueba que se ha creado ya un formulario de feedback para la gente que no sea de la asamblea.
+
 1. <ins>**Documental de autismo**</ins>
 
     Se aprueba que se use el nombre de la asamblea en un documental donde participarán miembros.
