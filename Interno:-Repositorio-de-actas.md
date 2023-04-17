@@ -50,9 +50,10 @@
 
 1. <ins>**1 de mayo**</ins>
 
-     Se hace propuesta de un manifiesto de denuncia de las situaciones de empleo/desempleo en el trabajo para gente de autismo
-    Se hablará en el grupo de trabajo
-     Se propone crítica sobre el horario 8 horas normativo y sobre el trabajo en general.
+    Se hace propuesta de un manifiesto de denuncia de las situaciones de empleo/desempleo en el trabajo para gente de autismo
+
+    Se hablará en el grupo de trabajo.
+    Se propone crítica sobre el horario 8 horas normativo y sobre el trabajo en general.
  
 1. **Pendiente**
 * Rotación de cuidados
