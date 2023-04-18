@@ -25,6 +25,7 @@ Para entrar solo es **necesario** tener una **sospecha de ser autista** y/o quer
 * :person_curly_hair: [Podcast en primera persona de experiencias de mujeres autistas adultas en castellano](https://www.rtve.es/play/audios/soy-mujer-soy-autista/):  
 Sentirse identificade con muchos de los aspectos que narran puede ser muy revelador para un autodiagnóstico
 * :movie_camera: [Videos de difusión general de Mi cerebro atípico](https://www.youtube.com/@autismomicerebroatipico8549)
+* :1234: [Diferenciar ansiedad social de autismo](https://es.wikihow.com/diferenciar-la-ansiedad-social-del-autismo)
 
 
 # Sesiones de apoyo al autodiagnóstico
