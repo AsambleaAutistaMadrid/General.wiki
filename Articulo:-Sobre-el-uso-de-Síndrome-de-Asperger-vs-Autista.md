@@ -9,7 +9,7 @@
 	    1. [¿Asperger o autista?](#Asperger-o-autista)
 1. [La problemática del diagnóstico de "Síndrome de Asperger" en la actualidad](#La-problemática-del-diagnóstico-de-Síndrome-de-Asperger-en-la-actualidad)
 	1. [Supremacía Asperger](#Supremacía-Asperger)
-	1. [¿Hay algún motivo a favor de utilizar Síndrome de Asperger en algún contexto?](#¿Hay-algún-motivo-a-favor-de-utilizar-síndrome-de-asperger-en-algún-contexto?)
+	1. [¿Hay algún motivo a favor de utilizar Síndrome de Asperger en algún contexto?](#hay-algún-motivo-a-favor-de-utilizar-síndrome-de-asperger-en-algún-contexto)
 1. [Conclusión](#Conclusión)
 
 # Introducción
