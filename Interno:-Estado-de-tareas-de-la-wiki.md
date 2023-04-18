@@ -28,6 +28,7 @@
 # Tareas de mantenimiento
 | Tarea  | Sin empezar| Primer borrador | En desarrollo | Pendiente de revisión | Terminadas | Comentario |
 | ------------------- | :-------: | :-------------: | :-----------: | :-------------------: | :---------: |  :---------: |
+| Agrupar y simplificar las páginas relativas a [asambleas generales](Interno%3A-Asambleas-generales) | :white_check_mark: |  |  | | | Habría que crear una "super página" que agrupe todas las cosas de las asambleas para facilitar la lectura |
 
 # Cosas a mejorar en páginas
 ## Guia de autodiagnostico
