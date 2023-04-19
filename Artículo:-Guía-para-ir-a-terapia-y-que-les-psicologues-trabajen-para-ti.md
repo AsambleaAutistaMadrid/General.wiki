@@ -5,7 +5,7 @@ Lo socialmente aceptado cuando queremos acudir a une psicologue, psiquiatra, etc
 2. Tengamos varias sesiones para ver si nos va bien el profesional y nos ayuda. 
 3. Nos dejemos guiar y aconsejar y confiemos en su profesionalidad.
 
-Esto es problemático puesto que es bien sabido que no suele ser el caso y que en nuestro caso de gente neurodivergente les profesionales son tremendamente capacitistas. Tienden a decirnos cosas como:
+Esto es problemático puesto que es bien sabido que no suelen ser ni tan profesionales ni tan especialistas. Suelen ser tremendamente capacitistas con les neurodivergentes. Tienden a decirnos cosas como:
 * "Tienes que **enfrentarte a tus miedos**", refiriéndose a cosas que nos sobreestimulan y nos sobrecargan sensorialmente. Las terapias expositivas sin respeto a tus características personales. A la gente neurodivergente con hipersensiblidad le puede llevar intentar pasar por encima de su instinto de supervivencia y de las alertas que les proporcionan sus sentidos, haciendose mucho daño en el proceso.   
 * "Creo que eres PAS, TLP, TDAH, etc", tienden a negar la posibilidad de que seamos autistas o a negar nuestro diagnóstico ya obtenido previamente.
 * "Eres **Asperger**", hay mucha desactualización y no aceptan el paradigma de la neurodiversidad
