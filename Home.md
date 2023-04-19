@@ -56,20 +56,20 @@ Hay muchos niveles de participación y siempre puedes entrar simplemente a mirar
 ## Grupos
 Nuestro [mapa de grupos de Telegram](Interno%3A-mapa-de-grupos-de-Telegram)
 
-1. :infinity: **Grupo de autodiagnóstico**: Estamos haciendo nuestra propia guía de autodiagnóstico, puedes venir a repasarla con nosotres o a resolver cualquier duda que tengas sobre autismo con otres autistas. Ayuda mucho con el síndrome del impostor pues podéis conocer y compartir experiencias con otres autistas lo cual es muy positivo.
-1. :hammer_and_wrench: **Grupo de asesoramiento laboral**: Desde la asamblea autista otres compas autistas te pueden ayudar a enfocar tu curriculum, entrevistas de trabajo, dudas sobre discapacidad, etc.
-1. :people_holding_hands: **Grupo de apoyo mutuo y acompañamiento**: Sobre todo para quién tenga citas con salud mental o general y tenga miedo de recibir violencia psiquiátrica, pero también en cualquier situación que se necesite apoyo o acompañamiento, podéis pedirla a nuestro grupo de apoyo mutuo.
-1. :sos: **Grupo de terapia gratuito**: Es un grupo donde compartir experiencias y vivencias con otres autistas. Aparte de que ayuda a no sentirte sole e indefense. Reivindicamos que la terapía debería ser gratuita y no ser carísima como en algunas asociaciones y que no necesitamos a profesionales para juntarnos a charlar y apoyarnos.
+1. :infinity: <u>**Grupo de autodiagnóstico**</u>: Estamos haciendo nuestra propia guía de autodiagnóstico, puedes venir a repasarla con nosotres o a resolver cualquier duda que tengas sobre autismo con otres autistas. Ayuda mucho con el síndrome del impostor pues podéis conocer y compartir experiencias con otres autistas lo cual es muy positivo.
+1. :hammer_and_wrench: <u>**Grupo de asesoramiento laboral**</u>: Desde la asamblea autista otres compas autistas te pueden ayudar a enfocar tu curriculum, entrevistas de trabajo, dudas sobre discapacidad, etc.
+1. :people_holding_hands: <u>**Grupo de apoyo mutuo y acompañamiento**</u>: Sobre todo para quién tenga citas con salud mental o general y tenga miedo de recibir violencia psiquiátrica, pero también en cualquier situación que se necesite apoyo o acompañamiento, podéis pedirla a nuestro grupo de apoyo mutuo.
+1. :sos: <u>**Grupo de terapia gratuito**</u>: Es un grupo donde compartir experiencias y vivencias con otres autistas. Aparte de que ayuda a no sentirte sole e indefense. Reivindicamos que la terapía debería ser gratuita y no ser carísima como en algunas asociaciones y que no necesitamos a profesionales para juntarnos a charlar y apoyarnos.
 
 ## Actividades
 
-1. :brain: **Charlas de concienciación** sobre el tema desde una perspectiva anticapacitista y por la neurodiversidad, en centros sociales, universidades y dónde nos dejen vaya.
-1. :teacher: **Talleres** para autistas verbales y no verbales adaptados (por ejemplo, lengua de signos, oratoria, etc.): es una de nuestras propuestas que aún tienen que salir adelante (faltan compis).
-1. :game_die: :space_invader: **Quedadas** de ocio, micros abiertos, juegos, etc. por y para autistas. Gratuita.
-1. :scroll: :writing_hand: Hacer y recopilar **información sobre autismo**, anticapacitista, hecha por autistas, accesible, gratuita y con el paradigma de la neurodiversidad.
-1. :crossed_swords: **Organizar jornadas de protesta** y reivindicación ante la misautismia siempre que lo veamos necesario, sean actos online, presenciales, denuncias, en casos concretos o en general. En definitiva, autodefensa autista.
-1. :rainbow_flag:  Estamos intentando sacar **artículos** de activismo autista como: pegatinas, banderas, fanzines, chapas, etc. para compartir con la comunidad.
-1. :loudspeaker: **Servir como plataforma** abierta para llevar a cabo cualquier **propuesta de activismo** autista, de forma que dicha propuesta pueda contar con recursos y con compas autistas dispuestes a ayudar.
+1. :brain: <u>**Charlas de concienciación**</u> sobre el tema desde una perspectiva anticapacitista y por la neurodiversidad, en centros sociales, universidades y dónde nos dejen vaya.
+1. :teacher: <u>**Talleres**</u> para autistas verbales y no verbales adaptados (por ejemplo, lengua de signos, oratoria, etc.): es una de nuestras propuestas que aún tienen que salir adelante (faltan compis).
+1. :game_die: :space_invader: <u>**Quedadas**</u> de ocio, micros abiertos, juegos, etc. por y para autistas. Gratuita.
+1. :scroll: :writing_hand: Hacer y recopilar <u>**información sobre el autismo**</u>, anticapacitista, hecha por autistas, accesible, gratuita y con el paradigma de la neurodiversidad.
+1. :crossed_swords: <u>**Organizar jornadas de protesta**</u> y reivindicación ante la misautismia siempre que lo veamos necesario, sean actos online, presenciales, denuncias, en casos concretos o en general. En definitiva, autodefensa autista.
+1. :rainbow_flag:  Estamos intentando sacar <u>**artículos**</u> de activismo autista como: pegatinas, banderas, fanzines, chapas, etc. para compartir con la comunidad.
+1. :loudspeaker: Servir como <u>**plataforma abierta**</u> para llevar a cabo cualquier **propuesta de activismo** autista, de forma que dicha propuesta pueda contar con recursos y con compas autistas dispuestes a ayudar.
 
 ![image](https://user-images.githubusercontent.com/108836642/187464496-2134d82d-ea7c-4679-be6e-1dc4f8cd4d33.png)
 
