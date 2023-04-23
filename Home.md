@@ -76,7 +76,7 @@ Nuestro [mapa de grupos de Telegram](Interno%3A-mapa-de-grupos-de-Telegram)
 # Preguntas frecuentes [[Ir arriba]](#tabla-de-contenidos)
 ## ¿Puedo participar sin diagnóstico?¿Si soy familiar, profesional, etc?
 Se puede asistir a la asamblea o participar en los siguientes casos:
-* Eres autista **en cuestionamiento** o **tienes dudas razonables** de si podrías serlo. Las dudas se van mas rápido cuando te relacionas con autistas y haces inmersión total en el tema. :smiley_cat:
+* Eres autista **en cuestionamiento** o **tienes dudas razonables** de si podrías serlo. Las dudas se van mas rápido cuando te relacionas con autistas y haces inmersión total en el tema. :smiley_cat: Si no, como mínimo pásate por nuestros grupos y no te quedes con las dudas, no nos comemos a nadie mientras se cumplan las normas.
 * Eres autista **con autodiagnóstico** es decir, lo tienes bastante claro.
 * Estás diagnosticade.
 
