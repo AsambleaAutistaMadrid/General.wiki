@@ -6,7 +6,7 @@ flowchart TB
     subgraph Externos[Externos: Gente no miembro puede entrar]
     Autodiagnostico[Autodiagnóstico\nCharla y organización de sesiones de apoyo]
     Laboral[Apoyo el la búsqueda de empleo.\nTemas laborales.]
-    Apoyo-mutuo[Apoyo y acompañamiento mútuo]
+    Apoyo-mutuo[Apoyo y acompañamiento mutuo]
     Juegos[Juegos y quedadas Madrid: Requiere invitación. Tema libre]
     end
     Internos[Internos:\nSolo miembros y colaboradores]
@@ -23,7 +23,7 @@ flowchart TB
     Cuidados
     click Bienvenida "https://t.me/+ZFzhsaTNQv4yOTA0" "Click para entrar en el grupo de bienvenida."
     click Autodiagnostico "https://t.me/+Dn1zHF63pPAxMmU0" "Click para entrar en el grupo de autodiagnóstico."
-    click Apoyo-mutuo "https://t.me/+7mYMARvZmkJhZDRk" "Click para entrar en el grupo de apoyo mútuo."
+    click Apoyo-mutuo "https://t.me/+7mYMARvZmkJhZDRk" "Click para entrar en el grupo de apoyo mutuo."
     click Laboral "https://t.me/+TrNj7d1ZXlVlMzdk" "Click para entrar en el grupo de autodiagnóstico."
     end
 ```
