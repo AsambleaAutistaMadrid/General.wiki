@@ -448,9 +448,11 @@ intensidad  de lo típica. Nuestro cerebro gasta mucha mas energía en procesar
 ciertos estímulos porque son demasiada información que procesar. Esto produce
 una **sobrecarga sensorial** que es una de las causas mas comunes del 🪫"burnout"
 en neurodivergentes.
+
 <u>Ejemplo</u>: Sufrir de misofonía con explosiones de petardos.
 	
 * <u>**Hiposensibilidad**</u>: No reaccionamos a los estímulos.
+
 <u>Ejemplo</u>: No tener cosquillas.
 
 #### ¿Como descubrir tus hipersensibilidades? 
@@ -476,14 +478,15 @@ simplemente son atípicos:
 
 Otras cosas relevantes a tener en cuenta:
 
-* Aparte de molestia o satisfacción también puede haber una búsqueda de
-  estímulos o experiencias sensoriales. Es natural que para conseguir placer: 
+* Aparte de molestia o satisfacción también puede haber una **búsqueda de
+  estímulos o experiencias sensoriales**. Es natural que para conseguir placer: 
     1. Con una hiposensibilidad se suba la intensidad del estímulo
     2. Con una hipersensibilidad se baje la intensidad de este
   
-* Aparte, en la gente autista se produce la sinestesia. Que es cuando un
+* Aparte, en la gente autista se produce la **sinestesia**. Que es cuando un
   estímulo afecta a varios sentidos a la vez de forma involuntaria. 
-  Ejemplo: Ver colores en el viento, colores en las personas/voces/etc,
+
+  <u>Ejemplos</u>: Ver colores en el viento/música, asignar colores a personas/voces/números, escuchar sabores/colores, saborear sonidos/texturas, oler emociones.
   
 Para rellenar esta sección de la plantilla de autodiagnóstico tienes varias
 opciones:
