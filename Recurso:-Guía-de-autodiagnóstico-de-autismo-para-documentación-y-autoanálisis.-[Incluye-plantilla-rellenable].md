@@ -467,7 +467,7 @@ simplemente son atípicos:
 * :balance_scale: :juggling_person: Vestibular: El equilibrio
       general. Sensaciones al estar en vehículos u objetos en movimiento.
 * :brain: Interocepción: La [alexitimia](#reciprocidad-socio-emocional--empatía-y-alexitimia-ir-arriba) y funcionalidad atípica del resto del [sistema interoceptivo](https://en.wikipedia.org/wiki/Interoception).
-* :arm: :dancers: Propiocepción: La forma de moverte, aplicar
+* :muscle: :dancers: Propiocepción: La forma de moverte, aplicar
   fuerza o colocarte es normativa. Podemos tener posturas
   atípicas, tener dificultad para hacer movimientos delicados, tener
   malos reflejos. Hay que mirar reacciones atípicas y la forma de controlar
