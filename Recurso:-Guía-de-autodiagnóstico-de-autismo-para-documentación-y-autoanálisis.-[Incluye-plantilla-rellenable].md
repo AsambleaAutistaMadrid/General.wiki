@@ -436,7 +436,8 @@ La idea es desgranar tus intereses especiales y analizar de qué manera los disf
 
 - ###  Sensorialidad atípica [[Ir arriba]][1]
 > Sácame de aquí. Hay demasiada luz, ruido, olores, sabores, texturas, etc.
-> Acabo de golpearme con algo no me duele tendría que irme al hospital.
+
+> Acabo de golpearme con algo no me duele, tendría que irme al hospital.
 
 Les autistas procesamos los estímulos de forma diferente a la gente
 alista por nuestro cerebro conectado.
