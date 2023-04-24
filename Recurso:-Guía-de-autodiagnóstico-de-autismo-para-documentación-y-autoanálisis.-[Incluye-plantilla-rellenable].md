@@ -449,11 +449,11 @@ ciertos estímulos porque son demasiada información que procesar. Esto produce
 una **sobrecarga sensorial** que es una de las causas mas comunes del 🪫"burnout"
 en neurodivergentes.
 
-<u>Ejemplo</u>: Sufrir de misofonía con explosiones de petardos.
+   <u>Ejemplo</u>: Sufrir de misofonía con explosiones de petardos.
 	
 * <u>**Hiposensibilidad**</u>: No reaccionamos a los estímulos.
 
-<u>Ejemplo</u>: No tener cosquillas.
+    <u>Ejemplo</u>: No tener cosquillas.
 
 #### ¿Como descubrir tus hipersensibilidades? 
 Hay que estudiar los ocho sentidos y pensar en tu respuesta a los estímulos.
