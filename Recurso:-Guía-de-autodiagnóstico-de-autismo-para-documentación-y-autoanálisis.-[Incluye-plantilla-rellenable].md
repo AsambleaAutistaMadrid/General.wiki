@@ -23,7 +23,7 @@ Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
         1. [Comportamiento rígido y patrones de pensamiento atípicos y/o autistas.](#comportamiento-rígido-y-patrones-de-pensamiento-atípicos-yo-autistas-ir-arriba)
         1. [Ecolalias](#ecolalias-ir-arriba)
         1. [Intereses especiales](#intereses-especiales-ir-arriba)
-        1. [Problemas sensoriales/Sensorialidad Atípica](#problemas-sensoriales-ir-arriba)
+        1. [Sensorialidad Atípica](#problemas-sensoriales-ir-arriba)
         1. [Compulsiones y TOCs](#compulsiones-y-tocs-ir-arriba)
         1. [Enfermedades, trastornos y condiciones conocidos](#enfermedades-trastornos-y-condiciones-conocidos-ir-arriba)
         1. [Disfuncionalidad ejecutiva y/o funcionalidad atípica](#disfuncionalidad-ejecutiva-yo-funcionalidad-atípica-ir-arriba)
@@ -434,10 +434,64 @@ Es el ejemplo más clásico, aunque la definición puede ser más amplia, por ej
 
 La idea es desgranar tus intereses especiales y analizar de qué manera los disfrutas si es posible, y reflexionar sobre qué diferencias ves entre la forma en que la gente neurotípica suele gustar de sus intereses y la tuya. Si tienes un grupo de aficiones en común con gente neurotípica esto será más fácil. Normalmente, les autistas tenemos hiperfijación por ciertos temas, de manera que somos capaces de hablar de dicho tema sin parar, de estar pensándolo durante largos periodos de tiempo y disfrutándolos, sin embargo, esto para las personas alistas no es algo natural y pueden pensar fácilmente de nosotres que somos obsesives o que tenemos algún problema (en realidad el problema es el prejuicio de pensar que esto es algo malo cuando nosotres lo disfrutamos y, de hecho, podemos aportar grandes cosas a raíz de esta capacidad). Estos intereses especiales no siempre son constantes y pueden ir cambiando con el tiempo. Lo más importante es que sea un tema que nos llame la atención sin importar la capacidad que tengamos para dominarlo. No tiene que ser algo muy en profundidad ni requiere de tener una gran capacidad para retener información, puede ser algo incluso banal. Por ejemplo, como la gente que se decora la casa de forma muy bizarra en base a una idea o que te gusten ciertos pantalones. Pueden ser temas muy amplios, como política, ética, filosofía, arte, matemáticas; juegos o videojuegos que podemos jugar durante días sin parar; libros, series, animes que somos capaces de ver repetitivamente hasta aprenderlos de memoria; y, de hecho, también pueden ser personas (muchas veces asociado a una atracción romántica, pero no siempre) (motivo por el cual también nos llaman obsesives). 
 
-- ###  Problemas sensoriales [[Ir arriba]][1]
-> Mucho estímulo, quiero tranquilidad en mis sentidos
+- ###  Sensorialidad atípica [[Ir arriba]][1]
+> Sácame de aquí. Hay demasiada luz, ruido, olores, sabores, texturas, etc.
+> Acabo de golpearme con algo no me duele tendría que irme al hospital.
 
-A veces pueden ser difíciles de sacar a la luz si no son muy disruptivos, pero deberías desgranar todos tus problemas con los cinco sentidos y reflexionar sobre cuáles son los estímulos más molestos. Por otra parte, también puedes añadir tus pensamientos sobre los casos en los que piensas que sufres más que la gente normal. 
+Les autistas procesamos los estímulos de forma diferente a la gente
+alista por nuestro cerebro conectado.
+
+### Términos importantes
+* <u>**Hipersensibilidad**</u>: Sucede cuando recibimos los estímulos con mas
+intensidad  de lo típica. Nuestro cerebro gasta mucha mas energía en procesar
+ciertos estímulos porque son demasiada información que procesar. Esto produce
+una **sobrecarga sensorial** que es una de las causas mas comunes del 🪫"burnout"
+en neurodivergentes.
+<u>Ejemplo</u>: Sufrir de misofonía con explosiones de petardos.
+	
+* <u>**Hiposensibilidad**</u>: No reaccionamos a los estímulos.
+<u>Ejemplo</u>: No tener cosquillas.
+
+#### ¿Como descubrir tus hipersensibilidades? 
+Hay que estudiar los ocho sentidos y pensar en tu respuesta a los estímulos.
+Piensa en si son desagradables/molestos, agradables/satisfactorios o si
+simplemente son atípicos:
+
+* :eyes: Vista: Luces intensas, parpadeantes, cálidas o frías, según tiempo de
+      exposición, etc.
+* :tongue: Gusto: Sabores intensos o suaves, temperaturas, textura, etc. Incluye
+      morder objetos.
+* :hand: Tacto: Texturas.
+* :nose: Olfato: Mucha necesidad de higiene. Olor de perfumes, comida, gasolina, etc.
+* :ear: Oido: Música, ruido y sus intermedios. Ruidos muy leves.
+* :balance_scale: :juggling_person: Vestibular: El equilibrio
+      general. Sensaciones al estar en vehículos u objetos en movimiento.
+* :brain: Interocepción: La [alexitimia](#reciprocidad-socio-emocional--empatía-y-alexitimia-ir-arriba) y funcionalidad atípica del resto del [sistema interoceptivo](https://en.wikipedia.org/wiki/Interoception).
+* :arm: :dancers: Propiocepción: La forma de moverte, aplicar
+  fuerza o colocarte es normativa. Podemos tener posturas
+  atípicas, tener dificultad para hacer movimientos delicados, tener
+  malos reflejos. Hay que mirar reacciones atípicas y la forma de controlar
+  todas nuestras articulaciones.
+
+Otras cosas relevantes a tener en cuenta:
+
+* Aparte de molestia o satisfacción tambien puede haber una búsqueda de
+  estímulos o experiencias sensoriales. Es natural que para conseguir placer: 
+    1. Con una hiposensibilidad se suba la intensidad del estímulo
+    2. Con una hipersensibilidad se baje la intensidad de este
+  
+* Aparte, en la gente autista se produce la sinestesia. Que es cuando un
+  estímulo afecta a varios sentidos a la vez de forma involuntaria. 
+  Ejemplo: Ver colores en el viento, colores en las personas/voces/etc,
+  
+Para rellenar esta sección de la plantilla de autodiagnóstico tienes varias
+opciones:
+
+1. La creación de un perfil sensorial sea por cuenta propia o por medio de une profesional. 
+2. Hacer pequeños experimentos con tus sentidos para probar.
+ 
+ 
+
 
 - ### Compulsiones y TOCs [[Ir arriba]][1]
 Las compulsiones son conductas que se dan a raíz de pensamientos intrusivos que generan malestar y angustia, por tanto, suponen un comportamiento evitativo e inhabilitante. El hecho de que clínicamente se denomine "obsesiones" a esos pensamientos angustiantes, hace que muchas veces se confunda TOC y Autismo, ya que las hiperfijaciones, las rutinas restrictivas y los intereses intensos (profundos, especiales, restringidos...) también son considerados "obsesiones". El concepto de obsesión está estigmatizado socialmente y se consideran conductas a corregir, pero lo realmente peligroso para la salud mental es compulsionar, ya que la evitación supone dejar de exponerse a situaciones conflictivas.  La diferencia radica en que las hiperfijaciones, rutinas e intereses NO suponen peligro para la persona, sino que son conductas necesarias para el bienestar de la persona autista. Asimismo, no podemos olvidar que existen las co-ocurrencias de TOC y compulsiones, por lo que una persona autista puede presentar compulsiones y en unas ocasiones estará actuando en base a sus rasgos, y en otras ocasiones estará "compulsionando". En conclusión, que una persona tenga TOCs no invalida que sea autista en ningún caso y además, en caso de co-ocurrencia es recomendable que aprenda a identificar los rasgos de sus compulsiones.
@@ -547,7 +601,7 @@ Estas plantillas sirven para documentar los rasgos autistas/no normativos.
 
 * ### Ecolalias
 
-* ### Problemas sensoriales
+* ### Sensorialidad Atípica
 
 * ### Enfermedades, trastornos, condiciones conocidas
 
