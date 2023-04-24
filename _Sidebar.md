@@ -28,7 +28,7 @@
         * [**Puntos del dia de la próxima asamblea**](./Interno%3A-Puntos-del-dia-próxima-asamblea)
         * [**Repositorio de actas**](./Interno%3A-Repositorio-de-actas)
     * Comisiones
-        * [Estado de tareas de la wiki](./Interno%3A-Estado-de-tareas-de-la-wiki)
+        * [Wiki](./Interno%3A-wiki)
         * [Estado de tareas de diseño gráfico](./Interno%3A-Estado-de-tareas-de-diseño-gráfico)
     * Tutoriales
         * [Tutorial de Markdown (Lenguaje de edición de wiki)](./Interno%3A-Tutorial-de-Markdown-(Lenguaje-de-edición-de-wiki))

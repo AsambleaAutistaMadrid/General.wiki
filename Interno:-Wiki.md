@@ -33,8 +33,6 @@
 # Cosas a mejorar en páginas
 ## Guia de autodiagnostico
 * Revisión de **interacción/comunicación social atípica**. Faltan ejemplos. Muy escueto. Mezcla de temas. Mejor conexión entre oraciones.
-* Simplificación del lenguaje: "Objetivizar"
-* Revisión de los apartados de la plantilla
 * Añadir gente infradiagnosticada y otras condiciones con las que se infradiagnostica
 * Añadir baremos para medir hiperfijaciones. (Espacio de cosas que no son hiperfijaciones, disrupcion social, dificultad social, vinculo con lo que te gusta, duelo, etc)
 * Comunicación verbal (a ver que hay)
