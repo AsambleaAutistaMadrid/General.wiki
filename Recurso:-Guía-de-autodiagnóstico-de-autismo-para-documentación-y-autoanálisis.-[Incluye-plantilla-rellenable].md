@@ -457,17 +457,17 @@ Hay que estudiar los ocho sentidos y pensar en tu respuesta a los estímulos.
 Piensa en si son desagradables/molestos, agradables/satisfactorios o si
 simplemente son atípicos:
 
-* :eyes: Vista: Luces intensas, parpadeantes, cálidas o frías, según tiempo de
+* :eyes: **Vista**: Luces intensas, parpadeantes, cálidas o frías, según tiempo de
       exposición, etc.
-* :tongue: Gusto: Sabores intensos o suaves, temperaturas, textura, etc. Incluye
+* :tongue: **Gusto**: Sabores intensos o suaves, temperaturas, textura, etc. Incluye
       morder objetos.
-* :hand: Tacto: Texturas.
-* :nose: Olfato: Mucha necesidad de higiene. Olor de perfumes, comida, gasolina, etc.
-* :ear: Oido: Música, ruido y sus intermedios. Ruidos muy leves.
-* :balance_scale: :juggling_person: Vestibular: El equilibrio
+* :hand: **Tacto**: Texturas.
+* :nose: **Olfato**: Mucha necesidad de higiene. Olor de perfumes, comida, gasolina, etc.
+* :ear: **Oído**: Música, ruido y sus intermedios. Ruidos muy leves.
+* :balance_scale: :juggling_person: **Vestibular**: El equilibrio
       general. Sensaciones al estar en vehículos u objetos en movimiento.
-* :brain: Interocepción: La [alexitimia](#reciprocidad-socio-emocional--empatía-y-alexitimia-ir-arriba) y funcionalidad atípica del resto del [sistema interoceptivo](https://en.wikipedia.org/wiki/Interoception).
-* :muscle: :dancers: Propiocepción: La forma de moverte, aplicar
+* :brain: **Interocepción**: La [alexitimia](#reciprocidad-socio-emocional--empatía-y-alexitimia-ir-arriba) y funcionalidad atípica del resto del [sistema interoceptivo](https://en.wikipedia.org/wiki/Interoception).
+* :muscle: :dancers: **Propiocepción**: La forma de moverte, aplicar
   fuerza o colocarte es normativa. Podemos tener posturas
   atípicas, tener dificultad para hacer movimientos delicados, tener
   malos reflejos. Hay que mirar reacciones atípicas y la forma de controlar
@@ -475,7 +475,7 @@ simplemente son atípicos:
 
 Otras cosas relevantes a tener en cuenta:
 
-* Aparte de molestia o satisfacción tambien puede haber una búsqueda de
+* Aparte de molestia o satisfacción también puede haber una búsqueda de
   estímulos o experiencias sensoriales. Es natural que para conseguir placer: 
     1. Con una hiposensibilidad se suba la intensidad del estímulo
     2. Con una hipersensibilidad se baje la intensidad de este
@@ -489,9 +489,6 @@ opciones:
 
 1. La creación de un perfil sensorial sea por cuenta propia o por medio de une profesional. 
 2. Hacer pequeños experimentos con tus sentidos para probar.
- 
- 
-
 
 - ### Compulsiones y TOCs [[Ir arriba]][1]
 Las compulsiones son conductas que se dan a raíz de pensamientos intrusivos que generan malestar y angustia, por tanto, suponen un comportamiento evitativo e inhabilitante. El hecho de que clínicamente se denomine "obsesiones" a esos pensamientos angustiantes, hace que muchas veces se confunda TOC y Autismo, ya que las hiperfijaciones, las rutinas restrictivas y los intereses intensos (profundos, especiales, restringidos...) también son considerados "obsesiones". El concepto de obsesión está estigmatizado socialmente y se consideran conductas a corregir, pero lo realmente peligroso para la salud mental es compulsionar, ya que la evitación supone dejar de exponerse a situaciones conflictivas.  La diferencia radica en que las hiperfijaciones, rutinas e intereses NO suponen peligro para la persona, sino que son conductas necesarias para el bienestar de la persona autista. Asimismo, no podemos olvidar que existen las co-ocurrencias de TOC y compulsiones, por lo que una persona autista puede presentar compulsiones y en unas ocasiones estará actuando en base a sus rasgos, y en otras ocasiones estará "compulsionando". En conclusión, que una persona tenga TOCs no invalida que sea autista en ningún caso y además, en caso de co-ocurrencia es recomendable que aprenda a identificar los rasgos de sus compulsiones.
