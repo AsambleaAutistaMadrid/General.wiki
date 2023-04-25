@@ -1,7 +1,7 @@
 # [Tabla de contenidos](#Tabla-de-contenidos)
 <!-- MarkdownTOC -->
 1. [Nuevo procedimiento](#nuevo-procedimiento-ir-arriba)
-2. [Baremos de discapacidad](#baremos-de-discapacidad)
+2. [Baremos de discapacidad](#baremo-de-discapacidad-ir-arriba)
 <br>&emsp;• [Intervalos de gravedad](#intervalos-de-gravedad-ir-arriba)
 <br>&emsp;• [Niveles de aplicación](#niveles-de-aplicación-ir-arriba)
 <br>i. [Evaluación de las funciones y estructura corporales](#one-evaluación-de-las-funciones-y-estructura-corporales-bdgp-ir-arriba) (BDGP)
