@@ -9,7 +9,7 @@
 <br>&emsp;• [Autocuidado](#arrow_lower_right-autocuidado)
 <br>&emsp;• [Movilidad](#arrow_lower_right-movilidad)
 <br>iii. [Evaluación del desempeño](#three-evaluación-del-desempeño--brp-qd-ir-arriba) (BRP-QD)
-<br>iv. [Evaluación de los factores contextuales/barreras ambientales](#four-evaluación-de-los-factores-contextuales-bfca-ir-arriba) (BFCA)
+<br>iv. [Evaluación de los factores contextuales](#four-evaluación-de-los-factores-contextuales-bfca-ir-arriba) (BFCA)
 <!-- /MarkdownTOC -->
 
 # Nuevo procedimiento [[Ir arriba]](#Tabla-de-contenidos)
