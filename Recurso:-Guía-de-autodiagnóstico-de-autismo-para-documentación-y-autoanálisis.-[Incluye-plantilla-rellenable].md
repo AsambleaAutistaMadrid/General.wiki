@@ -314,6 +314,8 @@ Se dice que existe un problema de conexión entre las áreas del cerebro que se 
 
 Generalmente durante la infancia a la gente autista se le reprime, castiga y maltrata. Si actúan de una manera que les alistas no consideran apropiada según sus esquemas hace que les lleve a tener que distanciarse del dolor y acaban creando una coraza. Les cuesta mucho mas llegar a sus sentimientos, tanto buenos como malos. Este proceso a largo plazo provoca la alexitimia emocional.
 
+---
+
 #### <u>**Sobre la empatía autista**</u>
 Les autistas no tenemos menos empatía que las personas alistas. Al contrario, podemos ser hiperempátiques, sin embargo, existe una dificultad para expresarla de la manera alista. Por lo general, la gente autista suele tener mejores capacidades para reconocer patrones visuales o sociales. Con lo cual, se nos da mucho mejor detectar ocasiones en las que una persona puede sufrir y, sin embargo, no tenemos por qué procesar esto de la forma alista, que es más bien automáticamente emocional. Sin embargo, cuando hemos puesto palabras y le hemos dado explicación (racional) a la emoción ajena, suele haber una forma racional de ayudar a les demás. Hacemos un esfuerzo consciente para entender y ayudar de la mejor manera a les demás, solemos dar información relevante o mecanismos que a nosotres nos sirven para resolver dicho sufrimiento; somos pragmátiques.
 
