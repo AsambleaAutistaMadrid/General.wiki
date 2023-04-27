@@ -389,26 +389,32 @@ Los tipos de receptores captan:
 
 #### <u>**Sobre la empatía autista**</u>
 Les autistas no tenemos menos empatía que las personas alistas. Al contrario,
-podemos ser hiperempátiques,  sin embargo, existe una dificultad para expresarla
-de la manera alista.  Por lo general, la gente autista suele tener mejores
-capacidades para reconocer  patrones visuales o sociales. Con lo cual, se nos da
+<u>**podemos ser hiperempátiques**</u>,  sin embargo, existe una dificultad para expresarla
+de la manera alista.  Por lo general, la gente autista suele tener **mejores
+capacidades para reconocer patrones visuales o sociales**. Con lo cual, se nos da
 mucho mejor detectar  ocasiones en las que una persona puede sufrir y, sin
-embargo, no tenemos  por qué procesar esto de la forma alista, que es más bien
-automáticamente emocional.  Sin embargo, cuando hemos puesto palabras y le hemos
-dado explicación  (racional) a la emoción ajena, suele haber una forma racional
-de ayudar a les demás.  Hacemos un esfuerzo consciente para entender y ayudar de
+embargo, **no tenemos por qué procesar esto de la forma alista**, que es más bien
+"automáticamente emocional".  Sin embargo, cuando hemos puesto palabras y le hemos
+dado explicación  (racional) a la emoción ajena, suele haber una **forma racional
+de ayudar a les demás**.  Hacemos un esfuerzo consciente para entender y ayudar de
 la mejor manera a les demás,  solemos dar información relevante o mecanismos que
 a nosotres nos sirven  para resolver dicho sufrimiento; somos pragmátiques.
 
 :information_source: <u>**Ejemplos**</u>: 
 
-* Quedarse bloqueades ante una situación, no reaccionar de forma emocional ante una situación (conflictiva, triste, etc.), no contagiarse de la emoción, preguntarnos qué deberíamos sentir en la situación o plantearnos de qué manera deberíamos demostrar nuestras emociones (consolar, enfadarnos, ignorar, etc.). 
-* Dificultad para entender los mensajes o las emociones ajenas (que pueden convertirse con frecuencia en malentendidos), dificultad para expresar las emociones que puedan demostrar “activamente” empatía, racionalización de las emociones generalizada, aconsejar en base a nuestra experiencia y la percepción de la situación, etc.
-* No entender que alguien está triste hasta que llora, preguntar por cómo se siente alguien porque no entendéis su tono. 
-* No entender el concepto de “enamoramiento fisiológico” porque no habéis notado “el subidón” y acabáis pensando que no tenéis sentimientos porque no os enamoráis de la forma alista.
-* Vuestro cuerpo os "pide" acercaros o alejaros de alguien pero no sabéis por qué. Esto pasa cuando alguien realmente os hace estar a gusto/a disgusto y actuáis por inercia. El cuerpo es muy sabio, hacedle caso menos cuando os olvidáis de hacerle caso.
-* Usar un “manual mental” para saber qué hacer en cada caso según se presente cada emoción ajena o cada patrón de comunicación y frustrarse cuando las cosas no salen según los “manuales”. 
-* Que nos acusen de egoísmo al no comunicarnos de la forma alista y automáticamente "empática"/emocional frente a una situación de sufrimiento ajeno o un conflicto.
+* Quedarse bloqueades ante una situación, no reaccionar de forma emocional ante una situación (conflictiva, triste, etc.), no contagiarse de la emoción, **preguntarnos qué deberíamos sentir en la situación** o plantearnos de qué manera deberíamos demostrar nuestras emociones (consolar, enfadarnos, ignorar, etc.). 
+* Usar un **“manual mental”** para saber qué hacer en cada caso según se presente cada emoción ajena o cada patrón de comunicación y frustrarse cuando las cosas no salen según los “manuales”. 
+* Que nos acusen de **egoísmo** al no comunicarnos de la forma alista y automáticamente "empática"/emocional frente a una situación de sufrimiento ajeno o un conflicto.
+* **Dificultad para entender** los mensajes o las emociones **ajenas** (que
+  pueden convertirse  con frecuencia en malentendidos)
+* **Dificultad para expresar las emociones** que puedan demostrar “activamente” empatía.
+* **Racionalización** de las emociones generalizada.
+* **Aconsejar** en base a **nuestra experiencia** y la percepción de la situación, etc.
+* No entender que alguien está triste hasta que llora
+* Preguntar por cómo se siente alguien porque no entendéis su tono. 
+* **No entender** el concepto de **“enamoramiento fisiológico”** porque no habéis notado
+  “el subidón” y por lo tanto pensar que no tenéis sentimientos porque no os enamoráis de la forma alista.
+* Que vuestro cuerpo os "pida" acercaros o alejaros de alguien pero no sabéis por qué. Esto pasa cuando alguien realmente os hace estar a gusto/a disgusto y actuáis por inercia. El cuerpo es muy sabio, hacedle caso menos cuando os olvidáis de hacerle caso.
 
 ---
 
