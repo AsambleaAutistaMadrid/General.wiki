@@ -309,43 +309,43 @@ En la **plantilla de autodiagnóstico** querremos apuntar todas las:
 	* Tu propia percepción sobre como funciona tu expresión emocional y tu empatía.
 * **Alexitimia**: Dificultades para identificar e interpretar los sentimientos
   propios y ajenos.
-    * Alexitímia emocional
-    * Alexitímia fisiológica
+    * Alexitimia emocional
+    * Alexitimia fisiológica
 
+---
 
-#### Alexitimia
+#### <u>**Alexitimia**</u>
 Se define como la dificultad o incapacidad para detectar cómo nos sentimos tanto
 fisiológicamente como emocionalmente, por lo tanto nos cuesta mucho mas
 explicar nuestros sentimientos y sensaciones. 
 
-Otra forma de explicar la **alexitimia** es que de forma habitual mezclamos
-sensaciones con  sentimientos. Funcionan como unos hilos que no
-se pueden desenredar. 
+> Otra forma de explicar la **alexitimia** es que de forma habitual mezclamos
+> sensaciones con  sentimientos. Funcionan como unos hilos que no se pueden desenredar. 
 
 Al no detectar de forma clara sensaciones, sentimientos y mezclarlos, a les
 autistas nos cuesta poner  remedio a nuestras necesidades (fisiológicas y emocionales). 
 
 :information_source: <u>**Ejemplos**</u>:
 
-* No percibir cuando tienes sed o hambre. Ayer mismo, hasta que no llegué a un
- espacio seguro y  conocido (mi casa)  no detecté mis ganas de ir al baño y de
- beber agua, a  pesar de tener un gran dolor de cabeza. Sin embargo, la
- sensación de hambre, para mí, siempre es evidente.
+* No percibir cuando tienes **sed o hambre** 
+  > "Hasta que no llegué a un espacio seguro y  conocido (mi casa)  no detecté
+  mis ganas de ir al baño y de beber agua, a  pesar de tener un gran dolor de
+  cabeza. Sin embargo, la  sensación de hambre, para mí, siempre es evidente.
 
-* Entrar en una espiral de confundir nerviosismo con hambre y pasar el día sin comer y con ansiedad.
-* No detectar que el daño emocional, para conocer el origen y ponerle remedio,
+* Entrar en una espiral de confundir **nerviosismo con hambre** y pasar el día sin comer y con ansiedad.
+* No detectar que el **daño emocional**, para conocer el origen y ponerle remedio,
   hasta que es demasiado tarde. => Como no alejarse de alguien que te trata mal hasta caer en depresión.
 * No darte cuenta de que estás incómode en una situación por unas
-  hipersensibilidades (un ruido muy  fuerte, contacto con una textura
+  **hipersensibilidades** (un ruido muy  fuerte, contacto con una textura
   desagradable, etc.) y confundirlo con un  enfado (con alguien). Y que al
   retirar las cosas que  te provocan ese desagrado se resuelva el problema.
-* A veces me siento mal y tengo que repasar los eventos del día para ver cuál es la causa. 
+* A veces me siento mal y tengo que **repasar los eventos del día** para ver cuál es la causa. 
 * También puedo tener meltdowns sin saber por qué y me doy cuenta de que mi
-  ambiente es saturante o que se produce misautismia hacia mí. 
+  **ambiente es saturante** o que se produce **misautismia** hacia mí. 
 
 
-##### **Causas de la alexitimia**
-1. <u>**Saturación por exceso de información sensorial**</u>: La **alexitimia
+##### <u>**Causas de la alexitimia**</u>
+1. :brain: **Saturación por exceso de información sensorial**: La **alexitimia
     fisiológica** se produce cuando nuestro [**sistema interoceptivo**](#sistema-interoceptivo) (o **sentido de la
     interocepción**) nos satura el cerebro de información sensorial.
 	Podemos tardar mas tiempo en procesarla y entender que nos pasa.
@@ -356,7 +356,7 @@ autistas nos cuesta poner  remedio a nuestras necesidades (fisiológicas y emoci
     la **interocepción**  proporcione demasiada información o una información poco
     común,  cueste mucho mas transformarlo a palabras o siquiera entenderlo. 
 
-2. <u>**Enmascaramiento prolongado**</u>: Se puede producir **alexitimia
+2. :mask: **Enmascaramiento prolongado**: Se puede producir **alexitimia
     emocional**  por haber sufrido episodios largos de disociación,
     desrrealización y despersonalización, especialmente durante la infancia.
 
@@ -366,7 +366,7 @@ autistas nos cuesta poner  remedio a nuestras necesidades (fisiológicas y emoci
     del dolor. Se acaba formando una "coraza" que es difícil de quitar a largo
     plazo y que posiblemente nunca se puede quitar del todo.
 
-##### Sistema interoceptivo
+##### <u>**Sistema interoceptivo**</u>
 Dicho sentido nos informa del estado interno de múltiples partes del cuerpo.
 Nos informa de cosas como:
 * Si tenemos hambre
