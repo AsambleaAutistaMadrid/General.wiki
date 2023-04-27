@@ -530,7 +530,7 @@ Si tienes un grupo de aficiones en común con gente neurotípica esto será más
 fácil. 
 
 
-- ###  Sensorialidad atípica [[Ir arriba]][1]
+###  Sensorialidad atípica [[Ir arriba]][1]
 > Sácame de aquí. Hay demasiada luz, ruido, olores, sabores, texturas, etc.
 > Acabo de golpearme con algo no me duele tendría que irme al hospital.
 
@@ -589,10 +589,10 @@ opciones:
 1. La creación de un perfil sensorial sea por cuenta propia o por medio de une profesional. 
 2. Hacer pequeños experimentos con tus sentidos para probar.
 
-- ### Compulsiones y TOCs [[Ir arriba]][1]
+### Compulsiones y TOCs [[Ir arriba]][1]
 Las compulsiones son conductas que se dan a raíz de pensamientos intrusivos que generan malestar y angustia, por tanto, suponen un comportamiento evitativo e inhabilitante. El hecho de que clínicamente se denomine "obsesiones" a esos pensamientos angustiantes, hace que muchas veces se confunda TOC y Autismo, ya que las hiperfijaciones, las rutinas restrictivas y los intereses intensos (profundos, especiales, restringidos...) también son considerados "obsesiones". El concepto de obsesión está estigmatizado socialmente y se consideran conductas a corregir, pero lo realmente peligroso para la salud mental es compulsionar, ya que la evitación supone dejar de exponerse a situaciones conflictivas.  La diferencia radica en que las hiperfijaciones, rutinas e intereses NO suponen peligro para la persona, sino que son conductas necesarias para el bienestar de la persona autista. Asimismo, no podemos olvidar que existen las co-ocurrencias de TOC y compulsiones, por lo que una persona autista puede presentar compulsiones y en unas ocasiones estará actuando en base a sus rasgos, y en otras ocasiones estará "compulsionando". En conclusión, que una persona tenga TOCs no invalida que sea autista en ningún caso y además, en caso de co-ocurrencia es recomendable que aprenda a identificar los rasgos de sus compulsiones.
 
-- ### Enfermedades, trastornos y condiciones conocidos [[Ir arriba]][1]
+### Enfermedades, trastornos y condiciones conocidos [[Ir arriba]][1]
 
 > Tengo enfermedades que parecen "normales" pero en realidad son posibles rasgos autistas.
 
@@ -610,7 +610,7 @@ Hay bastantes enfermedades, trastornos y condiciones relacionadas con el autismo
 * Bruxismo/Dolencias musculares en la cara
 * Otras neurodivergencias.
 
--  ### Disfuncionalidad ejecutiva y/o funcionalidad atípica [[Ir arriba]][1]
+### Disfuncionalidad ejecutiva y/o funcionalidad atípica [[Ir arriba]][1]
 > Se me da muy bien hacer este patrón A -\> B -\> C y encima tengo hiperfijación, así que “hiperfunciono”. 
 > Pero se me da muy mal hacer este otro C -\> A -\> D -\> B, ayuda, me atasco y me "hipercuesta".
 
@@ -624,7 +624,7 @@ La gente autista puede ser muy particular a la hora de funcionar y depende de c�
 * Me olvido inconscientemente de beber, comer y demás, porque me cuesta levantarme de la silla si estoy muy muy cansade.
 * Si me mandan tareas nuevas que no conozco, o que me disgustan, tardo muchísimo más tiempo. 
 
-- ###  Enmascaramiento/Masking [[Ir arriba]][1]
+###  Enmascaramiento/Masking [[Ir arriba]][1]
 > Ocultar tus cosas autistas al resto para poder sobrevivir.
 
 Por lo general, toda persona neurodivergente tiene que utilizar estrategias para pasar por neurotípica y no llamar la atención o no ser descubierta. Esto es importante porque para sobrevivir en esta sociedad que valora tanto la socialización debemos usar parte de nuestra energía solamente para pasar por normales. Básicamente, esta sección sería escribir sobre las veces que eres consciente de que has tenido que ocultar tus rasgos autistas y cómo te has sentido al respecto.  
