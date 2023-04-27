@@ -471,7 +471,8 @@ como satisfactorio, o que os requiere menos cucharas, o que os permite generar
 una respuesta comunicativa a la vez que se piensan o hacen otras cosas. Además,
 puede ser una <u>forma de autorregulación</u> ("stimming"). 
 
-<u>**Aclaración**</u>
+:warning: <u>**Aclaración**</u>
+
 No hay que confundirlo con el lenguaje preformado, en el que se dan respuestas también
 automáticas, pero no son generadas a raíz de lo que se escucha o se ha estado
 escuchando, sino que suelen ser meditadas y requieren un mayor esfuerzo
@@ -489,6 +490,8 @@ automática para satisfacer las demandas de respuesta de le interlocutore.
 * Cuando una palabra te suena graciosa o chula la repites como saboreándola, o haces con ella una canción.
 * Dar una respuesta parecida siempre a la de tu interlocutore para seguir el juego. Como responder a un sticker con otro del mismo pack, un gif en respuesta a otro gif, básicamente como haciendo eco. 
 
+---
+
 ### Intereses especiales [[Ir arriba]][1]
 > Tengo temas que me emocionan y me llenan pero a la gente alista la parece raro. ¿Que está pasando?
 
@@ -504,10 +507,10 @@ podemos hacer grandes aportes a raíz de esta capacidad).
 
 <u>:warning:**Aclaraciones**</u>
 
-1. :x: No siempre son constantes y pueden ir cambiando con el tiempo. 
-2. :x: No tiene que ser algo muy en profundidad ni requiere de tener una gran
+* :x: No siempre son constantes y pueden ir cambiando con el tiempo. 
+* :x: No tiene que ser algo muy en profundidad ni requiere de tener una gran
    capacidad para retener información. 
-3. :x: No tiene por qué ser algo muy "intelectual", puede ser algo banal.
+* :x: No tiene por qué ser algo muy "intelectual", puede ser algo banal.
 
 
 Lo más importante es que sea un tema que nos llame la atención sin
@@ -523,12 +526,43 @@ aprenderlos de memoria; y, de hecho, también pueden ser personas (muchas veces
 asociado a una atracción romántica, pero no siempre) motivo por el cual también
 nos llaman obsesives. 
 
-La idea es desgranar tus intereses especiales y analizar de qué manera los
-disfrutas si es posible, y reflexionar sobre qué diferencias ves entre la forma
-en que la gente neurotípica suele gustar de sus intereses y la tuya. 
-Si tienes un grupo de aficiones en común con gente neurotípica esto será más
-fácil. 
+---
 
+En esta **sección de la plantilla de autodiagnóstico** deberías analizar tus
+intereses especiales. Deberías desgranarlos y explicar cuales son y de qué manera los
+disfrutas, si es posible. También puedes intentar reflexionar sobre qué
+diferencias ves entre la forma en que la gente neurotípica interactúa cuando
+compartes con elles tus intereses. Puedes analizar sobre la intensidad y las maneras
+en las que disfrutas de tus intereses especiales comparado con el resto. 
+Si tienes un grupo basado en aficiones en común con gente neurotípica esto será más
+fácil de analizar.
+
+
+#### Compulsiones y TOCs [[Ir arriba]][1]
+Las **compulsiones** son conductas que se dan a raíz de pensamientos intrusivos que
+generan malestar y angustia, por tanto, suponen un comportamiento evitativo e
+inhabilitante. El hecho de que clínicamente se denomine **"obsesiones"** a esos
+pensamientos angustiantes, hace que muchas veces se confunda TOC y Autismo, ya
+que las **hiperfijaciones**, las **rutinas restrictivas** y los **intereses intensos**
+(profundos, especiales, restringidos...) también son considerados
+"obsesiones". El concepto de obsesión está estigmatizado socialmente y se
+consideran conductas a corregir, pero lo realmente peligroso para la salud
+mental es compulsionar, ya que la evitación supone dejar de exponerse a
+situaciones conflictivas.
+
+##### Conclusión sobre TOCs y compulsiones
+La diferencia radica en que las hiperfijaciones, rutinas e intereses NO suponen
+peligro para la persona, sino que son conductas necesarias para el bienestar de
+la persona autista. Asimismo, no podemos olvidar que existen las co-ocurrencias
+de TOC y compulsiones, por lo que una persona autista puede presentar
+compulsiones y en unas ocasiones estará actuando en base a sus rasgos, y en
+otras  ocasiones estará "compulsionando". 
+
+En conclusión, que una persona tenga TOCs no invalida que sea autista en ningún caso y además, en
+caso de co-ocurrencia es recomendable que aprenda a identificar los rasgos de
+sus compulsiones.
+
+---
 
 ###  Sensorialidad atípica [[Ir arriba]][1]
 > Sácame de aquí. Hay demasiada luz, ruido, olores, sabores, texturas, etc.
@@ -545,19 +579,12 @@ ciertos estímulos porque son demasiada información que procesar. Esto produce
 una **sobrecarga sensorial** que es una de las causas mas comunes de las crisis
 autistas ("burnout", "shutdown", "meltdown", etc).
 en neurodivergentes.
-<<<<<<< HEAD
-<u>Ejemplo</u>: Sufrir de misofonía con :firecracker: explosiones de petardos.
+
+<u>Ejemplo</u>: Sufrir de misofonía con :firecracker: explosiones de petardos,
+ladridos, maquinaria, etc.
 	
 * <u>**Hiposensibilidad**</u>: No reaccionamos a los estímulos.
 :information_source: <u>Ejemplos</u>: No tener (muchas) cosquillas. No sentir dolor en ciertos casos.
-=======
-
-   <u>Ejemplo</u>: Sufrir de misofonía con explosiones de petardos.
-	
-* <u>**Hiposensibilidad**</u>: No reaccionamos a los estímulos.
-
-    <u>Ejemplo</u>: No tener cosquillas.
->>>>>>> 3ef371bbad89e6cab8b656f682bc4bf30334d44b
 
 #### ¿Como descubrir tus hipersensibilidades? 
 Hay que estudiar los ocho sentidos y pensar en tu respuesta a los estímulos.
@@ -590,7 +617,13 @@ Otras cosas relevantes a tener en cuenta:
 * Aparte, en la gente autista se produce la **sinestesia**. Que es cuando un
   estímulo afecta a varios sentidos a la vez de forma involuntaria. 
 
-  <u>Ejemplos</u>: Ver colores en el viento/música, asignar colores a personas/voces/números, escuchar sabores/colores, saborear sonidos/texturas, oler emociones.
+:information_source: <u>Ejemplos</u>:
+
+* Ver colores en el viento/música.
+* Asignar colores a personas/voces/números.
+* Escuchar sabores/colores.
+* Saborear sonidos/texturas.
+* Oler emociones.
   
 ---
 
@@ -600,8 +633,7 @@ opciones:
 1. La creación de un perfil sensorial sea por cuenta propia o por medio de une profesional. 
 2. Hacer pequeños experimentos con tus sentidos para probar.
 
-### Compulsiones y TOCs [[Ir arriba]][1]
-Las compulsiones son conductas que se dan a raíz de pensamientos intrusivos que generan malestar y angustia, por tanto, suponen un comportamiento evitativo e inhabilitante. El hecho de que clínicamente se denomine "obsesiones" a esos pensamientos angustiantes, hace que muchas veces se confunda TOC y Autismo, ya que las hiperfijaciones, las rutinas restrictivas y los intereses intensos (profundos, especiales, restringidos...) también son considerados "obsesiones". El concepto de obsesión está estigmatizado socialmente y se consideran conductas a corregir, pero lo realmente peligroso para la salud mental es compulsionar, ya que la evitación supone dejar de exponerse a situaciones conflictivas.  La diferencia radica en que las hiperfijaciones, rutinas e intereses NO suponen peligro para la persona, sino que son conductas necesarias para el bienestar de la persona autista. Asimismo, no podemos olvidar que existen las co-ocurrencias de TOC y compulsiones, por lo que una persona autista puede presentar compulsiones y en unas ocasiones estará actuando en base a sus rasgos, y en otras ocasiones estará "compulsionando". En conclusión, que una persona tenga TOCs no invalida que sea autista en ningún caso y además, en caso de co-ocurrencia es recomendable que aprenda a identificar los rasgos de sus compulsiones.
+---
 
 ### Enfermedades, trastornos y condiciones conocidos [[Ir arriba]][1]
 
