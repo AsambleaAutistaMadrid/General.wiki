@@ -58,7 +58,7 @@ Lo más importante, el diagnóstico oficial pasando por el sistema médico NO ES
 Las vías para poder afirmarse autista sin dudas y eliminar el síndrome del
 impostor son complicadas de navegar. Hay varias vías:
 
-1.  La primera, la manera "oficial" consiste en que pruebes con el sistema
+1.  :red_circle: La primera, la manera "oficial" consiste en que pruebes con el sistema
     médico, que es el único que puede darte diagnóstico "oficial". En esta vía,
     la gente normalmente es que van pasando por diferentes profesionales hasta
     que consiguen encontrar uno que escuche y si tienen verdadera suerte que
@@ -66,15 +66,19 @@ impostor son complicadas de navegar. Hay varias vías:
     autismo se suele enseñar mal, documentar mal e investigar mal. Generalmente
     la violencia de este sistema y de sus seguidores tiene como características:
 
-	* :interrobang: **Cuestionarte** y hacer valoraciones arbitrarias basadas en prejuicios
-	* :speaking_head: Negarte la posibilidad de ser autista **sin siquiera valorarte** ni hacerte ningún tipo de prueba o entrevista
-	* :x: **Contradicen tu narrativa**: No te escuchan y te invalidan incluso cuando les das una lista rasgos claramente autistas y ver como rebajan su importancia/relevancia
-	* :interrogation: Hacen que **acabes cuestionando tu experiencia vital** y tus rasgos y entrar en crisis por la falta de apoyo y de refuerzo positivo.
-	* :moneybag: Hacen  que tener un diagnóstico oficial generalmente requiera de **muchos
-      recursos económicos** por sistema y es considerado un **privilegio** de
-      clase. Hacen que acabes necesitando de diferentes valoraciones de
-      diferentes profesionales y tener que buscar sin parar porque sientes que no te toman en serio. 
-    * :face_with_spiral_eyes: Te crean **traumas** en el proceso de diagnóstico por los puntos anteriores
+	* :interrobang: </u>Cuestionamiento</u>:
+
+        * Hacer **valoraciones** arbitrarias **basadas en prejuicios**.
+        * Hacen que **acabes cuestionando tu experiencia vital** y tus rasgos y entrar en crisis por la falta de apoyo y de refuerzo positivo.
+
+	* :speaking_head: <u>Invalidación</u>:
+
+        * :-1:  Negarte la posibilidad de ser autista **sin siquiera valorarte** ni hacerte ningún tipo de prueba o entrevista
+	    * :x: No te escuchan incluso cuando les das una lista rasgos claramente autistas. Rebajan su importancia/relevancia.
+
+	* :moneybag: <u>Precarización</u>: Hacen que tener un diagnóstico oficial generalmente requiera de **muchos
+      recursos económicos** por sistema y es considerado un <u>**privilegio de clase**</u>. Incluso que puedas necesitar de hacer diferentes valoraciones de diferentes profesionales y tener que buscar sin parar porque sientes que no te toman en serio. 
+    * :face_with_spiral_eyes: Te crean **traumas** en el proceso de diagnóstico por los puntos anteriores.
 	* :person_in_motorized_wheelchair: Te **niegan adaptaciones** <ins>**con**</ins> o sin un **diagnóstico oficial**
       por capacitismo. Les neurotípiques suelen mostrarse contraries a
       la accesibilidad por su odio hacia la gente discapacitada y a la gente con
@@ -98,7 +102,7 @@ impostor son complicadas de navegar. Hay varias vías:
 	  * Darnos refuerzo positivo por no aparentar tener disfunción ejecutiva o
         por enmascarar bien.
 		
-1.  La segunda vía implica que tengas personas de referencia (autistas
+1.  :yellow_circle: La segunda vía implica que tengas personas de referencia (autistas
     preferiblemente) que te apoyen, aconsejen y acompañen en el
     proceso. Requiere de mucha suerte y aunque no es una mala vía, las personas
     deberían estar **muy formadas** para recomendarte cosas como: 
@@ -119,7 +123,7 @@ impostor son complicadas de navegar. Hay varias vías:
 	* La autoestimulación ("stimming") y sus diferentes formas
 	* En general todo está mal explicado y representado
 	
-1.  <ins>La vía que te presentamos en esta guía</ins>: Nuestra idea es ofrecerte
+1.  :green_circle: <ins>La vía que te presentamos en esta guía</ins>: Nuestra idea es ofrecerte
     una manera autónoma de buscar respuestas que no requiera de tantísima burocracia,
     energía y que sea más fiable y por supuesto <ins>**gratis**<ins> . 
 
