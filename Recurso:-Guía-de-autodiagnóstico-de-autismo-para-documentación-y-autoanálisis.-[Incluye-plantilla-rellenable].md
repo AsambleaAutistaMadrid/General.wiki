@@ -302,6 +302,17 @@ En esta sección se tratarán los puntos relacionados con toda interacción soci
 > Y ¿saber lo que sienten les demás? 
 > ¿No suelen entender cómo o por qué sientes?
 
+En la **plantilla de autodiagnóstico** querremos apuntar todas las:
+* **Empatía autista** / Manifestaciones atípicas de empatía
+    * Opinión y explicación de la manera en las que se perciben las normas
+      sociales respecto a la expresión emocional y la empatía.
+	* Tu propia percepción sobre como funciona tu expresión emocional y tu empatía.
+* **Alexitimia**: Dificultades para identificar e interpretar los sentimientos
+  propios y ajenos.
+    * Alexitímia emocional
+    * Alexitímia fisiológica
+
+
 #### Alexitimia
 Se define como la dificultad o incapacidad para detectar cómo nos sentimos tanto
 fisiológicamente como emocionalmente, por lo tanto nos cuesta mucho mas
@@ -377,7 +388,17 @@ Los tipos de receptores captan:
 ---
 
 #### <u>**Sobre la empatía autista**</u>
-Les autistas no tenemos menos empatía que las personas alistas. Al contrario, podemos ser hiperempátiques, sin embargo, existe una dificultad para expresarla de la manera alista. Por lo general, la gente autista suele tener mejores capacidades para reconocer patrones visuales o sociales. Con lo cual, se nos da mucho mejor detectar ocasiones en las que una persona puede sufrir y, sin embargo, no tenemos por qué procesar esto de la forma alista, que es más bien automáticamente emocional. Sin embargo, cuando hemos puesto palabras y le hemos dado explicación (racional) a la emoción ajena, suele haber una forma racional de ayudar a les demás. Hacemos un esfuerzo consciente para entender y ayudar de la mejor manera a les demás, solemos dar información relevante o mecanismos que a nosotres nos sirven para resolver dicho sufrimiento; somos pragmátiques.
+Les autistas no tenemos menos empatía que las personas alistas. Al contrario,
+podemos ser hiperempátiques,  sin embargo, existe una dificultad para expresarla
+de la manera alista.  Por lo general, la gente autista suele tener mejores
+capacidades para reconocer  patrones visuales o sociales. Con lo cual, se nos da
+mucho mejor detectar  ocasiones en las que una persona puede sufrir y, sin
+embargo, no tenemos  por qué procesar esto de la forma alista, que es más bien
+automáticamente emocional.  Sin embargo, cuando hemos puesto palabras y le hemos
+dado explicación  (racional) a la emoción ajena, suele haber una forma racional
+de ayudar a les demás.  Hacemos un esfuerzo consciente para entender y ayudar de
+la mejor manera a les demás,  solemos dar información relevante o mecanismos que
+a nosotres nos sirven  para resolver dicho sufrimiento; somos pragmátiques.
 
 :information_source: <u>**Ejemplos**</u>: 
 
@@ -388,10 +409,6 @@ Les autistas no tenemos menos empatía que las personas alistas. Al contrario, p
 * Vuestro cuerpo os "pide" acercaros o alejaros de alguien pero no sabéis por qué. Esto pasa cuando alguien realmente os hace estar a gusto/a disgusto y actuáis por inercia. El cuerpo es muy sabio, hacedle caso menos cuando os olvidáis de hacerle caso.
 * Usar un “manual mental” para saber qué hacer en cada caso según se presente cada emoción ajena o cada patrón de comunicación y frustrarse cuando las cosas no salen según los “manuales”. 
 * Que nos acusen de egoísmo al no comunicarnos de la forma alista y automáticamente "empática"/emocional frente a una situación de sufrimiento ajeno o un conflicto.
-
----
-
-En la **plantilla** querremos apuntar todas las manifestaciones atípicas de empatía, dificultades de expresión verbal e identificación de sentimientos propios. 
 
 ---
 
