@@ -66,63 +66,80 @@ impostor son complicadas de navegar. Hay varias vías:
     autismo se suele enseñar mal, documentar mal e investigar mal. Generalmente
     la violencia de este sistema y de sus seguidores tiene como características:
 
-	* :interrobang: </u>Cuestionamiento</u>:
+    * :interrobang: </u>Cuestionamiento</u>:
 
         * Hacer **valoraciones** arbitrarias **basadas en prejuicios**.
         * Hacen que **acabes cuestionando tu experiencia vital** y tus rasgos y entrar en crisis por la falta de apoyo y de refuerzo positivo.
 
-	* :speaking_head: <u>Invalidación</u>:
+    * :speaking_head: <u>Invalidación</u>:
 
         * :-1:  Negarte la posibilidad de ser autista **sin siquiera valorarte** ni hacerte ningún tipo de prueba o entrevista
-	    * :x: No te escuchan incluso cuando les das una lista rasgos claramente autistas. Rebajan su importancia/relevancia.
-
-	* :moneybag: <u>Precarización</u>: Hacen que tener un diagnóstico oficial generalmente requiera de **muchos
-      recursos económicos** por sistema y es considerado un <u>**privilegio de clase**</u>. Incluso que puedas necesitar de hacer diferentes valoraciones de diferentes profesionales y tener que buscar sin parar porque sientes que no te toman en serio. 
-    * :face_with_spiral_eyes: Te crean **traumas** en el proceso de diagnóstico por los puntos anteriores.
-	* :person_in_motorized_wheelchair: Te **niegan adaptaciones** <ins>**con**</ins> o sin un **diagnóstico oficial**
-      por capacitismo. Les neurotípiques suelen mostrarse contraries a
-      la accesibilidad por su odio hacia la gente discapacitada y a la gente con
-      funcionalidad diversa. 
-	* :office_worker: Los "**intermediarios**" (psicólogues, psiquiatras, etc) del proceso de diagnóstico 
-	pueden llegar a **ejercer su poder** sobre si tienes derecho a
-      tener adaptaciones mediante los **informes de diagnóstico**. De estos informes depende que recibas ayudas 
-	  tanto económicas como sociales, adaptaciones, etc. Si no hacen informes
-	suficientemente extensos y detallados no quedan oficializadas tus dificultades
-      y tus necesidades de apoyo. Indirectamente pueden acabar siendo dueñes de tu capacidad para
-      sobrevivir en el sistema capitalista.
-	* :health_worker: Y lo más importante: Tener un **diagnóstico oficial** de autismo <ins>**no te
-      garantiza**</ins> tener adaptaciones ni **dejar de recibir violencia** por parte
-      del sistema. Puede incluso puede volverse en tu contra, especialmente si en algún
-      momento pasas por hospitales o centros de salud mental. La gente neurotípica
-      tiene muchos prejuicios respecto a la gente autista y disca que les llevan a
-      maltratarnos:
-	  
-	  * Asumirte como disfuncional, con discapacidad intelectual, frágil, etc.
-	  * Dudar de nuestro diagnóstico por enmascarar bien o no parecernos a personajes de ficción "autistas".
-	  * Darnos refuerzo positivo por no aparentar tener disfunción ejecutiva o
-        por enmascarar bien.
+        * :x: No te escuchan incluso cuando les das una lista rasgos claramente
+          autistas. Rebajan su importancia/relevancia.
+		  
+	* <u>Dependencia de intermediarios</u>:
+	
+        * :moneybag: <u>Precarización</u>: Hacen que tener un diagnóstico
+		oficial generalmente requiera de **muchos recursos económicos** por
+		sistema y es considerado un <u>**privilegio de clase**</u>. Incluso que
+		puedas necesitar de hacer diferentes valoraciones de diferentes
+		profesionales y tener que buscar sin parar porque sientes que no te
+		toman en serio. 
 		
+        * :office_worker: Los "**intermediarios**" (psicólogues, psiquiatras,
+          etc) del proceso de diagnóstico pueden llegar a **ejercer su poder**
+          sobre si tienes derecho a tener adaptaciones mediante los **informes
+          de diagnóstico**. De estos informes depende que recibas ayudas tanto
+          económicas como sociales, adaptaciones, etc. Si no hacen informes
+          suficientemente extensos y detallados no quedan oficializadas tus
+          dificultades y tus necesidades de apoyo. Indirectamente pueden acabar
+          siendo dueñes de tu capacidad para sobrevivir en el sistema
+          capitalista.
+		  
+	* <u>Indefensión</u>:
+	
+	    * :person_in_motorized_wheelchair: Te **niegan adaptaciones**
+      <ins>**con**</ins> o sin un **diagnóstico oficial** puesto que tener un
+      diagnóstico no te garantiza que te hagan caso.
+      por capacitismo. 
+        * :health_worker: Tener un **diagnóstico oficial** de
+        autismo te puede hacer **recibir mas violencia** por parte del
+        sistema. Por ejemplo, si pasas por hospitales o centros de "salud
+        mental". 
+		
+	* <u>Fascismo/Capacitismo</u>: La gente neurotípica tiene muchos prejuicios e ideologías de corte
+	fascista, respecto a la gente disca que les llevan a maltratarnos:
+		
+        * Son contraries a la accesibilidad por su odio hacia la gente disca.
+        * Te asumen como disfuncional, con discapacidad intelectual, frágil, etc.
+        * Cuestionan nuestro diagnóstico por **enmascarar bien** o no parecernos a personajes de ficción "autistas".
+        * Nos dan refuerzo positivo por no aparentar tener disfunción ejecutiva
+          o por enmascarar bien.
+		  
+    * :face_with_spiral_eyes: Te crean **traumas** en el proceso de diagnóstico por los puntos anteriores.
+   
+        
 1.  :yellow_circle: La segunda vía implica que tengas personas de referencia (autistas
     preferiblemente) que te apoyen, aconsejen y acompañen en el
     proceso. Requiere de mucha suerte y aunque no es una mala vía, las personas
     deberían estar **muy formadas** para recomendarte cosas como: 
-	
+    
     * Formas de investigar sobre tus rasgos autistas.
     * Lugares donde recibir ayuda profesional y diagnosticarte oficialmente (si
     lo deseas).
     * Requisitos para prepararte para un reconocimiento de la discapacidad, etc. 
-	
-	Son muchos datos y se necesita de tener mucha formación para acompañarte en
-	esta clase de procesos por lo que tampoco es exactamente una vía fácil. Por
-	otra parte, hay muchísima información errónea, poco accesible (en inglés), 
-	y criterios desactualizados que en ocasiones hacen mas mal que bien. Suelen
-	estar mal explicadas:
-	
-	* Ecolálias
-	* Enfermedades, transtornos y condiciones asociadas al autismo
-	* La autoestimulación ("stimming") y sus diferentes formas
-	* En general todo está mal explicado y representado
-	
+    
+    Son muchos datos y se necesita de tener mucha formación para acompañarte en
+    esta clase de procesos por lo que tampoco es exactamente una vía fácil. Por
+    otra parte, hay muchísima información errónea, poco accesible (en inglés), 
+    y criterios desactualizados que en ocasiones hacen mas mal que bien. Suelen
+    estar mal explicadas:
+    
+    * Ecolálias
+    * Enfermedades, transtornos y condiciones asociadas al autismo
+    * La autoestimulación ("stimming") y sus diferentes formas
+    * En general todo está mal explicado y representado
+    
 1.  :green_circle: <ins>La vía que te presentamos en esta guía</ins>: Nuestra idea es ofrecerte
     una manera autónoma de buscar respuestas que no requiera de tantísima burocracia,
     energía y que sea más fiable y por supuesto <ins>**gratis**<ins> . 
@@ -310,7 +327,7 @@ En la **plantilla de autodiagnóstico** querremos apuntar todas las:
 * **Empatía autista** / Manifestaciones atípicas de empatía
     * Opinión y explicación de la manera en las que se perciben las normas
       sociales respecto a la expresión emocional y la empatía.
-	* Tu propia percepción sobre como funciona tu expresión emocional y tu empatía.
+    * Tu propia percepción sobre como funciona tu expresión emocional y tu empatía.
 * **Alexitimia**: Dificultades para identificar e interpretar los sentimientos
   propios y ajenos.
     * Alexitimia emocional
@@ -352,7 +369,7 @@ autistas nos cuesta poner  remedio a nuestras necesidades (fisiológicas y emoci
 1. :brain: **Saturación por exceso de información sensorial**: La **alexitimia
     fisiológica** se produce cuando nuestro [**sistema interoceptivo**](#sistema-interoceptivo) (o **sentido de la
     interocepción**) nos satura el cerebro de información sensorial.
-	Podemos tardar mas tiempo en procesarla y entender que nos pasa.
+    Podemos tardar mas tiempo en procesarla y entender que nos pasa.
 
     Se dice que existe un problema de conexión entre las áreas del cerebro que se
     ocupan del  procesamiento del lenguaje y el sentido de la **interocepción**, es
@@ -666,7 +683,7 @@ en neurodivergentes.
 
     :information_source: <u>Ejemplo</u>: Sufrir de misofonía con :firecracker: explosiones de petardos,
 ladridos, maquinaria, etc.
-	
+    
 * <u>**Hiposensibilidad**</u>: No reaccionamos a los estímulos.
 
     :information_source: <u>Ejemplos</u>: No tener (muchas) cosquillas. No sentir dolor en ciertos casos.
