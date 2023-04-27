@@ -61,64 +61,13 @@ impostor son complicadas de navegar. Hay varias vías:
 1.  :red_circle: La primera, la manera "oficial" consiste en que pruebes con el sistema
     médico, que es el único que puede darte diagnóstico "oficial". En esta vía,
     la gente normalmente es que van pasando por diferentes profesionales hasta
-    que consiguen encontrar uno que escuche y si tienen verdadera suerte que
-    esté realmente bien informado, lo cual es muy improbable puesto que el
-    autismo se suele enseñar mal, documentar mal e investigar mal. Generalmente
-    la violencia de este sistema y de sus seguidores tiene como características:
-
-    * :interrobang: </u>Cuestionamiento</u>:
-
-        * Hacer **valoraciones** arbitrarias **basadas en prejuicios**.
-        * Hacen que **acabes cuestionando tu experiencia vital** y tus rasgos y entrar en crisis por la falta de apoyo y de refuerzo positivo.
-
-    * :speaking_head: <u>Invalidación</u>:
-
-        * :-1:  Negarte la posibilidad de ser autista **sin siquiera valorarte** ni hacerte ningún tipo de prueba o entrevista
-        * :x: No te escuchan incluso cuando les das una lista rasgos claramente
-          autistas. Rebajan su importancia/relevancia.
-		  
-	* <u>Dependencia de intermediarios</u>:
-	
-        * :moneybag: <u>Precarización</u>: Hacen que tener un diagnóstico
-		oficial generalmente requiera de **muchos recursos económicos** por
-		sistema y es considerado un <u>**privilegio de clase**</u>. Incluso que
-		puedas necesitar de hacer diferentes valoraciones de diferentes
-		profesionales y tener que buscar sin parar porque sientes que no te
-		toman en serio. 
-		
-        * :office_worker: Los "**intermediarios**" (psicólogues, psiquiatras,
-          etc) del proceso de diagnóstico pueden llegar a **ejercer su poder**
-          sobre si tienes derecho a tener adaptaciones mediante los **informes
-          de diagnóstico**. De estos informes depende que recibas ayudas tanto
-          económicas como sociales, adaptaciones, etc. Si no hacen informes
-          suficientemente extensos y detallados no quedan oficializadas tus
-          dificultades y tus necesidades de apoyo. Indirectamente pueden acabar
-          siendo dueñes de tu capacidad para sobrevivir en el sistema
-          capitalista.
-		  
-	* <u>Indefensión</u>:
-	
-	    * :person_in_motorized_wheelchair: Te **niegan adaptaciones**
-      <ins>**con**</ins> o sin un **diagnóstico oficial** puesto que tener un
-      diagnóstico no te garantiza que te hagan caso.
-      por capacitismo. 
-        * :health_worker: Tener un **diagnóstico oficial** de
-        autismo te puede hacer **recibir mas violencia** por parte del
-        sistema. Por ejemplo, si pasas por hospitales o centros de "salud
-        mental". 
-		
-	* <u>Fascismo/Capacitismo</u>: La gente neurotípica tiene muchos prejuicios e ideologías de corte
-	fascista, respecto a la gente disca que les llevan a maltratarnos:
-		
-        * Son contraries a la accesibilidad por su odio hacia la gente disca.
-        * Te asumen como disfuncional, con discapacidad intelectual, frágil, etc.
-        * Cuestionan nuestro diagnóstico por **enmascarar bien** o no parecernos a personajes de ficción "autistas".
-        * Nos dan refuerzo positivo por no aparentar tener disfunción ejecutiva
-          o por enmascarar bien.
-		  
-    * :face_with_spiral_eyes: Te crean **traumas** en el proceso de diagnóstico por los puntos anteriores.
-   
-        
+    que consiguen encontrar uno que escuche y si tienen suerte une de elles
+    puede que esté realmente mejor informado. Es bastante improbable, puesto que el
+    autismo se suele enseñar mal, documentar mal e investigar mal. 
+	Sería conveniente leer este [análisis de las violencias
+    recibidas](#Violencia-recibida-en-procesos-de-diagnóstico-oficial) en
+    procesos de diagnóstico "oficial".
+       
 1.  :yellow_circle: La segunda vía implica que tengas personas de referencia (autistas
     preferiblemente) que te apoyen, aconsejen y acompañen en el
     proceso. Requiere de mucha suerte y aunque no es una mala vía, las personas
@@ -142,8 +91,71 @@ impostor son complicadas de navegar. Hay varias vías:
     
 1.  :green_circle: <ins>La vía que te presentamos en esta guía</ins>: Nuestra idea es ofrecerte
     una manera autónoma de buscar respuestas que no requiera de tantísima burocracia,
-    energía y que sea más fiable y por supuesto <ins>**gratis**<ins> . 
+    energía y que sea más fiable y por supuesto <ins>**gratis**</ins>.
 
+### Violencia recibida en procesos de diagnóstico oficial
+    Generalmente la violencia de este sistema y de sus seguidores tiene como características:
+
+* :interrobang: <u>Cuestionamiento</u>:
+
+    * Hacer **valoraciones** arbitrarias **basadas en prejuicios**.
+    * Hacen que **acabes cuestionando tu experiencia vital** y tus rasgos y entrar en crisis por la falta de apoyo y de refuerzo positivo.
+
+* :frowning_face: <u>Invalidación</u>:
+
+    * :-1:  Negarte la posibilidad de ser autista **sin siquiera valorarte** ni hacerte ningún tipo de prueba o entrevista
+    * :x: No te escuchan incluso cuando les das una lista rasgos claramente
+      autistas. Rebajan su importancia/relevancia.
+          
+* :middle_finger: <u>Dependencia de intermediarios y precarización</u>:
+    
+    * :moneybag: <u>Precarización</u>: Hacen que tener un diagnóstico oficial
+      generalmente requiera de **muchos recursos económicos** por sistema y es
+      considerado un <u>**privilegio de clase**</u>. Incluso que puedas
+      necesitar de hacer diferentes valoraciones de diferentes profesionales y
+      tener que buscar sin parar porque sientes que no te toman en serio. 
+        
+    * :money_mouth_face: Los "**intermediarios**" (psicólogues, psiquiatras,
+      etc) del proceso de diagnóstico pueden llegar a **ejercer su poder**
+      sobre si tienes derecho a tener adaptaciones mediante los :memo: **informes
+      de diagnóstico**. 
+          
+      De estos :memo: informes depende que recibas **ayudas** tanto
+      **económicas como sociales, adaptaciones**, etc. Si no hacen informes
+      suficientemente extensos y detallados no quedan oficializadas tus
+      dificultades y tus necesidades de apoyo. Indirectamente pueden acabar
+      siendo dueñes de tu capacidad para sobrevivir en el :chart: sistema
+      capitalista.
+          
+* :axe: <u>Indefensión</u>:
+    
+    * :person_in_motorized_wheelchair: Te **niegan adaptaciones**
+<ins>**con**</ins> o sin un **diagnóstico oficial** puesto que tener un
+  diagnóstico no te garantiza que te hagan caso.
+  por capacitismo. 
+      
+    * :health_worker: Tener un **diagnóstico oficial** de
+    autismo te puede hacer **recibir mas violencia** por parte del
+    sistema. Por ejemplo, si pasas por hospitales o centros de "salud
+    mental". 
+        
+* :vomiting_face: <u>Fascismo/Capacitismo</u>: La gente neurotípica tiene muchos prejuicios e ideologías de corte
+    fascista, respecto a la gente disca que les llevan a maltratarnos:
+        
+    * Son contraries a la accesibilidad por su odio hacia la gente disca.
+    * Te asumen como disfuncional, con discapacidad intelectual, frágil, etc.
+    * Si enmascaramos suficientemente bien nuestros rasgos autistas, no
+      aparentamos tener disfunción ejecutiva o no nos parecemos
+      a estereotipos basados en personajes populares de ficción "autistas"
+      pueden llegar a :
+        * Cuestionar nuestro diagnóstico.
+        * Darnos refuerzo positivo por no aparentar "tener una enfermedad" o
+          "funcionar de forma  bastante neurotípica".
+          
+* :face_with_spiral_eyes: Te crean **traumas** en el proceso de diagnóstico por los puntos anteriores.
+
+	
+	
 ## Crítica a los procesos de diagnóstico [[Ir arriba]][1]
 Por lo general, en los diagnósticos oficiales se evalúa lo "disruptivas" que son
 tus características personales generadas especificamente por tu neurodivergencia
