@@ -660,6 +660,8 @@ Hay bastantes enfermedades, trastornos y condiciones relacionadas con el autismo
 * Bruxismo/Dolencias musculares en la cara
 * Otras neurodivergencias.
 
+---
+
 ### Disfuncionalidad ejecutiva y/o funcionalidad atípica [[Ir arriba]][1]
 > Se me da muy bien hacer este patrón A -\> B -\> C y encima tengo hiperfijación, así que “hiperfunciono”. 
 > Pero se me da muy mal hacer este otro C -\> A -\> D -\> B, ayuda, me atasco y me "hipercuesta".
