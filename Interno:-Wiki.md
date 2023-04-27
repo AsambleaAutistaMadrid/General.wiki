@@ -24,6 +24,7 @@
 | [Principios y normas](Interno%3A-Manifiesto-de-principios-y-normas) |     |     |      |  :white_check_mark:    |    | Falta revisar norma de paradigma autista |
 |  [Referencia sobre crisis autistas y como ayudar](Recurso%3A-Referencia-sobre-crisis-autistas-y-como-ayudar) |     | :white_check_mark: |      | :white_check_mark:     |    |  Muy mejorable la escritura y el estilo. Faltan referencias y datos.  |
 |  [Protocolo de la asamblea](Interno%3A-Propuesta-metodología-de-funcionamiento-asamblea) |     | :white_check_mark: |      | :white_check_mark:     |    |  Habría que revisar supongo. Había alguien encargade. |
+| [Baremo de reconocimiento de la discapacidad](https://github.com/AsambleaAutistaMadrid/General/wiki/Recurso:-Baremo-de-reconocimiento-de-la-discapacidad#tabla-de-contenidos) |      |      |  :white_check_mark:  |      |      |  Aplicación en criterios TEA(1.6.1) y otras coocurrencias |
 
 # Tareas de mantenimiento
 | Tarea  | Sin empezar| Primer borrador | En desarrollo | Pendiente de revisión | Terminadas | Comentario |

@@ -5,3 +5,4 @@
 * [Diagnostico](./Recurso%3A-Diagnostico) 
 * [Psicologues recomendades](./Recurso%3A-Psicologues-recomendades)
 * [Asociaciones amigas](./Recurso%3A-Asociaciones-amigas)
+* [Baremo de reconocimiento de la discapacidad](./Recurso:-Baremo-de-reconocimiento-de-la-discapacidad)

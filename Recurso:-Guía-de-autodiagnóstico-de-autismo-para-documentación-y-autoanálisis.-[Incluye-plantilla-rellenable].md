@@ -532,7 +532,8 @@ fácil.
 
 ###  Sensorialidad atípica [[Ir arriba]][1]
 > Sácame de aquí. Hay demasiada luz, ruido, olores, sabores, texturas, etc.
-> Acabo de golpearme con algo no me duele tendría que irme al hospital.
+
+> Acabo de golpearme con algo no me duele, tendría que irme al hospital.
 
 Les autistas procesamos los estímulos de forma diferente a la gente
 alista por nuestro cerebro conectado.
@@ -544,10 +545,19 @@ ciertos estímulos porque son demasiada información que procesar. Esto produce
 una **sobrecarga sensorial** que es una de las causas mas comunes de las crisis
 autistas ("burnout", "shutdown", "meltdown", etc).
 en neurodivergentes.
+<<<<<<< HEAD
 <u>Ejemplo</u>: Sufrir de misofonía con :firecracker: explosiones de petardos.
 	
 * <u>**Hiposensibilidad**</u>: No reaccionamos a los estímulos.
 :information_source: <u>Ejemplos</u>: No tener (muchas) cosquillas. No sentir dolor en ciertos casos.
+=======
+
+   <u>Ejemplo</u>: Sufrir de misofonía con explosiones de petardos.
+	
+* <u>**Hiposensibilidad**</u>: No reaccionamos a los estímulos.
+
+    <u>Ejemplo</u>: No tener cosquillas.
+>>>>>>> 3ef371bbad89e6cab8b656f682bc4bf30334d44b
 
 #### ¿Como descubrir tus hipersensibilidades? 
 Hay que estudiar los ocho sentidos y pensar en tu respuesta a los estímulos.
@@ -565,21 +575,22 @@ simplemente son atípicos:
       general. Sensaciones al estar en vehículos u objetos en movimiento.
 * :brain: **Interocepción**: La [alexitimia](#reciprocidad-socio-emocional--empatía-y-alexitimia-ir-arriba) y funcionalidad atípica del resto del [sistema interoceptivo](https://en.wikipedia.org/wiki/Interoception).
 * :muscle: :dancers: **Propiocepción**: La forma de moverte, aplicar
-  fuerza o colocarte es normativa. Podemos tener posturas
+  fuerza o colocarte. Podemos tener posturas
   atípicas, tener dificultad para hacer movimientos delicados, tener
   malos reflejos. Hay que mirar reacciones atípicas y la forma de controlar
   todas nuestras articulaciones.
 
 Otras cosas relevantes a tener en cuenta:
 
-* Aparte de molestia o satisfacción también puede haber una búsqueda de
-  estímulos o experiencias sensoriales. Es natural que para conseguir placer: 
+* Aparte de molestia o satisfacción también puede haber una **búsqueda de
+  estímulos o experiencias sensoriales**. Es natural que para conseguir placer: 
     1. Con una hiposensibilidad se suba la intensidad del estímulo
     2. Con una hipersensibilidad se baje la intensidad de este
   
-* Aparte, en la gente autista se produce la sinestesia. Que es cuando un
+* Aparte, en la gente autista se produce la **sinestesia**. Que es cuando un
   estímulo afecta a varios sentidos a la vez de forma involuntaria. 
-  Ejemplo: Ver colores en el viento, colores en las personas/voces/etc,
+
+  <u>Ejemplos</u>: Ver colores en el viento/música, asignar colores a personas/voces/números, escuchar sabores/colores, saborear sonidos/texturas, oler emociones.
   
 ---
 
