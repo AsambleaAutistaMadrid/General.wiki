@@ -507,6 +507,7 @@ podemos hacer grandes aportes a raíz de esta capacidad).
 
 <u>:warning:**Aclaraciones**</u>
 
+* :x: No son peligrosos ni dañinos, todo lo contrario.
 * :x: No siempre son constantes y pueden ir cambiando con el tiempo. 
 * :x: No tiene que ser algo muy en profundidad ni requiere de tener una gran
    capacidad para retener información. 
@@ -526,8 +527,6 @@ aprenderlos de memoria; y, de hecho, también pueden ser personas (muchas veces
 asociado a una atracción romántica, pero no siempre) motivo por el cual también
 nos llaman obsesives. 
 
----
-
 En esta **sección de la plantilla de autodiagnóstico** deberías analizar tus
 intereses especiales. Deberías desgranarlos y explicar cuales son y de qué manera los
 disfrutas, si es posible. También puedes intentar reflexionar sobre qué
@@ -537,8 +536,9 @@ en las que disfrutas de tus intereses especiales comparado con el resto.
 Si tienes un grupo basado en aficiones en común con gente neurotípica esto será más
 fácil de analizar.
 
+---
 
-#### Compulsiones y TOCs [[Ir arriba]][1]
+### Compulsiones y TOCs [[Ir arriba]][1]
 Las **compulsiones** son conductas que se dan a raíz de pensamientos intrusivos que
 generan malestar y angustia, por tanto, suponen un comportamiento evitativo e
 inhabilitante. El hecho de que clínicamente se denomine **"obsesiones"** a esos
@@ -550,7 +550,7 @@ consideran conductas a corregir, pero lo realmente peligroso para la salud
 mental es compulsionar, ya que la evitación supone dejar de exponerse a
 situaciones conflictivas.
 
-##### Conclusión sobre TOCs y compulsiones
+#### Conclusión sobre TOCs y compulsiones
 La diferencia radica en que las hiperfijaciones, rutinas e intereses NO suponen
 peligro para la persona, sino que son conductas necesarias para el bienestar de
 la persona autista. Asimismo, no podemos olvidar que existen las co-ocurrencias
@@ -558,7 +558,8 @@ de TOC y compulsiones, por lo que una persona autista puede presentar
 compulsiones y en unas ocasiones estará actuando en base a sus rasgos, y en
 otras  ocasiones estará "compulsionando". 
 
-En conclusión, que una persona tenga TOCs no invalida que sea autista en ningún caso y además, en
+En conclusión, que una persona tenga TOCs no invalida que sea autista en ningún
+caso  y además, en
 caso de co-ocurrencia es recomendable que aprenda a identificar los rasgos de
 sus compulsiones.
 
@@ -580,11 +581,12 @@ una **sobrecarga sensorial** que es una de las causas mas comunes de las crisis
 autistas ("burnout", "shutdown", "meltdown", etc).
 en neurodivergentes.
 
-<u>Ejemplo</u>: Sufrir de misofonía con :firecracker: explosiones de petardos,
+    :information_source: <u>Ejemplo</u>: Sufrir de misofonía con :firecracker: explosiones de petardos,
 ladridos, maquinaria, etc.
 	
 * <u>**Hiposensibilidad**</u>: No reaccionamos a los estímulos.
-:information_source: <u>Ejemplos</u>: No tener (muchas) cosquillas. No sentir dolor en ciertos casos.
+
+    :information_source: <u>Ejemplos</u>: No tener (muchas) cosquillas. No sentir dolor en ciertos casos.
 
 #### ¿Como descubrir tus hipersensibilidades? 
 Hay que estudiar los ocho sentidos y pensar en tu respuesta a los estímulos.
@@ -617,16 +619,14 @@ Otras cosas relevantes a tener en cuenta:
 * Aparte, en la gente autista se produce la **sinestesia**. Que es cuando un
   estímulo afecta a varios sentidos a la vez de forma involuntaria. 
 
-:information_source: <u>Ejemplos</u>:
+    :information_source: <u>Ejemplos</u>:
 
-* Ver colores en el viento/música.
-* Asignar colores a personas/voces/números.
-* Escuchar sabores/colores.
-* Saborear sonidos/texturas.
-* Oler emociones.
+    * Ver colores en el viento/música.
+    * Asignar colores a personas/voces/números.
+    * Escuchar sabores/colores.
+    * Saborear sonidos/texturas.
+    * Oler emociones.
   
----
-
 Para <u>**rellenar esta sección**</u> de la plantilla de autodiagnóstico tienes varias
 opciones:
 
