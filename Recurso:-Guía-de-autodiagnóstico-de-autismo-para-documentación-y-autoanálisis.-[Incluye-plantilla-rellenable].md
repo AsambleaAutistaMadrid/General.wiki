@@ -287,11 +287,15 @@ concreta, extensa, profunda y sobretodo **fiel a nuestra realidad**.
 
 ![imagen](https://user-images.githubusercontent.com/8699204/213766131-cd024ca1-291e-4df5-bf5b-e211c9a9fbdd.png)
 
+---
+
 # **Apartados** [[Ir arriba]][1]
 ## Interacción/comunicación social atípica [[Ir arriba]][1]
 > Todo lo que sea de relacionarse con gente.
   
 En esta sección se tratarán los puntos relacionados con toda interacción social que no encaje y que provoque fricciones en todos los ámbitos relacionales. Familia, conocidos, extraños, grupos de interacción social intensa (amistad y pareja). 
+
+---
 
 ### Reciprocidad socio-emocional / Empatía y alexitimia [[Ir arriba]][1]
 > ¿Te cuesta mucho saber qué sientes? 
@@ -336,8 +340,8 @@ Al no detectar de forma clara sensaciones, sentimientos y mezclarlos, a les auti
 * Entrar en una espiral de confundir nerviosismo con hambre y pasar el día sin comer y con ansiedad.
 * No detectar que están tristes para conocer el origen y ponerle remedio hasta que es demasiado tarde. Por ejemplo, no alejarse de alguien que te trata mal hasta caer en depresión.
 * No darte cuenta de que estás incómode en una situación por unas hipersensibilidades (un ruido muy fuerte, contacto con una textura desagradable, etc.) y confundirlo con un enfado (con alguien). Y que al retirar las cosas que te provocan ese desagrado se resuelva el problema.
-*  A veces me siento mal y tengo que repasar los eventos del día para ver cuál es la causa. 
-*  También puedo tener meltdowns sin saber por qué y me doy cuenta de que mi ambiente es saturante o que se produce misautismia hacia mí. 
+* A veces me siento mal y tengo que repasar los eventos del día para ver cuál es la causa. 
+* También puedo tener meltdowns sin saber por qué y me doy cuenta de que mi ambiente es saturante o que se produce misautismia hacia mí. 
 
 ---
 
@@ -372,7 +376,7 @@ problemas para relacionarse socialmente tanto en grupo como con de uno a uno.
 intereses ajenos. 
 * Choques “culturales” (cultura alista/mayoritaria vs autista). 
 
-<u>**Metafora de las cucharas**</u>
+<u>**Metáfora de las cucharas**</u>
 
 Es muy común necesitar controlar el desarrollo de las interacciones sociales
 porque pueden ser muy agotadoras para una persona autista y de ahí la
@@ -410,7 +414,7 @@ convenciones sociales y siguen siendo autistas con sus rasgos y dificultades.
 ## Comportamientos y actividades restrictivas/repetitivas [[Ir arriba]][1]
 > Relacionarse con une misme
 
-###  Autoestimulación / "Stimming" [[Ir arriba]][1]
+### Autoestimulación / "Stimming" [[Ir arriba]][1]
 Toda actividad de autoestimulación que se produce cuando necesitas autorregulación. Puede ir desde movimientos del cuerpo tanto en una silla, de pie como tumbade. Las personas autistas se autoestimulan cuando no existe un plan a seguir y no hay una concentración total sobre este, como cuando durante un plan que requiere bastante concentración hay capacidad mental y necesidad de estimularse.
 
 :information_source: <u>**Ejemplos**</u>: 
@@ -443,6 +447,8 @@ Por ejemplo, la necesidad de aprender las reglas de algo para poder interactuar 
 * Necesidad de justicia (social, personal, etc.)
 * Necesidad de tener planes de escape para situaciones sociales, etc. 
 * Hay muchos más que se pueden buscar o leer fuera, pero creo que es un buen resumen. 
+
+---
 
 ### Ecolalias [[Ir arriba]][1]
 Generalmente consiste en la repetición de palabras de forma sistemática. Se
@@ -632,6 +638,7 @@ opciones:
 
 1. La creación de un perfil sensorial sea por cuenta propia o por medio de une profesional. 
 2. Hacer pequeños experimentos con tus sentidos para probar.
+3. Recopilar por tu cuenta lo que creas conveniente.
 
 ---
 
@@ -667,6 +674,8 @@ La gente autista puede ser muy particular a la hora de funcionar y depende de c�
 * Me olvido inconscientemente de beber, comer y demás, porque me cuesta levantarme de la silla si estoy muy muy cansade.
 * Si me mandan tareas nuevas que no conozco, o que me disgustan, tardo muchísimo más tiempo. 
 
+---
+
 ###  Enmascaramiento/Masking [[Ir arriba]][1]
 > Ocultar tus cosas autistas al resto para poder sobrevivir.
 
@@ -678,6 +687,8 @@ Por lo general, toda persona neurodivergente tiene que utilizar estrategias para
 * Mirar a los ojos de vez en cuando en una conversación y sentirse muy cansade después.
 * Tener memorizadas las fórmulas y establecer un protocolo para relacionarse con gente neurotípica.
 * Notar que necesitas descansos después de tener una interacción larga con gente al haber usado tu energía haciendo “masking” y sentirse muy aliviade cuando puedes dejar de hacerlo. 
+
+---
 
 ## Rasgos en la infancia/desarrollo [[Ir arriba]][1]
 > Recuerdos tuyos y de familiares y gente cercana del pasado. 
@@ -695,15 +706,21 @@ Comúnmente lo que aporta la familia, tutores, orientadores, pediatras, etc.; a 
 
 Si cumplen cualquiera de los puntos anteriores, estate alerta. En un proceso de diagnóstico oficial podrían hacer más mal que bien. Por poner una analogía, es como llevar a un mal testigo a un juicio. Recomiendo que les hagas la entrevista antes de ir a diagnóstico y que incluyas sus aportaciones en la plantilla de rasgos autistas.
 
+---
+
 ## Efectos en la vida diaria [[Ir arriba]][1]
 > Cuanto crees que te afectan no ser alguien normativo en la vida.
 
 Aquí habría que hacer un recorrido por los rasgos que puedas reconocer en tu línea vital y explicar cuáles son los efectos de la disrupción de ser autista o básicamente divergente, especialmente en un mundo hecho por y para gente neurotípica. Pueden surgir muchos problemas, como, por ejemplo, dificultad para relacionarse excepto quizá con gente neurodivergente, problemas para conseguir trabajo (estable), problemas familiares, malestar general interno (problemas de estrés, depresión, etc.). 
 
+---
+
 ## Otros [[Ir arriba]][1]
 > Borrador o cosas que no sepas dónde poner
 
 Aquí entraría todo lo que no consigas poner en ninguna categoría de las anteriores pero creas que realmente es un rasgo autista o es una parte importante de tu vivencia como persona autista. Puedes usarlo de borrador para reorganizarlo luego en donde veas conveniente. 
+
+---
 
 # Descargas [[Ir arriba]][1]
 ## Guía de autodiagnóstico [[Ir arriba]][1]
