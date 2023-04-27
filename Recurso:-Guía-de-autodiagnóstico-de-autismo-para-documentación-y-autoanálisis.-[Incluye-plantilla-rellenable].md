@@ -300,19 +300,21 @@ En esta sección se tratarán los puntos relacionados con toda interacción soci
 
 Les autistas solemos tener problemas para identificar cómo nos sentimos por dentro. Esto sucede por las dificultades para procesar la información que nuestro cuerpo nos da respecto a cómo estamos por dentro. Esto sucede porque el sentido que se encarga de informarnos de nuestro estado interno nos satura y podemos tardar mas tiempo en procesarlo. Dicho sentido es el de la **interocepción** que nos informa del estado interno de múltiples partes del cuerpo. Gracias a este sentido sabemos si tenemos hambre, estamos tristes o si sentimos cualquier tipo de dolor (emocional o físico). El cuerpo dispone de receptores por todo el cuerpo que actúan como un sistema de alertas que captan cualquier problema. Los tipos de receptores captan sensaciones musculares, presión en articulaciones, temperatura, presión sanguínea, dolor, estado de cada órgano del cuerpo. Como añadido a esto, es importante saber les autistas estamos muy influides por nuestro sistema digestivo. Por lo cual, es muy importante atenderlo para autorregularnos mejor.
 
-La **alexitimia** se define como la dificultad o incapacidad para detectar cómo nos sentimos tanto fisiológicamente como emocionalmente, por lo tanto nos cuesta mucho mas explicar nuestros sentimientos y sensaciones. 
+#### Alexitimia
+Se define como la dificultad o incapacidad para detectar cómo nos sentimos tanto fisiológicamente como emocionalmente, por lo tanto nos cuesta mucho mas explicar nuestros sentimientos y sensaciones. 
 
-**Ejemplos**: No percibir cuando tienes sed o hambre. Ayer mismo, hasta que no llegué a un espacio seguro y conocido (mi casa) no detecté mis ganas de ir al baño y de beber agua, a pesar de tener un gran dolor de cabeza. Sin embargo, la sensación de hambre, para mí, siempre es evidente.
+:information_source: <u>**Ejemplos**</u>: No percibir cuando tienes sed o hambre. Ayer mismo, hasta que no llegué a un espacio seguro y conocido (mi casa) no detecté mis ganas de ir al baño y de beber agua, a pesar de tener un gran dolor de cabeza. Sin embargo, la sensación de hambre, para mí, siempre es evidente.
 
-**Causas de la alexitimia**
+##### **Causas de la alexitimia**
 Se dice que existe un problema de conexión entre las áreas del cerebro que se ocupan del procesamiento del lenguaje y el sentido de la **interocepción**, es decir, de convertir sensaciones a palabras. Posiblemente cuando el sentido de la **interocepción** proporcione demasiada información o una información poco común, cueste mucho mas transformarlo a palabras o siquiera entenderlo. Esto explicaría la alexitimia en ciertos elementos pero hay otro factor muy importante que hay que considerar: La alexitimia causada por haber tenido episodios largos de disociación, desrrealización y despersonalización especialmente durante la infancia.
 
 Generalmente durante la infancia a la gente autista se le reprime, castiga y maltrata. Si actúan de una manera que les alistas no consideran apropiada según sus esquemas hace que les lleve a tener que distanciarse del dolor y acaban creando una coraza. Les cuesta mucho mas llegar a sus sentimientos, tanto buenos como malos. Este proceso a largo plazo provoca la alexitimia emocional.
 
-**Sobre la empatía autista**
+#### <u>**Sobre la empatía autista**</u>
 Les autistas no tenemos menos empatía que las personas alistas. Al contrario, podemos ser hiperempátiques, sin embargo, existe una dificultad para expresarla de la manera alista. Por lo general, la gente autista suele tener mejores capacidades para reconocer patrones visuales o sociales. Con lo cual, se nos da mucho mejor detectar ocasiones en las que una persona puede sufrir y, sin embargo, no tenemos por qué procesar esto de la forma alista, que es más bien automáticamente emocional. Sin embargo, cuando hemos puesto palabras y le hemos dado explicación (racional) a la emoción ajena, suele haber una forma racional de ayudar a les demás. Hacemos un esfuerzo consciente para entender y ayudar de la mejor manera a les demás, solemos dar información relevante o mecanismos que a nosotres nos sirven para resolver dicho sufrimiento; somos pragmátiques.
 
-**Ejemplos**: 
+:information_source: <u>**Ejemplos**</u>: 
+
 * Quedarse bloqueades ante una situación, no reaccionar de forma emocional ante una situación (conflictiva, triste, etc.), no contagiarse de la emoción, preguntarnos qué deberíamos sentir en la situación o plantearnos de qué manera deberíamos demostrar nuestras emociones (consolar, enfadarnos, ignorar, etc.). 
 * Dificultad para entender los mensajes o las emociones ajenas (que pueden convertirse con frecuencia en malentendidos), dificultad para expresar las emociones que puedan demostrar “activamente” empatía, racionalización de las emociones generalizada, aconsejar en base a nuestra experiencia y la percepción de la situación, etc.
 * No entender que alguien está triste hasta que llora, preguntar por cómo se siente alguien porque no entendéis su tono. 
@@ -321,40 +323,66 @@ Les autistas no tenemos menos empatía que las personas alistas. Al contrario, p
 * Usar un “manual mental” para saber qué hacer en cada caso según se presente cada emoción ajena o cada patrón de comunicación y frustrarse cuando las cosas no salen según los “manuales”. 
 * Que nos acusen de egoísmo al no comunicarnos de la forma alista y automáticamente "empática"/emocional frente a una situación de sufrimiento ajeno o un conflicto.
 
+---
+
 En la **plantilla** querremos apuntar todas las manifestaciones atípicas de empatía, dificultades de expresión verbal e identificación de sentimientos propios. 
 
 Podríamos decir que otra cara de la **alexitimia** es que para nosotres es habitual mezclar sensaciones con sentimientos. Funcionan como unos hilos que no se pueden desenredar. 
 
 Al no detectar de forma clara sensaciones, sentimientos y mezclarlos, a les autistas nos cuesta poner remedio a nuestras necesidades (fisiológicas y emocionales). 
 
-**Ejemplos**:
+:information_source: <u>**Ejemplos**</u>:
+
 * Entrar en una espiral de confundir nerviosismo con hambre y pasar el día sin comer y con ansiedad.
 * No detectar que están tristes para conocer el origen y ponerle remedio hasta que es demasiado tarde. Por ejemplo, no alejarse de alguien que te trata mal hasta caer en depresión.
 * No darte cuenta de que estás incómode en una situación por unas hipersensibilidades (un ruido muy fuerte, contacto con una textura desagradable, etc.) y confundirlo con un enfado (con alguien). Y que al retirar las cosas que te provocan ese desagrado se resuelva el problema.
 *  A veces me siento mal y tengo que repasar los eventos del día para ver cuál es la causa. 
 *  También puedo tener meltdowns sin saber por qué y me doy cuenta de que mi ambiente es saturante o que se produce misautismia hacia mí. 
 
-- ###   Comunicación no verbal [[Ir arriba]][1]
-    > Tengo una comunicación muy diferente de la alista que mola mucho, les parece muy rara a les neurotípiques.
+---
+
+### Comunicación no verbal [[Ir arriba]][1]
+> Tengo una comunicación muy diferente de la alista que mola mucho, les parece muy rara a les neurotípiques.
 
 Se deberían incluir los patrones atípicos que divergen de lo que se
 considera una comunicación “natural” según parámetros neurotípicos.
 
-**Ejemplos**: 
+:information_source: <u>**Ejemplos**</u>: 
+
 * No mirar a directamente a los ojos de otra persona
 * No usar gestos o usarlos excesivamente
 * No hablar o tener dificultad para comunicarse verbalmente en situaciones como estados límite (estrés alto, falta de sueño...)
 * También las personas autistas tienen algunas formas atípicas de mover los labios, la cara y de gesticular. Un ejemplo que me parece representativo es Mark Zuckerberg el dueño de Meta/Facebook, que es una persona muy conocida por esto, sin embargo, es una persona autista y no es bien vista socialmente. 
 
-- ### Dificultad con amistades y relaciones [[Ir arriba]][1]
-    > Las dinámicas de grupo autistas son raras para alistas y estamos aquí para demostrarlo.
+---
 
-Se deberían incluir los problemas para tener relaciones tanto colectivas como individuales. 
+### Dificultad con amistades y relaciones [[Ir arriba]][1]
+> Las dinámicas de grupo autistas son raras para alistas y estamos aquí para demostrarlo.
 
-**Ejemplos**: Los rasgos más comunes son malentendidos diversos, choques “culturales” (cultura alista vs autista), problemas para seguir dinámicas de grupo menos inclusivas, necesidad de acercarse despacio a las interacciones sociales, dificultad con el contacto físico espontáneo, incapacidad para conectar los intereses propios e hiperfijaciones con los intereses ajenos. Es muy común necesitar controlar el desarrollo de las interacciones sociales porque pueden ser muy agotadoras para una persona autista y de ahí la teoría/metáfora de las cucharas de azúcar diarias. Hay actividades sociales o personas que pueden consumir la energía social muy rápido o, por el contrario, pueden ayudar a conservar o generar esa energía. 
+En esta sección de la plantilla de autodiagnóstico se deberían incluir los
+problemas para relacionarse socialmente tanto en grupo como con de uno a uno. 
 
--  ### Disidencias respecto a convenciones sociales [[Ir arriba]][1]
-    > La gente autista tiende a ser o muy progre o muy conservadora
+:information_source: <u>**Ejemplos**</u>:
+
+* Malentendidos diversos.
+* Problemas para seguir dinámicas de grupo menos inclusivas.
+* Necesidad de acercarse despacio a las interacciones sociales.
+* Dificultad con el contacto físico espontáneo.
+* Incapacidad para conectar los intereses propios e hiperfijaciones con los
+intereses ajenos. 
+* Choques “culturales” (cultura alista/mayoritaria vs autista). 
+
+<u>**Metafora de las cucharas**</u>
+
+Es muy común necesitar controlar el desarrollo de las interacciones sociales
+porque pueden ser muy agotadoras para una persona autista y de ahí la
+teoría/metáfora de las cucharas de azúcar diarias. Hay actividades sociales o
+personas  que pueden consumir la energía social muy rápido o, por el contrario, pueden ayudar a conservar o generar esa energía. 
+
+---
+
+### Disidencias respecto a convenciones sociales [[Ir arriba]][1]
+> La gente autista tiende a ser o muy progre o muy conservadora
 
 Aquí entraría un aspecto que no es muy comentado en las guías, que son
 todos los aspectos que se consideran disidentes en la manera en la que
@@ -372,15 +400,21 @@ Aspectos que me parecen disidentes:
 -   Ser amable y honeste por sistema
 -   No tomar drogas de forma recreativa (Discutible)
 
-Hay un sector de la gente autista que, por el contrario, es bastante conservadora. Si no, no se explicaría que hubiera tanta gente de la generación "boomer" siendo tan egoísta y que, sin embargo, les siguen costando las convenciones sociales y siguen patrones de pensamiento autista.
+Hay un sector de la gente autista que, por el contrario, es bastante
+conservadora. Si no, no se explicaría que hubiera tanta gente de hace varias generaciones
+siendo tan egoísta y que, sin embargo, les siguen costando las
+convenciones sociales y siguen siendo autistas con sus rasgos y dificultades.
+
+---
 
 ## Comportamientos y actividades restrictivas/repetitivas [[Ir arriba]][1]
 > Relacionarse con une misme
 
-- ###  Autoestimulación / "Stimming" [[Ir arriba]][1]
+###  Autoestimulación / "Stimming" [[Ir arriba]][1]
 Toda actividad de autoestimulación que se produce cuando necesitas autorregulación. Puede ir desde movimientos del cuerpo tanto en una silla, de pie como tumbade. Las personas autistas se autoestimulan cuando no existe un plan a seguir y no hay una concentración total sobre este, como cuando durante un plan que requiere bastante concentración hay capacidad mental y necesidad de estimularse.
 
-**Ejemplos**: 
+:information_source: <u>**Ejemplos**</u>: 
+
 * Manipular objetos con las manos (bolis, juguetes, etc.)
 * Andar por una habitación cuando llevas mucho tiempo sentade, tensionar los músculos, morderte los mofletes, crujirte los huesos, mover la lengua de forma repetitiva, moverse hacia los lados, reclinarse en la silla, masturbarse.
 * Hacer juegos mentales como búsqueda de patrones o contar números.
@@ -388,14 +422,16 @@ Toda actividad de autoestimulación que se produce cuando necesitas autorregulac
 * Zapear entre diferentes webs (por ejemplo: redes sociales, juegos, etc.) o canales de multimedia. 
 * Moverse al ritmo de la música
 
-- ### Comportamiento rígido y patrones de pensamiento atípicos y/o autistas [[Ir arriba]][1]
-     >Funciono A -\> B -\> C porque siempre me funciona y me cuesta no hacerlo.  
+---
+
+### Comportamiento rígido y patrones de pensamiento atípicos y/o autistas [[Ir arriba]][1]
+> Funciono A -\> B -\> C porque siempre me funciona y me cuesta no hacerlo.  
 
 Aquí pondremos todos los aspectos que consideremos extraños y es de las partes que requiere más autorreflexión. La rigidez mental es la incapacidad para hacer cosas de manera diferente a pesar de que son perfectamente factibles y, en ocasiones, más óptimas, pero que provocan un conflicto interno si se intentan cambiar. Respecto a patrones de pensamiento, realmente es buscar y leer sobre rasgos asociados con el autismo y reflejarse en ellos. 
 
 Por ejemplo, la necesidad de aprender las reglas de algo para poder interactuar con ese algo. Unido al comportamiento rígido también hay una intersección, y por eso estos puntos van juntos. La gente autista se aísla en micromundos cerrados donde tiene un cierto control y le puede costar salir de ellos o cambiar esos mundos. La idea sería explicar que es lo que compone tu pequeño mundo y cómo interactúas con el mundo exterior a este. 
 
-**Ejemplos de patrones autistas**: 
+:information_source: <u>**Ejemplos de patrones autistas**</u>: 
 * La literalidad en la comunicación
 * La hiperfuncionalidad ejecutiva o la disfuncionalidad ejecutiva, dependiendo del contexto
 * Frustración al recibir interrupciones
@@ -408,8 +444,16 @@ Por ejemplo, la necesidad de aprender las reglas de algo para poder interactuar 
 * Necesidad de tener planes de escape para situaciones sociales, etc. 
 * Hay muchos más que se pueden buscar o leer fuera, pero creo que es un buen resumen. 
 
-- ### Ecolalias [[Ir arriba]][1]
-Generalmente consiste en la repetición de palabras de forma sistemática. Se podría decir que es un "eco" respecto a alguna frase o elemento por parte de la persona. Puede ser sacado de una conversación, dicho por une misme, en películas, en audios, etc. Generalmente con componente sonoro, pero no tiene por qué. Normalmente, se repiten las últimas palabras que dice la otra persona en una conversación con el fin de generar una respuesta que es esperada por les alistas sin tener que hacer un esfuerzo comunicativo. Ejemplo:
+### Ecolalias [[Ir arriba]][1]
+Generalmente consiste en la repetición de palabras de forma sistemática. Se
+podría decir que es un "eco" respecto a alguna frase o elemento por parte de la
+persona. Puede ser sacado de una conversación, dicho por une misme, en
+películas, en audios, etc. Generalmente con componente sonoro, pero no tiene por
+qué. Normalmente, se repiten las últimas palabras que dice la otra persona en
+una conversación con el fin de generar una respuesta que es esperada por les
+alistas sin tener que hacer un esfuerzo comunicativo. 
+
+<u>**Ejemplo clásico**</u>:
 
 ```
 — Pues hoy fui al trabajo, mi jefe me gritó, acabé muy tarde y estoy muy cansade. En fin, día de mierda.
@@ -420,19 +464,71 @@ Generalmente consiste en la repetición de palabras de forma sistemática. Se po
 — Todo lo que digo.
 ```
 
-Es el ejemplo más clásico, aunque la definición puede ser más amplia, por ejemplo, repetir conversaciones, canciones, sonidos (como zumbidos por ejemplo), repetición de pensamientos, etc. Les autistas que somos capaces de hacer masking no solemos identificarnos con la ecolalia, pues llega a ser un masking muy interiorizado si eres consciente de ello, sin embargo, si se prueba a conversar de esta forma se puede encontrar como satisfactorio, o que os requiere menos cucharas, o que os permite generar una respuesta comunicativa a la vez que se piensan o hacen otras cosas. Además, puede ser una forma de autorregulación ("stimming"). No hay que confundirlo con el lenguaje preformado, en el que se dan respuestas también automáticas, pero no son generadas a raíz de lo que se escucha o se ha estado escuchando, sino que suelen ser meditadas y requieren un mayor esfuerzo cognitivo a priori, a modo de pensar en posibles respuestas a determinadas situaciones en conversaciones, y luego realizarlas ya pensadas de forma más automática para satisfacer las demandas de respuesta de le interlocutore.
+Les autistas que somos capaces de hacer masking no solemos identificarnos con la
+ecolalia, pues llegamos a tenerlo muy enmascarado sin darnos cuenta. Sin
+embargo, si se prueba a conversar de esta forma se puede encontrar
+como satisfactorio, o que os requiere menos cucharas, o que os permite generar
+una respuesta comunicativa a la vez que se piensan o hacen otras cosas. Además,
+puede ser una <u>forma de autorregulación</u> ("stimming"). 
 
-**Otros ejemplos**: 
+<u>**Aclaración**</u>
+No hay que confundirlo con el lenguaje preformado, en el que se dan respuestas también
+automáticas, pero no son generadas a raíz de lo que se escucha o se ha estado
+escuchando, sino que suelen ser meditadas y requieren un mayor esfuerzo
+cognitivo a priori, a modo de pensar en posibles respuestas a determinadas
+situaciones en conversaciones, y luego realizarlas ya pensadas de forma más
+automática para satisfacer las demandas de respuesta de le interlocutore. 
+
+:information_source: <u>**Otros ejemplos**</u>: 
+
+* Repetir conversaciones, canciones, sonidos (como zumbidos por ejemplo)
+* Repetición de pensamientos
 * Escribir con las manos lo que se está escuchando como si estuvieses haciendo mecanografía
 * Repetir un sonido que te ha sobresaltado
 * Al mover un objeto repetitivamente, como balanceándolo (una puerta...) ir haciendo soniditos "wiiii, wiiii..."
 * Cuando una palabra te suena graciosa o chula la repites como saboreándola, o haces con ella una canción.
 * Dar una respuesta parecida siempre a la de tu interlocutore para seguir el juego. Como responder a un sticker con otro del mismo pack, un gif en respuesta a otro gif, básicamente como haciendo eco. 
 
-- ### Intereses especiales [[Ir arriba]][1]
+### Intereses especiales [[Ir arriba]][1]
 > Tengo temas que me emocionan y me llenan pero a la gente alista la parece raro. ¿Que está pasando?
 
-La idea es desgranar tus intereses especiales y analizar de qué manera los disfrutas si es posible, y reflexionar sobre qué diferencias ves entre la forma en que la gente neurotípica suele gustar de sus intereses y la tuya. Si tienes un grupo de aficiones en común con gente neurotípica esto será más fácil. Normalmente, les autistas tenemos hiperfijación por ciertos temas, de manera que somos capaces de hablar de dicho tema sin parar, de estar pensándolo durante largos periodos de tiempo y disfrutándolos, sin embargo, esto para las personas alistas no es algo natural y pueden pensar fácilmente de nosotres que somos obsesives o que tenemos algún problema (en realidad el problema es el prejuicio de pensar que esto es algo malo cuando nosotres lo disfrutamos y, de hecho, podemos aportar grandes cosas a raíz de esta capacidad). Estos intereses especiales no siempre son constantes y pueden ir cambiando con el tiempo. Lo más importante es que sea un tema que nos llame la atención sin importar la capacidad que tengamos para dominarlo. No tiene que ser algo muy en profundidad ni requiere de tener una gran capacidad para retener información, puede ser algo incluso banal. Por ejemplo, como la gente que se decora la casa de forma muy bizarra en base a una idea o que te gusten ciertos pantalones. Pueden ser temas muy amplios, como política, ética, filosofía, arte, matemáticas; juegos o videojuegos que podemos jugar durante días sin parar; libros, series, animes que somos capaces de ver repetitivamente hasta aprenderlos de memoria; y, de hecho, también pueden ser personas (muchas veces asociado a una atracción romántica, pero no siempre) (motivo por el cual también nos llaman obsesives). 
+Normalmente, les autistas tenemos **hiperfijación** por ciertos temas, de manera que
+somos capaces de hablar de dicho tema sin parar, de estar pensándolo durante
+largos periodos de tiempo y disfrutándolos, sin embargo, esto para las personas
+alistas no es algo natural y pueden pensar fácilmente de nosotres que somos
+obsesives o que tenemos algún problema (en realidad el problema es el prejuicio
+de pensar que esto es algo malo cuando nosotres lo disfrutamos y, de hecho,
+podemos hacer grandes aportes a raíz de esta capacidad). 
+
+#### ¿Como pueden ser mis intereses especiales?
+
+<u>:warning:**Aclaraciones**</u>
+
+1. :x: No siempre son constantes y pueden ir cambiando con el tiempo. 
+2. :x: No tiene que ser algo muy en profundidad ni requiere de tener una gran
+   capacidad para retener información. 
+3. :x: No tiene por qué ser algo muy "intelectual", puede ser algo banal.
+
+
+Lo más importante es que sea un tema que nos llame la atención sin
+importar la capacidad que tengamos para dominarlo. 
+
+:information_source: <u>**Ejemplos**</u>: Gente se decora la casa de forma muy bizarra siguiendo ciertos
+patrones o temas. Una prenda de ropa concreta. 
+
+Pueden ser temas muy amplios, como política, ética, filosofía, arte,
+matemáticas; juegos o videojuegos que podemos jugar durante días sin parar;
+libros, series, animes que somos capaces de ver repetitivamente hasta
+aprenderlos de memoria; y, de hecho, también pueden ser personas (muchas veces
+asociado a una atracción romántica, pero no siempre) motivo por el cual también
+nos llaman obsesives. 
+
+La idea es desgranar tus intereses especiales y analizar de qué manera los
+disfrutas si es posible, y reflexionar sobre qué diferencias ves entre la forma
+en que la gente neurotípica suele gustar de sus intereses y la tuya. 
+Si tienes un grupo de aficiones en común con gente neurotípica esto será más
+fácil. 
+
 
 - ###  Sensorialidad atípica [[Ir arriba]][1]
 > Sácame de aquí. Hay demasiada luz, ruido, olores, sabores, texturas, etc.
@@ -441,16 +537,17 @@ La idea es desgranar tus intereses especiales y analizar de qué manera los disf
 Les autistas procesamos los estímulos de forma diferente a la gente
 alista por nuestro cerebro conectado.
 
-### Términos importantes
+#### Términos importantes
 * <u>**Hipersensibilidad**</u>: Sucede cuando recibimos los estímulos con mas
 intensidad  de lo típica. Nuestro cerebro gasta mucha mas energía en procesar
 ciertos estímulos porque son demasiada información que procesar. Esto produce
-una **sobrecarga sensorial** que es una de las causas mas comunes del 🪫"burnout"
+una **sobrecarga sensorial** que es una de las causas mas comunes de las crisis
+autistas ("burnout", "shutdown", "meltdown", etc).
 en neurodivergentes.
-<u>Ejemplo</u>: Sufrir de misofonía con explosiones de petardos.
+<u>Ejemplo</u>: Sufrir de misofonía con :firecracker: explosiones de petardos.
 	
 * <u>**Hiposensibilidad**</u>: No reaccionamos a los estímulos.
-<u>Ejemplo</u>: No tener cosquillas.
+:information_source: <u>Ejemplos</u>: No tener (muchas) cosquillas. No sentir dolor en ciertos casos.
 
 #### ¿Como descubrir tus hipersensibilidades? 
 Hay que estudiar los ocho sentidos y pensar en tu respuesta a los estímulos.
@@ -484,7 +581,9 @@ Otras cosas relevantes a tener en cuenta:
   estímulo afecta a varios sentidos a la vez de forma involuntaria. 
   Ejemplo: Ver colores en el viento, colores en las personas/voces/etc,
   
-Para rellenar esta sección de la plantilla de autodiagnóstico tienes varias
+---
+
+Para <u>**rellenar esta sección**</u> de la plantilla de autodiagnóstico tienes varias
 opciones:
 
 1. La creación de un perfil sensorial sea por cuenta propia o por medio de une profesional. 
@@ -499,7 +598,8 @@ Las compulsiones son conductas que se dan a raíz de pensamientos intrusivos que
 
 Hay bastantes enfermedades, trastornos y condiciones relacionadas con el autismo. 
 
-**Ejemplos**:
+:information_source: <u>**Ejemplos**</u>:
+
 * Problemas intestinales 
 * Dermatitis
 * Desórdenes del sueño (sonambulismo, etc.)
@@ -516,7 +616,8 @@ Hay bastantes enfermedades, trastornos y condiciones relacionadas con el autismo
 
 La gente autista puede ser muy particular a la hora de funcionar y depende de cómo sea la persona puede tener funcionamientos muy buenos en determinadas tareas y muy malos en otras. Habría que reflexionar sobre en qué tareas existe de verdad una diferencia de capacidad y funcionamiento, qué clase de estrategias ayudan a funcionar mejor, qué tareas o interacciones pueden provocar disfunción o incapacidad. 
 
-**Ejemplos**: 
+:information_source: <u>**Ejemplos**</u>: 
+
 * A altas horas de la noche, tras haber despejado mi cabeza de socializar durante el día, soy capaz de hacer escritos y guías de autodiagnóstico de forma mucho mas eficiente y rápida que de día. Sin embargo, me tiro el día languideciendo cuando pierdo la energía social.
 * Sólo soy capaz de trabajar cuando mis deberes van de dinosaurios o de otro tema por el que tengo interés especial.
 * Me cuesta muchísimo limpiar la casa o simplemente hacer una tarea de 5 minutos y tiendo a procrastinar durante días.
@@ -528,7 +629,8 @@ La gente autista puede ser muy particular a la hora de funcionar y depende de c�
 
 Por lo general, toda persona neurodivergente tiene que utilizar estrategias para pasar por neurotípica y no llamar la atención o no ser descubierta. Esto es importante porque para sobrevivir en esta sociedad que valora tanto la socialización debemos usar parte de nuestra energía solamente para pasar por normales. Básicamente, esta sección sería escribir sobre las veces que eres consciente de que has tenido que ocultar tus rasgos autistas y cómo te has sentido al respecto.  
 
-**Ejemplos**:
+:information_source: <u>**Ejemplos**</u>:
+
 * Concentrarse en algo para dejar de hacer autoestimulación y no mover las manos ni cambiar de postura.
 * Mirar a los ojos de vez en cuando en una conversación y sentirse muy cansade después.
 * Tener memorizadas las fórmulas y establecer un protocolo para relacionarse con gente neurotípica.
