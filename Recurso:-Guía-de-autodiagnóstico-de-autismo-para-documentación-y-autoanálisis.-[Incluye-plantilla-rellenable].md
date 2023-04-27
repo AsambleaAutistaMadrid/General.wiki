@@ -302,17 +302,77 @@ En esta sección se tratarán los puntos relacionados con toda interacción soci
 > Y ¿saber lo que sienten les demás? 
 > ¿No suelen entender cómo o por qué sientes?
 
-Les autistas solemos tener problemas para identificar cómo nos sentimos por dentro. Esto sucede por las dificultades para procesar la información que nuestro cuerpo nos da respecto a cómo estamos por dentro. Esto sucede porque el sentido que se encarga de informarnos de nuestro estado interno nos satura y podemos tardar mas tiempo en procesarlo. Dicho sentido es el de la **interocepción** que nos informa del estado interno de múltiples partes del cuerpo. Gracias a este sentido sabemos si tenemos hambre, estamos tristes o si sentimos cualquier tipo de dolor (emocional o físico). El cuerpo dispone de receptores por todo el cuerpo que actúan como un sistema de alertas que captan cualquier problema. Los tipos de receptores captan sensaciones musculares, presión en articulaciones, temperatura, presión sanguínea, dolor, estado de cada órgano del cuerpo. Como añadido a esto, es importante saber les autistas estamos muy influides por nuestro sistema digestivo. Por lo cual, es muy importante atenderlo para autorregularnos mejor.
-
 #### Alexitimia
-Se define como la dificultad o incapacidad para detectar cómo nos sentimos tanto fisiológicamente como emocionalmente, por lo tanto nos cuesta mucho mas explicar nuestros sentimientos y sensaciones. 
+Se define como la dificultad o incapacidad para detectar cómo nos sentimos tanto
+fisiológicamente como emocionalmente, por lo tanto nos cuesta mucho mas
+explicar nuestros sentimientos y sensaciones. 
 
-:information_source: <u>**Ejemplos**</u>: No percibir cuando tienes sed o hambre. Ayer mismo, hasta que no llegué a un espacio seguro y conocido (mi casa) no detecté mis ganas de ir al baño y de beber agua, a pesar de tener un gran dolor de cabeza. Sin embargo, la sensación de hambre, para mí, siempre es evidente.
+Otra forma de explicar la **alexitimia** es que de forma habitual mezclamos
+sensaciones con  sentimientos. Funcionan como unos hilos que no
+se pueden desenredar. 
+
+Al no detectar de forma clara sensaciones, sentimientos y mezclarlos, a les
+autistas nos cuesta poner  remedio a nuestras necesidades (fisiológicas y emocionales). 
+
+:information_source: <u>**Ejemplos**</u>:
+
+* No percibir cuando tienes sed o hambre. Ayer mismo, hasta que no llegué a un
+ espacio seguro y  conocido (mi casa)  no detecté mis ganas de ir al baño y de
+ beber agua, a  pesar de tener un gran dolor de cabeza. Sin embargo, la
+ sensación de hambre, para mí, siempre es evidente.
+
+* Entrar en una espiral de confundir nerviosismo con hambre y pasar el día sin comer y con ansiedad.
+* No detectar que el daño emocional, para conocer el origen y ponerle remedio,
+  hasta que es demasiado tarde. => Como no alejarse de alguien que te trata mal hasta caer en depresión.
+* No darte cuenta de que estás incómode en una situación por unas
+  hipersensibilidades (un ruido muy  fuerte, contacto con una textura
+  desagradable, etc.) y confundirlo con un  enfado (con alguien). Y que al
+  retirar las cosas que  te provocan ese desagrado se resuelva el problema.
+* A veces me siento mal y tengo que repasar los eventos del día para ver cuál es la causa. 
+* También puedo tener meltdowns sin saber por qué y me doy cuenta de que mi
+  ambiente es saturante o que se produce misautismia hacia mí. 
+
 
 ##### **Causas de la alexitimia**
-Se dice que existe un problema de conexión entre las áreas del cerebro que se ocupan del procesamiento del lenguaje y el sentido de la **interocepción**, es decir, de convertir sensaciones a palabras. Posiblemente cuando el sentido de la **interocepción** proporcione demasiada información o una información poco común, cueste mucho mas transformarlo a palabras o siquiera entenderlo. Esto explicaría la alexitimia en ciertos elementos pero hay otro factor muy importante que hay que considerar: La alexitimia causada por haber tenido episodios largos de disociación, desrrealización y despersonalización especialmente durante la infancia.
+1. <u>**Saturación por exceso de información sensorial**</u>: La **alexitimia
+    fisiológica** se produce cuando nuestro [**sistema interoceptivo**](#sistema-interoceptivo) (o **sentido de la
+    interocepción**) nos satura el cerebro de información sensorial.
+	Podemos tardar mas tiempo en procesarla y entender que nos pasa.
 
-Generalmente durante la infancia a la gente autista se le reprime, castiga y maltrata. Si actúan de una manera que les alistas no consideran apropiada según sus esquemas hace que les lleve a tener que distanciarse del dolor y acaban creando una coraza. Les cuesta mucho mas llegar a sus sentimientos, tanto buenos como malos. Este proceso a largo plazo provoca la alexitimia emocional.
+    Se dice que existe un problema de conexión entre las áreas del cerebro que se
+    ocupan del  procesamiento del lenguaje y el sentido de la **interocepción**, es
+    decir,  de convertir sensaciones a palabras. Posiblemente cuando el sentido de
+    la **interocepción**  proporcione demasiada información o una información poco
+    común,  cueste mucho mas transformarlo a palabras o siquiera entenderlo. 
+
+2. <u>**Enmascaramiento prolongado**</u>: Se puede producir **alexitimia
+    emocional**  por haber sufrido episodios largos de disociación,
+    desrrealización y despersonalización, especialmente durante la infancia.
+
+    Generalmente durante la infancia a la gente autista se le reprime, castiga y
+    maltrata. Si actúan de una manera que la sociedad alista no considera
+    aceptable hace que la gente se distancie de sus sentimientos para protegerse
+    del dolor. Se acaba formando una "coraza" que es difícil de quitar a largo
+    plazo y que posiblemente nunca se puede quitar del todo.
+
+##### Sistema interoceptivo
+Dicho sentido nos informa del estado interno de múltiples partes del cuerpo.
+Nos informa de cosas como:
+* Si tenemos hambre
+* Estamos tristes
+* Si sentimos dolor (emocional o físico). 
+
+![Sistema interoceptivo](https://raw.githubusercontent.com/AsambleaAutistaMadrid/General/main/p%C3%A1ginas_wiki/guia-de-autodiagnostico/im%C3%A1genes/interocepci%C3%B3n.png)
+
+El cuerpo dispone de receptores por todo el cuerpo que actúan como un sistema de
+alertas que captan cualquier problema. 
+Los tipos de receptores captan:
+* :muscle: Sensaciones musculares
+* :foot: Presión en articulaciones
+* :thermometer:Temperatura
+* :drop_of_blood: Presión sanguínea
+* :face_with_head_bandage: Dolor
+* :anatomical_heart: Estado de cada órgano del cuerpo
 
 ---
 
@@ -332,18 +392,6 @@ Les autistas no tenemos menos empatía que las personas alistas. Al contrario, p
 ---
 
 En la **plantilla** querremos apuntar todas las manifestaciones atípicas de empatía, dificultades de expresión verbal e identificación de sentimientos propios. 
-
-Podríamos decir que otra cara de la **alexitimia** es que para nosotres es habitual mezclar sensaciones con sentimientos. Funcionan como unos hilos que no se pueden desenredar. 
-
-Al no detectar de forma clara sensaciones, sentimientos y mezclarlos, a les autistas nos cuesta poner remedio a nuestras necesidades (fisiológicas y emocionales). 
-
-:information_source: <u>**Ejemplos**</u>:
-
-* Entrar en una espiral de confundir nerviosismo con hambre y pasar el día sin comer y con ansiedad.
-* No detectar que están tristes para conocer el origen y ponerle remedio hasta que es demasiado tarde. Por ejemplo, no alejarse de alguien que te trata mal hasta caer en depresión.
-* No darte cuenta de que estás incómode en una situación por unas hipersensibilidades (un ruido muy fuerte, contacto con una textura desagradable, etc.) y confundirlo con un enfado (con alguien). Y que al retirar las cosas que te provocan ese desagrado se resuelva el problema.
-* A veces me siento mal y tengo que repasar los eventos del día para ver cuál es la causa. 
-* También puedo tener meltdowns sin saber por qué y me doy cuenta de que mi ambiente es saturante o que se produce misautismia hacia mí. 
 
 ---
 
