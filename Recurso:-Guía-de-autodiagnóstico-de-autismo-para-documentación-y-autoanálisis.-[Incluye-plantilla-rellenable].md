@@ -94,7 +94,7 @@ impostor son complicadas de navegar. Hay varias vías:
     energía y que sea más fiable y por supuesto <ins>**gratis**</ins>.
 
 ### Violencia recibida en procesos de diagnóstico oficial
-    Generalmente la violencia de este sistema y de sus seguidores tiene como características:
+Generalmente la violencia de este sistema y de sus seguidores tiene como características:
 
 * :interrobang: <u>Cuestionamiento</u>:
 
@@ -156,27 +156,33 @@ impostor son complicadas de navegar. Hay varias vías:
 
 	
 	
-## Crítica a los procesos de diagnóstico [[Ir arriba]][1]
+## Crítica a los procesos de diagnóstico oficiales [[Ir arriba]][1]
 Por lo general, en los diagnósticos oficiales se evalúa lo "disruptivas" que son
 tus características personales generadas especificamente por tu neurodivergencia
 y se intenta separar lo que pudiera no estar causado por esta. Si la persona que
  te evalúa es neurotípica, tendrán que:
 
-* Tener bastante experiencia tratando con gente autista. Puesto que al no ser
+* Tener bastante **experiencia** tratando **con gente autista**. Puesto que al no ser
   autistas no podrán aprender de si mismes.
-* Reaprender lo que se enseña en los libros oficiales de psicología (DSM, ICE, etc).
-* Fijarse mucho en los detalles, cosa que a la gente neurotípica le cuesta
+* **Deconstruir y desaprender** lo que se enseña en los **manuales de psiquiatría** (DSM, ICE, etc).
+* **Fijarse** mucho **en los detalles**, cosa que a la gente neurotípica le cuesta
 especialmente, puesto que no suelen ser tan perceptives como nosotres ni tampoco
 sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo suficientemente "disruptivos" o
  estereotípicos es probable que su diagnóstico no sea correcto.
  
- Las pruebas que se utilizan para diagnosticar no te clasifiquen como autista. Les alistas que hacen diagnósticos y las pruebas diagnósticas como el ADOS-2, no son para nada tus aliades ni la mejor manera de medir si eres autista, y tampoco la “cantidad de autismo que tienes” por varias razones:
+:warning: <u>Aclaración</u>
+-   <u>**No necesitas que une profesional te diagnostique para poder
+    considerarte autista.**</u>
 
--   **No necesitas que une profesional te diagnostique** **para poder considerarte autista.**
+-   <u>**El autodiagnóstico es válido para considerarse autista sin necesidad de profesionales.**</u>
 
--   **El autodiagnóstico es válido para considerarse autista sin necesidad de profesionales.**
+### Crítica a las pruebas diagnósticas
+ Las pruebas que se utilizan para diagnosticar no te clasifiquen como
+ autista. Les alistas que hacen diagnósticos y las pruebas diagnósticas (como el
+ ADOS-2), no son para nada tus aliades ni la mejor manera de medir si eres
+ autista, y tampoco la “cantidad de autismo que tienes” por varias razones:
 
--   Las pruebas diagnósticas no se usan como indicadores sino que intentan
+- **Pseudociencia**: Las pruebas diagnósticas no se usan como indicadores sino que intentan
  ponerle un número a la "cantidad del autismo", que es ya de por sí difícil de
  cuantificar. Puedes ver por qué es incorrecto en la siguiente imagen [(Ver
  imagen 1 abajo)](#imagen-1). Estas pruebas reducen el autismo a un sistema de
@@ -188,67 +194,77 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
  hombres cis y detectan incorrectamente a mujeres y personas de otros géneros. Nunca
  deberían tomarse como un requisito para ser diagnosticade como autista sino
  como un indicador. La experiencia autista propia y las entrevistas deberían ser
- lo mas importante.
+ lo mas importante.  
 
-- Une profesional de diagnósticos puede errar a la hora de hacer la evaluación
-  de un diagnóstico y ser subjetive. Sin embargo, nuestra experiencia puede ser
-  verificada, discutida y observada por nuestro entorno. Si practicamos la
-  autoobservación y autopercepción durante un tiempo podremos documentar de
-  forma mucho más objetiva nuestros rasgos autistas. Desde esta guía se propone
-  un procedimiento que sigue el [método
-  científico](https://es.wikipedia.org/wiki/M%C3%A9todo_cient%C3%ADfico). 
-  
-- En mi experiencia, me ha sido muy provechosos tener
-  documentados todos mis rasgos autistas, que realizar un diagnóstico sin una
-  documentación extensa de estos. Puesto que me daba mas credibilidad tener
-  preparada dicha documentación. Por ejemplo, después de mi primer diagnóstico
+### Sobre los procesos de diagnóstico
+- **Ambiente poco adecuado**: Para detectar rasgos autistas, muchas veces se necesita un nivel de estrés
+  alto o una situación complicada para desenmascarar a una mente autista. Esto no tiene por qué
+  pasar durante diagnóstico. **Por ejemplo**, después de mi primer diagnóstico
   descubrí que sufría de misofonía (sensibilidad selectiva al sonido) y que me
-  llevaba a tener crisis muy intensas e instantáneas. Me di
+  llevaba a tener crisis muy intensas y rápidas. Me di
   cuenta de que no habría podido detectarlo sin un entorno "hostil" o un
   estímulo muy desagradable que lo desencadene. Cosa que en los diagnósticos es
-  difícil que suceda. Por lo que hace falta un análisis de los rasgos mas
-  profundo que el habitual y una investigación exhaustiva de muchos aspectos que
-  normalmente se obvia.
-
-- Para detectar rasgos autistas, muchas veces se necesita un nivel de estrés
-  alto o una situación complicada para una mente autista. Esto no tiene por qué
-  pasar durante diagnóstico. Para atajar, se entrevista a familiares, se hacen
-  pruebas diagnósticas adaptadas a la percepción de la persona, etc. Entrevistar
-  a familiares puede ser útil pero también puede añadir parcialidad,
-  subjetividad, infantilización hacia la persona diagnosticada y llevar a
-  conclusiones erróneas que enturbian el proceso de diagnóstico y perjudican a
-  la persona que se está diagnosticando. Un caso típico es el de les adres que
-  no saben que son neurodivergentes y asumen que sus hijes son normales o
-  simplemente que rellenan los huecos de su mala memoria con su percepción
-  subjetiva actual o pasada de sus hijes. 
-
-- El método que se propone en esta guía es rellenar la plantilla
-  adjunta. Creemos que puede ahorrarte muchos trámites y también de hacer
-  múltiples sesiones de diagnóstico. Se hace mucho más evidente y claro que eres
-  neurodivergente cuando has documentado todos tus rasgos. Esta guía te sirve
-  para documentar todas tus “dificultades”, necesidades y patrones y para
-  tener una respuesta definitiva a la pregunta de si pudieras ser autista.
+  difícil que suceda. 
   
-- Existen profesionales de que realizan diagnósticos que se aprovechan de su
+- **Familiares enturbian el proceso**: Para atajar y comprobar que la persona no
+  miente, se entrevista a familiares, se hacen  pruebas diagnósticas adaptadas a
+  la percepción de la persona, etc. Entrevistar a familiares puede ser útil pero
+  también puede añadir **parcialidad, subjetividad, infantilización** hacia la
+  persona diagnosticada y llevar a conclusiones erróneas que enturbian el
+  proceso de diagnóstico y **perjudican a la persona** que se está
+  diagnosticando. Un caso típico es el de les adres que no saben que son
+  neurodivergentes y asumen que sus hijes son normales o simplemente que
+  rellenan los huecos de su mala memoria con su percepción subjetiva actual o
+  pasada de sus hijes. 
+
+- **Alargamiento artificial del proceso**: Existen profesionales de que realizan diagnósticos que se aprovechan de su
   posición de poder, para alargar los procesos diagnósticos de forma arbitraria.
   Intentan hacerte creer que el proceso es mas complicado de lo que en realidad
   es. 
 
-- El diagnóstico en personas adultas es mas difícil que en personas que no han
-  tenido que enmascarar tanto. Si eres adulte, hay que realizar una gran investigación para ver
+- **Ignoran el enmascaramiento en adultes**: El diagnóstico en personas adultas
+  es mas difícil que en personas que no han
+  tenido que enmascarar tanto, especialmente si le profesional encargada no es
+  neurodivergente. Si eres adulte, hay que realizar una gran investigación para ver
   la persona debajo de la máscara. Sin embargo, los  procesos diagnósticos
   generalmente obvian esto. Además intentan replicar un diagnóstico infantil con
   “ayudas” priorizando la opinión de tus adres por encima de tu
   vivencia. Generalmente, no nos ayuda depender de personas neurotípicas por su
   exceso de confianza, capacitismo y su ignorancia respecto al paradigma del
   autismo actual.
+ 
 
-- Esta herramienta de autodiagnóstico es muchísimo más potente si se usa
+### Ventajas del autodiagnóstico documentado
+
+- **Científico**: Une profesional de diagnósticos puede errar a la hora de hacer la evaluación
+  de un diagnóstico y ser subjetive. Sin embargo, nuestra **experiencia** puede ser
+  **verificada, discutida y observada** por nuestro entorno. Si practicamos la
+  autoobservación y autopercepción durante un tiempo podremos documentar de
+  forma mucho más objetiva nuestros rasgos autistas. Desde esta guía se propone
+  un procedimiento que sigue el [método
+  científico](https://es.wikipedia.org/wiki/M%C3%A9todo_cient%C3%ADfico). 
+  
+- **Analisis profundo**: En mi experiencia, me ha sido muy provechoso tener
+  documentados todos mis rasgos autistas, que realizar un proceso de diagnóstico
+  oficial. Puesto que me daba mas seguridad y credibilidad tener
+  preparada dicha documentación. Hace falta un análisis de los rasgos mas
+  profundo que el de un proceso oficial y una investigación exhaustiva de muchos aspectos que
+  normalmente se obvia.
+
+- **Autosuficiencia para diagnósticarse**: El método que se propone en esta guía es rellenar la plantilla
+  adjunta en la **sección de descargas**. Creemos que puede ahorrarte muchos trámites y también de hacer
+  múltiples sesiones de diagnóstico. Se hace mucho más evidente y claro que eres
+  neurodivergente cuando has documentado todos tus rasgos. Esta guía te sirve
+  para documentar todas tus “dificultades”, necesidades y patrones y para
+  tener una respuesta definitiva a la pregunta de si pudieras ser autista.
+  
+- **Método perenne y verificado por la comunidad.**: Esta herramienta de autodiagnóstico es muchísimo más potente si se usa
   correctamente, creo firmemente que es donde reside la verdadera clave del
   autodiagnóstico y también del diagnóstico oficial. Considero que esta
   herramienta seguirá siendo útil aunque vez que cambien los
-  manuales y pruebas de diagnóstico puesto que ha sido creada en un esfuerzo
-  colaborativo, uniendo las experiencias de la comunidad autista.
+  manuales y y metodologías de las pruebas de diagnóstico. Ha sido creada en un esfuerzo
+  colaborativo por la comunidad autistas, uniendo las experiencias de todes.
+
 
 ###### Imagen 1.
 ![Espectro Autista
@@ -270,14 +286,37 @@ Desde esta guía proponemos que para mejorar el proceso de diagnóstico, la mejo
 manera es documentar **todos los rasgos** que se puedan interpretar como
 "**divergentes a la norma**", **neurodivergentes** y **autistas**. Para
 documentarlos se proporciona una plantilla que debe ser rellenada extensamente
-para poder explicar tus dinámicas personales. Lo ideal es la plantilla fuera
-rellenada de la siguiente manera:
-* Debería tener ejemplos de elementos en todas las secciones.
-* Los ejemplos a ser posible, deberían ser generalizados para poder explicar tus
-  dinámicas de forma completa y explicando sus diferentes matices. 
-* Las explicaciones de los rasgos deberían incluir como ha variado tu comportamiento a lo
-  largo de tu vida con su correspondiente razonamiento. Por lo tanto, los rasgos
-  que hayan sido enmascarados o trabajados deberían incluirse y explicar dicha evolución.
+para poder explicar tus dinámicas personales. 
+
+## ¿Como rellenar la plantilla de autodiagnóstico?
+Lo ideal es la plantilla fuera rellenada con una serie de rasgos relacionados
+entre si:
+* Debería rellenarse de la manera mas completa y amplia posible.
+* Debería tener ejemplos de cada rasgo en todas las secciones 
+* Debería haber coherencia entre diferentes rasgos y ejemplos para:
+    1. Poder explicar tus dinámicas de forma completa y explicando sus
+       diferentes matices
+	2. Que mejore la coherencia de tu historia
+
+* Una propuesta de **estructura** para anotar cada rasgo:
+    1. **Descripción aproximada** del rasgo. 
+	    > "Me cuesta socializar en ambientes con gente neurotípica. No consigo hablar de mis temas de interés y acabo en crisis cuando llego a casa"
+	2. **Ejemplos de las ocurrencias** del rasgo. Indicar el mayor número
+       posible indicando frecuencia, lugares, entorno, etc para mejorar la
+       verosimilitud de tu  plantilla de rasgos. 
+	   > "Me ocurre  siempre que salgo de fiesta, especialmente en discotecas o bares ruidosos.  La gente suele tener dinámicas de exclusión y no me deja hablar."
+	3. **Relaciones con otros rasgos**: Indicar que otros rasgos pueden estar
+       interactuando con el que se está describiendo y de que manera. 
+	   > "Sufro de sobrecarga sensorial al pasar mucho rato en ese ambiente social y aparte se me junta con una hipersensibilidad al ruido por el alto sonido de la música o por el ritmo que en ocasiones me dificulta la autoestimulación."
+	4. **Diferencias temporales**: Sería bueno explicar como ha cambiado tu
+       vivencia a lo largo de los años. Es muy bueno para relacionarlo con
+       cambios en la percepción sensorial, procesamiento de las emociones,
+       etc. Para que los rasgos que hayan sido enmascarados o trabajados
+       se incluyan y se explique dicha evolución.
+       > "Antes no tenía ningún problema salvo algo de cansancio de socializar pero con el tiempo mi el ambiente ruidoso me ha ido afectando mas y me ha generado un rechazo a esta clase de ambientes".
+	5. **Conclusiones respecto al rasgo.**
+	> "La forma de relacionarme con gente neurotípica es hostil para mi y poco accesible. Aparte, se me hace difícil estar en espacios como discotecas y bares."
+	
 
 ## ¿Como evaluar nuestros rasgos?
 Para poder realizar toda esta documentación, es necesario **identificar qué es la
