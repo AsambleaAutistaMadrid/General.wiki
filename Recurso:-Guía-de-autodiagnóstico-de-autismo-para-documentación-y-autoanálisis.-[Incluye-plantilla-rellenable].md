@@ -64,7 +64,7 @@ impostor son complicadas de navegar. Hay varias vías:
     que consiguen encontrar uno que escuche y si tienen suerte une de elles
     puede que esté realmente mejor informado. Es bastante improbable, puesto que el
     autismo se suele enseñar mal, documentar mal e investigar mal. 
-	Sería conveniente leer este [análisis de las violencias
+    Sería conveniente leer este [análisis de las violencias
     recibidas](#Violencia-recibida-en-procesos-de-diagnóstico-oficial) en
     procesos de diagnóstico "oficial".
        
@@ -155,7 +155,7 @@ Generalmente la violencia de este sistema y de sus seguidores tiene como caracte
           "funcionar de forma  bastante neurotípica".
           
 * :face_with_spiral_eyes: Te crean **traumas** en el proceso de diagnóstico por los puntos anteriores.
-	
+    
 ## Crítica a los procesos de diagnóstico oficiales [[Ir arriba]][1]
 Por lo general, en los diagnósticos oficiales se evalúa lo "disruptivas" que son
 tus características personales generadas especificamente por tu neurodivergencia
@@ -297,27 +297,27 @@ entre si:
 * Debería haber coherencia entre diferentes rasgos y ejemplos para:
     1. Poder explicar tus dinámicas de forma completa y explicando sus
        diferentes matices
-	2. Que mejore la coherencia de tu historia
+    2. Que mejore la coherencia de tu historia
 
 * Una propuesta de **estructura** para anotar cada rasgo:
     1. **Descripción aproximada** del rasgo. 
-	    > "Me cuesta socializar en ambientes con gente neurotípica. No consigo hablar de mis temas de interés y acabo en crisis cuando llego a casa"
-	2. **Ejemplos de las ocurrencias** del rasgo: Indicar el mayor número
+        > "Me cuesta socializar en ambientes con gente neurotípica. No consigo hablar de mis temas de interés y acabo en crisis cuando llego a casa"
+    2. **Ejemplos de las ocurrencias** del rasgo: Indicar el mayor número
        posible indicando frecuencia, lugares, entorno, etc para mejorar la
        verosimilitud de tu  plantilla de rasgos. 
-	   > "Me ocurre  siempre que salgo de fiesta, especialmente en discotecas o bares ruidosos.  La gente suele tener dinámicas de exclusión y no me deja hablar."
-	3. **Relaciones con otros rasgos**: Indicar que otros rasgos pueden estar
+       > "Me ocurre  siempre que salgo de fiesta, especialmente en discotecas o bares ruidosos.  La gente suele tener dinámicas de exclusión y no me deja hablar."
+    3. **Relaciones con otros rasgos**: Indicar que otros rasgos pueden estar
        interactuando con el que se está describiendo y de que manera. 
-	   > "Sufro de sobrecarga sensorial al pasar mucho rato en ese ambiente social y aparte se me junta con una hipersensibilidad al ruido por el alto sonido de la música o por el ritmo que en ocasiones me dificulta la autoestimulación."
-	4. **Diferencias temporales**: Sería bueno explicar como ha cambiado tu
+       > "Sufro de sobrecarga sensorial al pasar mucho rato en ese ambiente social y aparte se me junta con una hipersensibilidad al ruido por el alto sonido de la música o por el ritmo que en ocasiones me dificulta la autoestimulación."
+    4. **Diferencias temporales**: Sería bueno explicar como ha cambiado tu
        vivencia a lo largo de los años. Es muy bueno para relacionarlo con
        cambios en la percepción sensorial, procesamiento de las emociones,
        etc. Para que los rasgos que hayan sido enmascarados o trabajados
        se incluyan y se explique dicha evolución.
        > "Antes no tenía ningún problema salvo algo de cansancio de socializar pero con el tiempo mi el ambiente ruidoso me ha ido afectando mas y me ha generado un rechazo a esta clase de ambientes".
-	5. **Conclusiones respecto al rasgo.**
-      > "La forma de relacionarme con gente neurotípica es hostil para mi y poco accesible. Aparte, se me hace difícil estar en espacios como discotecas y bares."
-	
+    5. **Conclusiones respecto al rasgo.**
+        > "La forma de relacionarme con gente neurotípica es hostil para mi y poco accesible. Aparte, se me hace difícil estar en espacios como discotecas y bares."
+    
 
 ## ¿Como evaluar nuestros rasgos?
 Para poder realizar toda esta documentación, es necesario **identificar qué es la
