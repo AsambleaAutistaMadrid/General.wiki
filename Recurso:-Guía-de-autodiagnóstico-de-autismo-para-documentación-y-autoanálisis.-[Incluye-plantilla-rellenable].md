@@ -6,7 +6,7 @@ Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
 <!-- MarkdownTOC -->
 1. [Presentación](#presentación-ir-arriba)
     1. :memo: [Vías de (auto)diagnosticarse](#vías-de-autodiagnosticarse-ir-arriba)
-    1. :x: :-1: [Crítica a los procesos de diagnóstico](#crítica-a-los-procesos-de-diagnóstico-ir-arriba)
+    1. :x: :-1: [Crítica a los procesos de diagnóstico](#crítica-a-los-procesos-de-diagnóstico-oficiales-ir-arriba)
 1. [Planteamiento y objetivo de la guía](#planteamiento-y-objetivo-de-la-guía-ir-arriba)
     1. :page_facing_up: [¿Como rellenar la plantilla de autodiagnóstico?](#como-rellenar-la-plantilla-de-autodiagnóstico)
     1. :thinking: [¿Como evaluar nuestros rasgos?](#como-evaluar-nuestros-rasgos)
