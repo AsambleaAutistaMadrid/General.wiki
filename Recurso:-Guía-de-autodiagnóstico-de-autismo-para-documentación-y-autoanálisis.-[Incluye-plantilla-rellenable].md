@@ -183,7 +183,7 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
  ADOS-2), no son para nada tus aliades ni la mejor manera de medir si eres
  autista, y tampoco la “cantidad de autismo que tienes” por varias razones:
 
-- :-1: :mage: <u>**Pseudociencia**</u>: Las pruebas diagnósticas no se usan como indicadores sino que intentan
+- :x: :mage: <u>**Pseudociencia**</u>: Las pruebas diagnósticas no se usan como indicadores sino que intentan
  ponerle un número a la "cantidad del autismo", que es ya de por sí difícil de
  cuantificar. Puedes ver por qué es incorrecto en la siguiente imagen [(Ver
  imagen 1 abajo)](#imagen-1). Estas pruebas reducen el autismo a un sistema de
