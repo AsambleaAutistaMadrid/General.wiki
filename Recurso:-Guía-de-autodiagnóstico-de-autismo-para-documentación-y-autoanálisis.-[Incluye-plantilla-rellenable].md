@@ -293,9 +293,9 @@ para poder explicar tus dinámicas personales.
 Lo ideal es la plantilla fuera rellenada con una serie de rasgos relacionados
 entre si:
 
-* Debería rellenarse de la manera mas completa y amplia posible.
-* Debería tener ejemplos de cada rasgo en todas las secciones 
-* Debería haber coherencia entre diferentes rasgos y ejemplos para:
+* Debería rellenarse de la manera mas **completa** y amplia posible.
+* Debería tener **ejemplos de cada rasgo** en todas las secciones 
+* Debería **haber coherencia** entre los diferentes rasgos y ejemplos para:
     1. Poder explicar tus dinámicas de forma completa y explicando sus
        diferentes matices
     2. Que mejore la coherencia de tu historia
