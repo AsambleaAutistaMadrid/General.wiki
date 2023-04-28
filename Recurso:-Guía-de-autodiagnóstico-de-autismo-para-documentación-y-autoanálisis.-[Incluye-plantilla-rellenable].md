@@ -198,7 +198,7 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
  lo mas importante.  
 
 ### Sobre los procesos de diagnóstico
-- :shushing_face: <u>**Ambiente poco adecuado**</u>: Para detectar rasgos autistas, muchas veces se necesita un nivel de estrés
+- :x: :shushing_face: <u>**Ambiente poco adecuado**</u>: Para detectar rasgos autistas, muchas veces se necesita un nivel de estrés
   alto o una situación complicada para desenmascarar a una mente autista. Esto no tiene por qué
   pasar durante diagnóstico. **Por ejemplo**, después de mi primer diagnóstico
   descubrí que sufría de misofonía (sensibilidad selectiva al sonido) y que me
@@ -207,7 +207,7 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
   estímulo muy desagradable que lo desencadene. Cosa que en los diagnósticos es
   difícil que suceda. 
   
-- :family: :x: <u>**Familiares enturbian el proceso**</u>: Para atajar y comprobar que la persona no
+- :x: :family: <u>**Familiares enturbian el proceso**</u>: Para atajar y comprobar que la persona no
   miente, se entrevista a familiares, se hacen  pruebas diagnósticas adaptadas a
   la percepción de la persona, etc. Entrevistar a familiares puede ser útil pero
   también puede añadir **parcialidad, subjetividad, infantilización** hacia la
@@ -218,7 +218,7 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
   rellenan los huecos de su mala memoria con su percepción subjetiva actual o
   pasada de sus hijes. 
 
-- :memo: :repeat: <u>**Alargamiento artificial del proceso**</u>: Existen profesionales de que realizan diagnósticos que se aprovechan de su
+- :x: :memo: :repeat: <u>**Alargamiento artificial del proceso**</u>: Existen profesionales de que realizan diagnósticos que se aprovechan de su
   posición de poder, para alargar los procesos diagnósticos de forma arbitraria.
   Intentan hacerte creer que el proceso es mas complicado de lo que en realidad
   es. 
@@ -237,7 +237,7 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
 
 ### Ventajas del autodiagnóstico documentado
 
-- :scientist: :heavy_check_mark: <u>**Científico**</u>: Une profesional de diagnósticos puede errar a la hora de hacer la evaluación
+- :heavy_check_mark: :scientist: <u>**Científico**</u>: Une profesional de diagnósticos puede errar a la hora de hacer la evaluación
   de un diagnóstico y ser subjetive. Sin embargo, nuestra **experiencia** puede ser
   **verificada, discutida y observada** por nuestro entorno. Si practicamos la
   autoobservación y autopercepción durante un tiempo podremos documentar de
@@ -245,21 +245,21 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
   un procedimiento que sigue el [método
   científico](https://es.wikipedia.org/wiki/M%C3%A9todo_cient%C3%ADfico). 
   
-- :mag_right: <u>**Analisis profundo**</u>: En mi experiencia, me ha sido muy provechoso tener
+- :heavy_check_mark: :mag_right: <u>**Analisis profundo**</u>: En mi experiencia, me ha sido muy provechoso tener
   documentados todos mis rasgos autistas, que realizar un proceso de diagnóstico
   oficial. Puesto que me daba mas seguridad y credibilidad tener
   preparada dicha documentación. Hace falta un análisis de los rasgos mas
   profundo que el de un proceso oficial y una investigación exhaustiva de muchos aspectos que
   normalmente se obvia.
 
-- :muscle: <u>**Autosuficiencia para diagnósticarse**</u>: El método que se propone en esta guía es rellenar la plantilla
+- :heavy_check_mark: :muscle: <u>**Autosuficiencia para diagnósticarse**</u>: El método que se propone en esta guía es rellenar la plantilla
   adjunta en la **sección de descargas**. Creemos que puede ahorrarte muchos trámites y también de hacer
   múltiples sesiones de diagnóstico. Se hace mucho más evidente y claro que eres
   neurodivergente cuando has documentado todos tus rasgos. Esta guía te sirve
   para documentar todas tus “dificultades”, necesidades y patrones y para
   tener una respuesta definitiva a la pregunta de si pudieras ser autista.
   
-- :infinity: :heavy_check_mark: <u>**Método perenne y verificado por la comunidad.**</u>: Esta herramienta de autodiagnóstico es muchísimo más potente si se usa
+- :heavy_check_mark: :infinity: <u>**Método perenne y verificado por la comunidad.**</u>: Esta herramienta de autodiagnóstico es muchísimo más potente si se usa
   correctamente, creo firmemente que es donde reside la verdadera clave del
   autodiagnóstico y también del diagnóstico oficial. Considero que esta
   herramienta seguirá siendo útil aunque vez que cambien los
