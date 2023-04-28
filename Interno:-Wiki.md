@@ -43,6 +43,7 @@
 * Aclaración sobre lenguaje médico
 * Añadir razones para rigidez
 * Sabores intensos o suaves. Desarrollar diferentes sentidos.
+* Bionic reading
 
  # Otras propuestas
 * "Convertir" la guia de autodx a mp3, mp4, mp5 o a los formatos mas accesibles posibles.
