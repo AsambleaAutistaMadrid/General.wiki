@@ -93,6 +93,8 @@ impostor son complicadas de navegar. Hay varias vías:
     una manera autónoma de buscar respuestas que no requiera de tantísima burocracia,
     energía y que sea más fiable y por supuesto <ins>**gratis**</ins>.
 
+---
+
 ### Violencia recibida en procesos de diagnóstico oficial
 Generalmente la violencia de este sistema y de sus seguidores tiene como características:
 
@@ -153,8 +155,6 @@ Generalmente la violencia de este sistema y de sus seguidores tiene como caracte
           "funcionar de forma  bastante neurotípica".
           
 * :face_with_spiral_eyes: Te crean **traumas** en el proceso de diagnóstico por los puntos anteriores.
-
-	
 	
 ## Crítica a los procesos de diagnóstico oficiales [[Ir arriba]][1]
 Por lo general, en los diagnósticos oficiales se evalúa lo "disruptivas" que son
@@ -291,6 +291,7 @@ para poder explicar tus dinámicas personales.
 ## ¿Como rellenar la plantilla de autodiagnóstico?
 Lo ideal es la plantilla fuera rellenada con una serie de rasgos relacionados
 entre si:
+
 * Debería rellenarse de la manera mas completa y amplia posible.
 * Debería tener ejemplos de cada rasgo en todas las secciones 
 * Debería haber coherencia entre diferentes rasgos y ejemplos para:
@@ -301,7 +302,7 @@ entre si:
 * Una propuesta de **estructura** para anotar cada rasgo:
     1. **Descripción aproximada** del rasgo. 
 	    > "Me cuesta socializar en ambientes con gente neurotípica. No consigo hablar de mis temas de interés y acabo en crisis cuando llego a casa"
-	2. **Ejemplos de las ocurrencias** del rasgo. Indicar el mayor número
+	2. **Ejemplos de las ocurrencias** del rasgo: Indicar el mayor número
        posible indicando frecuencia, lugares, entorno, etc para mejorar la
        verosimilitud de tu  plantilla de rasgos. 
 	   > "Me ocurre  siempre que salgo de fiesta, especialmente en discotecas o bares ruidosos.  La gente suele tener dinámicas de exclusión y no me deja hablar."
@@ -315,7 +316,7 @@ entre si:
        se incluyan y se explique dicha evolución.
        > "Antes no tenía ningún problema salvo algo de cansancio de socializar pero con el tiempo mi el ambiente ruidoso me ha ido afectando mas y me ha generado un rechazo a esta clase de ambientes".
 	5. **Conclusiones respecto al rasgo.**
-	> "La forma de relacionarme con gente neurotípica es hostil para mi y poco accesible. Aparte, se me hace difícil estar en espacios como discotecas y bares."
+      > "La forma de relacionarme con gente neurotípica es hostil para mi y poco accesible. Aparte, se me hace difícil estar en espacios como discotecas y bares."
 	
 
 ## ¿Como evaluar nuestros rasgos?
