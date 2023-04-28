@@ -81,7 +81,7 @@ Hay que tener en cuenta, que dentro de cada uno de los baremos hay a su vez tres
 
 2. **Segundo nivel o ordinario**:
 	Orientado a administraciones, asociaciones y a profesionales relacionados con la materia.
-	Coincidente con el 2º nivel propuesto por la CIF
+	Coincidente con el 2º nivel propuesto por la Clasificación Internacional del Funcionamiento (CIF).
 
 3. **Tercer nivel:**
 	Orientado a profesionales especialistas en evaluación.
