@@ -880,8 +880,8 @@ Aquí entraría todo lo que no consigas poner en ninguna categoría de las anter
 
 ## Plantillas rellenables para documentación de rasgos [[Ir arriba]][1]
 Estas plantillas sirven para documentar los rasgos autistas/no normativos.
-- [Plantilla en formato Texto (.txt)](https://raw.githubusercontent.com/AsambleaAutistaMadrid/General/main/guia-de-autodiagnostico/descargas/plantillas-autodiagnostico/plantilla.txt)
-- [Plantilla en formato Word (.docx)](https://github.com/AsambleaAutistaMadrid/General/raw/main/guia-de-autodiagnostico/descargas/plantillas-autodiagnostico/plantilla-estilo-word.docx)
+- [Plantilla en formato Texto (.txt)](https://raw.githubusercontent.com/AsambleaAutistaMadrid/General/main/p%C3%A1ginas_wiki/guia-de-autodiagnostico/descargas/plantillas-autodiagnostico/plantilla.txt)
+- [Plantilla en formato Word (.docx)](https://raw.githubusercontent.com/AsambleaAutistaMadrid/General/main/p%C3%A1ginas_wiki/guia-de-autodiagnostico/descargas/plantillas-autodiagnostico/plantilla-estilo-word.docx)
 
 ### Plantilla lista para copiar y pegar [[Ir arriba]][1]
 ---
