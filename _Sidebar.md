@@ -30,7 +30,7 @@
     * [Asambleas generales](./Interno%3A-Asambleas-generales)
         * [**Puntos del dia de la próxima asamblea**](./Interno%3A-Puntos-del-dia-próxima-asamblea)
         * [**Repositorio de actas**](./Interno%3A-Repositorio-de-actas)
-    * [Comisiones](./Interno%3A-Comisiones)
+    * [Comisiones](./Interno%3A-Comisiones-y-roles)
         * [Wiki](./Interno%3A-wiki)
         * [Estado de tareas de diseño gráfico](./Interno%3A-Estado-de-tareas-de-diseño-gráfico)
     * Tutoriales
