@@ -1,0 +1,20 @@
+# Resumen
+En una bienvenida se deben presentar las siguientes partes:
+1. Los principios de la asamblea.
+2. El tipo de actividades que hacemos.
+3. Las formas de participar y las diferentes secciones, tanto de trabajo como de apoyo, cuidados y de ocio.
+4. Nuestras herramientas de comunicación y donde están nuestros recursos y documentos.
+5. El proceso de entrada a la asamblea (Hay poner hincapié en la facilitación y las adaptaciones).
+6. La lista de adaptaciones que ofrecemos
+
+De las personas nuevas se deben hacer pequeñas presentaciones donde se intentará conocer:
+1. Datos básicos (edad, profesión, pronombres, identidad, etc).
+2. Las aspiraciones y motivaciones -> Para saber como encajarían y sugerir maneras en las que pueden participar.
+3. Si tienen alguna inspiración o experiencia anterior en militancia.
+4. Las necesidades de adaptaciones que pueda tener cada persona.
+
+# Consejos para una buena bienvenida
+1. Asegurarse primero de que sabe todo el mundo donde está y quienes somos para que no existan malentendidos. 
+    Si hubiera gente en contra de nuestras lineas generales sería buen momento para filtrar.
+2. Dar a conocer que es un espacio de comunidad y en el que se puede participar y crear nuevos proyectos y herramientas y no simplemente seguir instrucciones. 
+3. Que el compromiso total ni parcial no es obligatorio, ni tampoco hay que tener una regularidad. Que la gente no tiene que obligarse a nada. Principalmente porque acabaría en "burnout" super rápido. Que si su interés es socializar o acompañar a la comunidad, está bien. Se puede abandonar y retomar el espacio de la comunidad cuando se vea necesario.
