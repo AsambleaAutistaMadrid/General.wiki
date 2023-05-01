@@ -218,10 +218,11 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
   rellenan los huecos de su mala memoria con su percepción subjetiva actual o
   pasada de sus hijes. 
 
-- :x: :memo: :repeat: <u>**Alargamiento artificial del proceso**</u>: Existen profesionales de que realizan diagnósticos que se aprovechan de su
-  posición de poder, para alargar los procesos diagnósticos de forma arbitraria.
-  Intentan hacerte creer que el proceso es mas complicado de lo que en realidad
-  es. 
+- :x: :memo: :repeat: <u>**Las pruebas no son relevantes/correctas. Los procesos se alargan artificialmente**</u>:
+    * Existen profesionales de que realizan diagnósticos que se aprovechan de su posición de poder, para alargar los procesos diagnósticos de forma arbitraria, poco transparente y darte una falsa sensación de que el proceso es mas complicado de lo que en realidad es.  
+    * Se da demasiada importancia a pruebas diagnósticas con defectos importantes y de valor cuestionable.
+    * Las pruebas no son suficientemente sensibles a todo el espectro autista.
+    * No se utilizan los métodos correctos que evitar los falsos positivos y negativos.
 
 - :x: :face_in_clouds: <u>**Ignoran el enmascaramiento en adultes**</u>: El diagnóstico en personas adultas
   es mas difícil que en personas que no han
