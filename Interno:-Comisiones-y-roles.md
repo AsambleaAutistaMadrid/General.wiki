@@ -1,4 +1,4 @@
-
+# Comisiones
 | Nombre | Descripción | Funciones | ¿Límite de gente? | Tipo de organización interna |
 | :-----: | :--------: | :-------: | :---------------: | :-----: | 
 | Wiki/IT | Gestiona la wiki y las herramientas digitales relacionadas. | Crea, modifica y borra páginas. Hace formaciones para editar | No | Horizontal aunque requiere de une webmaster que asigne permisos. | 
@@ -10,7 +10,7 @@
 | Trabajadores de lo social | Se encarga de crear nuevas metodologías para ayudar a gente autista desde el conocimiento de lo social. | Crear material de formación. | No | Horizontal |
 | Asamblea | En cada asamblea se asignan una serie de roles que se van rotando. | Moderación. Toma de turnos de palabra. Gestión de los puntos del dia. Cuidado de la gente que asiste a las asambleas. Toma de acta. Gestión de los recursos tecnológicos. Traer comida, agua, juguetes sensoriales. Hacer bienvenidas. | No | Jerárquico para asegurar el buen transcursos de las asambleas. La persona de moderación se tiene que encargar de ser todo lo neutral posible y no utilizar su rol para condicionar los procesos asamblearios, solamente cuidar el buen transcurso de las asambleas.  |
 
-# Otras funciones relevantes que no son una comisión per se
+# Roles
 | Nombre | Descripción | Funciones | ¿Límite de gente? | Tipo de organización interna |
 | :-----: | :--------: | :-------: | :---------------: | :-----: | 
 | Telegram |  Gestión de las herramientas de Telegram | Gestiona las herramientas de Telegram, eso incluye, canales, grupos, bots, etc. Aparte se dará difusión en canales de Telegram tanto internos como externos. |  No | Horizontal aunque en Telegram siempre existe jerarquía de administración. Se añaden y quitan responsables según conveniencia y bajo criterio de pragmatismo. |
