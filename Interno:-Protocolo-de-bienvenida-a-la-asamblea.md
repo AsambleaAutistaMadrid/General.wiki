@@ -24,5 +24,5 @@ Habría que recoger los siguientes datos:
 1. Que el <u>compromiso total ni parcial no es obligatorio</u>, ni tampoco hay que tener una regularidad. Que la gente no tiene que obligarse a nada. Principalmente porque acabaría en "burnout" super rápido. Que si su interés es socializar o acompañar a la comunidad, está bien. Se puede abandonar y retomar el espacio de la comunidad cuando se vea necesario.
 1. Incitar a la gente al autocuidado y a cuidar su manera de entrar dinámicas asamblearias para no acabar en burnout.  
 1. Si crees que en algún momento alguna persona nueva podría <u>no ser compatible con la asamblea</u> por estar contra nuestros principios o porque pudiera generar fricción por cualquier razón, habría que tomar acciones convenientes.
-    * Si no tienes una opinión clara al respecto siempre es bueno comentar si crees que la persona en cuestion pudiera participar o no. 
-    * Recomiendo tener una actitud tolerante a pesar de que nos pudiera contrariar mucho algo. 
+    * Si no tienes una opinión clara al respecto, pregunta por la opinión a la comunidad.
+    * Recomiendo tener una actitud tolerante a pesar de que nos pudiera contrariar mucho algo.
