@@ -1,4 +1,4 @@
-# Resumen
+# Estructura de una bienvenida
 En una bienvenida se deben presentar las siguientes partes:
 1. Los principios de la asamblea.
 2. El tipo de actividades que hacemos.
@@ -9,7 +9,8 @@ En una bienvenida se deben presentar las siguientes partes:
 7. La fecha, hora y lugar de la siguiente asamblea.
 8. :heavy_plus_sign: Sería guay enseñar brevemente a utilizar la herramienta de videollamadas. (Cambio de nombre, levantar la mano, etc)
 
-De las personas nuevas se deben hacer pequeñas presentaciones donde se intentará conocer:
+# Conocer a la gente nueva interesada
+Habría que recoger los siguientes datos:
 1. Datos básicos (edad, profesión, pronombres, identidad, etc).
 2. Las aspiraciones y motivaciones -> Para saber como encajarían y sugerir maneras en las que pueden participar.
 3. **experiencia** anterior **en militancia**.
@@ -21,3 +22,7 @@ De las personas nuevas se deben hacer pequeñas presentaciones donde se intentar
 1. Dejar claro que son bienvenidas las opiniones diferentes dentro de unos márgenes. Somos humanos y tenemos unos límites y aprendizajes.
 1. <u>Nos autogestionamos y lideramos</u>: Dar a conocer que es un espacio de comunidad y en el que se puede participar y crear nuevos proyectos y herramientas y no simplemente seguir instrucciones. 
 1. Que el <u>compromiso total ni parcial no es obligatorio</u>, ni tampoco hay que tener una regularidad. Que la gente no tiene que obligarse a nada. Principalmente porque acabaría en "burnout" super rápido. Que si su interés es socializar o acompañar a la comunidad, está bien. Se puede abandonar y retomar el espacio de la comunidad cuando se vea necesario.
+1. Incitar a la gente al autocuidado y a cuidar su manera de entrar dinámicas asamblearias para no acabar en burnout.  
+1. Si crees que en algún momento alguna persona nueva podría <u>no ser compatible con la asamblea</u> por estar contra nuestros principios o porque pudiera generar fricción por cualquier razón, habría que tomar acciones convenientes.
+    * Si no tienes una opinión clara al respecto siempre es bueno comentar si crees que la persona en cuestion pudiera participar o no. 
+    * Recomiendo tener una actitud tolerante a pesar de que nos pudiera contrariar mucho algo. 
