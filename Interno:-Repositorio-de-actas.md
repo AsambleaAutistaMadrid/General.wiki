@@ -1,3 +1,75 @@
+# Acta 30 Abril 2023
+> Lo primero de todo, ¿Cómo están los máquinas? 
+
+1. <u>**Merch pegatinas/enganchinas**</u>
+
+    **Se comenta** sobre hacer más pegatinas y merch en general para obtener financiación y difusión.
+    Salen voluntaries para:
+    - Hacer cosas en 3D, pero se necesita, por un lado, alguien que diseñe y se necesitaría dinero o alguien que puede aportar los materiales o recursos necesarios. 
+    - Hacer chapas con una máquina de chapas 
+    - Hacer llaveros en base a unos proveedores. 
+    - Llevar merch a BCN.
+
+    **Se propone** hacer también fidget toys.
+
+    **Se debate** de si hacer merch par otras asociaciones/ asambleas porque se considera que puede ser algo complicado en cuanto a distribución y logística. Se consensua:
+    - El precio del merch cubrirá solamente los gastos de creación y de envio.
+    - Enviar merch a modo de colaboración con las asambleas autistas u otras entidades aunque no sean autistas si las piden.
+    - Hacer un pedido grande puede tener tiene más sentido que hacer pedidos pequeños por facilidad logística pero dependerá del caso.  
+
+2. <u>**Organización de actividades de ocio**</u>
+
+    **Se propone**:
+    * Hacer actividades de ocio y no solamente talleres, ya que se ha observado la necesidad de diversas personas para esto.
+    * Se pueden hacer torneos, picnic, juegos de campamento, parques, mostrar nuestras cosas, perrear, etc. 
+
+    **Se consensúa**:
+    * Hacer una comisión de ocio y difundir las actividades por redes sociales. 
+    * Hay voluntarie para crearla.
+    * Crear el grupo ya, empezar a hacer eventos para verano y que cada actividad la coordine una persona cada vez. 
+    * **Objetivo de la comisión**: Cubrir necesidades lúdicas para personas autistas. 
+
+1.  <u>**Cuidados generales tras eventos tochos**</u>
+
+    **Se comenta**: 
+    * Se ha creado un formulario para hablar de como se siente une, se lee brevemente y se acuerdan que las preguntas sería bueno reformularlas desde cuidados cuando se vayan gestionado los conflictos pendientes.
+    * Sobre hacer sesiones de cuidados y que el formulario sirva como anticipación. 
+
+    **Se consensúa**: 
+    * Que alguien de la comisión que organiza el evento difunda el formulario tras cada evento.
+    * Que alguien se encargue de revisar el formulario tras las actividades.
+    * Que la comisión evalue los datos recogidos del formulario y convoque asamblea de cuidados o lo que crea conveniente. 
+ 
+1. <u>**Ultimos retoques para el día del trabajo**</u>
+
+    **Se comenta**:
+    * Que se ha terminado un manifiesto que haría falta revisar y difundir por redes (falta crearlo en Canvas primeros).  
+    * Haría falta recoger testimonios.
+ 
+    Une voluntarie que se encarga de pasar el manifiesto a versión redes sociales revisado.
+
+1.  <u>**Jornadas autis de UCM**</u>
+
+    **Se comenta**:
+    * Que nos ha hablado Pluma Diska para informar sobre estas jornadas capacitistas.
+    * Existe una asociación autista de la UCM pero hay otros colectivos involucrados con el que ha habido conflictos y una asociación con una ideología que no compartimos.
+
+    **Se consensúa** que teniendo el cuenta el conflictos de valores y energías, no nos conviene participar.
+
+    **Se propone** poner un puesto informativo en universidades porque se ve más efectivo que inmiscuirse en "peleas".
+
+1. <u>**Creación comisión de profesionales de lo social**</u>
+
+    **Se propone** crear una comisión que tenga el objetivo de darse apoyo mutuo entre profesionales de lo social autistas y a largo plazo. 
+    Esta comisión podría encargarse de la creación de formación para profesionales como una forma de lucha contra la industria azul.
+
+    **Se consensúa**:
+
+    * Crearlo.
+    * Que la nueva comisión sea no mixta, pero los eventos puedan ser no mixtos.
+    * Que pertenezcan psicólogues, educadores sociales, integradores, profesores o personal del sector educativo.
+    * Que cada quien valore si tiene sentido pertenecer a dicha comisión.
+
 # Acta 16 Abril 2023
 
 1. <ins>**Revisión de necesidades/propuestas de la asamblea**</ins>
