@@ -21,8 +21,9 @@ flowchart TB
     Difusion/RRSS
     Diseno-grafico[Diseño gráfico]
     Cuidados
+    Autodiagnóstico
     click Bienvenida "https://t.me/+ZFzhsaTNQv4yOTA0" "Click para entrar en el grupo de bienvenida."
-    click Autodiagnostico "https://t.me/+Dn1zHF63pPAxMmU0" "Click para entrar en el grupo de autodiagnóstico."
+    click Autodiagnostico "https://t.me/+Dn1zHF63pPAxMmU0" "Click para entrar en el grupo de apoyo al autodiagnóstico."
     click Apoyo-mutuo "https://t.me/+7mYMARvZmkJhZDRk" "Click para entrar en el grupo de apoyo mutuo."
     click Laboral "https://t.me/+TrNj7d1ZXlVlMzdk" "Click para entrar en el grupo de autodiagnóstico."
     end
