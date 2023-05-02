@@ -42,6 +42,17 @@ Puedes ver aquí [las cosas que hacemos](#que-hacemos).
 
 # ¿Como participar? [[Ir arriba]](#tabla-de-contenidos)
 Hay muchos niveles de participación y siempre puedes entrar simplemente a mirar y luego tomar iniciativa cuando quieras.
+```mermaid
+flowchart LR
+    A[Bienvenida] --> C{Que necesitas}
+    C -->|Tienes dudas| B(Grupo de autodiagnóstico) -..-> A
+    C -->|Apoyo con el\n autodiagnóstico| D(Entra en el\nGrupo de apoyo\nal autodiagnóstico)
+    C -->|Comunidad| E(Entra en los\n grupos de apoyo)
+    C -->|Conocer eventos| G(Consulta nuestro calendario)
+    C -->|Activismo| F(Entra en el grupo de bienvenida\nen la sección de nuevos miembros) -..-> A
+    linkStyle default stroke:#f00,stroke-width:4px,color:black;
+```
+
 | Palabra clave |  Tipo de participación | Acciones | 
 | :-------------: | ---------------------- | -------- |
 | Calendario :calendar: |¿Quieres enterarte de **nuestros eventos**?<br/>&emsp;- Asambleas generales<br/>&emsp;- Sesiones de apoyo mutuo o de apoyo al autodiagnóstico<br/>&emsp;- Fiestas, kafetadas, etc | Consulta nuestro [calendario](Interno%3A-Calendario-asambleas-y-terapia)|
