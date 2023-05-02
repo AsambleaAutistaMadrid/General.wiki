@@ -7,7 +7,7 @@ Martina (nombre ficticio) ha estudiado un grado universitario. Vive con ansiedad
 
 Ezekiel (nombre ficticio) tiene un trabajo estable relacionado lo social. Su trabajo va en contra de su ideología porque la doctrina de su lugar de trabajo es capacitista, anticuada. No puede realmente expresar lo que siente. Intenta hacer pequeños cambios para hacer mas fácil la vida a les usuaries, pero hasta ahí llega su alcance.
 
-Kaia (nombre ficticio) estuvo varios meses trabajando dando clases particulares mientras compagina con estudios, para pagarse el diagnóstico que le podría dar acceso a apoyos y adaptaciones o a un reconocimiento de su discapacidad. Ha tenido múltiples conflictos a lo largo de su vida y ha necesitado huir de casa en repetidas ocasiones durante días o meses. 
+Kaia (nombre ficticio) estuvo varios meses trabajando dando clases particulares mientras compagina con estudios, para pagarse el diagnóstico que le podría dar acceso a apoyos y adaptaciones o a un reconocimiento de su discapacidad. Ha tenido múltiples conflictos familiares, escolares, etc a lo largo de su vida y ha necesitado huir de casa en repetidas ocasiones durante días o meses. 
 
 # Artículo
 Kaia, Ezekiel, Martina, Juan y Estela son víctimas del capitalismo. Todas son personas discapacitadas, neurodivergentes que han vivido las consecuencias de la cultura del trabajo y la meritocracia como forma de incluirte en el sistema. Desde estos testimonios se revelan múltiples problemas que vivimos la gente discapacitada pero con las que cualquier persona trabajadora puede identificarse.
@@ -20,4 +20,6 @@ Sin embargo, el trabajo tal y como lo concebimos ahora, no resulta para nada con
 
 Se habla mucho de las adaptaciones como forma de integrarnos, y es verdad que la falta de ellas nos impide entrar en cualquier trabajo. Sin embargo, reconocer que alguien pudiera necesitar adaptaciones, es una forma de reconocer que tu ambiente no es accesible. El capacitismo integrado en la sociedad no permitirá que nos podamos integrar, y eso no hay adaptación que pueda arreglarlo. Subyace la idea de que hay vidas dignas y vidas que no lo son.
 
-La discapacidad es un proceso intrínseco al ser humano por el que la mayoría de las personas pasarán a lo largo de su vida. Hay que quitarle el peso negativo que tiene la denominación de ser una persona discapacitada y aceptar que en algún momento nuestros cuerpos y mentes van a necesitar de herramientas, protocolos concretos, personas de apoyo, etc para poder vivir. Creemos en toda la gente que merece una vida digna, disca o no, trabaje o no trabaje. La dignidad de o no debería depender de sus capacidades para producir ni participar en sociedad. Kaia, Ezekiel, Martina, Juan y Estela merecen una vida digna.
+La discapacidad es un proceso intrínseco al ser humano por el que la mayoría de las personas pasarán a lo largo de su vida. Hay que quitarle el peso negativo que tiene la denominación de ser una persona discapacitada y aceptar que en algún momento nuestros cuerpos y mentes van a necesitar de herramientas, protocolos concretos, personas de apoyo, etc para poder vivir. 
+
+Creemos en toda la gente que merece una vida digna, disca o no, trabaje o no trabaje. La dignidad de o no debería depender de sus capacidades para producir ni participar en sociedad. Kaia, Ezekiel, Martina, Juan y Estela merecen una vida digna.
