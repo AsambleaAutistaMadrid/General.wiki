@@ -44,7 +44,7 @@ Puedes ver aquí [las cosas que hacemos](#que-hacemos).
 Hay muchos niveles de participación y siempre puedes entrar simplemente a mirar y luego tomar iniciativa cuando quieras.
 ```mermaid
 flowchart LR
-    A[Bienvenida] --> C{Que necesitas}
+    A[Grupo de bienvenida] --> C{Que necesitas}
     C -->|Tienes dudas| B(Grupo de autodiagnóstico) -..-> A
     C -->|Apoyo con el\n autodiagnóstico| D(Entra en el\nGrupo de apoyo\nal autodiagnóstico)
     C -->|Comunidad| E(Entra en los\n grupos de apoyo)
