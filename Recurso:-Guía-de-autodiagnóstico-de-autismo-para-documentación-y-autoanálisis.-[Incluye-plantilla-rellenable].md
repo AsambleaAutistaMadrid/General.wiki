@@ -263,8 +263,8 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
 - :heavy_check_mark: :infinity: <u>**Método perenne y verificado por la comunidad.**</u>: Esta herramienta de autodiagnóstico es muchísimo más potente si se usa
   correctamente, creo firmemente que es donde reside la verdadera clave del
   autodiagnóstico y también del diagnóstico oficial. Considero que esta
-  herramienta seguirá siendo útil aunque vez que cambien los
-  manuales y y metodologías de las pruebas de diagnóstico. Ha sido creada en un esfuerzo
+  herramienta seguirá siendo útil aunque cambien los
+  manuales y las metodologías de las pruebas de diagnóstico. Ha sido creada en un esfuerzo
   colaborativo por la comunidad autistas, uniendo las experiencias de todes.
 
 
