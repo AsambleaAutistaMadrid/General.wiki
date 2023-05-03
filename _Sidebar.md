@@ -39,7 +39,7 @@
 * # Difusión
     <details>
     <summary> Comunicados </summary>
-
+    * [Dia del trabajo [1/05/2023]](./Difusión%3A-Comunicado-por-el-día-del-trabajo-[1-de-mayo-de-2023])
     * [Sobre la campaña de autismo españa del [2/04/2023]](./Difusi%C3%B3n:-Comunicado-sobre-la-campa%C3%B1a-de-Autismo-Espa%C3%B1a-del-2-de-abril-de-2023)
     * [Sobre la misautismia en la concentración autista [8/10/2022]](./Difusión%3A-Comunicado-sobre-la-misautismia-en-la-concentración-autista-[8-de-octubre-de-2022])
     * [Sobre salvados autismo [9/12/2022]](https://github.com/AsambleaAutistaMadrid/General/wiki/Difusi%C3%B3n:-Comunicado-sobre-el-programa-Salvados-de-Autismo-%5B09-12-2022%5D)
