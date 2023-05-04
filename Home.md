@@ -45,11 +45,15 @@ Hay muchos niveles de participación y siempre puedes entrar simplemente a mirar
 ```mermaid
 flowchart LR
     C{"¿Que necesitas?"}
-    C -->|Tienes dudas| A(Grupo de bienvenida)
+    subgraph A[Grupo de bienvenida]
+    A1[Nuevos miembros]
+    A2[Dudas]
+    end
+    C -->|"Hacer activismo."| A1
+    C -->|Tienes dudas| A2
     C -->|Apoyo con el\n autodiagnóstico| D(Entra en el\nGrupo de apoyo\nal autodiagnóstico)
     C -->|Comunidad| E(Entra en los\n grupos de apoyo)
     C -->|Conocer eventos| G(Consulta nuestro calendario)
-    C -->|"Hacer activismo."| A(Grupo de bienvenida)
     linkStyle default stroke:#f00,stroke-width:4px,color:black;
 ```
 
