@@ -1,5 +1,6 @@
 Escrito por [<u>Asamblea Autista
-Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/). [Enlace](https://github.com/AsambleaAutistaMadrid/General/wiki/Recurso%3A-Gu%C3%ADa-de-autodiagn%C3%B3stico-de-autismo-para-documentaci%C3%B3n-y-autoan%C3%A1lisis.-%5BIncluye-plantilla-rellenable%5D) a la versión wiki mas actualizada.
+Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)  
+[Enlace a la versión wiki mas actualizada](https://github.com/AsambleaAutistaMadrid/General/wiki/Recurso%3A-Gu%C3%ADa-de-autodiagn%C3%B3stico-de-autismo-para-documentaci%C3%B3n-y-autoan%C3%A1lisis.-%5BIncluye-plantilla-rellenable%5D)
 
 # Tabla de contenidos
 
