@@ -1,5 +1,5 @@
 Escrito por [<u>Asamblea Autista
-Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
+Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/). [Enlace](https://github.com/AsambleaAutistaMadrid/General/wiki/Recurso%3A-Gu%C3%ADa-de-autodiagn%C3%B3stico-de-autismo-para-documentaci%C3%B3n-y-autoan%C3%A1lisis.-%5BIncluye-plantilla-rellenable%5D) a la versión wiki mas actualizada.
 
 # Tabla de contenidos
 
@@ -282,7 +282,7 @@ stimming/autorregulación, percepción, función ejecutiva, otros.
 Términos como “alto funcionamiento”, “bajo funcionamiento” y “Asperger”
 son dañinos y obsoletos.
 @NEURODIVERLETRAS ÂÛ Autism_sketches
-](https://github.com/AsambleaAutistaMadrid/General/blob/4b33c634db67c1b5c14b9425930e6315d897b205/imagenes/guia-de-autodiagnostico/espectro-autista-no-lineal.jpeg)
+](https://github.com/AsambleaAutistaMadrid/General/raw/main/p%C3%A1ginas_wiki/guia-de-autodiagnostico/im%C3%A1genes/espectro-autista-no-lineal.jpeg)
 
 Fuente: [@NEURODIVERLETRAS ÂÛ](https://www.facebook.com/neurodiverletrasau) | [Imágen traducida](https://www.facebook.com/neurodiverletrasau/photos/pb.100063575712237.-2207520000../791956375569110/?type=3) | [Autism_sketches](https://www.instagram.com/autism_sketches/) | [Imágen original](https://www.instagram.com/p/Cb2ykmTM0TN/) 
 
