@@ -46,12 +46,12 @@ Hay muchos niveles de participación y siempre puedes entrar simplemente a mirar
 flowchart LR
     C{"¿Que necesitas?"}
     subgraph A[Grupo de bienvenida]
-    A1["Tema: Activismo: Nuevos miembros de la asamblea"]
-    A2["Tema: Activismo: Colaboraciones"]
-    A3["Tema: Dudas"]
+    A1["Activismo: Nuevos miembros de la asamblea"]
+    A2["Activismo: Colaboraciones"]
+    A3["Dudas"]
     end
     C --> |Quieres hacer\nactivismo con nosotres| B[Activismo]
-    C -->|Tienes dudas| A3
+    C -->|"¿Tienes dudas?"| A3
     B -->|"Entrar en la asamblea"| A1
     B -->|"Colaboraciones"| A2
     C -->|Apoyo con el\n autodiagnóstico| D(Entra en el\nGrupo de apoyo\nal autodiagnóstico)
