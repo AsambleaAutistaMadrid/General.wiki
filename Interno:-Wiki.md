@@ -6,7 +6,7 @@ Si quieres participar con nosotres:
 1. Tendrás que ser miembro de la Asamblea Autista de Madrid 
 1. Entrar en nuestro grupo de Telegram.
 1. Si no sabes editar en Markdown(lenguaje de wiki), pídenos un taller de Markdown.
-1. Tendremos que darte los permisos para editar, pídeselo a un admin.
+1. Tendremos que darte los permisos para editar, pídeselo a une administradore.
 
 # Directrices de funcionamiento / Normas.
 
@@ -17,17 +17,29 @@ Si quieres participar con nosotres:
         * Puedes comprobar en [esta tabla](#puedes-editar-una-página) los cambios que consideramos que necesitas permiso.
 o hacer acuerdos con quienes las mantengan.
 * Borra las páginas que uses para pruebas.
+* Asegúrate de que los enlaces que pongas funcionan
 
 ## ¿Puedes editar una página?
 | Razón para editarla | Explicación | ¿Es necesario pedir permiso? | ¿A quien? |
 | :-------: | :-------: | :-------: | :-------: |
 | <u>Accesibilidad</u> | Si vas a modificar una página para añadirle tablas de contenido, emojis, separación de parrafos, etc u otros cambios que pudieran facilitar su uso | :x: | - |
 | <u>Ortografía</u>| Si vas a hacer correcciones ortográficas | :x: | - |
-| <u>Organización</u>| Si vas a hacer cambios para arreglar enlaces a grupos o cosas necesarias para funcionamiento | :x: | - |
+| <u>Errores en links, etc</u>| Si vas a hacer cambios para arreglar enlaces a grupos o cosas necesarias para funcionamiento | :x: | - |
 | <u>Cambios significativos</u>| Si vas a hacer cambios a Artículos, Comunicados que puedan cambiar el significado de estos. | :heavy_check_mark: | A la persona que creó o que mantenga el documento o a la comisión. |
 | <u>Páginas muy visitadas/importantes</u>| Si vas a hacer cambios a una página como la principal (Home) | :heavy_check_mark: | A la persona que creó o que mantenga el documento o a la comisión. |
+| <u>Actas</u>| Si quieres añadir el acta de una asamblea. | :heavy_check_mark: | :x:  |
 
+# Guía de estilo
+* Intenta formatear tus páginas para que sean mas fáciles de leer. 
+    Puedes:
+    * Dividirlas en secciones
+    * Añadir tabla de contenidos, 
+    * Formatear el texto de la forma mas rica posible
+    * Utilizar emojis :duck: 
+    * Utilizar imágenes
+    * Aprender a integrar diagramas y otras herramientas integradas de Github.
 
+---
 
 # Ideas de páginas pendientes de escribir
 * Página de asamblea general explicando lo que hacemos y cual es el procedimiento.
