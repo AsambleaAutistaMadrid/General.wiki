@@ -46,8 +46,8 @@ Hay muchos niveles de participación y siempre puedes entrar simplemente a mirar
 flowchart LR
     C{"¿Que necesitas?"}
     subgraph A[Grupo de bienvenida]
-    A1[Nuevos miembros]
-    A2[Dudas]
+    A1[Tema: Nuevos miembros]
+    A2[Tema: Dudas]
     end
     C -->|"Hacer activismo."| A1
     C -->|Tienes dudas| A2
