@@ -2,8 +2,9 @@
 El autismo es muy complejo, se cree que hay una variedad de entre 600 y 1.200 genes diferentes en una persona autista, y estamos muy lejos de conocerlos a fondo por lo que todo lo que se diga es teorizar.  
 
 <p align="center">
-    <img alt="Meme de cerebro iluminado" src="https://github.com/AsambleaAutistaMadrid/General/raw/main/imagenes/teoria-del-mundo-intenso/pp%2C504x498-pad%2C600x600%2Cf8f8f8.jpg"> 
+    <img alt="Meme de cerebro iluminado" src="https://github.com/AsambleaAutistaMadrid/General/raw/main/p%C3%A1ginas_wiki/teor%C3%ADa-del-mundo-intenso/pp%2C504x498-pad%2C600x600%2Cf8f8f8.jpg"> 
 </p>
+
 
 Sin embargo, sí que se conocen procesos clave que pueden explicar muchos de los rasgos autistas y permiten hacer hipótesis con sentido sobre las interacciones que pueden estar sucediendo en un cerebro autista.
 
@@ -13,7 +14,7 @@ Empezando por lo básico, tenemos a las neuronas y a la glía. Las neuronas tien
 - Axón: una única prolongación larga.
 - Dendritas: varias prolongaciones cortas ramificadas a modo de "árbol".  
 
-![Dendritas](https://github.com/AsambleaAutistaMadrid/General/raw/main/imagenes/teoria-del-mundo-intenso/s_h9991848_001.jpg)  
+![Dendritas](https://github.com/AsambleaAutistaMadrid/General/raw/main/p%C3%A1ginas_wiki/teor%C3%ADa-del-mundo-intenso/s_h9991848_001.jpg)  
 
 Las neuronas sinaptan entre sí mediante axones y dendritas para transmitir lo que se llama impulso nervioso, que es la base de todos los procesos mentales, sensitivos, neuromusculares, etc. Existen dos tipos básicos de sinapsis: inhibitorias y excitatorias.
 
@@ -27,15 +28,15 @@ Volviendo a la corteza cerebral, en ella tenemos dos tipos básicos de neuronas:
 - Piramidales: Son las células principales (excitatorias) que se proyectan a largas distancias.
 - Interneuronas: Que inhiben a las principales y sólo se proyectan dentro de su región de la corteza cerebral.  
 
-![Tipos de neuronas](https://github.com/AsambleaAutistaMadrid/General/raw/main/imagenes/teoria-del-mundo-intenso/NEURONAX.png)  
+![Tipos de neuronas](https://github.com/AsambleaAutistaMadrid/General/raw/main/p%C3%A1ginas_wiki/teor%C3%ADa-del-mundo-intenso/NEURONAX.png)  
 
 Las interneuronas tienen una función muy importante en el neurodesarrollo ya que se dedican a "podar" el árbol dendrítico. Eliminando conexiones (sinapsis) consideradas poco funcionales o innecesarias. De esta forma la información está más acotada en alistas que en autistas, como si tuviesen un embudo.  
 
-!["Podar" el arbol dendrítico](https://github.com/AsambleaAutistaMadrid/General/raw/main/imagenes/teoria-del-mundo-intenso/NEURO33.png)  
+!["Podar" el arbol dendrítico](https://github.com/AsambleaAutistaMadrid/General/raw/main/p%C3%A1ginas_wiki/teor%C3%ADa-del-mundo-intenso/NEURO33.png)  
 
 Tanto las interneuronas como la microglía se encuentran "alteradas" en personas autistas, y ambas cumplen esta función de "podar" sinapsis. Como resultado, las personas autistas probablemente tenemos un exceso de conexiones neuronales, así como, rutas atípicas en nuestros impulsos nerviosos.  
 
-![Cerebro hiperconectado](https://github.com/AsambleaAutistaMadrid/General/raw/main/imagenes/teoria-del-mundo-intenso/autistic-brain.jfif)  
+![Cerebro hiperconectado](https://github.com/AsambleaAutistaMadrid/General/raw/main/p%C3%A1ginas_wiki/teor%C3%ADa-del-mundo-intenso/autistic-brain.jfif)  
 
 Esto explica muchos de los rasgos autistas y casa muy bien con la teoría del mundo intenso. Por ejemplo, explica por qué algunas personas autistas sufren epilepsia (debido al exceso de conexiones neuronales).
 
@@ -47,7 +48,7 @@ Esto explica también por qué muchas personas autistas hablamos sin filtros; po
 
 Esta carencia de filtros también explica por qué muchas personas autistas necesitamos una organización rígida ya que nos dispersamos con facilidad y tenemos problemas con las funciones ejecutivas.  
 
-![Representación de las funciones ejecutivas](https://github.com/AsambleaAutistaMadrid/General/raw/main/imagenes/teoria-del-mundo-intenso/Funci%C3%B3n-Ejecutiva-1140x760.jpg)  
+![Representación de las funciones ejecutivas](https://github.com/AsambleaAutistaMadrid/General/raw/main/p%C3%A1ginas_wiki/teor%C3%ADa-del-mundo-intenso/Funci%C3%B3n-Ejecutiva-1140x760.jpg)  
 
 El exceso de conexiones (sinapsis) sin podar puede ser la causa de que algunas personas autistas tengamos altas capacidades y seamos consideradas genies. Ya que somos capaces de procesar mucha información aunque a veces ésta no sea útil o "funcional".
 
@@ -55,17 +56,17 @@ El hecho de que muchas personas autistas ignoremos las convenciones sociales, lo
 
 Incluso es curioso que 9 de cada 10 personas autistas tengamos problemas digestivos, pues el sistema digestivo es el que tiene mayor cantidad de neuronas igualando prácticamente al sistema nervioso. Tiene sentido pensar que un exceso de conexiones neuronales sin filtros acabe afectando a este sistema.  
 
-![Dolor intestinal](https://github.com/AsambleaAutistaMadrid/General/raw/main/imagenes/teoria-del-mundo-intenso/gettyimages-1036253444-612x612.jpg)  
+![Dolor intestinal](https://github.com/AsambleaAutistaMadrid/General/raw/main/p%C3%A1ginas_wiki/teor%C3%ADa-del-mundo-intenso/gettyimages-1036253444-612x612.jpg)  
 
 Es posible que este semi-caos de conexiones neuronales intensas sea la causa de que suframos ansiedad con facilidad, nos aferremos a aquellos conocimientos que consideramos seguros y seamos intenses emocionalmente e hiperempátiques.  
 
-![Representación de hiperempatía](https://github.com/AsambleaAutistaMadrid/General/raw/main/imagenes/teoria-del-mundo-intenso/Practicing-Empathy.jpg)  
+![Representación de hiperempatía](https://github.com/AsambleaAutistaMadrid/General/raw/main/p%C3%A1ginas_wiki/teor%C3%ADa-del-mundo-intenso/Practicing-Empathy.jpg)  
 
 Además de tener interneuronas y microglía con funciones atípicas, también se ha encontrado algunas diferencias en procesos de migración neuronal (cuando las neuronas viajan al lugar que les corresponde en el neurodesarrollo). Así como diferencias en las propias neuronas piramidales.
 
 Estas diferencias, junto con la dificultad para "encaminar" adecuadamente el impulso nervioso puede ser la explicación de por qué algunas personas autistas somos hiposensibles en lugar de hipersensibles en alguno de nuestros sentidos.
 
-![Los 5 Sentidos](https://github.com/AsambleaAutistaMadrid/General/raw/main/imagenes/teoria-del-mundo-intenso/file.png)  
+![Los 5 Sentidos](https://github.com/AsambleaAutistaMadrid/General/raw/main/p%C3%A1ginas_wiki/teor%C3%ADa-del-mundo-intenso/file.png)  
 
 Así como, la gran diferencia que hay dentro del espectro autista.
 
