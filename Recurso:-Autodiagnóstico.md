@@ -14,12 +14,14 @@ El grupo de Telegram de autodiagnóstico es un lugar de **discusión colectiva s
 Para entrar solo es **necesario** tener una **sospecha de ser autista** y/o querer investigar sobre dicha posibilidad. Les miembros de la asamblea intervendrán para apoyar,aconsejar o moderar cuando puedan.
 
 # Recursos de autodiagnóstico
-* :book: [Guía de autodiagnóstico de autismo para documentación y autoanálisis](Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable]). 
-    Este documento es una herramienta escrita por la Asamblea Autista de Madrid para **facilitar el autoconocimiento** y la **recopilación de todos los rasgos** "divergentes" o "autistas". 
-    - Permite adueñarse de la propia experiencia autista y evita depender de las conclusiones de profesionales probablemente neurotípiques.
-    - Facilita mucho los diagnósticos "oficiales".
-    - Ayuda a no tener que explicar y recopilar mentalmente todos los rasgos autistas y puede usarse incluso de "diario autista".
-    * Tiene una :spiral_notepad: [**plantilla rellenable**](Recurso%3A-Gu%C3%ADa-de-autodiagn%C3%B3stico-de-autismo-para-documentaci%C3%B3n-y-autoan%C3%A1lisis.-[Incluye-plantilla-rellenable]#plantillas-rellenables-para-documentaci%C3%B3n-de-rasgos-ir-arriba) al final para que recopiles todos tus rasgos autistas.
+### :book: [Guía de autodiagnóstico de autismo para documentación y autoanálisis](Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable]). 
+Este documento es una herramienta escrita por la Asamblea Autista de Madrid para **facilitar el autoconocimiento** y la **recopilación de todos los rasgos** "divergentes" o "autistas". 
+- :pick: :hammer: <u>**Te adueñas de tu proceso de diagnóstico**</u>: Evita depender de las conclusiones de profesionales (probablemente neurotípiques). 
+- :heavy_check_mark: :memo: <u>**Facilita los diagnósticos oficiales**</u>: Vas con los deberes hechos y además ayudará a la evaluación.
+- :brain: :battery: <u>**Requiere de menos memoria**</u>: La plantilla permite ir grabando tus pensamientos .Puede usarse incluso de "diario autista".
+- Utiliza nuestra :sparkles::spiral_notepad: [**plantilla rellenable**](Recurso%3A-Gu%C3%ADa-de-autodiagn%C3%B3stico-de-autismo-para-documentaci%C3%B3n-y-autoan%C3%A1lisis.-[Incluye-plantilla-rellenable]#plantillas-rellenables-para-documentaci%C3%B3n-de-rasgos-ir-arriba):sparkles: para que recopiles todos tus rasgos autistas.
+---
+## Otros recursos
 * :link: [Articulo de la asamblea sobre crisis autistas](Recurso%3A-Referencia-sobre-crisis-autistas-y-como-ayudar)
 * :ballot_box_with_check: [Diversos tests sobre autismo](https://embrace-autism.com/autism-tests/)
 * :person_curly_hair: [Podcast en primera persona de experiencias de mujeres autistas adultas en castellano](https://www.rtve.es/play/audios/soy-mujer-soy-autista/):  
