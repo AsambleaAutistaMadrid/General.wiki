@@ -257,7 +257,9 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
 
 ### Ventajas del autodiagnóstico documentado
 
-- :heavy_check_mark: :scientist: <u>**Científico**</u>Une profesional de diagnósticos puede errar a la hora de hacer la evaluación
+- :heavy_check_mark: :scientist: <u>**Científico**</u>
+
+  Une profesional de diagnósticos puede errar a la hora de hacer la evaluación
   de un diagnóstico y ser subjetive. Sin embargo, nuestra **experiencia** puede ser
   **verificada, discutida y observada** por nuestro entorno. Si practicamos la
   autoobservación y autopercepción durante un tiempo podremos documentar de
@@ -267,6 +269,7 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
   
 - :heavy_check_mark: :speaking_head: <u>**Permite la discusión. Diagnóstico
   comunitario.**</u>
+  
   Tener los rasgos documentados facilita mucho la discusión colectiva sobre
   estos. Esto permite una mayor seguridad para anotar y descubrir mas rasgos y
   compartir experiencias. Reduce el síndrome del impostor que sufre mucha gente
@@ -274,16 +277,17 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
   está siendo evaluada de forma opaca por varias personas con un criterio
   cuestionable basado en libros de psiquiatría también bastante cuestionables.
   
-- :heavy_check_mark: :mag_right: <u>**Analisis profundo**</u>: En mi experiencia
-  y también la del resto de la comunidad que se ha autodiagnosticado, ha sido
+- :heavy_check_mark: :mag_right: <u>**Analisis profundo**</u>
+
+  En mi experiencia y también la del resto de la comunidad que se ha autodiagnosticado, ha sido
   muy provechoso tener documentados todos mis rasgos autistas, que realizar un
   proceso de diagnóstico oficial. Puesto que me daba mas seguridad y
   credibilidad tener preparada dicha documentación. Hace falta un análisis de
   los rasgos mas profundo que el que se suele dar en un proceso oficial y una investigación
   exhaustiva al detalle de muchos aspectos que normalmente se omite.
 
-- :heavy_check_mark: :muscle: <u>**Autosuficiencia para diagnósticarse**</u>: El
-  método que se propone en esta guía es rellenar la plantilla adjunta en la
+- :heavy_check_mark: :muscle: <u>**Autosuficiencia para diagnósticarse**</u>
+  El método que se propone en esta guía es rellenar la plantilla adjunta en la
   [**sección de descargas**](#Descargas). Creemos que puede ahorrarte muchos trámites y
   también de hacer múltiples sesiones de diagnóstico. Se hace mucho más evidente
   y claro que eres neurodivergente cuando has documentado todos tus rasgos. Esta
@@ -291,7 +295,9 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
   y para tener una respuesta definitiva a la pregunta de si pudieras ser  autista.
   
 - :heavy_check_mark: :infinity: <u>**Método perenne y verificado por la
-  comunidad.**</u>: Esta herramienta de autodiagnóstico es muchísimo más potente
+  comunidad.**</u>
+  
+  Esta herramienta de autodiagnóstico es muchísimo más potente
   si se usa correctamente, creo firmemente que es donde reside la verdadera clave del
   autodiagnóstico y también del diagnóstico oficial. Considero que esta
   herramienta seguirá siendo útil aunque cambien los manuales y las metodologías
