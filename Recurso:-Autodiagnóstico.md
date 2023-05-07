@@ -19,7 +19,7 @@ Para entrar solo es **necesario** tener una **sospecha de ser autista** y/o quer
     - Permite adueñarse de la propia experiencia autista y evita depender de las conclusiones de profesionales probablemente neurotípiques.
     - Facilita mucho los diagnósticos "oficiales".
     - Ayuda a no tener que explicar y recopilar mentalmente todos los rasgos autistas y puede usarse incluso de "diario autista".
-    * Tiene una **plantilla rellenable** al final para que recopiles todos tus rasgos autistas.
+    * Tiene una :spiral_notepad: [**plantilla rellenable**](Recurso%3A-Gu%C3%ADa-de-autodiagn%C3%B3stico-de-autismo-para-documentaci%C3%B3n-y-autoan%C3%A1lisis.-[Incluye-plantilla-rellenable]#plantillas-rellenables-para-documentaci%C3%B3n-de-rasgos-ir-arriba) al final para que recopiles todos tus rasgos autistas.
 * :link: [Articulo de la asamblea sobre crisis autistas](Recurso%3A-Referencia-sobre-crisis-autistas-y-como-ayudar)
 * :ballot_box_with_check: [Diversos tests sobre autismo](https://embrace-autism.com/autism-tests/)
 * :person_curly_hair: [Podcast en primera persona de experiencias de mujeres autistas adultas en castellano](https://www.rtve.es/play/audios/soy-mujer-soy-autista/):  
@@ -37,7 +37,7 @@ Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de r
 | :watch: **Duración**| Alrededor de dos horas. |
 | :classical_building: **Asistentes** | Se permiten oyentes y preguntas del público, excepto si pide hacerla en privado. |
 | :calendar: **Fechas**| Se publican en el [calendario google de la asamblea](Interno%3A-Calendario-asambleas-y-terapia#calendar-enlace-al-calendario-google-p%C3%BAblico-de-la-asamblea). |
-| :outbox_tray: **Pedir sesiones**| Hay que rellenar [este formulario](https://forms.gle/mFDyKPA2FT4CY1898).<br/> Es para organizar las sesiones y pedir las adaptaciones necesarias.<br/>Se organizan cuando les voluntaries tienen disponibilidad horaria y cucharas :spoon:. |
+| :outbox_tray: **Pedir sesiones**| Hay que rellenar :writing_hand: [este formulario](https://forms.gle/mFDyKPA2FT4CY1898).<br/> Es para organizar las sesiones y pedir las adaptaciones necesarias.<br/>Se organizan cuando les voluntaries tienen disponibilidad horaria y cucharas :spoon:. |
 | :inbox_tray: **Opiniones/Agradecimientos/Quejas** | [Formulario](https://forms.gle/xKAPvHu8gM5MZuPr8) para aportar tu opinión. |
 
 ## Preparar antes de la sesión
