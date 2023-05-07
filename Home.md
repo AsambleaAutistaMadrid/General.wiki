@@ -50,11 +50,11 @@ flowchart LR
     A2["Activismo: \nColaboraciones"]
     A3["Dudas"]
     end
-    C --> |Quieres hacer\nactivismo\ncon nosotres| B[Activismo]
+    C --> |Quieres hacer\nactivismo\ncon\nnosotres| B[Activismo]
     C -->|"¿Tienes dudas?"| A3
     B -->|"Entrar en\nla asamblea"| A1
-    B -->|"¿Quieres\ncolaborar\n con nosotres?"| A2
-    C -->|Apoyo con el\n autodiagnóstico| D(Entra en el\nGrupo de apoyo\nal autodiagnóstico)
+    B -->|"¿Quieres\ncolaborar\ncon\nnosotres?"| A2
+    C -->|Apoyo\ncon el\nautodiagnóstico| D(Entra en el\nGrupo de apoyo\nal autodiagnóstico)
     C -->|Comunidad| E(Entra en los\n grupos de apoyo)
     C -->|Conocer eventos| G(Consulta\nnuestro calendario)
     linkStyle default stroke:#f00,stroke-width:4px,color:black;
