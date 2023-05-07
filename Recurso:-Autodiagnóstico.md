@@ -36,7 +36,7 @@ Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de r
 | :reunion: **Lugar** | Se realizan por nuestra [sala de videollamada permanente](https://meet.jit.si/Asamblea_Autista) en Jitsi. <br/> En algunos casos se harán presencialmente pero serán excepcionales. |
 | :watch: **Duración**| Alrededor de dos horas. |
 | :classical_building: **Asistentes** | Se permiten oyentes y preguntas del público, excepto si pide hacerla en privado. |
-| :calendar: **Fechas**| Se publican en el [calendario google de la asamblea](Interno%3A-Calendario-asambleas-y-terapia). |
+| :calendar: **Fechas**| Se publican en el [calendario google de la asamblea](Interno%3A-Calendario-asambleas-y-terapia#calendar-enlace-al-calendario-google-p%C3%BAblico-de-la-asamblea). |
 | :outbox_tray: **Pedir sesiones**| Hay que rellenar [este formulario](https://forms.gle/mFDyKPA2FT4CY1898).<br/> Es para organizar las sesiones y pedir las adaptaciones necesarias.<br/>Se organizan cuando les voluntaries tienen disponibilidad horaria y cucharas :spoon:. |
 | :inbox_tray: **Opiniones/Agradecimientos/Quejas** | [Formulario](https://forms.gle/xKAPvHu8gM5MZuPr8) para aportar tu opinión. |
 
