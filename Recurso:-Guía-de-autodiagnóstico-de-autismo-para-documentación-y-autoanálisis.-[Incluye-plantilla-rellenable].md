@@ -192,19 +192,19 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
 - :x: :mage: <u>**Pseudociencia**</u>
   > No son verificables ni fiables.
 
- Las pruebas diagnósticas no se usan como indicadores sino que intentan
- ponerle un número a la "cantidad del autismo", que es ya de por sí difícil de
- cuantificar. Puedes ver por qué es incorrecto en la siguiente imagen [(Ver
- imagen 1 abajo)](#imagen-1). Estas pruebas reducen el autismo a un sistema de
- puntos. Son atajos acientíficos, es decir que no siguen el [método
- científico](https://es.wikipedia.org/wiki/M%C3%A9todo_cient%C3%ADfico), puesto ni su eficacia ni sus resultados son del todo
- verificables. Opino que generalmente son atajos acientíficos para neurotípiques con baja capacidad de
- percepción y poca sensibilidad hacia los rasgos autistas. Por otra parte, las que se usan habitualmente (ADOS-2, etc) 
- solo detectan correctamente a personas que enmascaran poco, por lo general
- hombres cis y detectan incorrectamente a mujeres y personas de otros géneros. Nunca
- deberían tomarse como un requisito para ser diagnosticade como autista sino
- como un indicador. La experiencia autista propia y las entrevistas deberían ser
- lo mas importante.
+  Las pruebas diagnósticas no se usan como indicadores sino que intentan
+  ponerle un número a la "cantidad del autismo", que es ya de por sí difícil de
+  cuantificar. Puedes ver por qué es incorrecto en la siguiente imagen [(Ver
+  imagen 1 abajo)](#imagen-1). Estas pruebas reducen el autismo a un sistema de
+  puntos. Son atajos acientíficos, es decir que no siguen el [método
+  científico](https://es.wikipedia.org/wiki/M%C3%A9todo_cient%C3%ADfico), puesto ni su eficacia ni sus resultados son del todo
+  verificables. Opino que generalmente son atajos acientíficos para neurotípiques con baja capacidad de
+  percepción y poca sensibilidad hacia los rasgos autistas. Por otra parte, las que se usan habitualmente (ADOS-2, etc) 
+  solo detectan correctamente a personas que enmascaran poco, por lo general
+  hombres cis y detectan incorrectamente a mujeres y personas de otros géneros. Nunca
+  deberían tomarse como un requisito para ser diagnosticade como autista sino
+  como un indicador. La experiencia autista propia y las entrevistas deberían ser
+  lo mas importante.
  
  - :x: :memo: :repeat: <u>**Las pruebas no son relevantes/correctas. Los
    procesos se alargan artificialmente**</u>
@@ -288,6 +288,7 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
   exhaustiva al detalle de muchos aspectos que normalmente se omite.
 
 - :heavy_check_mark: :muscle: <u>**Autosuficiencia para diagnósticarse**</u>
+
   El método que se propone en esta guía es rellenar la plantilla adjunta en la
   [**sección de descargas**](#Descargas). Creemos que puede ahorrarte muchos trámites y
   también de hacer múltiples sesiones de diagnóstico. Se hace mucho más evidente
