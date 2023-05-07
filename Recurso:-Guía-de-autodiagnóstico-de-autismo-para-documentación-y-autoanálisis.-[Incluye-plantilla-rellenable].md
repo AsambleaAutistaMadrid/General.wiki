@@ -217,6 +217,7 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
 ### Problemas del resto del proceso
 - :x: :shushing_face: <u>**Ambiente poco adecuado**</u>
   > Se enmascara durante el propio proceso.
+
   Para detectar rasgos autistas, muchas veces se necesita un nivel de estrés
   alto o una situación complicada para desenmascarar a una mente autista. Esto no tiene por qué
   pasar durante diagnóstico. **Por ejemplo**, después de mi primer diagnóstico
