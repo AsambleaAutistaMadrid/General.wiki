@@ -7,10 +7,10 @@ Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
 <!-- MarkdownTOC -->
 1. [Presentación](#presentación-ir-arriba)
     1. :memo: [Vías de (auto)diagnosticarse](#vías-de-autodiagnosticarse-ir-arriba)
-    1. :x: :-1: [Crítica a los procesos de diagnóstico](#crítica-a-los-procesos-de-diagnóstico-oficiales-ir-arriba)
-        1. [Crítica a las pruebas diagnósticas](#cr%C3%ADtica-a-las-pruebas-diagn%C3%B3sticas)
-        1. [Desventajas de los procesos de diagnóstico](#sobre-los-procesos-de-diagn%C3%B3stico)
-        1. [Ventajas del autodiagnóstico documentado](#ventajas-del-autodiagn%C3%B3stico-documentado)
+    1. :x: :-1: [Crítica a los procesos de diagnóstico oficiales](#crítica-a-los-procesos-de-diagnóstico-oficiales-ir-arriba)
+        1. :-1: [Problemas de las pruebas diagnósticas](#problemas-de-las-pruebas-diagn%C3%B3sticas)
+        1. :-1: [Problemas del resto del proceso](#problemas-del-resto-del-proceso)
+        1. :+1: [Ventajas del autodiagnóstico documentado](#ventajas-del-autodiagn%C3%B3stico-documentado)
 1. [Planteamiento y objetivo de la guía](#planteamiento-y-objetivo-de-la-guía-ir-arriba)
     1. :page_facing_up: [¿Como rellenar la plantilla de autodiagnóstico?](#como-rellenar-la-plantilla-de-autodiagnóstico)
     1. :thinking: [¿Como evaluar nuestros rasgos?](#como-evaluar-nuestros-rasgos)
@@ -162,6 +162,8 @@ Generalmente la violencia de este sistema y de sus seguidores tiene como caracte
 * :face_with_spiral_eyes: Te crean **traumas** en el proceso de diagnóstico por los puntos anteriores.
     
 ## Crítica a los procesos de diagnóstico oficiales [[Ir arriba]][1]
+> Casi todo está mal.
+
 Por lo general, en los diagnósticos oficiales se evalúa lo "disruptivas" que son
 tus características personales generadas especificamente por tu neurodivergencia
 y se intenta separar lo que pudiera no estar causado por esta. Si la persona que
@@ -181,13 +183,16 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
 
 -   <u>**El autodiagnóstico es válido para considerarse autista sin necesidad de profesionales.**</u>
 
-### Crítica a las pruebas diagnósticas
+### Problemas de las pruebas diagnósticas
  Las pruebas que se utilizan para diagnosticar no te clasifiquen como
  autista. Les alistas que hacen diagnósticos y las pruebas diagnósticas (como el
  ADOS-2), no son para nada tus aliades ni la mejor manera de medir si eres
  autista, y tampoco la “cantidad de autismo que tienes” por varias razones:
 
-- :x: :mage: <u>**Pseudociencia**</u>: Las pruebas diagnósticas no se usan como indicadores sino que intentan
+- :x: :mage: <u>**Pseudociencia**</u>
+  > No son verificables ni fiables.
+
+ Las pruebas diagnósticas no se usan como indicadores sino que intentan
  ponerle un número a la "cantidad del autismo", que es ya de por sí difícil de
  cuantificar. Puedes ver por qué es incorrecto en la siguiente imagen [(Ver
  imagen 1 abajo)](#imagen-1). Estas pruebas reducen el autismo a un sistema de
@@ -199,10 +204,20 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
  hombres cis y detectan incorrectamente a mujeres y personas de otros géneros. Nunca
  deberían tomarse como un requisito para ser diagnosticade como autista sino
  como un indicador. La experiencia autista propia y las entrevistas deberían ser
- lo mas importante.  
+ lo mas importante.
+ 
+ - :x: :memo: :repeat: <u>**Las pruebas no son relevantes/correctas. Los
+   procesos se alargan artificialmente**</u>
+   > Solo funcionan bien para hombres cis
+    * Existen profesionales de que realizan diagnósticos que se aprovechan de su posición de poder, para alargar los procesos diagnósticos de forma arbitraria, poco transparente y darte una falsa sensación de que el proceso es mas complicado de lo que en realidad es.  
+    * Se da demasiada importancia a pruebas diagnósticas con defectos importantes y de valor cuestionable.
+    * Las pruebas no son suficientemente sensibles a todo el espectro autista.
+    * No se utilizan los métodos correctos que evitar los falsos positivos y negativos.
 
-### Sobre los procesos de diagnóstico
-- :x: :shushing_face: <u>**Ambiente poco adecuado**</u>: Para detectar rasgos autistas, muchas veces se necesita un nivel de estrés
+### Problemas del resto del proceso
+- :x: :shushing_face: <u>**Ambiente poco adecuado**</u>
+  > Se enmascara durante el propio proceso.
+  Para detectar rasgos autistas, muchas veces se necesita un nivel de estrés
   alto o una situación complicada para desenmascarar a una mente autista. Esto no tiene por qué
   pasar durante diagnóstico. **Por ejemplo**, después de mi primer diagnóstico
   descubrí que sufría de misofonía (sensibilidad selectiva al sonido) y que me
@@ -210,25 +225,11 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
   cuenta de que no habría podido detectarlo sin un entorno "hostil" o un
   estímulo muy desagradable que lo desencadene. Cosa que en los diagnósticos es
   difícil que suceda. 
+
+- :x: :face_in_clouds: <u>**Ignoran el enmascaramiento en adultes**</u>
+  > Te va a salir mal si no consigues desenmascararte.
   
-- :x: :family: <u>**Familiares enturbian el proceso**</u>: Para atajar y comprobar que la persona no
-  miente, se entrevista a familiares, se hacen  pruebas diagnósticas adaptadas a
-  la percepción de la persona, etc. Entrevistar a familiares puede ser útil pero
-  también puede añadir **parcialidad, subjetividad, infantilización** hacia la
-  persona diagnosticada y llevar a conclusiones erróneas que enturbian el
-  proceso de diagnóstico y **perjudican a la persona** que se está
-  diagnosticando. Un caso típico es el de les adres que no saben que son
-  neurodivergentes y asumen que sus hijes son normales o simplemente que
-  rellenan los huecos de su mala memoria con su percepción subjetiva actual o
-  pasada de sus hijes. 
-
-- :x: :memo: :repeat: <u>**Las pruebas no son relevantes/correctas. Los procesos se alargan artificialmente**</u>:
-    * Existen profesionales de que realizan diagnósticos que se aprovechan de su posición de poder, para alargar los procesos diagnósticos de forma arbitraria, poco transparente y darte una falsa sensación de que el proceso es mas complicado de lo que en realidad es.  
-    * Se da demasiada importancia a pruebas diagnósticas con defectos importantes y de valor cuestionable.
-    * Las pruebas no son suficientemente sensibles a todo el espectro autista.
-    * No se utilizan los métodos correctos que evitar los falsos positivos y negativos.
-
-- :x: :face_in_clouds: <u>**Ignoran el enmascaramiento en adultes**</u>: El diagnóstico en personas adultas
+  El diagnóstico en personas adultas
   es mas difícil que en personas que no han
   tenido que enmascarar tanto, especialmente si le profesional encargada no es
   neurodivergente. Si eres adulte, hay que realizar una gran investigación para ver
@@ -238,37 +239,63 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
   vivencia. Generalmente, no nos ayuda depender de personas neurotípicas por su
   exceso de confianza, capacitismo y su ignorancia respecto al paradigma del
   autismo actual.
+  
+- :x: :family: <u>**Familiares enturbian el proceso**</u>
+  > Mi familia dice que soy normal.
+  
+  Para atajar y comprobar que la persona no
+  miente, se entrevista a familiares, se hacen  pruebas diagnósticas adaptadas a
+  la percepción de la persona, etc. Entrevistar a familiares puede ser útil pero
+  también puede añadir **parcialidad, subjetividad, infantilización** hacia la
+  persona diagnosticada y llevar a conclusiones erróneas que enturbian el
+  proceso de diagnóstico y **perjudican a la persona** que se está
+  diagnosticando. Un caso típico es el de les adres que no saben que son
+  neurodivergentes y asumen que sus hijes son normales o simplemente que
+  rellenan los huecos de su mala memoria con su percepción subjetiva actual o
+  pasada de sus hijes. 
  
 
 ### Ventajas del autodiagnóstico documentado
 
-- :heavy_check_mark: :scientist: <u>**Científico**</u>: Une profesional de diagnósticos puede errar a la hora de hacer la evaluación
+- :heavy_check_mark: :scientist: <u>**Científico**</u>Une profesional de diagnósticos puede errar a la hora de hacer la evaluación
   de un diagnóstico y ser subjetive. Sin embargo, nuestra **experiencia** puede ser
   **verificada, discutida y observada** por nuestro entorno. Si practicamos la
   autoobservación y autopercepción durante un tiempo podremos documentar de
   forma mucho más objetiva nuestros rasgos autistas. Desde esta guía se propone
   un procedimiento que sigue el [método
-  científico](https://es.wikipedia.org/wiki/M%C3%A9todo_cient%C3%ADfico). 
+  científico](https://es.wikipedia.org/wiki/M%C3%A9todo_cient%C3%ADfico).
   
-- :heavy_check_mark: :mag_right: <u>**Analisis profundo**</u>: En mi experiencia, me ha sido muy provechoso tener
-  documentados todos mis rasgos autistas, que realizar un proceso de diagnóstico
-  oficial. Puesto que me daba mas seguridad y credibilidad tener
-  preparada dicha documentación. Hace falta un análisis de los rasgos mas
-  profundo que el de un proceso oficial y una investigación exhaustiva de muchos aspectos que
-  normalmente se obvia.
+- :heavy_check_mark: :speaking_head: <u>**Permite la discusión. Diagnóstico
+  comunitario.**</u>
+  Tener los rasgos documentados facilita mucho la discusión colectiva sobre
+  estos. Esto permite una mayor seguridad para anotar y descubrir mas rasgos y
+  compartir experiencias. Reduce el síndrome del impostor que sufre mucha gente
+  que está en proceso de autodiagnóstico. Ya no eres simplemente una persona que
+  está siendo evaluada de forma opaca por varias personas con un criterio
+  cuestionable basado en libros de psiquiatría también bastante cuestionables.
+  
+- :heavy_check_mark: :mag_right: <u>**Analisis profundo**</u>: En mi experiencia
+  y también la del resto de la comunidad que se ha autodiagnosticado, ha sido
+  muy provechoso tener documentados todos mis rasgos autistas, que realizar un
+  proceso de diagnóstico oficial. Puesto que me daba mas seguridad y
+  credibilidad tener preparada dicha documentación. Hace falta un análisis de
+  los rasgos mas profundo que el que se suele dar en un proceso oficial y una investigación
+  exhaustiva al detalle de muchos aspectos que normalmente se omite.
 
-- :heavy_check_mark: :muscle: <u>**Autosuficiencia para diagnósticarse**</u>: El método que se propone en esta guía es rellenar la plantilla
-  adjunta en la **sección de descargas**. Creemos que puede ahorrarte muchos trámites y también de hacer
-  múltiples sesiones de diagnóstico. Se hace mucho más evidente y claro que eres
-  neurodivergente cuando has documentado todos tus rasgos. Esta guía te sirve
-  para documentar todas tus “dificultades”, necesidades y patrones y para
-  tener una respuesta definitiva a la pregunta de si pudieras ser autista.
+- :heavy_check_mark: :muscle: <u>**Autosuficiencia para diagnósticarse**</u>: El
+  método que se propone en esta guía es rellenar la plantilla adjunta en la
+  [**sección de descargas**](#Descargas). Creemos que puede ahorrarte muchos trámites y
+  también de hacer múltiples sesiones de diagnóstico. Se hace mucho más evidente
+  y claro que eres neurodivergente cuando has documentado todos tus rasgos. Esta
+  guía te sirve para documentar todas tus “dificultades”, necesidades y patrones
+  y para tener una respuesta definitiva a la pregunta de si pudieras ser  autista.
   
-- :heavy_check_mark: :infinity: <u>**Método perenne y verificado por la comunidad.**</u>: Esta herramienta de autodiagnóstico es muchísimo más potente si se usa
-  correctamente, creo firmemente que es donde reside la verdadera clave del
+- :heavy_check_mark: :infinity: <u>**Método perenne y verificado por la
+  comunidad.**</u>: Esta herramienta de autodiagnóstico es muchísimo más potente
+  si se usa correctamente, creo firmemente que es donde reside la verdadera clave del
   autodiagnóstico y también del diagnóstico oficial. Considero que esta
-  herramienta seguirá siendo útil aunque cambien los
-  manuales y las metodologías de las pruebas de diagnóstico. Ha sido creada en un esfuerzo
+  herramienta seguirá siendo útil aunque cambien los manuales y las metodologías
+  de las pruebas de diagnóstico oficial. Ha sido creada en un esfuerzo
   colaborativo por la comunidad autistas, uniendo las experiencias de todes.
 
 
