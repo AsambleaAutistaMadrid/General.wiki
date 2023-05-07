@@ -13,7 +13,7 @@ El grupo de Telegram de autodiagnóstico es un lugar de **discusión colectiva s
 
 Para entrar solo es **necesario** tener una **sospecha de ser autista** y/o querer investigar sobre dicha posibilidad. Les miembros de la asamblea intervendrán para apoyar,aconsejar o moderar cuando puedan.
 
-Creemos que el grupo de Telegram puede ser un apoyo con fines terapéuticos y además nos facilita agendar sesiones de apoyo al autodiagnóstico de forma grupal.
+Creemos que el grupo de Telegram puede ser un apoyo con fines terapéuticos y además <u>**nos facilita agendar sesiones de apoyo al autodiagnóstico**</u> de forma grupal.
 
 # Recursos de autodiagnóstico
 ### :book: [Guía de autodiagnóstico de autismo para documentación y autoanálisis](Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable]). 
