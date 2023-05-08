@@ -129,6 +129,8 @@ flowchart TB
 
 Se valora el **esfuerzo** que requiere llevar a cabo estas situaciones o **limitaciones** y el posible grado de **dolor** a la hora de realizar la actividad. 
 
+Establece criterios para la evaluación de los problemas de capacidad para realizar las AVD tanto en lo que respecta a la gravedad del problema en cada actividad, el número de ellas afectadas y el tipo.
+
 Se puntúan los siguientes dominios y actividades (En una graduación de 0 a 9):
 
 1. Aprendizaje y aplicación del conocimiento
@@ -140,8 +142,6 @@ Se puntúan los siguientes dominios y actividades (En una graduación de 0 a 9):
 7. Interaciones y relaciones interpersonales
 8. Áreas principales de la vida
 9. Vida comunitaria, social y cívica.
-
-Establece criterios para la evaluación de los problemas de capacidad para realizar las AVD tanto en lo que respecta a la gravedad del problema en cada actividad, el número de ellas afectadas y el tipo.
 
 ````mermaid
 %%{init: {'theme':'neutral'}}%%
