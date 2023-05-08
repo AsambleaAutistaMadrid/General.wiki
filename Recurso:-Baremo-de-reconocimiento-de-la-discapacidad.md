@@ -129,11 +129,17 @@ flowchart TB
 
 Se valora el **esfuerzo** que requiere llevar a cabo estas situaciones o **limitaciones** y el posible grado de **dolor** a la hora de realizar la actividad. 
 
-Algunos ejemplos serían: 
-- Comer
-- Higiene personal
-- Vestirse
-- Dormir/descanso
+Se puntúan los siguientes dominios y actividades (En una graduación de 0 a 9):
+
+1. Aprendizaje y aplicación del conocimiento
+2. Tareas y demandas generales
+3. Comunicación
+4. Movilidad
+5. Autocuidado
+6. Vida doméstica
+7. Interaciones y relaciones interpersonales
+8. Áreas principales de la vida
+9. Vida comunitaria, social y cívica.
 
 Establece criterios para la evaluación de los problemas de capacidad para realizar las AVD tanto en lo que respecta a la gravedad del problema en cada actividad, el número de ellas afectadas y el tipo.
 
@@ -198,18 +204,9 @@ Dentro de las limitaciones de actividad, se van a recoger también con dos barem
 
 (➕/➖) **Al alza o baja** → Critero secundario de ajuste (CSA). Pueden aumental o disminir el valor de la puntuación asignada hasta este punto. 
 
-> Determinará a través de las conclusiones de un cuestionario o entrevista del solicitante, las limitaciones de la persona en su entorno real y las dificultades que puede implicarle en las situaciones de su vida cotidiana, en el contexto de la persona en el último mes. 
+> Determinará a través de las conclusiones de un cuestionario o entrevista del solicitante, las limitaciones de la persona en su entorno real y las dificultades que puede implicarle en las situaciones de su vida cotidiana, 
 
-Se valora:
-- Aprendizaje y aplicación del conocimiento
-- Tareas y demandas generales
-- Comunicación
-- Movilidad
-- Autocuidado
-- Vida doméstica
-- Interaciones y relaciones interpersonales
-- Áreas principales de la vida
-- Vida comunitaria, social y cívica.
+Tomando como referencia el contexto y entorno real de la persona en **el último mes**, se valoran las actividades y dominios recogidos en el (BLA).
 
 ````mermaid
 %%{init: {'theme':'neutral'}}%%
