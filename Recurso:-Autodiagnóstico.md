@@ -21,7 +21,7 @@ Este documento es una herramienta escrita por la Asamblea Autista de Madrid para
 - :pick: :hammer: <u>**Te adueñas de tu proceso de diagnóstico**</u>: Evita depender de las conclusiones de profesionales (probablemente neurotípiques). 
 - :heavy_check_mark: :memo: <u>**Facilita los diagnósticos oficiales**</u>: Vas con los deberes hechos y además ayudará a la evaluación.
 - :brain: :battery: <u>**Requiere de menos memoria**</u>: La plantilla permite ir grabando tus pensamientos .Puede usarse incluso de "diario autista".
-- Utiliza nuestra :sparkles::spiral_notepad: [**plantilla rellenable**](Recurso%253A-Gu%C3%ADa-de-autodiagn%C3%B3stico-de-autismo-para-documentaci%C3%B3n-y-autoan%C3%A1lisis.-%5BIncluye-plantilla-rellenable%5D#plantillas-rellenables-para-documentaci%25C3%25B3n-de-rasgos-ir-arriba):sparkles: para que recopiles todos tus rasgos autistas.
+- Utiliza nuestra :sparkles::spiral_notepad: [**plantilla rellenable**](Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable]#plantillas-rellenables-para-documentación-de-rasgos-ir-arriba):sparkles: para que recopiles todos tus rasgos autistas.
 ---
 ## Otros recursos
 * :link: [Articulo de la asamblea sobre crisis autistas](Recurso%3A-Referencia-sobre-crisis-autistas-y-como-ayudar)
