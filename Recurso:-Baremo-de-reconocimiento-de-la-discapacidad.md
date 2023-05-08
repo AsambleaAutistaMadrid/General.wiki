@@ -123,6 +123,8 @@ flowchart TB
 
 (➕/➖) **Al alza o baja** → Critero secundario de ajuste (CSA). Pueden aumental o disminir el valor del criterio principal (VIA).
 
+⚠️ **En algunas ocasiones, puede considerarse como criterio principal (por encima del BDGP) cuando exista un perfil de pluripatología o haya limitaciones graves en el autocuidado.**
+
 >Mide la capacidad para desenvolverse en las actividades mas básicas de la vida diaria, en comparación con la que podría tener sin esa posible limitación o condición de su capacidad. 
 
 Se valora el **esfuerzo** que requiere llevar a cabo estas situaciones o **limitaciones** y el posible grado de **dolor** a la hora de realizar la actividad. 
