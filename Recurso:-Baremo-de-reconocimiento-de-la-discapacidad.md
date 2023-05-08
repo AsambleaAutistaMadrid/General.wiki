@@ -44,7 +44,7 @@ BRP_QD .. BFCA : Si procede
 class BDGP{ 
 	1️⃣ Evaluación de las funciones y estructura corporales.
 	Deficiencia global
-	Criterior principal&emsp;(Valor inicial de ajuste)
+	Criterio principal&emsp;(Valor inicial de ajuste)
 }
 class BLA {
 	2️⃣ Evaluación de las capacidades.
