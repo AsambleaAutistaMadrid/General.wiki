@@ -14,11 +14,11 @@ Asamblea autista de Madrid :rainbow_flag: :infinity: :sparkles:
 
 # ¡Bienvenida/Bienvenido/Bienvenide!  
 Nuestra asamblea es: 
-- :infinity: **Por autistas y para autistas** (<ins>**y gente en cuestionamiento**</ins>) ([<ins>Aclaración</ins>](#puedo-participar-sin-diagnósticosi-soy-familiar-profesional-etc))
-- :transgender_symbol::fist: Interseccional 
-- :rainbow: LGTBIAQ+ friendly
-- :heavy_check_mark::brain: Anticapacitista
-- :people_holding_hands::recycle: Autogestionada
+* :infinity: **Por autistas y para autistas** (<u>**y gente en cuestionamiento**</u>) ([<u>Aclaración</u>](#puedo-participar-sin-diagnósticosi-soy-familiar-profesional-etc))
+* :transgender_symbol::fist: Interseccional 
+* :rainbow: LGTBIAQ+ friendly
+* :heavy_check_mark::brain: Anticapacitista
+* :people_holding_hands::recycle: Autogestionada
 
 Nuestro **objetivo** es luchar por los derechos de les autistas y ser una herramienta en la que pueda apoyarse la gente que lo necesite. 
  
@@ -28,7 +28,7 @@ Somos crítiques con el :no_entry::pill: [**modelo médico de la discapacidad**]
 * :x::judge: Instituciones.
 * :x::family: Familiares de autistas.
 
-Dicho sistema generalmente no representa a los intereses de les :infinity:autistas ni de sus :family_man_boy_boy:familias. Para responder a esto, utilizamos enfoques de la :x::man_health_worker: [antipsiquiatría](https://es.wikipedia.org/wiki/Antipsiquiatr%C3%ADa) y del :heavy_check_mark::infinity::wheelchair: [**modelo social de la discapacidad**](https://es.wikipedia.org/wiki/Modelo_social_de_la_discapacidad).
+Dicho sistema generalmente no representa a los intereses de les autistas ni de sus familias. Para responder a esto, utilizamos enfoques de la :x::man_health_worker: [antipsiquiatría](https://es.wikipedia.org/wiki/Antipsiquiatr%C3%ADa) y del :heavy_check_mark::infinity::wheelchair: [**modelo social de la discapacidad**](https://es.wikipedia.org/wiki/Modelo_social_de_la_discapacidad).
 
 :warning: <ins>No somos una **asociación**</ins>, es decir, no recibimos :x::moneybag: subvenciones ni :x::handshake: favores del estado, ni por tanto estamos atades a sus :chains::writing_hand: requisitos (muchas veces capacitistas), <u>**nos autogestionamos**</u> libremente.
 
