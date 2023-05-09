@@ -1,5 +1,5 @@
 # [Página principal](./Home)
-* # [Recursos](Índice%3A-Recursos)
+## [Recursos](Índice%3A-Recursos)
     * :people_hugging: [Grupos de apoyo mutuo individual y colectivo](./Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo)
     * [Referencia sobre crisis autista y como ayudar](./Recurso%3A-Referencia-sobre-crisis-autistas-y-como-ayudar)
     * :infinity: [**Autodiagnóstico**](./Recurso%3A-Autodiagnóstico)
@@ -8,7 +8,7 @@
     * :health_worker:[Psicologues recomendades](./Recurso%3A-Psicologues-recomendades)
     * :link:[Asociaciones amigas](./Recurso%3A-Asociaciones-amigas)
     * :heavy_plus_sign: [Baremo de reconocimiento de la discapacidad](./Recurso:-Baremo-de-reconocimiento-de-la-discapacidad)
-* # [Artículos](Índice%3A-Artículos)
+## [Artículos](Índice%3A-Artículos)
     * [**Antipsiquiatria** y autogestión de la neurodiversidad](./Articulo%3A-Antipsiquiatria-y-autogestión-de-la-neurodiversidad)
     * [El **autismo explicado** [Teoría del mundo intenso]](./Articulo%3A-El-autismo-explicado-[Teoría-del-mundo-intenso])
     * [Mistificación de la experiencia en **psiquiatría**](./Articulo%3A-Mistificación-de-la-experiencia-en-psiquiatría)
@@ -17,7 +17,7 @@
     * [¿Me perjudica el diagnóstico para **conseguir un trabajo**?](./Articulo%3A-¿Me-perjudica-el-diagnóstico-para-conseguir-un-trabajo%3F)
     * [Guía para ir a terapia y que les psicologues trabajen para ti](Artículo%3A-Guía-para-ir-a-terapia-y-que-les-psicologues-trabajen-para-ti)
     * [Sobre la autoestimulación(stimming) y su función fisiológica](./Art%C3%ADculo%3A-Sobre-la-autoestimulaci%C3%B3n-(stimming)-y-su-funci%C3%B3n-fisiol%C3%B3gica)
-* # Interno
+## Interno
     * :calendar: [**Calendario asambleas y terapia**](./Interno%3A-Calendario-asambleas-y-terapia)
     * :one: [**Tu primera asamblea**](./Interno%3A-Tu-primera-asamblea)
     * :memo: Documentos
@@ -36,7 +36,7 @@
     * Tutoriales
         * [Tutorial de Markdown (Lenguaje de edición de wiki)](./Interno%3A-Tutorial-de-Markdown-(Lenguaje-de-edición-de-wiki))
         * [Tutorial de Telegram](./Interno%3A-Tutorial-de-Telegram)
-* # Difusión
+## Difusión
     <details>
     <summary> Comunicados </summary>
      
