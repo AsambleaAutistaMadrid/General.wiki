@@ -112,7 +112,7 @@ Nuestro [mapa de grupos de Telegram](Interno%3A-mapa-de-grupos-de-Telegram)
 ### :warning::no_entry: No se puede participar ni asistir si :x: **<u>NO eres autista</u>**. 
 
 **Ejemplos**:
-* :-1: Eres profesional de algún tipo de disciplina relacionada, salvo quizá que sea por invitación a titulo personal.
+* :-1: Eres profesional de lo social pero no eres autista ni sospechas serlo.
 * :-1: Eres familiar o vínculo cercano de alguien autista pero no eres autista ni sospechas serlo.
 
 ## ¿Como navegar por la wiki?
