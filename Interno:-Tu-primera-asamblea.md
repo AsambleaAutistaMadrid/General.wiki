@@ -21,7 +21,7 @@ Las asambleas son tanto presenciales como online generalmente salvo que se de av
 * :desktop_computer: **Reuniones online**: Usamos :genie:[JITSI](https://meet.jit.si/Asamblea_Autista). Es un servicio de videollamada sin necesidad de registro. 
 
 ## 2. Justo antes de la asamblea
-Se recomienda ir :clock530: media hora antes de asistir a vuestra :one: primera asamblea (telemáticamente en la :telephone_receiver: sala de la llamada o presencialmente en la puerta de nuestro lugar de reuniones para recibir una **presentación** por parte de les miembros.
+Se recomienda ir :clock530: media hora antes de asistir a :one: **vuestra primera asamblea** (telemáticamente en la :telephone_receiver: sala de la llamada o presencialmente en la puerta de nuestro lugar de reuniones para recibir una **presentación** por parte de les miembros.
 * Deberías indicarnos tu **preferencia de tratamiento de género** (pronombres) y [**adaptaciones**](Interno%3A-Adaptaciones-disponibles-para-miembros) que pudieras necesitar.
 * Tienes derecho a que une :bust_in_silhouette: facilitadore te acompañe a :one: **tu primera asamblea** para apoyarte y tener una :bust_in_silhouette: persona de referencia a quien preguntar.
 
