@@ -22,16 +22,16 @@ Se realizan en CSOA La ferroviaria. | `Metro Delicias. Pl. Luca de Tena, 7, 2804
 * :desktop_computer: **Reuniones online**: Usamos :genie:[JITSI](https://meet.jit.si/Asamblea_Autista). Es un servicio de videollamada sin necesidad de registro. 
 
 ## 2. Justo antes de la asamblea
-Se recomienda ir media hora antes de asistir a vuestra primera asamblea (telemáticamente en la sala de la llamada o presencialmente en la puerta de nuestro lugar de reuniones) para recibir una presentación por parte de les miembros.
-* Deberías indicarnos tu preferencia de tratamiento de género (pronombres) y [**adaptaciones**](Interno%3A-Adaptaciones-disponibles-para-miembros) que pudieras necesitar.
-* Tienes derecho a que une facilitadore :bust_in_silhouette: te acompañe a tu primera asamblea para apoyarte y tener una persona de referencia a quien preguntar.
+Se recomienda ir :clock530: media hora antes de asistir a vuestra :one: primera asamblea (telemáticamente en la :telephone_receiver: sala de la llamada  o presencialmente en la puerta de nuestro lugar de reuniones) para recibir una presentación por parte de les miembros.
+* Deberías indicarnos tu **preferencia de tratamiento de género** (pronombres) y [**adaptaciones**](Interno%3A-Adaptaciones-disponibles-para-miembros) que pudieras necesitar.
+* Tienes derecho a que une :bust_in_silhouette: facilitadore te acompañe a :one:tu primera asamblea para apoyarte y tener una :bust_in_silhouette: persona de referencia a quien preguntar.
 
 ## 3. Durante la asamblea
-Se te debería asignar una persona de referencia para acompañarte en el proceso.
-* Tendrás a tu primere amigue :)
-* Responderá tus dudas en privado.
-* Te explicará las dinámicas.
-* Te aconsejará en la manera de hacer las tareas.
+Se te debería asignar una persona de referencia para acompañarte durante :one: tu primera asamblea.
+* :ballot_box_with_check: Tendrás a tu primere amigue :)
+* :ballot_box_with_check: Responderá tus dudas en privado.
+* :ballot_box_with_check: Te explicará las dinámicas que necesites.
+* :ballot_box_with_check: Te aconsejará en la manera de hacer las tareas.
 
 ## 4. Después de tu primera asamblea 
 1. Tendrás que firmar un [formulario de aceptación](https://forms.gle/5FGvqwmB54erCSXK8) de las [normas y principios de la asamblea](Interno%3A-Manifiesto-de-principios-y-normas). 
