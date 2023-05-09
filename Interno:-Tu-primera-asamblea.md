@@ -18,7 +18,7 @@
 ### Sobre las reuniones
 Las asambleas son tanto presenciales como online generalmente salvo que se de aviso por Telegram:
 * :round_pushpin: **Reuniones presenciales**:  
-Se realizan en CSOA La ferroviaria. | `Metro Delicias. Pl. Luca de Tena, 7, 28045 Madrid` :world_map: | [[Dirección en Google Maps]](https://goo.gl/maps/DXqmqk9kvGT4Fpaq8)
+Se realizan en CSOA La ferroviaria. | `Metro Delicias. Pl. Luca de Tena, 7, 28045 Madrid` | :world_map:[[Dirección en Google Maps]](https://goo.gl/maps/DXqmqk9kvGT4Fpaq8)
 * :desktop_computer: **Reuniones online**: Usamos :genie:[JITSI](https://meet.jit.si/Asamblea_Autista). Es un servicio de videollamada sin necesidad de registro. 
 
 ## 2. Justo antes de la asamblea
