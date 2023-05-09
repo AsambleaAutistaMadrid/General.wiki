@@ -95,18 +95,23 @@ Nuestro [mapa de grupos de Telegram](Interno%3A-mapa-de-grupos-de-Telegram)
 1. :rainbow_flag:  Estamos intentando sacar <u>**artículos**</u> de activismo autista como: pegatinas, banderas, fanzines, chapas, etc. para compartir con la comunidad.
 1. :loudspeaker: Servir como <u>**plataforma abierta**</u> para llevar a cabo cualquier **propuesta de activismo** autista, de forma que dicha propuesta pueda contar con recursos y con compas autistas dispuestes a ayudar.
 
-![image](https://user-images.githubusercontent.com/108836642/187464496-2134d82d-ea7c-4679-be6e-1dc4f8cd4d33.png)
+![Separador de página bonito](https://user-images.githubusercontent.com/108836642/187464496-2134d82d-ea7c-4679-be6e-1dc4f8cd4d33.png)
 
 # Preguntas frecuentes [[Ir arriba]](#tabla-de-contenidos)
 ## ¿Puedo participar sin diagnóstico?¿Si soy familiar, profesional, etc?
-Se puede asistir a la asamblea o participar en los siguientes casos:
-* Eres autista **en cuestionamiento** o **tienes dudas razonables** de si podrías serlo. Las dudas se van mas rápido cuando te relacionas con autistas y haces inmersión total en el tema. :smiley_cat: Si no, como mínimo pásate por nuestros grupos y no te quedes con las dudas, no nos comemos a nadie mientras se cumplan las normas.
-* Eres autista **con autodiagnóstico** es decir, lo tienes bastante claro.
-* Estás diagnosticade.
+### Se puede asistir a la asamblea o participar en nuestros espacios en los siguientes casos:
+* :heavy_check_mark: Eres autista **en cuestionamiento** o **tienes dudas razonables** de si podrías serlo. 
+* :heavy_check_mark: Eres autista **con autodiagnóstico** es decir, lo tienes bastante claro.
+* :heavy_check_mark: Estás diagnosticade.
 
-No se puede asistir ni participar si no eres autista. Ejemplos:
-* Eres profesional de algún tipo de disciplina relacionada, salvo quizá que sea por invitación a titulo personal.
-* Eres familiar o vínculo cercano de alguien autista pero no eres autista ni sospechas serlo.
+:arrow_right: Las dudas se van mas rápido cuando te relacionas con autistas y haces inmersión total en el tema.  
+:arrow_right: :smiley_cat: Pásate nuestros grupos, te animamos a que no te quedes con las dudas y pruebes.
+
+### :warning: No se puede participar ni asistir si :x: **<u>NO eres autista</u>**. 
+
+**Ejemplos**:
+* :-1: Eres profesional de algún tipo de disciplina relacionada, salvo quizá que sea por invitación a titulo personal.
+* :-1: Eres familiar o vínculo cercano de alguien autista pero no eres autista ni sospechas serlo.
 
 ## ¿Como navegar por la wiki?
 Tenemos una barra  con todos los enlaces de la wiki estructurados por categorías para encontrarlos rápidamente.
