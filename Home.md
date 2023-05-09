@@ -30,7 +30,7 @@ Somos crítiques con el :no_entry::pill: [**modelo médico de la discapacidad**]
 
 Dicho sistema generalmente no representa a los intereses de les autistas ni de sus familias. Para responder a esto, utilizamos enfoques de la :x::man_health_worker: [antipsiquiatría](https://es.wikipedia.org/wiki/Antipsiquiatr%C3%ADa) y del :heavy_check_mark::infinity::wheelchair: [**modelo social de la discapacidad**](https://es.wikipedia.org/wiki/Modelo_social_de_la_discapacidad).
 
-:warning: <ins>No somos una **asociación**</ins>, es decir, no recibimos :x::moneybag: subvenciones ni :x::handshake: favores del estado, ni por tanto estamos atades a sus :chains::writing_hand: requisitos (muchas veces capacitistas), <u>**nos autogestionamos**</u> libremente.
+:warning: <u>No somos una **asociación**</u>, es decir, no recibimos subvenciones ni favores del estado, ni por tanto estamos atades a sus :chains::writing_hand: requisitos (muchas veces capacitistas), <u>**nos autogestionamos**</u> libremente.
 
 :arrow_right: Puedes ver aquí :sparkles:[las cosas que hacemos](#que-hacemos-ir-arriba):sparkles: :arrow_left:.
 
