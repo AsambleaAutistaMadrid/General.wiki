@@ -22,7 +22,7 @@ Nuestra asamblea es:
 
 Nuestro **objetivo** es luchar por los derechos de les autistas y ser una herramienta en la que pueda apoyarse la gente que lo necesite. 
  
-Para ello estamos intentando pensar en nuestra problemática y crear :sparkles::toolbox:**herramientas para la comunidad**:sparkles:.   
+Para ello estamos intentando pensar en nuestra problemática y crear :sparkles::hammer:**herramientas para la comunidad**:sparkles:.   
 Somos crítiques con el :no_entry::pill: [**modelo médico de la discapacidad**](https://es.wikipedia.org/wiki/Modelo_m%C3%A9dico_en_psicopatolog%C3%ADa) que utilizan quienes forman el **"sistema neurotípico"** conformado por:
 * :x::bank: Asociaciones autistas. 
 * :x::judge: Instituciones.
