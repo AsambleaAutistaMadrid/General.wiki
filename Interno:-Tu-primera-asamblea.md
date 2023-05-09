@@ -1,5 +1,5 @@
 # Proceso de entrada
-## :one: Conócenos primero 
+## Conócenos primero 
 1. Es recomendable que te pases por nuestro :house: [grupo de bienvenida](https://t.me/asambleautistamadrid) para facilitar la comunicación pero no es necesario.  
     Lo usamos como vía de comunicación hasta que entras a nuestros grupos internos.  
 
