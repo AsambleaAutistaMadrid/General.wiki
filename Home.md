@@ -68,14 +68,16 @@ flowchart LR
 
 | Palabra clave |  Tipo de participación | Acciones | 
 | :-------------: | ---------------------- | -------- |
-| Calendario :calendar: |¿Quieres enterarte de **nuestros eventos**?<br/>&emsp;- Asambleas generales<br/>&emsp;- Sesiones de apoyo mutuo o de apoyo al autodiagnóstico<br/>&emsp;- Fiestas, kafetadas, etc | :arrow_right: Consulta nuestro [calendario](Interno%3A-Calendario-asambleas-y-terapia)|
+| :calendar: Calendario | :bell: ¿Quieres enterarte de **nuestros eventos**?<br/>&emsp;- Asambleas generales<br/>&emsp;- Sesiones de apoyo mutuo o de apoyo al autodiagnóstico<br/>&emsp;- Fiestas, kafetadas, etc | :arrow_right: Consulta nuestro [calendario](Interno%3A-Calendario-asambleas-y-terapia)|
 | Autodiagnóstico <br/> :infinity: :memo: |  ¿**Sospechas que pudieras ser autista**?<br/>&emsp;- ¿Necesitas ayuda para afrontar procesos de (auto)diagnóstico?<br/>&emsp;- ¿Necesitas :people_hugging: reafirmación, comprensión o acompañamiento?<br/>&emsp;- ¿Necesitas ayuda para conocer, identificar y analizar tus rasgos autistas? | :arrow_right: Pásate por la :infinity:[**sección de autodiagnóstico**](Recurso%3A-Autodiagnóstico).<br/>Nuestra **comunidad autista** con voluntaries expertes te ayudarán.|
-| Comunidad :earth_africa::globe_with_meridians: |  ¿Quieres participar en nuestra :globe_with_meridians:**comunidad autista para autistas**?<br/>&emsp;- ¿Buscas ayuda de cualquier tipo?<br/>&emsp;- ¿Te gustaría hacer :free: <u>**terapia grupal gratis**</u>?<br/>&emsp;- ¿No encuentras sitio entre neurotípiques?| :arrow_right: Entra en nuestros :globe_with_meridians: [grupos de apoyo](https://github.com/AsambleaAutistaMadrid/General/wiki/Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo) de Telegram. |
-| Activismo <br/> :rainbow_flag: :infinity: :sparkles: :fire: :axe: |  ¿Quieres hacer <ins>**activismo autista**</ins>?<br/>¿Quieres colaborar o desarrollar un **proyecto nuevo**?| :arrow_right: Aquí puedes ver como funcionaría [tu primera asamblea](Interno%3a-Tu-primera-asamblea).<br/>Pásate por una asamblea general <u>**sin compromiso**</u>.|
-| Dudas :question: | ¿No tienes claro como participar o es tienes cualquier duda? | Pásate por el [grupo de bienvenida](https://t.me/asambleautistamadrid).|
+| Comunidad<br/>:earth_africa::globe_with_meridians: |  ¿Quieres participar en nuestra :globe_with_meridians:**comunidad autista para autistas**?<br/>&emsp;- ¿Buscas ayuda de cualquier tipo?<br/>&emsp;- ¿Te gustaría hacer :free: <u>**terapia grupal gratis**</u>?<br/>&emsp;- ¿No encuentras sitio entre neurotípiques?| :arrow_right: Entra en nuestros :globe_with_meridians: [grupos de apoyo](https://github.com/AsambleaAutistaMadrid/General/wiki/Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo) de Telegram. |
+| Activismo<br/>:rainbow_flag: :infinity:  |  :sparkles: :fire: :axe: ¿Quieres hacer <ins>**activismo autista**</ins>?<br/>¿Quieres colaborar o desarrollar un **proyecto nuevo**?| :arrow_right: Aquí puedes ver como funcionaría [tu primera asamblea](Interno%3a-Tu-primera-asamblea).<br/>Pásate por una asamblea general <u>**sin compromiso**</u>.|
+| :question: Dudas| ¿No tienes claro como participar o es tienes cualquier duda? | Pásate por el [grupo de bienvenida](https://t.me/asambleautistamadrid).|
 
 # ¿Que hacemos? [[Ir arriba]](#tabla-de-contenidos)
-¿Para qué sirve una asamblea autista? ¿Qué hacemos? ¿En qué ayudamos?
+* ¿Para qué sirve una asamblea autista? 
+* ¿Qué hacemos? 
+* ¿En qué ayudamos?
 
 ## Grupos
 Nuestro [mapa de grupos de Telegram](Interno%3A-mapa-de-grupos-de-Telegram)
