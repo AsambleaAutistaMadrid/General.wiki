@@ -22,12 +22,12 @@ Se realizan en CSOA La ferroviaria. | `Metro Delicias. Pl. Luca de Tena, 7, 2804
 * :desktop_computer: **Reuniones online**: Usamos :genie:[JITSI](https://meet.jit.si/Asamblea_Autista). Es un servicio de videollamada sin necesidad de registro. 
 
 ## 2. Justo antes de la asamblea
-Se recomienda ir :clock530: media hora antes de asistir a vuestra :one: primera asamblea (telemáticamente en la :telephone_receiver: sala de la llamada  o presencialmente en la puerta de nuestro lugar de reuniones) para recibir una presentación por parte de les miembros.
+Se recomienda ir :clock530: media hora antes de asistir a vuestra :one: primera asamblea (telemáticamente en la :telephone_receiver: sala de la llamada o presencialmente en la puerta de nuestro lugar de reuniones para recibir una **presentación** por parte de les miembros.
 * Deberías indicarnos tu **preferencia de tratamiento de género** (pronombres) y [**adaptaciones**](Interno%3A-Adaptaciones-disponibles-para-miembros) que pudieras necesitar.
-* Tienes derecho a que une :bust_in_silhouette: facilitadore te acompañe a :one:tu primera asamblea para apoyarte y tener una :bust_in_silhouette: persona de referencia a quien preguntar.
+* Tienes derecho a que une :bust_in_silhouette: facilitadore te acompañe a :one: **tu primera asamblea** para apoyarte y tener una :bust_in_silhouette: persona de referencia a quien preguntar.
 
 ## 3. Durante la asamblea
-Se te debería asignar una persona de referencia para acompañarte durante :one: tu primera asamblea.
+Se te debería asignar una persona de referencia para acompañarte durante :one: **tu primera asamblea**.
 * :ballot_box_with_check: Tendrás a tu primere amigue :)
 * :ballot_box_with_check: Responderá tus dudas en privado.
 * :ballot_box_with_check: Te explicará las dinámicas que necesites.
