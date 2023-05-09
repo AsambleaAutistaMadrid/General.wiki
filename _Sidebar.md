@@ -1,5 +1,5 @@
 # [Página principal](./Home)
-## [Recursos](Índice%3A-Recursos)
+## :sos:[Recursos](Índice%3A-Recursos)
 1. :people_hugging: [Grupos de apoyo mutuo individual y colectivo](./Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo)
 1. :infinity: [**Autodiagnóstico**](./Recurso%3A-Autodiagnóstico)
     * :memo: [**Guía de autodiagnóstico de autismo**](./Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable])
@@ -8,7 +8,7 @@
 1. :link:[Asociaciones amigas](./Recurso%3A-Asociaciones-amigas)
 1. [Referencia sobre crisis autista y como ayudar](./Recurso%3A-Referencia-sobre-crisis-autistas-y-como-ayudar)
 1. :heavy_plus_sign: [Baremo de reconocimiento de la discapacidad](./Recurso:-Baremo-de-reconocimiento-de-la-discapacidad)
-## [Artículos](Índice%3A-Artículos)
+## :newspaper:[Artículos](Índice%3A-Artículos)
 * [**Antipsiquiatria** y autogestión de la neurodiversidad](./Articulo%3A-Antipsiquiatria-y-autogestión-de-la-neurodiversidad)
 * [El **autismo explicado** [Teoría del mundo intenso]](./Articulo%3A-El-autismo-explicado-[Teoría-del-mundo-intenso])
 * [Mistificación de la experiencia en **psiquiatría**](./Articulo%3A-Mistificación-de-la-experiencia-en-psiquiatría)
@@ -36,7 +36,7 @@
 1. Tutoriales
     * [Tutorial de Markdown (Lenguaje de edición de wiki)](./Interno%3A-Tutorial-de-Markdown-(Lenguaje-de-edición-de-wiki))
     * [Tutorial de Telegram](./Interno%3A-Tutorial-de-Telegram)
-## Difusión
+## :mega:Difusión
 <details>
 <summary> :arrow_right: Comunicados </summary>
      
