@@ -32,7 +32,7 @@ Dicho sistema generalmente no representa a los intereses de les :infinity:autist
 
 :warning: <ins>No somos una **asociación**</ins>, es decir, no recibimos :x::moneybag: subvenciones ni :x::handshake: favores del estado, ni por tanto estamos atades a sus :chains::writing_hand: requisitos (muchas veces capacitistas), <u>**nos autogestionamos**</u> libremente.
 
-:arrow_right: Puedes ver aquí :sparkles:[las cosas que hacemos](#que-hacemos):sparkles: :arrow_left:.
+:arrow_right: Puedes ver aquí :sparkles:[las cosas que hacemos](#que-hacemos-ir-arriba):sparkles: :arrow_left:.
 
 ---
 ## Nuestras redes
