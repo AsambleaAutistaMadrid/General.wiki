@@ -109,7 +109,7 @@ Nuestro [mapa de grupos de Telegram](Interno%3A-mapa-de-grupos-de-Telegram)
 :arrow_right: Las dudas se van mas rápido cuando te relacionas con autistas y haces inmersión total en el tema.  
 :arrow_right: :smiley_cat: Pásate nuestros grupos, te animamos a que no te quedes con las dudas y pruebes.
 
-### :warning: No se puede participar ni asistir si :x: **<u>NO eres autista</u>**. 
+### :warning::no_entry: No se puede participar ni asistir si :x: **<u>NO eres autista</u>**. 
 
 **Ejemplos**:
 * :-1: Eres profesional de algún tipo de disciplina relacionada, salvo quizá que sea por invitación a titulo personal.
