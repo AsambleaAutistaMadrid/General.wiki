@@ -1,23 +1,30 @@
 # [Tabla de contenidos](#Tabla-de-contenidos)
-1. [Grupo de Telegram de autodiagnóstico](#grupo-de-telegram-de-autodiagnóstico---telegram)
+1. [Grupo de Telegram de autodiagnóstico](#-invitación-a-grupo-de-autodiagnóstico-en-telegram)
 1. [Recursos de autodiagnóstico](#recursos-de-autodiagnóstico)
 1. [Sesiones de apoyo al autodiagnostico](#Sesiones-de-apoyo-al-autodiagnóstico)
 
-# ![Logo Telegram][1] [Grupo de Telegram de autodiagnóstico](https://t.me/+Dn1zHF63pPAxMmU0) 
-El grupo de Telegram de autodiagnóstico es un lugar de **discusión colectiva sobre rasgos autistas** donde la gente comparte experiencias y se apoya mutuamente. Entrad y comentad cualquier rasgo o experiencia que os parezca y el propio grupo os apoyará. 
+##  ![Logo Telegram][1] [Invitación a grupo de autodiagnóstico en Telegram](https://t.me/+Dn1zHF63pPAxMmU0) 
+El grupo de Telegram de autodiagnóstico es un lugar de :speaking_head: **discusión colectiva sobre rasgos autistas** donde la gente comparte experiencias y se :people_hugging: apoya mutuamente. Entrad y comentad cualquier rasgo o experiencia que os parezca y el propio grupo os apoyará. 
 
-Para entrar solo es **necesario** tener una **sospecha de ser autista** y/o querer investigar sobre dicha posibilidad. Les miembros de la asamblea intervendrán para apoyar,aconsejar o moderar cuando puedan.
+Principios del grupo:
+* :heavy_check_mark: Solo deberían entrar personas que quieran **investigar sobre si son autistas**.  
+* :+1: Son :wave: bienvenides quienes tengan dudas y ganas de aprender y explorar.  
+* :busts_in_silhouette: Les miembros de la asamblea intervendrán para apoyar,aconsejar o moderar cuando puedan.
+* :+1: Creemos que puede ser un **apoyo con :smile: :partying_face: fines terapéuticos** 
+* :mega: Nos facilita <u>**agendar sesiones de apoyo al autodiagnóstico**</u>.
 
-Creemos que el grupo de Telegram puede ser un apoyo con fines terapéuticos y además <u>**nos facilita agendar sesiones de apoyo al autodiagnóstico**</u> de forma grupal.
+---
 
 # Recursos de autodiagnóstico
-### :book: [Guía de autodiagnóstico de autismo para documentación y autoanálisis](Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable]). 
+## :book: [Guía de autodiagnóstico de autismo para documentación y autoanálisis](Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable]). 
 Este documento es una herramienta escrita por la Asamblea Autista de Madrid para **facilitar el autoconocimiento** y la **recopilación de todos los rasgos** "divergentes" o "autistas". 
-- :pick: :hammer: <u>**Te adueñas de tu proceso de diagnóstico**</u>: Evita depender de las conclusiones de profesionales (probablemente neurotípiques). 
-- :heavy_check_mark: :memo: <u>**Facilita los diagnósticos oficiales**</u>: Vas con los deberes hechos y además ayudará a la evaluación.
-- :brain: :battery: <u>**Requiere de menos memoria**</u>: La plantilla permite ir grabando tus pensamientos .Puede usarse incluso de "diario autista".
-- Utiliza nuestra :sparkles::spiral_notepad:[**plantilla rellenable**](Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable]#plantillas-rellenables-para-documentación-de-rasgos-ir-arriba):sparkles: para que recopiles todos tus rasgos autistas.
+* :pick: :hammer: <u>**Te adueñas de tu proceso de diagnóstico**</u>: Evita depender de las conclusiones de profesionales (probablemente neurotípiques). 
+* :heavy_check_mark: :memo: <u>**Facilita los diagnósticos oficiales**</u>: Vas con los deberes hechos y además ayudará a la evaluación.
+* :brain: :battery: <u>**Requiere de menos memoria**</u>: La plantilla permite ir grabando tus pensamientos .Puede usarse incluso de "diario autista".
+* Utiliza nuestra :sparkles::spiral_notepad:[**plantilla rellenable**](Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable]#plantillas-rellenables-para-documentación-de-rasgos-ir-arriba):sparkles: para que recopiles todos tus rasgos autistas.
+
 ---
+
 ## Otros recursos
 * :link: [Articulo de la asamblea sobre crisis autistas](Recurso%3A-Referencia-sobre-crisis-autistas-y-como-ayudar)
 * :ballot_box_with_check: [Diversos tests sobre autismo](https://embrace-autism.com/autism-tests/)
@@ -27,6 +34,8 @@ Sentirse identificade con muchos de los aspectos que narran puede ser muy revela
 * :1234: [Diferenciar ansiedad social de autismo](https://es.wikihow.com/diferenciar-la-ansiedad-social-del-autismo)
 * :movie_camera: [Conocer la cultura autista](https://es.wikihow.com/experimentar-la-cultura-autista)
 
+---
+---
 
 # Sesiones de apoyo al autodiagnóstico
 Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de rasgos autistas, experiencias y preparamos para diagnóstico oficial. 
@@ -39,6 +48,7 @@ Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de r
 | :calendar: **Fechas**| Se publican en el [calendario google de la asamblea](Interno%3A-Calendario-asambleas-y-terapia#calendar-enlace-al-calendario-google-p%C3%BAblico-de-la-asamblea). |
 | :outbox_tray: **Pedir sesiones**| Hay que rellenar :writing_hand: [este formulario](https://forms.gle/mFDyKPA2FT4CY1898).<br/> Es para organizar las sesiones y **pedir las adaptaciones** necesarias.<br/>Se organizan cuando les voluntaries tienen disponibilidad horaria y cucharas :spoon:. |
 | :inbox_tray: **Opiniones** o <br/> **Agradecimientos** / **Quejas** | [Formulario](https://forms.gle/xKAPvHu8gM5MZuPr8) para aportar tu opinión. |
+---
 
 ## Preparar antes de la sesión
 
@@ -53,6 +63,8 @@ Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de r
 1. ¿Cuales son mis mayores **bloqueos** para poder autodiagnosticarme como autista?
 
 :heavy_plus_sign: **(Opcional)** Rellenar la plantilla de autodiagnóstico adjunta a la guía de autodiagnóstico o alguna lista de rasgos similar que te cuadre.
+
+---
 
 ## Dinámicas de apoyo al autodiagnóstico
 Los diferentes modos que podemos utilizar en las sesiones de apoyo al autodiagnóstico pueden variar según el caso:
