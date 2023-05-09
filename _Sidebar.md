@@ -36,7 +36,7 @@
 1. Tutoriales
     * [Tutorial de Markdown (Lenguaje de edición de wiki)](./Interno%3A-Tutorial-de-Markdown-(Lenguaje-de-edición-de-wiki))
     * [Tutorial de Telegram](./Interno%3A-Tutorial-de-Telegram)
-## :mega:Difusión
+## :mega: Difusión
 <details>
 <summary> :arrow_right: Comunicados </summary>
      
