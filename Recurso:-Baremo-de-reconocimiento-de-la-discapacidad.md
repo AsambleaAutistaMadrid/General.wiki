@@ -302,3 +302,5 @@ flowchart
 	    end
 	end
 ````
+
+:sparkles: _Esta página aún se encuentra en [proceso de construcción](https://github.com/AsambleaAutistaMadrid/General/wiki/Interno:-Wiki#baremo-de-discapacidad). Vuelve pronto_ :sparkles:
