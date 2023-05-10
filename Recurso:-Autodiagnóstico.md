@@ -10,7 +10,7 @@ Principios del grupo:
 * :heavy_check_mark: Solo deberían entrar personas que quieran **investigar sobre si son autistas**.  
 * :+1: Son :wave: bienvenides quienes tengan dudas y ganas de aprender y explorar.  
 * :busts_in_silhouette: Les miembros de la asamblea intervendrán para apoyar,aconsejar o moderar cuando puedan.
-* :+1: Creemos que puede ser un **apoyo con :smile: :partying_face: fines terapéuticos** 
+* :+1: Creemos que puede ser un apoyo con :smile: :partying_face: <u>**fines terapéuticos**</u> 
 * :mega: Nos facilita <u>**agendar sesiones de apoyo al autodiagnóstico**</u>.
 
 ---
