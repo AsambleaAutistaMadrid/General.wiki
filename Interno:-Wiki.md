@@ -92,7 +92,7 @@ o hacer acuerdos con quienes las mantengan.
 * Aplicación de ley en criterios TDG/TEA (Tabla 1.6.1) 
 * Otras coocurrencias comunes: TDAH (Tablas: 1.2; 1.7)
 * Proceso de solicitud de discapacidad para la CCAA de Madrid
-* Donde acudir si se tiene dudas durante el procedimiento 
+* Dónde acudir si se tienen dudas durante el procedimiento 
 * [Servicios, prestaciones y beneficios vinculados a los diferentes grados de discapacidad](https://www.comunidad.madrid/sites/default/files/doc/servicios-sociales/2020_documento_orientativo_sobre_los_servicios_prestaciones_y_beneficios_vinculados_al_grado_de_discapacidad.pdf)
 
  # Otras propuestas
