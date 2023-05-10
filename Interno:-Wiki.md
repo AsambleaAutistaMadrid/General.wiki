@@ -88,6 +88,13 @@ o hacer acuerdos con quienes las mantengan.
 * Sabores intensos o suaves. Desarrollar diferentes sentidos.
 * Bionic reading
 
+## Baremo de discapacidad
+* Aplicación de ley en criterios TDG/TEA (Tabla 1.6.1) 
+* Otras coocurrencias comunes: TDAH (Tablas: 1.2; 1.7)
+* Proceso de solicitud de discapacidad para la CCAA de Madrid
+* Donde acudir si se tiene dudas durante el procedimiento 
+* [Servicios, prestaciones y beneficios vinculados a los diferentes grados de discapacidad](https://www.comunidad.madrid/sites/default/files/doc/servicios-sociales/2020_documento_orientativo_sobre_los_servicios_prestaciones_y_beneficios_vinculados_al_grado_de_discapacidad.pdf)
+
  # Otras propuestas
 * "Convertir" la guia de autodx a mp3, mp4, mp5 o a los formatos mas accesibles posibles.
 * Adjuntar videos para ver mas en profundidad cosas de autodiagnostico
