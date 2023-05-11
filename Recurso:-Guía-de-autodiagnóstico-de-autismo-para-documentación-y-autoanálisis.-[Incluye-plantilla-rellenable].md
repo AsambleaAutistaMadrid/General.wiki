@@ -63,36 +63,36 @@ Lo más importante, el diagnóstico oficial pasando por el sistema médico NO ES
 Las vías para poder afirmarse autista sin dudas y eliminar el síndrome del
 impostor son complicadas de navegar. Hay varias vías:
 
-1.  :red_circle: La primera, la manera "oficial" consiste en que pruebes con el sistema
+1.  :red_circle: La <u>primera vía</u>, la manera "oficial" consiste en que pruebes con el :pill: sistema
     médico, que es el único que puede darte diagnóstico "oficial". En esta vía,
     la gente normalmente es que van pasando por diferentes profesionales hasta
     que consiguen encontrar uno que escuche y si tienen suerte une de elles
     puede que esté realmente mejor informado. Es bastante improbable, puesto que el
     autismo se suele enseñar mal, documentar mal e investigar mal. 
-    Sería conveniente leer este [análisis de las violencias
+    Sería conveniente leer nuestro :-1::scientist:[análisis de las violencias
     recibidas](#Violencia-recibida-en-procesos-de-diagnóstico-oficial) en
     procesos de diagnóstico "oficial".
        
-1.  :yellow_circle: La segunda vía implica que tengas personas de referencia (autistas
-    preferiblemente) que te apoyen, aconsejen y acompañen en el
-    proceso. Requiere de mucha suerte y aunque no es una mala vía, las personas
-    deberían estar **muy formadas** para recomendarte cosas como: 
-    
-    * Formas de investigar sobre tus rasgos autistas.
-    * Lugares donde recibir ayuda profesional y diagnosticarte oficialmente (si
+1.  :yellow_circle::nerd_face: <u>Autodiagnósticarte con autistas de referencia</u>: 
+    Apoyarte en gente autista o que sepa del tema para que te acompañen en el
+    proceso. Es una buena vía para empezar a funcionar y encontrar hilos de los que tirar,
+    pero tiene los siguientes problemas:
+    * Requiere de mucha suerte 
+    * Es necesaria **mucha formación** y no es habitual encontrar espacios que te ofrezcan acceso a información de forma simplificada, fiable, en bloque y desde una perspectiva anticapacitista. 
+    * Es díficil encontrar información como:
+        * Formas de investigar y evaluar sobre tus rasgos autistas.
+        * Lugares donde recibir ayuda profesional y diagnosticarte oficialmente (si
     lo deseas).
-    * Requisitos para prepararte para un reconocimiento de la discapacidad, etc. 
-    
-    Son muchos datos y se necesita de tener mucha formación para acompañarte en
-    esta clase de procesos por lo que tampoco es exactamente una vía fácil. Por
-    otra parte, hay muchísima información errónea, poco accesible (en inglés), 
-    y criterios desactualizados que en ocasiones hacen mas mal que bien. Suelen
-    estar mal explicadas:
-    
-    * Ecolálias
-    * Enfermedades, transtornos y condiciones asociadas al autismo
-    * La autoestimulación ("stimming") y sus diferentes formas
-    * En general todo está mal explicado y representado
+        * Requisitos para prepararte para un reconocimiento de la discapacidad, etc.
+    * Hay muchísima información errónea, poco accesible (en inglés).
+    * La información mas accesible tiene criterios desactualizados y generalmente capacititisas y patologizantes. 
+ 
+    :information_source: **Ejemplos**:
+    * Sueles encontrar mas información asociada a Asperger que a autismo.
+    * Rasgos mal explicados
+        * Ecolálias
+        * Enfermedades, transtornos y condiciones asociadas al autismo
+        * La autoestimulación ("stimming") y sus diferentes formas
     
 1.  :green_circle: <ins>La vía que te presentamos en esta guía</ins>: Nuestra idea es ofrecerte
     una manera autónoma de buscar respuestas que no requiera de tantísima burocracia,
