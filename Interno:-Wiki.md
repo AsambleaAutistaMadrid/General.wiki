@@ -27,7 +27,7 @@ o hacer acuerdos con quienes las mantengan.
 | <u>Errores en links, etc</u>| Si vas a hacer cambios para arreglar enlaces a grupos o cosas necesarias para funcionamiento | :x: | - |
 | <u>Cambios significativos</u>| Si vas a hacer cambios a Artículos, Comunicados que puedan cambiar el significado de estos. | :heavy_check_mark: | A la persona que creó o que mantenga el documento o a la comisión. |
 | <u>Páginas muy visitadas/importantes</u>| Si vas a hacer cambios a una página como la principal (Home) | :heavy_check_mark: | A la persona que creó o que mantenga el documento o a la comisión. |
-| <u>Actas</u>| Si quieres añadir el acta de una asamblea. | :heavy_check_mark: | - |
+| <u>Actas</u>| Si quieres añadir el acta de una asamblea. | :x: | |
 
 # Guía de estilo
 * Intenta formatear tus páginas para que sean mas fáciles de leer. 
