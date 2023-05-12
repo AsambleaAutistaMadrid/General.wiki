@@ -23,14 +23,14 @@ Nuestra asamblea es:
 Nuestro **objetivo** es luchar por los derechos de les autistas y ser una herramienta en la que pueda apoyarse la gente que lo necesite. 
  
 Para ello estamos intentando pensar en nuestra problemática y crear :sparkles::hammer:**herramientas para la comunidad**:sparkles:.   
-Somos crítiques con el :no_entry::pill: [**modelo médico de la discapacidad**](https://es.wikipedia.org/wiki/Modelo_m%C3%A9dico_en_psicopatolog%C3%ADa) que utilizan quienes forman el **"sistema neurotípico"** conformado por:
+Somos crítiques con :no_entry::pill: el [**modelo médico de la discapacidad**](https://es.wikipedia.org/wiki/Modelo_m%C3%A9dico_en_psicopatolog%C3%ADa) que utilizan quienes forman el **"sistema neurotípico"** conformado por:
 * :x::bank: Asociaciones autistas. 
 * :x::judge: Instituciones.
 * :x::family: Familiares de autistas.
 
-Dicho sistema generalmente no representa a los intereses de les autistas ni de sus familias. Para responder a esto, utilizamos enfoques de la :x::man_health_worker: [antipsiquiatría](https://es.wikipedia.org/wiki/Antipsiquiatr%C3%ADa) y del :heavy_check_mark::infinity::wheelchair: [**modelo social de la discapacidad**](https://es.wikipedia.org/wiki/Modelo_social_de_la_discapacidad).
+Dicho sistema generalmente no representa a los intereses de les autistas ni de sus familias. Para responder a esto, utilizamos enfoques de :x::man_health_worker: la [antipsiquiatría](https://es.wikipedia.org/wiki/Antipsiquiatr%C3%ADa) y :heavy_check_mark::infinity::wheelchair: del [**modelo social de la discapacidad**](https://es.wikipedia.org/wiki/Modelo_social_de_la_discapacidad).
 
-:warning: <u>No somos una **asociación**</u>, es decir, no recibimos subvenciones ni favores del estado, ni por tanto estamos atades a sus :chains::writing_hand: requisitos (muchas veces capacitistas), <u>**nos autogestionamos**</u> libremente.
+:warning: <u>No somos una **asociación**</u>, es decir, no recibimos subvenciones ni favores del estado, ni por tanto estamos atades a :chains::writing_hand: sus requisitos (muchas veces capacitistas), <u>**nos autogestionamos**</u> libremente.
 
 :arrow_right: Puedes ver aquí :sparkles:[las cosas que hacemos](#que-hacemos-ir-arriba):sparkles: :arrow_left:.
 
