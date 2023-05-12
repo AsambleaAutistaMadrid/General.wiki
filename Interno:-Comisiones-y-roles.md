@@ -13,16 +13,14 @@
 En cada asamblea se asignan una serie de roles que se van rotando
 | Nombre | Descripción | Funciones | ¿Límite de gente? | Tipo de organización interna |
 | :-----: | :--------: | :-------: | :---------------: | :-----: | 
-| Moderación.| Controla el flujo de la asamblea: Los puntos a tratar, los temas, mantiene el orden.  La persona de moderación se tiene que encargar de ser todo lo neutral posible y no utilizar su rol para condicionar los procesos asamblearios, solamente cuidar el buen transcurso de las asambleas. | | Una persona. |  Jerárquico. |
-| Toma de turnos de palabra.| Pone las peticiones para intervenir en una lista ordenada y se ocupa de que se respeten los turnos de palabra.  | Asigna los turnos de palabra. | Dos (lista presencial y virtual) | Jerarquico |
+| Moderación.| La persona de moderación gestiona los puntos a tratar, los temas, mantiene el orden. Además puede usar su rol para asegurarse de que la gente está agusto cosa que recomiendo.  Tiene que ser lo mas neutral posible y no utilizar su rol para condicionar los procesos asamblearios, solamente cuidar el buen transcurso de las asambleas, | Controla el flujo de la asamblea | Una persona. |  Jerárquico. |
+| Toma de turnos de palabra.| Pone las peticiones para intervenir en una lista ordenada y se ocupa de que se respeten los turnos de palabra.  | Asigna los turnos de palabra. | Dos (lista presencial y virtual) | Jerárquica |
 | Gestión de los puntos del dia | Se encarga de leerse las peticiones de puntos del día y puede ordenarlas por prioridad y asegurarse de que son correctas. | Agrupa las peticiones de puntos del día y se las entrega a la persona de moderación. | No | Horizontal | 
 | Cuidado de las personas | Es una responsabilidad común de asegurarnos de como estamos. Se puede preguntar por nuestro estado anímico y asegurarnos que estamos bien en el transcurso de las asambleas. | Observar a la gente y preguntar por si alguien pudiera no estar bien. Hacer encuestas o preguntas de emociones. | No | Horizontal |
-| Toma de acta | Anota las partes importantes de la asamblea para que las personas asistentes tengan un registro y para grabar las decisiones tomadas y consultarlas a futuro. | Seguir el transcurso de la asamblea en todo momento. Asegurarse de que la información es correcta. Hacer una buena redacción, concisa pero informativa con todos los puntos principales. Anotar todo lo relativo a los puntos antes de cambiar de punto. | Una | Jerarquica |
+| Toma de acta | Anota las partes importantes de la asamblea para que las personas asistentes tengan un registro y para grabar las decisiones tomadas y consultarlas a futuro. | Seguir el transcurso de la asamblea en todo momento. Asegurarse de que la información es correcta. Hacer una buena redacción, concisa pero informativa con todos los puntos principales. Anotar todo lo relativo a los puntos antes de cambiar de punto. | Una | Jerárquica |
 | Gestión de los recursos tecnológicos | Se intenta llevar la tecnología suficiente para hacer reuniones por videollamada y configurarla para que la experiencia sea óptima. Ademas si hubiera alguna necesidad de cualquier aparato la gente intentará colaborar para que estén.| Llevar cacharros y buscar soluciones en caso de que haya problemas técnicos. | No | Horizontal |
 | Traer comida, agua, juguetes sensoriales.| Quien quiera puede traer sus cosas para compartir. | - | No | Horizontal |
 | Hacer bienvenidas | Se encarga de explicar a las nuevas personas o a quienes necesiten un refresco sobre la asamblea y conocerles que tengan acompañamiento y conocimiento de lo que hacemos. | Dar charlas cortas y asegurarse de que la gente nueva está agusto, tiene sus adaptaciones y no se pierde en las asambleas y posteriormente.  | No | Horizontal |
-
- | No | |
 
 # Roles
 | Nombre | Descripción | Funciones | ¿Límite de gente? | Tipo de organización interna |
