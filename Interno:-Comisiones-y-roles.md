@@ -6,7 +6,7 @@
 | Diseño gráfico | Crea y gestiona el material gráfico de la asamblea. | Crea infografías, memes, publicaciones. Crea merchandaising (Pegatinas, camisetas, etc) | No  | Hay personas que guardarán material en físico según sea necesario. |
 | Cuidados | Se encarga de gestionar conflictos internos. | Prevenir y gestionar conflictos existentes. Mediación entre partes. | Si | Horizontal. Se gestionan de forma autónoma para asegurarse de la privacidad de las personas implicadas por lo que no tienen grupos públicos. |
 | Tesoreria | Se encarga de gestionar el dinero de la asamblea. | Llevar la contabilidad. Compensar gastos o conceder dinero para actividades. | No | Horizontal y dinámica. Cualquier persona con dinero de la asamblea puede mover dinero de forma dinámica mientras lo comunique a tesoreria. |
-| Autodiagnóstico | Gestiona la sección de autodiagnóstico. | Se encarga de resolver dudas de autodiagnóstico y hacer sesiones de apoyo al autodiagnóstico. Trabaja en el material de apoyo al autodiagnóstico. | No | Horizontal |
+| Autodiagnóstico | Se encarga de resolver dudas de autodiagnóstico y hacer sesiones de apoyo al autodiagnóstico. | Gestiona la sección de autodiagnóstico (wiki, grupo, etc). Trabaja en el material de apoyo al autodiagnóstico. | No | Horizontal |
 | Trabajadores de lo social | Se encarga de crear nuevas metodologías para ayudar a gente autista desde el conocimiento de lo social. | Crear material de formación. | No | Horizontal |
 
 # Comisión de asamblea
