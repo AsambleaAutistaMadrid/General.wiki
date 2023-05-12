@@ -1,3 +1,8 @@
+# Table of Contents
+* [Comisiones](#Comisiones)
+* [Comisión de asamblea](#Comisión-de-asamblea)
+* [Roles](#Roles)
+
 # Comisiones
 | Nombre | Descripción | Funciones | ¿Límite de gente? | Tipo de organización interna |
 | :-----: | :--------: | :-------: | :---------------: | :-----: | 
