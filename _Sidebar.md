@@ -38,7 +38,7 @@
     * [Tutorial de Telegram](./Interno%3A-Tutorial-de-Telegram)
 ## :mega: Difusión
 <details>
-<summary> :arrow_right: Comunicados </summary>
+<summary> :arrow_right: Comunicados (Desplegable)</summary>
      
 * [Dia del trabajo [1/05/2023]](./Difusión%3A-Comunicado-por-el-día-del-trabajo-%5B1-de-mayo-de-2023%5D)
 * [Sobre la campaña de autismo españa del [2/04/2023]](./Difusi%C3%B3n%3A-Comunicado-sobre-la-campa%C3%B1a-de-Autismo-Espa%C3%B1a-del-2-de-abril-de-2023)
