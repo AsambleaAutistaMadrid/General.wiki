@@ -9,5 +9,5 @@
 | Lorena Palomo Anula | Neurodivergencias, Trauma. | tupsicolorena@gmail.com | - | -| [Instagram](https://www.instagram.com/unapsicoxulisima/) | :question: | :heavy_check_mark: |
 | Celia Torres Villa | Mediación. Psicología crítica. | Info@lapsicologaga.com | Empresa/Asociación | Gales, UK |  | :heavy_check_mark:  | :heavy_check_mark: |
 | Carmen Machado | T. de Personalidad, Depresión, ansiedad, trauma, duelo, imagen corporal.  | [Contacto](https://psicologiamachado.com) | Empresa/Asociación | C. Recogidas, 45 - 2ºC, Granada | - | :heavy_check_mark: | :heavy_check_mark: |
-| Iraia Nieto Llarena | Psicología social y mediación. Neurodivergencias. (T)DAH. Genero. | iraianietollarena@gmail.com | - | Bizkaia | [Instagram](https://www.instagram.com/iraia.psicologasocial) | :heavy_check_mark: | :checkered_flag: |
+| Iraia Nieto Llarena | Psicología social y mediación. Neurodivergencias. (T)DAH. Genero. | iraianietollarena@gmail.com | - | Bizkaia | [Instagram](https://www.instagram.com/iraia.psicologasocial) | :heavy_check_mark: | :heavy_check_mark: |
 
