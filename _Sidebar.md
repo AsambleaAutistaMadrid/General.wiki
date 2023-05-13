@@ -17,6 +17,7 @@
 * [¿Me perjudica el diagnóstico para **conseguir un trabajo**?](./Articulo%3A-¿Me-perjudica-el-diagnóstico-para-conseguir-un-trabajo%3F)
 * [Guía para ir a terapia y que les psicologues trabajen para ti](Artículo%3A-Guía-para-ir-a-terapia-y-que-les-psicologues-trabajen-para-ti)
 * [Sobre la autoestimulación(stimming) y su función fisiológica](./Art%C3%ADculo%3A-Sobre-la-autoestimulaci%C3%B3n-(stimming)-y-su-funci%C3%B3n-fisiol%C3%B3gica)
+* [Consejos para sobrevivir en el trabajo como persona autista](https://github.com/AsambleaAutistaMadrid/General/wiki/Art%C3%ADculo%3A-Consejos-para-sobrevivir-en-el-trabajo-como-persona-autista)
 ## :gear: Interno
 1. :calendar: [**Calendario asambleas y terapia**](./Interno%3A-Calendario-asambleas-y-terapia)
 1. :one: [**Tu primera asamblea**](./Interno%3A-Tu-primera-asamblea)
@@ -33,9 +34,9 @@
 1. :construction_worker: [Comisiones](./Interno%3A-Comisiones-y-roles)
     * :spider_web: [Wiki](./Interno%3A-wiki)
     * [Estado de tareas de diseño gráfico](./Interno%3A-Estado-de-tareas-de-diseño-gráfico)
-1. Tutoriales
-    * [Tutorial de Markdown (Lenguaje de edición de wiki)](./Interno%3A-Tutorial-de-Markdown-(Lenguaje-de-edición-de-wiki))
-    * [Tutorial de Telegram](./Interno%3A-Tutorial-de-Telegram)
+1. :mortar_board: Tutoriales
+    * [Wiki](./Interno%3A-Tutorial-de-Markdown-(Lenguaje-de-edición-de-wiki))
+    * [Telegram](./Interno%3A-Tutorial-de-Telegram)
 ## :mega: Difusión
 <details>
 <summary> :arrow_right: Comunicados (Desplegable)</summary>
