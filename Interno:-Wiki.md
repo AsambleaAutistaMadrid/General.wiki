@@ -87,6 +87,7 @@ o hacer acuerdos con quienes las mantengan.
 * Añadir razones para rigidez
 * Sabores intensos o suaves. Desarrollar diferentes sentidos.
 * Bionic reading
+* Añadir diferenciación entre sensorialidad por trama y sensorialidad autista.
 
 ## Baremo de discapacidad
 * Aplicación de ley en criterios TDG/TEA (Tabla 1.6.1) 
