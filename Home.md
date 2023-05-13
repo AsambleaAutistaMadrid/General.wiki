@@ -100,27 +100,27 @@ Nuestro [mapa de grupos de Telegram](Interno%3A-mapa-de-grupos-de-Telegram)
 ![Separador de página bonito](https://user-images.githubusercontent.com/108836642/187464496-2134d82d-ea7c-4679-be6e-1dc4f8cd4d33.png)
 
 # Preguntas frecuentes [[Ir arriba]](#tabla-de-contenidos)
-## ¿Puedo participar sin diagnóstico?¿Si soy familiar, profesional, etc?
-### Se puede asistir a la asamblea o participar en nuestros espacios en los siguientes casos:
+## 1. ¿Puedo participar sin diagnóstico?¿Si soy familiar, profesional, etc?
+Se puede asistir a la asamblea o participar en nuestros espacios en los siguientes casos:
 * :heavy_check_mark: Eres autista **en cuestionamiento** o **tienes dudas razonables** de si podrías serlo. 
 * :heavy_check_mark: Eres autista **con autodiagnóstico** es decir, lo tienes bastante claro.
 * :heavy_check_mark: Estás diagnosticade.
-
 :arrow_right: Las dudas se van mas rápido cuando te relacionas con autistas y haces inmersión total en el tema.  
 :arrow_right: :smiley_cat: Pásate nuestros grupos, te animamos a que no te quedes con las dudas y pruebes.
 
+---
 ### :warning::no_entry: No se puede participar ni asistir si :x: **<u>NO eres autista</u>**. 
 
 **Ejemplos**:
 * :-1: Eres profesional de lo social pero no eres autista ni sospechas serlo.
 * :-1: Eres familiar o vínculo cercano de alguien autista pero no eres autista ni sospechas serlo.
 
-## ¿Como navegar por la wiki?
+## 2. ¿Como navegar por la wiki?
 Tenemos una barra  con todos los enlaces de la wiki estructurados por categorías para encontrarlos rápidamente.
 :iphone: Si usas un movil la tendrás en la parte inferior de la página.
 :computer: Si usas un ordenador la barra está a la derecha.
 Aparte puedes darle a "pages" para encontrar todas las páginas y tiene un buscador de texto.
 
-## ¿Por qué usar una wiki?
+## 3. ¿Por qué usar una wiki en vez de una web normal u otra plataforma?
 Hemos pensado que una wiki era una de las formas más accesibles para lectores y editores de distribuir un montón de información para autistas hecha por autistas, puesto que estamos trabajando por crear recursos y documentación. Si quieres conocer nuestra realidad o conseguir maneras de poder sobrellevar la experiencia autista en un mundo neurotípico creemos que merece la pena que te des un tour por los [**artículos**](Índice%3A-Artículos) y los  [**recursos**](Índice%3A-Recursos) de la wiki.
 Conocemos los límites que tiene este formato de web y estamos trabajando en maneras de que sea mas fácil de leer y de escribir contenido.
