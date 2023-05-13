@@ -27,7 +27,7 @@ En cada asamblea se asignan una serie de roles que se van rotando.
 | Cuidado de las personas | Es una responsabilidad común de asegurarnos de como estamos. Se puede preguntar por nuestro estado anímico y asegurarnos que estamos bien en el transcurso de las asambleas. | Observar a la gente y preguntar por si alguien pudiera no estar bien. Hacer encuestas o preguntas de emociones.| :spoon: | No | Horizontal 
 | Gestión de los recursos tecnológicos | Se intenta llevar la tecnología suficiente para hacer reuniones por videollamada y configurarla para que la experiencia sea óptima. Ademas si hubiera alguna necesidad de cualquier aparato la gente intentará colaborar para que estén.| Llevar cacharros y buscar soluciones en caso de que haya problemas técnicos.| :spoon: :spoon: | No | Horizontal |
 | Traer comida, agua, juguetes sensoriales.| Quien quiera puede traer sus cosas para compartir. | - | :spoon: | No | Horizontal |
-| Búsqueda de espacio|  Quien se encarga de asegurar un lugar óptimo para las reuniones. | Verificar que la Ferro está disponible y que podemos tener acceso a ella. En caso contrario, localizar un espacio alternativo para llevar a cabo la reunión. ([Opción para max. 10 👨‍👩‍👧‍👧](https://www.madrid.es/UnidadesDescentralizadas/Bibliotecas/BibliotecasPublicas/InformacionServicios/EdificiosyEspacios/Salas_Polivalentes_Grupos/SalasGrupo/ficheros/Salas%20de%20grupos%20BPM%20Eugenio%20Tr%C3%ADas.pdf)) | :spoon: :spoon: | No | Horizontal |
+| Búsqueda de espacio|  Quien se encarga de asegurar un lugar óptimo para las reuniones. | Verificar que la Ferro está disponible y que podemos tener acceso a ella. En caso contrario, localizar un espacio alternativo para llevar a cabo la reunión. | :spoon: :spoon: | No | Horizontal |
 
 
 # Roles
