@@ -1,3 +1,16 @@
+<!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
+
+* [Bienvenida](#bienvenida)
+* [Directrices de funcionamiento / Normas.](#directrices-de-funcionamiento--normas)
+  * [¿Puedes editar una página?](#puedes-editar-una-página)
+* [Guía de estilo](#guía-de-estilo)
+* [Ideas de páginas pendientes de escribir](#ideas-de-páginas-pendientes-de-escribir)
+* [Estado de las páginas](#estado-de-las-páginas)
+* [Tareas de mantenimiento](#tareas-de-mantenimiento)
+* [Cosas a mejorar en páginas](#cosas-a-mejorar-en-páginas)
+  * [Guia de autodiagnostico](#guia-de-autodiagnostico)
+  * [Baremo de discapacidad](#baremo-de-discapacidad)
+
 # Bienvenida
 Bienvenide a la comisión de wiki. Somos les encargades de gestionar esta web.
 Dado que los documentos organizativos están en esta página, creemos que todes deberían aprender lo básico de markdown para poder editar aquí.
