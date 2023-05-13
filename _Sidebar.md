@@ -18,6 +18,7 @@
 * [Guía para ir a terapia y que les psicologues trabajen para ti](Artículo%3A-Guía-para-ir-a-terapia-y-que-les-psicologues-trabajen-para-ti)
 * [Sobre la autoestimulación(stimming) y su función fisiológica](./Art%C3%ADculo%3A-Sobre-la-autoestimulaci%C3%B3n-(stimming)-y-su-funci%C3%B3n-fisiol%C3%B3gica)
 * [Consejos para sobrevivir en el trabajo como persona autista](https://github.com/AsambleaAutistaMadrid/General/wiki/Art%C3%ADculo%3A-Consejos-para-sobrevivir-en-el-trabajo-como-persona-autista)
+* [El trabajo no dignifica](https://github.com/AsambleaAutistaMadrid/General/wiki/Art%C3%ADculo%3A-El-trabajo-no-dignifica)
 ## :gear: Interno
 1. :calendar: [**Calendario asambleas y terapia**](./Interno%3A-Calendario-asambleas-y-terapia)
 1. :one: [**Tu primera asamblea**](./Interno%3A-Tu-primera-asamblea)
