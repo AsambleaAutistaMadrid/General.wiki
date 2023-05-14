@@ -1,3 +1,129 @@
+# ACTA 14 DE MAYO
+
+1. <u>Quitar retraso grupos</u>
+
+	**Se plantea** que es un privilegio el que los admin no tienen la espera en
+	el grupo y el resto sí, no se considera horizontal. 
+	
+	**Se comenta** que 1 min es mucho y se baraja la opción de bajar el tiempo. 
+	
+	**Se consensúa** quitarlo con vistas de ponerlo de nuevo si hace falta ya que es
+	una  herramienta que puede ser útil como medida de seguridad contra los bots.
+
+2. <u>Criterios de debate en reuniones presenciales/chats</u>
+
+	**Se expone** confusión respecto a qué cuestiones se hablan en asamblea y
+	cuáles en el grupo de debate, ya que en los grupos de Telegram cuando
+	surgen debates a veces se queda sin concluir y puede generar ansiedad.
+	
+	Una persona veterana explica que al principio cuando se creó la asamblea
+	se decidió que las cuestiones rápidas iban en debate y las que pueden
+	generar controversias o son largas van en asamblea.
+
+	**Se comenta** sobre que puede ser no horizontal que muchas personas no
+	puedan seguir el volumen de los mensajes y no participan de las
+	decisiones y a veces las decisiones pueden resultar unilaterales.
+
+	**Se propone**:
+	* Debatir cosas en debate, pero no se puede decidir nada y se llevaría la
+	decisión a la siguiente asamblea. 
+	* Se abre la posibilidad en cosas muy concreta que se cree un subgrupo en
+	debate. 
+	* Poner una encuesta general para tener en cuenta a quién no pueda acudir a
+	las asambleas. 
+	* Se plantea también qué cuestiones se tienen que llevar a la asamblea y
+	cuáles se puede decidir sin consultar. 
+	* Se plantea hacer actualizaciones de las decisiones de las comisiones, pero
+	**no se llega a consenso**. 
+	
+	**Se comenta** que no se ha llegado a hacer operativos los valores y que eso
+	nos ayudaría a saber las líneas rojas sobre qué se puede hacer sin
+	llevar a la asamblea o no, es decir no se ha establecido límites de
+	acciones: dentro de nuestros valores cómo se articulan, ya que los
+	valores son interpretables.
+
+	**Se decide**:
+	* Solo tomar decisiones en las asambleas, es decir, se puede
+	proponer en debate cuestiones cortas o pequeñas, pero se decide en
+	asamblea.
+	* Las cuestiones pequeñas en los grupos de comisiones, se deciden
+	en la propia comisión, pero que siempre se informe en grupo general 
+	y en la asamblea presencial en el caso de que las personas 
+	involucradas estén presentes. 
+	* No se puede tomar	una decisión sin que haya una respuesta.
+	* Vamos a hacer una asamblea extraordinaria para hablar de cuáles son
+	nuestros valores y principios en cuanto a acciones concretas y que para
+	poder llevarlo a cabo vamos a informar previamente y se va a crear un
+	grupo en el que ir preparando el tema. 
+	* Se creará un documento de actuación para comisiones, no sé deja a ninguna
+    persona asignada para convocar la asamblea no para crear el documento.
+
+3. <u>Orgullo autista 18 junio</u>
+  
+	**Se propone** hacer una acción para ese día. 
+	**Lluvia de ideas**:
+	* Manifestación
+	* Puesto informativo
+	* Quedada de celebrar el autismo
+	* Sesión de auto diagnóstico
+	* Hacer un vídeo o rescatar el spot del 2 abril
+	* Hacer unas jornadas
+	* Podcast
+	
+	**Se decide** hacer una comisión para organizar el evento. 
+	* **Objetivo**: Hacer un evento externo para encontrarnos con personas
+	autistas de fuera de la asamblea y seguir forjando comunidad de personas
+	que pueden interactuar con nosotres. 
+	* Sale gente que coordinará.
+	* Se comenta que de las personas presentes hay gente que está activa.
+
+4. <u>Gestión miembros cuidados</u>
+
+	**Se comunica** la salida de un miembro de la comisión temporal. 
+	**Se plantean** dudas sobre cuántos miembros puede haber, si alguien sale y quiere
+	volver a entrar cómo hacer o si quieren entrar personas qué criterios
+	tener. 
+	
+	**Se propone** que dentro de la comisión haya roles o fases desde que
+	entras como pasos a seguir y se reflexiona sobre como funciona en otras
+	asambleas cuidados. 
+	decide una asamblea y sesión abierta para ir creando el
+	documento en conjunto. Se explica que las decisiones
+	de cuidados se deciden en las asambleas y no unilateralmente en
+	cuidados. 
+	
+	**Se debate** sobre si hay sensación de que cuidados es como la
+	policía, se explicitará en el protocolo que está en construcción la
+	definición de la comisión y sus funciones. 
+	
+	**Se decide** amadrinar a las personas nuevas para acompañar a la persona nueva, entra todo el mundo
+	como en periodo de prueba y si no funciona se hablaría con la persona de
+	forma asertiva. 
+	* Solo puede entrar 2 personas a la vez para poderlo
+	gestionar. 
+	* No pueden entrar más del 50% de la asamblea a la vez, queda
+	pendiente decidir el número exacto máximo de miembros que podrán estar.
+	* Priorizar que sean las personas nuevas las que hagan las sesiones de
+	cuidados.
+
+5. <u>Orgullo loco 3 de junio</u>
+
+	**Se explica** que es un colectivo en contra de la psiquiatría, nos ha
+	propuesto que colaboremos en una manifestación para el 3 junio para dar un 
+	discurso psiquiatrización en el colectivo autista. 
+	
+	**Se debate** sobre si somos compatibles, pero no se sabe si realmente lo somos
+	por lo que haría falta conversar con el colectivo o hacer una reunión
+	para decidir si nos apetece participar o no. 
+	Se comparten impresiones sobre qué es el colectivo. 
+	
+	**Se decide** reunirnos con elles y sale una persona que lo hará.
+
+6. Pendiente
+   * **Gestión de Telegram**: admins, roles, estructura, subcarpetas, etc.
+   * Comisión de ética en la investigación
+
+
 # Acta 30 Abril 2023
 > Lo primero de todo, ¿Cómo están los máquinas? 
 
