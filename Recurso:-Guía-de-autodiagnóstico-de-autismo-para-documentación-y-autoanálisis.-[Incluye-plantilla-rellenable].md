@@ -63,15 +63,40 @@ Lo más importante, el diagnóstico oficial pasando por el sistema médico NO ES
 Las vías para poder afirmarse autista sin dudas y eliminar el síndrome del
 impostor son complicadas de navegar. Hay varias vías:
 
-1.  :red_circle: La <u>primera vía</u>, la manera "oficial" consiste en que pruebes con el :pill: sistema
-    médico, que es el único que puede darte diagnóstico "oficial". En esta vía,
-    la gente normalmente es que van pasando por diferentes profesionales hasta
-    que consiguen encontrar uno que escuche y si tienen suerte une de elles
-    puede que esté realmente mejor informado. Es bastante improbable, puesto que el
-    autismo se suele enseñar mal, documentar mal e investigar mal. 
-    Sería conveniente leer nuestro :-1::scientist:[análisis de las violencias
-    recibidas](#Violencia-recibida-en-procesos-de-diagnóstico-oficial) en
-    procesos de diagnóstico "oficial".
+1.  :red_circle: <u>Diagnóstico "oficial"</u>: Consiste en diagnósticarse a
+    través :pill: del sistema médico y profesionales asociados oficiales.
+	1. Antes siquiera de conseguir que acepten tu petición de diagnósticarte, es
+       probable que tengas que ir buscando durante mucho tiempo para conseguir
+       encontrar a alguien que te escuche de verdad sin juzgarte.
+    1. Mientras tanto, es probable que no te escuchen e intenten diagnósticarte con pseudodiagnósticos como:
+        * PAS (Persona altamente sensible).
+        * AACC (Altas capacidades).
+      
+        o que te intenten asignar otros diagnósticos como:
+       
+	    * TEL (Transtorno Especifico del Lenguaje)
+		* TGD (Transtorno Generalizado del desarrollo)
+		* Sindrome de Asperger
+        * TLP (Trastorno Limite de Personalidad).
+        * TDAH (Trastorno de Deficit de Atención e Hiperactividad).
+        * Trastorno esquizotípico, antisocial, de ansiedad, esquizofrenia, etc.
+        * TEPT(C): Trastorno de Estrés Post-traumático (Complejo).
+		* Cualquier otro diagnostico aleatorio que a tu profesional le parezca
+		según el momento.
+
+    1. Pueden llegar a aplicar terapias que no tienen efecto e inútiles sin realmente escuchar tus necesidades.
+	1. Les profesionales no suelen estar bien informados y se suelen negar a aceptar
+       cambios o avances en los campos científicos incluso en las fuentes de
+       referencia que usan para diagnósticar por ir en contra de sus prejuicios
+       capacitistas, falta de humanidad, capacitismo, etc.
+	1. Las fuentes de referencia oficiales donde se difunde y enseña sobre autismo (planes de
+      estudios, documentación, investigación, etc) suelen ser erróneas,
+      capacitistas y parciales (Solo describen a una parte del espectro concreta).
+	
+    1. Si consigues que te hagan el proceso diagnóstico, es probable que sufras
+    mucha violencia. Mas abajo tenemos nuestro :-1::scientist:[análisis de las violencias
+    recibidas](#Violencia-recibida-en-procesos-de-diagnóstico-oficial) respecto
+    a los procesos de diagnóstico "oficial".
        
 1.  :yellow_circle::nerd_face: <u>Autodiagnósticarte con autistas de referencia</u>: 
     Apoyarte en gente autista o que sepa del tema para que te acompañen en el
@@ -91,7 +116,7 @@ impostor son complicadas de navegar. Hay varias vías:
     * Sueles encontrar mas información asociada a Asperger que a autismo.
     * Rasgos mal explicados
         * Ecolálias
-        * Enfermedades, transtornos y condiciones asociadas al autismo
+        * Enfermedades, trastornos y condiciones asociadas al autismo
         * La autoestimulación ("stimming") y sus diferentes formas
     
 1.  :green_circle: <ins>La vía que te presentamos en esta guía</ins>: Nuestra idea es ofrecerte
