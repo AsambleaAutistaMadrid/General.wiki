@@ -6,17 +6,19 @@ Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
 
 <!-- MarkdownTOC -->
 1. [Presentación](#presentación-ir-arriba)
-    1. :memo: [Vías de (auto)diagnosticarse](#vías-de-autodiagnosticarse-ir-arriba)
-    1. :x: :-1: [Crítica a los procesos de diagnóstico oficiales](#crítica-a-los-procesos-de-diagnóstico-oficiales-ir-arriba)
-        1. :-1: [Problemas de las pruebas diagnósticas](#problemas-de-las-pruebas-diagn%C3%B3sticas)
-        1. :-1: [Problemas del resto del proceso](#problemas-del-resto-del-proceso)
-        1. :+1: [Ventajas del autodiagnóstico documentado](#ventajas-del-autodiagn%C3%B3stico-documentado)
+1. [Glosario](#glosario-ir-arriba)
+1. :memo: [Vías de (auto)diagnosticarse](#vías-de-autodiagnosticarse-ir-arriba)
+1. :x: :-1: [Crítica a los procesos de diagnóstico
+   oficiales](#crítica-a-los-procesos-de-diagnóstico-oficiales-ir-arriba)
+	1. :cry: [Violencia recibida en procesos de diagnóstico oficial](#violencia-recibida-en-procesos-de-diagnóstico-oficial)
+    1. :-1: [Problemas de las pruebas diagnósticas](#problemas-de-las-pruebas-diagn%C3%B3sticas)
+    1. :-1: [Problemas del proceso de diagnóstico](#problemas-del-proceso-de-diagnóstico)
+    1. :+1: [Ventajas del autodiagnóstico documentado](#ventajas-del-autodiagn%C3%B3stico-documentado)
 1. [Planteamiento y objetivo de la guía](#planteamiento-y-objetivo-de-la-guía-ir-arriba)
     1. :page_facing_up: [¿Como rellenar la plantilla de autodiagnóstico?](#como-rellenar-la-plantilla-de-autodiagnóstico)
     1. :thinking: [¿Como evaluar nuestros rasgos?](#como-evaluar-nuestros-rasgos)
     1. 🫵 [¿Quien debe rellenar la plantilla de autodiagnóstico?](#quien-debe-rellenar-la-plantilla-de-autodiagnóstico)
     1. :+1: [Ventajas de rellenar la plantilla de autodiagnóstico](#ventajas-de-rellenar-la-plantilla-de-autodiagnóstico)
-1. [Glosario](#glosario-ir-arriba)
 1. [Apartados](#apartados-ir-arriba)
     1. :busts_in_silhouette:  [Interacción/comunicación social atípica](#interaccióncomunicación-social-atípica-ir-arriba)
         1. :people_hugging:  [Reciprocidad socio-emocional / empatía y alexitimia](#reciprocidad-socio-emocional--empatía-y-alexitimia-ir-arriba)
@@ -57,6 +59,25 @@ Actualmente autodiagnosticarse es un infierno para mucha gente porque no existen
 
 Somos un colectivo con un 80-96% de paro y que no puede permitirse perder más autonomía por el alto grado de intromisión, capacitismo y maltrato que existe por parte del sistema capitalista y sus instituciones (familias, editoriales, profesionales de la mente, gobiernos, alistas influencers, etc.) a toda la gente neurodivergente y/o discapacitada. Esta guía es una respuesta a eso.
 
+# Glosario [[Ir arriba]][1]
+## Palabras relevantes
+* **"Stimming"**: Autoestimulación, cosas que hacen les autistas para autorregularse
+* **NT** o **Neurotípique**: Tu cerebro es normativo. Gente que no es neurodivergente.
+* **ND** o **Neurodivergente**: Tu cerebro es diferente a lo normativo. Puede
+  ser por desarrollo durante la vida o en el proceso de gestación.
+* **Alista**: No autista. Incluye personas neurodivergentes que no son autistas
+  y a personas neurotípicas.
+* **Misautismia**: Discriminación contra las personas autistas.
+
+## Sobre el lenguaje médico
+Se suelen hablar de las palabras para refererirse a la gente autista y a sus
+rasgos en términos médicos. Esto es malo por varias razones pero la principal es
+la patologización del autismo. Desde aquí os queremos proponer otras palabras
+para hablar de los mísmos términos o sucesos que no son capacitistas:
+* :x: Estereotípia | :heavy_check_mark Coocurrencia, paralelismo
+* :x: Síntoma      | :heavy_check_mark: Rasgo
+
+# Sobre los diagnósticos
 ## Vías de (auto)diagnosticarse [[Ir arriba]][1]
 Lo más importante, el diagnóstico oficial pasando por el sistema médico NO ES NECESARIO para poder considerarte autista.
 
@@ -125,7 +146,7 @@ impostor son complicadas de navegar. Hay varias vías:
 
 ---
 
-### Violencia recibida en procesos de diagnóstico oficial
+## Violencia recibida en procesos de diagnóstico oficial
 Generalmente la violencia de este sistema y de sus seguidores tiene como características:
 
 * :interrobang: <u>Cuestionamiento</u>:
@@ -208,6 +229,47 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
 
 -   <u>**El autodiagnóstico es válido para considerarse autista sin necesidad de profesionales.**</u>
 
+### Problemas del proceso de diagnóstico
+- :x: :shushing_face: <u>**Ambiente poco adecuado**</u>
+  > Se enmascara durante el propio proceso.
+
+  Para detectar rasgos autistas, muchas veces se necesita un nivel de estrés
+  alto o una situación complicada para desenmascarar a una mente autista. Esto no tiene por qué
+  pasar durante diagnóstico. **Por ejemplo**, después de mi primer diagnóstico
+  descubrí que sufría de misofonía (sensibilidad selectiva al sonido) y que me
+  llevaba a tener crisis muy intensas y rápidas. Me di
+  cuenta de que no habría podido detectarlo sin un entorno "hostil" o un
+  estímulo muy desagradable que lo desencadene. Cosa que en los diagnósticos es
+  difícil que suceda. 
+
+- :x: :face_in_clouds: <u>**Ignoran el enmascaramiento en adultes**</u>
+  > Te va a salir mal si no consigues desenmascararte.
+  
+  El diagnóstico en personas adultas es mas difícil que en personas que no han
+  tenido que enmascarar tanto, especialmente si le profesional encargada no es
+  neurodivergente. Si eres adulte, hay que realizar una gran investigación para ver
+  la persona debajo de la máscara. Sin embargo, los  procesos diagnósticos
+  generalmente obvian esto. Además intentan replicar un diagnóstico infantil con
+  “ayudas” priorizando la opinión de tus adres por encima de tu
+  vivencia. Generalmente, no nos ayuda depender de personas neurotípicas por su
+  exceso de confianza, capacitismo y su ignorancia respecto al paradigma del
+  autismo actual.
+  
+- :x: :family: <u>**Familiares enturbian el proceso**</u>
+  > Mi familia dice que soy normal.
+  
+  Para atajar y comprobar que la persona no miente, se entrevista a familiares,
+  se hacen  pruebas diagnósticas adaptadas a la percepción de la persona, etc. 
+  Entrevistar a familiares puede ser útil pero también puede añadir
+  **parcialidad,   subjetividad, infantilización** hacia la
+  persona diagnosticada y llevar a conclusiones erróneas que enturbian el
+  proceso de diagnóstico y **perjudican a la persona** que se está
+  diagnosticando. Un caso típico es el de les adres que no saben que son
+  neurodivergentes y asumen que sus hijes son normales o simplemente que
+  rellenan los huecos de su mala memoria con su percepción subjetiva actual o
+  pasada de sus hijes. 
+
+
 ### Problemas de las pruebas diagnósticas
  Las pruebas que se utilizan para diagnosticar no te clasifiquen como
  autista. Les alistas que hacen diagnósticos y las pruebas diagnósticas (como el
@@ -239,47 +301,7 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
     * Las pruebas no son suficientemente sensibles a todo el espectro autista.
     * No se utilizan los métodos correctos que evitar los falsos positivos y negativos.
 
-### Problemas del resto del proceso
-- :x: :shushing_face: <u>**Ambiente poco adecuado**</u>
-  > Se enmascara durante el propio proceso.
 
-  Para detectar rasgos autistas, muchas veces se necesita un nivel de estrés
-  alto o una situación complicada para desenmascarar a una mente autista. Esto no tiene por qué
-  pasar durante diagnóstico. **Por ejemplo**, después de mi primer diagnóstico
-  descubrí que sufría de misofonía (sensibilidad selectiva al sonido) y que me
-  llevaba a tener crisis muy intensas y rápidas. Me di
-  cuenta de que no habría podido detectarlo sin un entorno "hostil" o un
-  estímulo muy desagradable que lo desencadene. Cosa que en los diagnósticos es
-  difícil que suceda. 
-
-- :x: :face_in_clouds: <u>**Ignoran el enmascaramiento en adultes**</u>
-  > Te va a salir mal si no consigues desenmascararte.
-  
-  El diagnóstico en personas adultas
-  es mas difícil que en personas que no han
-  tenido que enmascarar tanto, especialmente si le profesional encargada no es
-  neurodivergente. Si eres adulte, hay que realizar una gran investigación para ver
-  la persona debajo de la máscara. Sin embargo, los  procesos diagnósticos
-  generalmente obvian esto. Además intentan replicar un diagnóstico infantil con
-  “ayudas” priorizando la opinión de tus adres por encima de tu
-  vivencia. Generalmente, no nos ayuda depender de personas neurotípicas por su
-  exceso de confianza, capacitismo y su ignorancia respecto al paradigma del
-  autismo actual.
-  
-- :x: :family: <u>**Familiares enturbian el proceso**</u>
-  > Mi familia dice que soy normal.
-  
-  Para atajar y comprobar que la persona no
-  miente, se entrevista a familiares, se hacen  pruebas diagnósticas adaptadas a
-  la percepción de la persona, etc. Entrevistar a familiares puede ser útil pero
-  también puede añadir **parcialidad, subjetividad, infantilización** hacia la
-  persona diagnosticada y llevar a conclusiones erróneas que enturbian el
-  proceso de diagnóstico y **perjudican a la persona** que se está
-  diagnosticando. Un caso típico es el de les adres que no saben que son
-  neurodivergentes y asumen que sus hijes son normales o simplemente que
-  rellenan los huecos de su mala memoria con su percepción subjetiva actual o
-  pasada de sus hijes. 
- 
 
 ### Ventajas del autodiagnóstico documentado
 
@@ -417,12 +439,6 @@ pensar o de recordar eventos pasados o borrados/ocultos.
 ser  incluso **mejor que la de una entrevista clínica** bien larga y
 profunda. Nosotres  podemos documentar de forma mucho mas
 concreta, extensa, profunda y sobretodo **fiel a nuestra realidad**.
-
-# Glosario [[Ir arriba]][1]
-* **"Stimming"**: Autoestimulación, cosas que hacen les autistas para autorregularse
-* **NT** o **Neurotípique*: Tu cerebro es normativo. Gente que no es neurodivergente.
-* **ND** o **Neurodivergente**: Tu cerebro es diferente a lo normativo. Puede ser por desarrollo o venir de nacimiento.
-* **Alista**: No autista. Incluye personas neurodivergentes que no son autistas y a personas neurotípicas.
 
 ![imagen](https://user-images.githubusercontent.com/8699204/213766131-cd024ca1-291e-4df5-bf5b-e211c9a9fbdd.png)
 
