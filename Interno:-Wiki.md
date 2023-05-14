@@ -89,8 +89,6 @@ o hacer acuerdos con quienes las mantengan.
 
 # Cosas a mejorar en páginas
 ## Guia de autodiagnostico
-* Añadir gente infradiagnosticada y otras condiciones con las que se infradiagnostica
-* Añadir baremos para medir hiperfijaciones. (Espacio de cosas que no son hiperfijaciones, disrupcion social, dificultad social, vinculo con lo que te gusta, duelo, etc)
 * Comunicación verbal (a ver que hay)
 * Dificultad con amistades y relaciones. Hablar sobre los patrones alistas.  [QUE TAL](https://susananeridasuarezblog.wordpress.com/2019/10/04/que-tal/)
 * cara autista, expresión facial autista, etc
@@ -98,8 +96,6 @@ o hacer acuerdos con quienes las mantengan.
 * Considerar glosario a pie de página para definiciones largas (?)
 * Aclaración sobre lenguaje médico
 * Añadir razones para rigidez
-* Sabores intensos o suaves. Desarrollar diferentes sentidos.
-* Bionic reading
 * Añadir diferenciación entre sensorialidad por trama y sensorialidad autista.
 
 ## Baremo de discapacidad
