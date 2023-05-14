@@ -98,7 +98,7 @@ impostor son complicadas de navegar. Hay varias vías:
         * PAS (Persona altamente sensible).
         * AACC (Altas capacidades).
 
-    o que te intenten asignar otros diagnósticos como:
+        o que te intenten asignar otros diagnósticos como:
        
         * TEL (Transtorno Especifico del Lenguaje)
         * TGD (Transtorno Generalizado del desarrollo)
