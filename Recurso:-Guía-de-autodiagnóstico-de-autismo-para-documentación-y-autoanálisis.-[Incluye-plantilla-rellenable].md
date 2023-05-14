@@ -7,13 +7,16 @@ Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
 <!-- MarkdownTOC -->
 1. [Presentación](#presentación-ir-arriba)
 1. [Glosario](#glosario-ir-arriba)
-1. :memo: [Vías de (auto)diagnosticarse](#vías-de-autodiagnosticarse-ir-arriba)
-1. :x: :-1: [Crítica a los procesos de diagnóstico
+    1. [Palabras relevantes](#palabras-relevantes)
+    1. [Sobre el lenguaje médico](#sobre-el-lenguaje-médico-ir-arriba)
+1. [Sobre los diagnósticos](#sobre-los-diagnósticos-ir-arriba)
+    1. :memo: [Vías de (auto)diagnosticarse](#vías-de-autodiagnosticarse-ir-arriba)
+    1. :x: :-1: [Crítica a los procesos de diagnóstico
    oficiales](#crítica-a-los-procesos-de-diagnóstico-oficiales-ir-arriba)
-	1. :cry: [Violencia recibida en procesos de diagnóstico oficial](#violencia-recibida-en-procesos-de-diagnóstico-oficial)
-    1. :-1: [Problemas de las pruebas diagnósticas](#problemas-de-las-pruebas-diagn%C3%B3sticas)
-    1. :-1: [Problemas del proceso de diagnóstico](#problemas-del-proceso-de-diagnóstico)
-    1. :+1: [Ventajas del autodiagnóstico documentado](#ventajas-del-autodiagn%C3%B3stico-documentado)
+        1. :cry: [Violencia recibida en procesos de diagnóstico oficial](#violencia-recibida-en-procesos-de-diagnóstico-oficial-ir-arriba)
+        1. :-1: [Problemas de las pruebas diagnósticas](#problemas-de-las-pruebas-diagn%C3%B3sticas-ir-arriba)
+        1. :-1: [Problemas del proceso de diagnóstico](#problemas-del-proceso-de-diagnóstico-ir-arriba)
+        1. :+1: [Ventajas del autodiagnóstico documentado](#ventajas-del-autodiagn%C3%B3stico-documentado-ir-arriba)
 1. [Planteamiento y objetivo de la guía](#planteamiento-y-objetivo-de-la-guía-ir-arriba)
     1. :page_facing_up: [¿Como rellenar la plantilla de autodiagnóstico?](#como-rellenar-la-plantilla-de-autodiagnóstico)
     1. :thinking: [¿Como evaluar nuestros rasgos?](#como-evaluar-nuestros-rasgos)
@@ -60,7 +63,7 @@ Actualmente autodiagnosticarse es un infierno para mucha gente porque no existen
 Somos un colectivo con un 80-96% de paro y que no puede permitirse perder más autonomía por el alto grado de intromisión, capacitismo y maltrato que existe por parte del sistema capitalista y sus instituciones (familias, editoriales, profesionales de la mente, gobiernos, alistas influencers, etc.) a toda la gente neurodivergente y/o discapacitada. Esta guía es una respuesta a eso.
 
 # Glosario [[Ir arriba]][1]
-## Palabras relevantes
+## Palabras relevantes [[Ir arriba]][1]
 * **"Stimming"**: Autoestimulación, cosas que hacen les autistas para autorregularse
 * **NT** o **Neurotípique**: Tu cerebro es normativo. Gente que no es neurodivergente.
 * **ND** o **Neurodivergente**: Tu cerebro es diferente a lo normativo. Puede
@@ -69,7 +72,7 @@ Somos un colectivo con un 80-96% de paro y que no puede permitirse perder más a
   y a personas neurotípicas.
 * **Misautismia**: Discriminación contra las personas autistas.
 
-## Sobre el lenguaje médico
+## Sobre el lenguaje médico [[Ir arriba]][1]
 Se suelen hablar de las palabras para refererirse a la gente autista y a sus
 rasgos en términos médicos. Esto es malo por varias razones pero la principal es
 la patologización del autismo. Desde aquí os queremos proponer otras palabras
@@ -77,7 +80,7 @@ para hablar de los mísmos términos o sucesos que no son capacitistas:
 * :x: Estereotípia | :heavy_check_mark Coocurrencia, paralelismo
 * :x: Síntoma      | :heavy_check_mark: Rasgo
 
-# Sobre los diagnósticos
+# Sobre los diagnósticos [[Ir arriba]][1]
 ## Vías de (auto)diagnosticarse [[Ir arriba]][1]
 Lo más importante, el diagnóstico oficial pasando por el sistema médico NO ES NECESARIO para poder considerarte autista.
 
@@ -146,7 +149,7 @@ impostor son complicadas de navegar. Hay varias vías:
 
 ---
 
-## Violencia recibida en procesos de diagnóstico oficial
+## Violencia recibida en procesos de diagnóstico oficial [[Ir arriba]][1]
 Generalmente la violencia de este sistema y de sus seguidores tiene como características:
 
 * :interrobang: <u>Cuestionamiento</u>:
@@ -226,10 +229,9 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
 :warning: <u>Aclaración</u>
 -   <u>**No necesitas que une profesional te diagnostique para poder
     considerarte autista.**</u>
-
 -   <u>**El autodiagnóstico es válido para considerarse autista sin necesidad de profesionales.**</u>
 
-### Problemas del proceso de diagnóstico
+### Problemas del proceso de diagnóstico [[Ir arriba]][1]
 - :x: :shushing_face: <u>**Ambiente poco adecuado**</u>
   > Se enmascara durante el propio proceso.
 
@@ -270,7 +272,7 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
   pasada de sus hijes. 
 
 
-### Problemas de las pruebas diagnósticas
+### Problemas de las pruebas diagnósticas [[Ir arriba]][1]
  Las pruebas que se utilizan para diagnosticar no te clasifiquen como
  autista. Les alistas que hacen diagnósticos y las pruebas diagnósticas (como el
  ADOS-2), no son para nada tus aliades ni la mejor manera de medir si eres
@@ -301,9 +303,7 @@ sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo sufici
     * Las pruebas no son suficientemente sensibles a todo el espectro autista.
     * No se utilizan los métodos correctos que evitar los falsos positivos y negativos.
 
-
-
-### Ventajas del autodiagnóstico documentado
+### Ventajas del autodiagnóstico documentado [[Ir arriba]][1]
 
 - :heavy_check_mark: :scientist: <u>**Científico**</u>
 
