@@ -89,65 +89,64 @@ Lo más importante, el diagnóstico oficial pasando por el sistema médico NO ES
 Las vías para poder afirmarse autista sin dudas y eliminar el síndrome del
 impostor son complicadas de navegar. Hay varias vías:
 
-1. :red_circle: <u>Diagnóstico "oficial"</u>: Consiste en diagnósticarse a
-    través :pill: del sistema médico y profesionales asociados oficiales.
-    1. Antes siquiera de conseguir que acepten tu petición de diagnósticarte, es
-       probable que tengas que ir buscando durante mucho tiempo para conseguir
-       encontrar a alguien que te escuche de verdad sin juzgarte.
-    1. Mientras tanto, es probable que no te escuchen e intenten diagnósticarte con pseudodiagnósticos como:
-        * PAS (Persona altamente sensible).
-        * AACC (Altas capacidades).
+### 1. :red_circle: Diagnóstico "oficial"
+Consiste en diagnósticarse a través :pill: del sistema médico y profesionales asociados oficiales.
+1. Antes siquiera de conseguir que acepten tu petición de diagnósticarte, es
+probable que tengas que ir buscando durante mucho tiempo para conseguir
+encontrar a alguien que te escuche de verdad sin juzgarte.
+1. Mientras tanto, es probable que no te escuchen e intenten diagnósticarte con pseudodiagnósticos como:
+    * PAS (Persona altamente sensible).
+    * AACC (Altas capacidades).
 
-        o que te intenten asignar otros diagnósticos como:
-       
-        * TEL (Transtorno Especifico del Lenguaje)
-        * TGD (Transtorno Generalizado del desarrollo)
-        * Sindrome de Asperger
-        * TLP (Trastorno Limite de Personalidad).
-        * TDAH (Trastorno de Deficit de Atención e Hiperactividad).
-        * Trastorno esquizotípico, antisocial, de ansiedad, esquizofrenia, etc.
-        * TEPT(C): Trastorno de Estrés Post-traumático (Complejo).
-        * Cualquier otro diagnostico aleatorio que a tu profesional le parezca
-        según el momento.
+    o que te intenten asignar otros diagnósticos como:
+    * TEL (Transtorno Especifico del Lenguaje)
+    * TGD (Transtorno Generalizado del desarrollo)
+    * Sindrome de Asperger (Antígua denominación del autismo)
+    * TLP (Trastorno Limite de Personalidad).
+    * TDAH (Trastorno de Deficit de Atención e Hiperactividad).
+    * Trastorno esquizotípico, antisocial, de ansiedad, esquizofrenia, etc.
+    * TEPT(C): Trastorno de Estrés Post-traumático (Complejo).
+    * Cualquier otro diagnostico aleatorio que a tu profesional le parezca
+    según el momento.
 
-    1. Pueden llegar a aplicar terapias que no tienen efecto e inútiles sin realmente escuchar tus necesidades.
-	1. Les profesionales no suelen estar bien informados y se suelen negar a aceptar
-       cambios o avances en los campos científicos incluso en las fuentes de
-       referencia que usan para diagnósticar por ir en contra de sus prejuicios
-       capacitistas, falta de humanidad, capacitismo, etc.
-	1. Las fuentes de referencia oficiales donde se difunde y enseña sobre autismo (planes de
-      estudios, documentación, investigación, etc) suelen ser erróneas,
-      capacitistas y parciales (Solo describen a una parte del espectro concreta).
+1. Pueden llegar a aplicar terapias que no tienen efecto e inútiles sin realmente escuchar tus necesidades.
+    1. Les profesionales no suelen estar bien informados y se suelen negar a aceptar
+    cambios o avances en los campos científicos incluso en las fuentes de
+    referencia que usan para diagnósticar por ir en contra de sus prejuicios
+    capacitistas, falta de humanidad, capacitismo, etc.
+    1. Las fuentes de referencia oficiales donde se difunde y enseña sobre autismo (planes de
+    estudios, documentación, investigación, etc) suelen ser erróneas,
+    capacitistas y parciales (Solo describen a una parte del espectro concreta).
 	
-    1. Si consigues que te hagan el proceso diagnóstico, es probable que sufras
-    mucha violencia. Mas abajo tenemos :-1::scientist: nuestro [análisis de las violencias
-    recibidas](#Violencia-recibida-en-procesos-de-diagnóstico-oficial) respecto
-    a los procesos de diagnóstico "oficial".
-       
-1.  :yellow_circle::nerd_face: <u>Autodiagnósticarte con autistas de referencia</u>: 
-    Apoyarte en gente autista o que sepa del tema para que te acompañen en el
-    proceso. Es una buena vía para empezar a funcionar y encontrar hilos de los que tirar,
-    pero tiene los siguientes problemas:
-    * Requiere de mucha suerte 
-    * Es necesaria **mucha formación** y no es habitual encontrar espacios que te ofrezcan acceso a información de forma simplificada, fiable, en bloque y desde una perspectiva anticapacitista. 
-    * Es díficil encontrar información como:
-        * Formas de investigar y evaluar sobre tus rasgos autistas.
-        * Lugares donde recibir ayuda profesional y diagnosticarte oficialmente (si
-    lo deseas).
-        * Requisitos para prepararte para un reconocimiento de la discapacidad, etc.
-    * Hay muchísima información errónea, poco accesible (en inglés).
-    * La información mas accesible tiene criterios desactualizados y generalmente capacititisas y patologizantes. 
- 
-    :information_source: **Ejemplos**:
-    * Sueles encontrar mas información asociada a Asperger que a autismo.
-    * Rasgos mal explicados
-        * Ecolálias
-        * Enfermedades, trastornos y condiciones asociadas al autismo
-        * La autoestimulación ("stimming") y sus diferentes formas
-    
-1.  :green_circle: <ins>La vía que te presentamos en esta guía</ins>: Nuestra idea es ofrecerte
-    una manera autónoma de buscar respuestas que no requiera de tantísima burocracia,
-    energía y que sea más fiable y por supuesto <ins>**gratis**</ins>.
+1. Si consigues que te hagan el proceso diagnóstico, es probable que sufras
+mucha violencia. Mas abajo tenemos :-1::scientist: nuestro [análisis de las violencias
+recibidas](#Violencia-recibida-en-procesos-de-diagnóstico-oficial) respecto
+a los procesos de diagnóstico "oficial".
+
+### 2. :yellow_circle::nerd_face: Autodiagnósticarte con autistas de referencia
+Apoyarte en gente autista o que sepa del tema para que te acompañen en el
+proceso. Es una buena vía para empezar a funcionar y encontrar hilos de los que tirar,
+pero tiene los siguientes problemas:
+* Requiere de mucha suerte 
+* Es necesaria **mucha formación** y no es habitual encontrar espacios que te ofrezcan acceso a información de forma simplificada, fiable, en bloque y desde una perspectiva anticapacitista. 
+* Es díficil encontrar información como:
+    * Formas de investigar y evaluar sobre tus rasgos autistas.
+    * Lugares donde recibir ayuda profesional y diagnosticarte oficialmente (si
+lo deseas).
+    * Requisitos para prepararte para un reconocimiento de la discapacidad, etc.
+* Hay muchísima información errónea, poco accesible (en inglés).
+* La información mas accesible tiene criterios desactualizados y generalmente capacititisas y patologizantes. 
+
+:information_source: **Ejemplos**:
+* Sueles encontrar mas información asociada a Asperger que a autismo.
+* Rasgos mal explicados
+    * Ecolálias
+    * Enfermedades, trastornos y condiciones asociadas al autismo
+    * La autoestimulación ("stimming") y sus diferentes formas
+
+### 3. :green_circle: Autodiagnósticarte documentando
+Nuestra idea es ofrecerte una manera autónoma de buscar respuestas que no requiera de tantísima burocracia,
+energía, más fiable y por supuesto <ins>**gratis**</ins>.
 
 ---
 
@@ -866,7 +865,8 @@ Otras cosas relevantes a tener en cuenta:
   estímulos o experiencias sensoriales**. Es natural que para conseguir placer: 
     1. Con una hiposensibilidad se suba la intensidad del estímulo
     2. Con una hipersensibilidad se baje la intensidad de este
-  :info: **Ejemplo**: En la comunidad se comenta mucho sobre autistas que
+
+  :information_source:  **Ejemplo**: En la comunidad se comenta mucho sobre autistas que
   prefieren la comida sin sal ni apenas especias, lo menos sabrosa posible y
   otres que la prefieren lo mas intensa, picante y sabrosa posible.
   
