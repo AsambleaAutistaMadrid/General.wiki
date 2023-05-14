@@ -1,7 +1,7 @@
 # Plantilla de acta (markdown)
 ```
 # Acta Fecha
-1. <ins>**Primer punto en negrita y subrayado**</ins>
+1. <u>**Primer punto en negrita y subrayado**</u>
 
     Resumen explicativo del punto
 
