@@ -77,8 +77,10 @@ Se suelen hablar de las palabras para refererirse a la gente autista y a sus
 rasgos en términos médicos. Esto es malo por varias razones pero la principal es
 la patologización del autismo. Desde aquí os queremos proponer otras palabras
 para hablar de los mísmos términos o sucesos que no son capacitistas:
-* :x: Estereotípia | :heavy_check_mark Coocurrencia, paralelismo
-* :x: Síntoma      | :heavy_check_mark: Rasgo
+| :x:Palabra médica |  :heavy_check_mark: Alternativa |
+| ---------- | --------- |
+| Estereotípia | Coocurrencia, paralelismo |
+| Síntoma | Rasgo |
 
 # Sobre los diagnósticos [[Ir arriba]][1]
 ## Vías de (auto)diagnosticarse [[Ir arriba]][1]
