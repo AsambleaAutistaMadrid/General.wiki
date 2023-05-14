@@ -63,26 +63,26 @@ Lo más importante, el diagnóstico oficial pasando por el sistema médico NO ES
 Las vías para poder afirmarse autista sin dudas y eliminar el síndrome del
 impostor son complicadas de navegar. Hay varias vías:
 
-1.  :red_circle: <u>Diagnóstico "oficial"</u>: Consiste en diagnósticarse a
+1. :red_circle: <u>Diagnóstico "oficial"</u>: Consiste en diagnósticarse a
     través :pill: del sistema médico y profesionales asociados oficiales.
-	1. Antes siquiera de conseguir que acepten tu petición de diagnósticarte, es
+    1. Antes siquiera de conseguir que acepten tu petición de diagnósticarte, es
        probable que tengas que ir buscando durante mucho tiempo para conseguir
        encontrar a alguien que te escuche de verdad sin juzgarte.
     1. Mientras tanto, es probable que no te escuchen e intenten diagnósticarte con pseudodiagnósticos como:
         * PAS (Persona altamente sensible).
         * AACC (Altas capacidades).
-      
-        o que te intenten asignar otros diagnósticos como:
+
+    o que te intenten asignar otros diagnósticos como:
        
-	    * TEL (Transtorno Especifico del Lenguaje)
-		* TGD (Transtorno Generalizado del desarrollo)
-		* Sindrome de Asperger
+        * TEL (Transtorno Especifico del Lenguaje)
+        * TGD (Transtorno Generalizado del desarrollo)
+        * Sindrome de Asperger
         * TLP (Trastorno Limite de Personalidad).
         * TDAH (Trastorno de Deficit de Atención e Hiperactividad).
         * Trastorno esquizotípico, antisocial, de ansiedad, esquizofrenia, etc.
         * TEPT(C): Trastorno de Estrés Post-traumático (Complejo).
-		* Cualquier otro diagnostico aleatorio que a tu profesional le parezca
-		según el momento.
+        * Cualquier otro diagnostico aleatorio que a tu profesional le parezca
+        según el momento.
 
     1. Pueden llegar a aplicar terapias que no tienen efecto e inútiles sin realmente escuchar tus necesidades.
 	1. Les profesionales no suelen estar bien informados y se suelen negar a aceptar
@@ -94,7 +94,7 @@ impostor son complicadas de navegar. Hay varias vías:
       capacitistas y parciales (Solo describen a una parte del espectro concreta).
 	
     1. Si consigues que te hagan el proceso diagnóstico, es probable que sufras
-    mucha violencia. Mas abajo tenemos nuestro :-1::scientist:[análisis de las violencias
+    mucha violencia. Mas abajo tenemos :-1::scientist: nuestro [análisis de las violencias
     recibidas](#Violencia-recibida-en-procesos-de-diagnóstico-oficial) respecto
     a los procesos de diagnóstico "oficial".
        
@@ -723,7 +723,7 @@ podemos hacer grandes aportes a raíz de esta capacidad).
 
 #### ¿Como pueden ser mis intereses especiales?
 
-<u>:warning:**Aclaraciones**</u>
+<u>:warning:**Aclaraciones previas**</u>
 
 * :x: No son peligrosos ni dañinos, todo lo contrario.
 * :x: No siempre son constantes y pueden ir cambiando con el tiempo. 
@@ -745,14 +745,29 @@ aprenderlos de memoria; y, de hecho, también pueden ser personas (muchas veces
 asociado a una atracción romántica, pero no siempre) motivo por el cual también
 nos llaman obsesives. 
 
-En esta **sección de la plantilla de autodiagnóstico** deberías analizar tus
-intereses especiales. Deberías desgranarlos y explicar cuales son y de qué manera los
-disfrutas, si es posible. También puedes intentar reflexionar sobre qué
-diferencias ves entre la forma en que la gente neurotípica interactúa cuando
-compartes con elles tus intereses. Puedes analizar sobre la intensidad y las maneras
-en las que disfrutas de tus intereses especiales comparado con el resto. 
-Si tienes un grupo basado en aficiones en común con gente neurotípica esto será más
-fácil de analizar.
+#### **¿Como analizar tus intereses especiales?**
+En la **sección de la plantilla de autodiagnóstico** de intereses especiales,
+deberías desgranarlos y explicar cuales son y de qué manera los disfrutas.
+Ideas para analizar tus intereses y saber si se parecen a la idea de los
+intereses especiales:
+* Comenta cosas que te gustan aunque no creas que son hiperficaciones
+* Analiza si tu interés genera una "disrupción social" cuando socializas en base
+  a ello. Solemos tener una necesidad grande de hablar de ello, compartirlo y
+  explicar todos sus detalles y en ocasiones puede ser disruptivo socialmente en
+  algunos ambientes.
+* Comenta si tienes dificultades sociales cuando no consigues insertar alguno de
+  tus intereses especiales en tu forma de socializar.
+* Explica el vinculo que tienes con lo que te gusta, las razones, si notas algo
+  especial al pensar en dicho interés
+* Analiza si has pasado por algún periodo de duelo cuando en algún no has podido continuar con algún
+  interés especial.
+* Comenta si en algún momento has olvidado de tus necesidades fisiológicas
+  (comer, beber, defecar, etc) por atender a tu interés especial.
+* Comenta las diferencias ves entre la forma en que la gente neurotípica interactúa cuando
+compartes con elles tus intereses. 
+* Piensa en si las maneras en las que disfrutas de tus intereses especiales
+tienen la misma intensidad que el resto de personas. ¿Has tenido algún grupo de
+intereses especiales en que participe gente neurotípica?
 
 ---
 
@@ -833,9 +848,13 @@ Otras cosas relevantes a tener en cuenta:
   estímulos o experiencias sensoriales**. Es natural que para conseguir placer: 
     1. Con una hiposensibilidad se suba la intensidad del estímulo
     2. Con una hipersensibilidad se baje la intensidad de este
+  :info: **Ejemplo**: En la comunidad se comenta mucho sobre autistas que
+  prefieren la comida sin sal ni apenas especias, lo menos sabrosa posible y
+  otres que la prefieren lo mas intensa, picante y sabrosa posible.
   
-* Aparte, en la gente autista se produce la **sinestesia**. Que es cuando un
-  estímulo afecta a varios sentidos a la vez de forma involuntaria. 
+* Aparte, entre la gente autista existen quienes pueden sentir la
+  **sinestesia**. Se produce cuando un estímulo afecta a varios sentidos a la
+  vez de forma involuntaria que cambia en la forma en la que se percibe un estímulo.
 
     :information_source: <u>Ejemplos</u>:
 
@@ -844,7 +863,8 @@ Otras cosas relevantes a tener en cuenta:
     * Escuchar sabores/colores.
     * Saborear sonidos/texturas.
     * Oler emociones.
-  
+
+
 Para <u>**rellenar esta sección**</u> de la plantilla de autodiagnóstico tienes varias
 opciones:
 
