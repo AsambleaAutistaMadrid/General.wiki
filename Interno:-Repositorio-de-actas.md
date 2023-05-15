@@ -1,4 +1,4 @@
-# ACTA 14 de Mayo 2023
+# Acta 14 de Mayo 2023
 
 1. <u>Quitar retraso grupos</u>
 
@@ -31,6 +31,8 @@
 	debate. 
 	* Poner una encuesta general para tener en cuenta a quién no pueda acudir a
 	las asambleas. 
+	
+	**Propuestas**:
 	* Se plantea también qué cuestiones se tienen que llevar a la asamblea y
 	cuáles se puede decidir sin consultar. 
 	* Se plantea hacer actualizaciones de las decisiones de las comisiones, pero
