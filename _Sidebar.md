@@ -29,7 +29,7 @@
     <h2>:newspaper: :gear: Interno</h2> :arrow_down:[Desplegable]
   </summary>
 
-## 1. :calendar: [**Calendario asambleas y terapia**](./Interno%3A-Calendario-asambleas-y-terapia)
+1. :calendar: [**Calendario asambleas y terapia**](./Interno%3A-Calendario-asambleas-y-terapia)
 1. :one: [**Tu primera asamblea**](./Interno%3A-Tu-primera-asamblea)
 1. :memo: Documentos
     1. [**Manifiesto de principios y normas**](./Interno%3A-Manifiesto-de-principios-y-normas)
