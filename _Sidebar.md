@@ -26,8 +26,12 @@
 * [El trabajo no dignifica](https://github.com/AsambleaAutistaMadrid/General/wiki/Art%C3%ADculo%3A-El-trabajo-no-dignifica)
 </details>
 
-## :gear: Interno
-1. :calendar: [**Calendario asambleas y terapia**](./Interno%3A-Calendario-asambleas-y-terapia)
+<details>
+  <summary>
+    <h2>:newspaper: :gear: Interno</h2> :arrow_down:[Desplegable]
+  </summary>
+
+## 1. :calendar: [**Calendario asambleas y terapia**](./Interno%3A-Calendario-asambleas-y-terapia)
 1. :one: [**Tu primera asamblea**](./Interno%3A-Tu-primera-asamblea)
 1. :memo: Documentos
     1. [**Manifiesto de principios y normas**](./Interno%3A-Manifiesto-de-principios-y-normas)
@@ -45,6 +49,7 @@
 1. :mortar_board: Tutoriales
     * [Wiki](./Interno%3A-Tutorial-de-Markdown-(Lenguaje-de-edición-de-wiki))
     * [Telegram](./Interno%3A-Tutorial-de-Telegram)
+</details>
 
 <details>
   <summary>
