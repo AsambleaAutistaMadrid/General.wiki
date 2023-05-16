@@ -31,15 +31,17 @@
 
 * :calendar: [**Calendario asambleas y terapia**](./Interno%3A-Calendario-asambleas-y-terapia)
 * :one: [**Tu primera asamblea**](./Interno%3A-Tu-primera-asamblea)
-* <details><summary>:memo: Documentos</summary>
+* <details><summary>:memo: Documentos :arrow_down:</summary>
+
     * [**Manifiesto de principios y normas**](./Interno%3A-Manifiesto-de-principios-y-normas)
     * [Adaptaciones disponibles para miembros](./Interno%3A-Adaptaciones-disponibles-para-miembros)
-    * <details><summary>Protocolos</summary>
+    * <details><summary>Protocolos :arrow_down:</summary>
 
         * [Violencias y conflictos](./Interno%3A-Protocolo-sobre-violencias-y-conflictos)
         * [Metodología de funcionamiento asamblea](./Interno%3A-Propuesta-metodología-de-funcionamiento-asamblea)
         * [Bienvenida](./Interno%3A-Protocolo-de-bienvenida-a-la-asamblea)
       </details>
+  </details>
 * :speaking_head: [Asambleas generales](./Interno%3A-Asambleas-generales)
     * [**Puntos del dia de la próxima asamblea**](./Interno%3A-Puntos-del-dia-próxima-asamblea)
     * [**Repositorio de actas**](./Interno%3A-Repositorio-de-actas)
