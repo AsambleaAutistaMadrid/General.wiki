@@ -8,7 +8,9 @@
 1. :link:[Asociaciones amigas](./Recurso%3A-Asociaciones-amigas)
 1. [Referencia sobre crisis autista y como ayudar](./Recurso%3A-Referencia-sobre-crisis-autistas-y-como-ayudar)
 1. :heavy_plus_sign: [Baremo de reconocimiento de la discapacidad](./Recurso:-Baremo-de-reconocimiento-de-la-discapacidad)
-## :newspaper: [Artículos](Índice%3A-Artículos)
+
+<details><summary><h2> :newspaper: <a href='Índice%3A-Artículos'>Artículos</a></h2></summary>
+
 * [**Antipsiquiatria** y autogestión de la neurodiversidad](./Articulo%3A-Antipsiquiatria-y-autogestión-de-la-neurodiversidad)
 * [El **autismo explicado** [Teoría del mundo intenso]](./Articulo%3A-El-autismo-explicado-[Teoría-del-mundo-intenso])
 * [Mistificación de la experiencia en **psiquiatría**](./Articulo%3A-Mistificación-de-la-experiencia-en-psiquiatría)
@@ -19,6 +21,8 @@
 * [Sobre la autoestimulación(stimming) y su función fisiológica](./Art%C3%ADculo%3A-Sobre-la-autoestimulaci%C3%B3n-(stimming)-y-su-funci%C3%B3n-fisiol%C3%B3gica)
 * [Consejos para sobrevivir en el trabajo como persona autista](https://github.com/AsambleaAutistaMadrid/General/wiki/Art%C3%ADculo%3A-Consejos-para-sobrevivir-en-el-trabajo-como-persona-autista)
 * [El trabajo no dignifica](https://github.com/AsambleaAutistaMadrid/General/wiki/Art%C3%ADculo%3A-El-trabajo-no-dignifica)
+</details>
+
 ## :gear: Interno
 1. :calendar: [**Calendario asambleas y terapia**](./Interno%3A-Calendario-asambleas-y-terapia)
 1. :one: [**Tu primera asamblea**](./Interno%3A-Tu-primera-asamblea)
