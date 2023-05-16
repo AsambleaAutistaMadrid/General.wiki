@@ -9,7 +9,10 @@
 1. [Referencia sobre crisis autista y como ayudar](./Recurso%3A-Referencia-sobre-crisis-autistas-y-como-ayudar)
 1. :heavy_plus_sign: [Baremo de reconocimiento de la discapacidad](./Recurso:-Baremo-de-reconocimiento-de-la-discapacidad)
 
-<details><summary><h2> :newspaper: <a href='Índice%3A-Artículos'>Artículos</a></h2></summary>
+<details>
+  <summary>
+    <h2>:newspaper: <a href='Índice%3A-Artículos'>Artículos</a></h2> :arrow_down:[Desplegable]
+  </summary>
 
 * [**Antipsiquiatria** y autogestión de la neurodiversidad](./Articulo%3A-Antipsiquiatria-y-autogestión-de-la-neurodiversidad)
 * [El **autismo explicado** [Teoría del mundo intenso]](./Articulo%3A-El-autismo-explicado-[Teoría-del-mundo-intenso])
@@ -42,9 +45,11 @@
 1. :mortar_board: Tutoriales
     * [Wiki](./Interno%3A-Tutorial-de-Markdown-(Lenguaje-de-edición-de-wiki))
     * [Telegram](./Interno%3A-Tutorial-de-Telegram)
-## :mega: Difusión
+
 <details>
-<summary> :arrow_right: Comunicados (Desplegable)</summary>
+  <summary>
+    <h2>:mega: Difusión (Comunicados)</h2> :arrow_down:[Desplegable]
+  </summary>
      
 * [Dia del trabajo [1/05/2023]](./Difusión%3A-Comunicado-por-el-día-del-trabajo-%5B1-de-mayo-de-2023%5D)
 * [Sobre la campaña de autismo españa del [2/04/2023]](./Difusi%C3%B3n%3A-Comunicado-sobre-la-campa%C3%B1a-de-Autismo-Espa%C3%B1a-del-2-de-abril-de-2023)
