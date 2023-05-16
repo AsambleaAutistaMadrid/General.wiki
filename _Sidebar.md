@@ -8,7 +8,6 @@
 1. :link:[Asociaciones amigas](./Recurso%3A-Asociaciones-amigas)
 1. [Referencia sobre crisis autista y como ayudar](./Recurso%3A-Referencia-sobre-crisis-autistas-y-como-ayudar)
 1. :heavy_plus_sign: [Baremo de reconocimiento de la discapacidad](./Recurso:-Baremo-de-reconocimiento-de-la-discapacidad)
-
 <details>
   <summary>
     <h2>:newspaper: <a href='Índice%3A-Artículos'>Artículos</a></h2> :arrow_down:[Desplegable]
@@ -25,7 +24,6 @@
 * [Consejos para sobrevivir en el trabajo como persona autista](https://github.com/AsambleaAutistaMadrid/General/wiki/Art%C3%ADculo%3A-Consejos-para-sobrevivir-en-el-trabajo-como-persona-autista)
 * [El trabajo no dignifica](https://github.com/AsambleaAutistaMadrid/General/wiki/Art%C3%ADculo%3A-El-trabajo-no-dignifica)
 </details>
-
 <details>
   <summary>
     <h2>:newspaper: :gear: Interno</h2> :arrow_down:[Desplegable]
@@ -50,10 +48,9 @@
     * [Wiki](./Interno%3A-Tutorial-de-Markdown-(Lenguaje-de-edición-de-wiki))
     * [Telegram](./Interno%3A-Tutorial-de-Telegram)
 </details>
-
 <details>
   <summary>
-    <h2>:mega: Difusión (Comunicados)</h2> :arrow_down:[Desplegable]
+    <h2>:mega: Difusión</h2> :arrow_down:[Desplegable]
   </summary>
      
 * [Dia del trabajo [1/05/2023]](./Difusión%3A-Comunicado-por-el-día-del-trabajo-%5B1-de-mayo-de-2023%5D)
