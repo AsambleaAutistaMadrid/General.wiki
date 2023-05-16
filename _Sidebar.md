@@ -29,27 +29,24 @@
     <h2>:newspaper: :gear: Interno</h2> :arrow_down:[Desplegable]
   </summary>
 
-:calendar: [**Calendario asambleas y terapia**](./Interno%3A-Calendario-asambleas-y-terapia)  
-:one: [**Tu primera asamblea**](./Interno%3A-Tu-primera-asamblea)  
-:memo: Documentos
-* [**Manifiesto de principios y normas**](./Interno%3A-Manifiesto-de-principios-y-normas)
-* [Adaptaciones disponibles para miembros](./Interno%3A-Adaptaciones-disponibles-para-miembros)
-* Protocolos
-    * [Violencias y conflictos](./Interno%3A-Protocolo-sobre-violencias-y-conflictos)
-    * [Metodología de funcionamiento asamblea](./Interno%3A-Propuesta-metodología-de-funcionamiento-asamblea)
-    * [Bienvenida](./Interno%3A-Protocolo-de-bienvenida-a-la-asamblea)
-
-:speaking_head: [Asambleas generales](./Interno%3A-Asambleas-generales)
-* [**Puntos del dia de la próxima asamblea**](./Interno%3A-Puntos-del-dia-próxima-asamblea)
-* [**Repositorio de actas**](./Interno%3A-Repositorio-de-actas)
-
-:construction_worker: [Comisiones](./Interno%3A-Comisiones-y-roles)
-* :spider_web: [Wiki](./Interno%3A-wiki)
-* [Estado de tareas de diseño gráfico](./Interno%3A-Estado-de-tareas-de-diseño-gráfico)
-
-:mortar_board: Tutoriales
-* [Wiki](./Interno%3A-Tutorial-de-Markdown-(Lenguaje-de-edición-de-wiki))
-* [Telegram](./Interno%3A-Tutorial-de-Telegram)
+* :calendar: [**Calendario asambleas y terapia**](./Interno%3A-Calendario-asambleas-y-terapia)
+* :one: [**Tu primera asamblea**](./Interno%3A-Tu-primera-asamblea)
+* :memo: Documentos
+    * [**Manifiesto de principios y normas**](./Interno%3A-Manifiesto-de-principios-y-normas)
+    * [Adaptaciones disponibles para miembros](./Interno%3A-Adaptaciones-disponibles-para-miembros)
+    * Protocolos
+        * [Violencias y conflictos](./Interno%3A-Protocolo-sobre-violencias-y-conflictos)
+        * [Metodología de funcionamiento asamblea](./Interno%3A-Propuesta-metodología-de-funcionamiento-asamblea)
+        * [Bienvenida](./Interno%3A-Protocolo-de-bienvenida-a-la-asamblea)
+* :speaking_head: [Asambleas generales](./Interno%3A-Asambleas-generales)
+    * [**Puntos del dia de la próxima asamblea**](./Interno%3A-Puntos-del-dia-próxima-asamblea)
+    * [**Repositorio de actas**](./Interno%3A-Repositorio-de-actas)
+* :construction_worker: [Comisiones](./Interno%3A-Comisiones-y-roles)
+    * :spider_web: [Wiki](./Interno%3A-wiki)
+    * [Estado de tareas de diseño gráfico](./Interno%3A-Estado-de-tareas-de-diseño-gráfico)
+* :mortar_board: Tutoriales
+    * [Wiki](./Interno%3A-Tutorial-de-Markdown-(Lenguaje-de-edición-de-wiki))
+    * [Telegram](./Interno%3A-Tutorial-de-Telegram)
 
 </details>
 <details>
