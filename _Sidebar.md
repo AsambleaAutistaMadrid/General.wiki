@@ -26,7 +26,7 @@
 </details>
 <details>
   <summary>
-    <h2>:newspaper: :gear: Interno</h2> :arrow_down:[Desplegable]
+    <h2>:gear: Interno</h2> :arrow_down:[Desplegable]
   </summary>
 
 * :calendar: [**Calendario asambleas y terapia**](./Interno%3A-Calendario-asambleas-y-terapia)
