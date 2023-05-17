@@ -953,6 +953,7 @@ Hay bastantes enfermedades, trastornos y condiciones relacionadas con el autismo
 * Prosopagnosia (dificultad para recordar caras)
 * TOC (trastorno obsesivo compulsivo)
 * Trastornos de ansiedad (generalizada, etc.), "depresión", etc
+* TCA: Transtornos de conducta alimentaria.
 * Bruxismo/Dolencias musculares en la cara
 * Otras neurodivergencias.
 
