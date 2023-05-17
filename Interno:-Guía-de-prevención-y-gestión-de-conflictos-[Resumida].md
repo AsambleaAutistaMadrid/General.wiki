@@ -6,8 +6,8 @@
   * [2. ¿Qué es un conflicto y por qué surge?](#2-qué-es-un-conflicto-y-por-qué-surge)
   * [3. ¿Cómo evoluciona un conflicto?](#3-cómo-evoluciona-un-conflicto)
   * [4. ¿En qué movida me he metido?](#4-en-qué-movida-me-he-metido)
-  * [5. ¿CÓMO PUEDO AFRONTAR UN CONFLICTO?](#5-cómo-puedo-afrontar-un-conflicto)
-  * [6. PROYECTO DE MEDIACIÓN](#6-proyecto-de-mediación)
+  * [5. ¿Cómo puedo afrontar un conflicto?](#5-cómo-puedo-afrontar-un-conflicto)
+  * [6. Proyecto de mediación](#6-proyecto-de-mediación)
 <!-- TOC end -->
 
 ## 1. Introducción
