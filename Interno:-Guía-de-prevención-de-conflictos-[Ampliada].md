@@ -4,7 +4,7 @@
 - [**Introducción**](#introducción)
 - [**1. Definición del conflicto**](#1-definición-del-conflicto)
 - [**2. Elementos que aparecen en un conflicto**](#2-elementos-que-aparecen-en-un-conflicto)
-  * [**3. Etapas del conflicto**](#3-etapas-del-conflicto)
+- [**3. Etapas del conflicto**](#3-etapas-del-conflicto)
 - [**4. Tipos de conflictos**](#4-tipos-de-conflictos)
 - [**5. Funciones del conflicto**](#5-funciones-del-conflicto)
 - [**6. Distintas formas de abordar los conflictos**](#6-distintas-formas-de-abordar-los-conflictos)
