@@ -23,7 +23,7 @@ Las asambleas son tanto presenciales como online generalmente salvo que se de av
 ## 2. Justo antes de la asamblea
 Se recomienda ir :clock530: media hora antes de asistir a :one: **vuestra primera asamblea** (telemáticamente en la :telephone_receiver: sala de la llamada o presencialmente en la puerta de nuestro lugar de reuniones para recibir una **presentación** por parte de les miembros.
 * Deberías indicarnos tu <u>**preferencia de tratamiento de género**</u> (pronombres) y las [**adaptaciones**](Interno%3A-Adaptaciones-disponibles-para-miembros) que pudieras necesitar.
-* Tienes derecho a que <u>une :bust_in_silhouette: facilitadore te acompañe</u> a :one: **tu primera asamblea** para apoyarte y tener una :bust_in_silhouette: persona de referencia a quien preguntar.
+* Tienes derecho a que :bust_in_silhouette:<u>une facilitadore te acompañe</u> a :one: **tu primera asamblea** para apoyarte y tener :bust_in_silhouette: una persona de referencia a quien preguntar.
 
 ## 3. Durante la asamblea
 Durante :one: **tu primera asamblea** se te debería asignar una persona (facilitadore) para acompañarte después de la asamblea. Puede ser la misma persona que se menciona en el punto anterior pero no necesariamente.
