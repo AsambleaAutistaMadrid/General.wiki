@@ -1,35 +1,35 @@
 # Tabla de contenidos
 <!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
 
-- [**Introducción**](#introducción)
-- [**1. Definición del conflicto**](#1-definición-del-conflicto)
-- [**2. Elementos que aparecen en un conflicto**](#2-elementos-que-aparecen-en-un-conflicto)
-- [**3. Etapas del conflicto**](#3-etapas-del-conflicto)
-- [**4. Tipos de conflictos**](#4-tipos-de-conflictos)
-- [**5. Funciones del conflicto**](#5-funciones-del-conflicto)
-- [**6. Distintas formas de abordar los conflictos**](#6-distintas-formas-de-abordar-los-conflictos)
+- [Introducción](#introducción)
+- [1. Definición del conflicto](#1-definición-del-conflicto)
+- [2. Elementos que aparecen en un conflicto](#2-elementos-que-aparecen-en-un-conflicto)
+- [3. Etapas del conflicto](#3-etapas-del-conflicto)
+- [4. Tipos de conflictos](#4-tipos-de-conflictos)
+- [5. Funciones del conflicto](#5-funciones-del-conflicto)
+- [6. Distintas formas de abordar los conflictos](#6-distintas-formas-de-abordar-los-conflictos)
   * [Diferentes estilos de comunicación que se pueden utilizar](#diferentes-estilos-de-comunicación-que-se-pueden-utilizar)
   * [Diferentes posiciones a adoptar ante el conflicto*](#diferentes-posiciones-a-adoptar-ante-el-conflicto)
-- [**7. Proyecto de mediación**](#7-proyecto-de-mediación)
-  * [1. ***¿Qué es la mediación?***](#1-qué-es-la-mediación)
-  * [2. ***¿Cómo funciona?***](#2-cómo-funciona)
-  * [3. ***Fases de la mediación***](#3-fases-de-la-mediación)
+- [7. Proyecto de mediación](#7-proyecto-de-mediación)
+  * [a. ¿Qué es la mediación?](#1-qué-es-la-mediación)
+  * [b. ¿Cómo funciona?](#2-cómo-funciona)
+  * [c. Fases de la mediación](#3-fases-de-la-mediación)
     + [1. Fase definición (Preparación)](#1-fase-definición-preparación)
     + [2. Fase de discusión](#2-fase-de-discusión)
     + [3. Fase de selección de alternativas](#3-fase-de-selección-de-alternativas)
     + [4. Fase de cierre](#4-fase-de-cierre)
-    + [4. ***Técnicas de mediación***](#4-técnicas-de-mediación)
-      - [**1. Generación de confianza**](#1-generación-de-confianza)
+    + [4. Técnicas de mediación](#4-técnicas-de-mediación)
+      - [1. Generación de confianza](#1-generación-de-confianza)
       - [2. Legitimación y encuadre](#2-legitimación-y-encuadre)
-      - [**3. Reformulación**](#3-reformulación)
-      - [**4. Retroalimentar**](#4-retroalimentar)
-      - [**5. Reciprocidad**](#5-reciprocidad)
-      - [**6. Comprensión**](#6-comprensión)
-      - [**7. Lluvia de ideas**](#7-lluvia-de-ideas)
-      - [**8. Comunicación en V**](#8-comunicación-en-v)
-    + [5. **Recursos materiales**](#5-recursos-materiales)
-    + [6. ***Adaptaciones comunicativas para personas autistas***](#6-adaptaciones-comunicativas-para-personas-autistas)
-    + [7. **Cuándo no es viable un proceso de mediación social**](#7-cuándo-no-es-viable-un-proceso-de-mediación-social)
+      - [3. Reformulación](#3-reformulación)
+      - [4. Retroalimentar](#4-retroalimentar)
+      - [5. Reciprocidad](#5-reciprocidad)
+      - [6. Comprensión](#6-comprensión)
+      - [7. Lluvia de ideas](#7-lluvia-de-ideas)
+      - [8. Comunicación en V](#8-comunicación-en-v)
+    + [5. Recursos materiales](#5-recursos-materiales)
+    + [6. Adaptaciones comunicativas para personas autistas](#6-adaptaciones-comunicativas-para-personas-autistas)
+    + [7. Cuándo no es viable un proceso de mediación social](#7-cuándo-no-es-viable-un-proceso-de-mediación-social)
 
 <!-- TOC end -->
 
@@ -501,7 +501,7 @@ promueve “caminar” hacia los estilos más efectivos.
 
 ## **7. Proyecto de mediación**
 
-### 1. ***¿Qué es la mediación?***
+### A. ***¿Qué es la mediación?***
 
 Mediar es **intervenir** en un conflicto entre *dos o más partes* para
 <u>gestionar</u> el mismo. Generalmente el objetivo es llegar a
@@ -536,7 +536,7 @@ para prevenir malos entendidos y aclarar las necesidades e intereses de
 cada parte, pues el simple hecho de nombrarlo puede ser abstracto y
 tener diferentes conceptos en la realidad de cada persona.
 
-### 2. ***¿Cómo funciona?***
+### B. ***¿Cómo funciona?***
 
 Para **gestionar** un conflicto es *recomendable* poner en práctica los
 <u>posicionamientos y estilos de comunicación</u> que se han recomendado
@@ -599,7 +599,7 @@ creencias.* Para **solventar** un problema, cada parte debe ser
 **conocedora y consciente** tanto de *su posición* como de la posición
 de *la otra parte*.
 
-### 3. ***Fases de la mediación***
+### C. ***Fases de la mediación***
 
 Cada fase de la mediación puede realizarse en una o en varias sesiones,
 dependiendo de cada caso.
@@ -677,7 +677,7 @@ y las técnicas de mediación.
 * Se han de esclarecer las conclusiones de lo que se ha hablado y hacer
 una despedida.
 
-#### 4. ***Técnicas de mediación***
+#### D. ***Técnicas de mediación***
 
 ##### **1. Generación de confianza**
 
@@ -802,21 +802,21 @@ favorable.
 información e identificar las expectativas.
 * Debe existir <u>transparencia</u> en el proceso.
 
-#### 5. **Recursos materiales**
+#### E. **Recursos materiales**
 
-* <u> Ficha de acuerdos</u>
-* <u> Hoja de seguimiento</u>
-* <u> Evaluación</u>
-* <u> Registro de hechos</u>
-* <u> Debate</u>
-* <u> Cuestionarios</u>
-* <u> Diario</u>
-* <u> Sociograma</u>
-* <u> Ludograma</u>
-* <u> Entrevista o reunión</u>
+* Ficha de acuerdos
+* Hoja de seguimiento
+* Evaluación
+* Registro de hechos
+* Debate
+* Cuestionarios
+* Diario
+* Sociograma
+* Ludograma
+* Entrevista o reunión
 * Cuestionarios de satisfacción
 
-#### 6. ***Adaptaciones comunicativas para personas autistas***
+#### F. ***Adaptaciones comunicativas para personas autistas***
 
 * Puede requerirse que el proceso sea online y no presencial.
 * Puede requerirse una comunicación escrita, por lo que se necesitarán
