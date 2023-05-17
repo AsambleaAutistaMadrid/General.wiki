@@ -154,7 +154,7 @@ social.</u>
  **importancia** que le otorgue cada parte a todo esto, influirá en
  la **intensidad** del conflicto.
 
-### **3. Etapas del conflicto**
+## **3. Etapas del conflicto**
 
 Este punto <u>no</u> se refiere a un proyecto de mediación, sino a las
 **fases** por las que pasan las personas que están envueltas en un
