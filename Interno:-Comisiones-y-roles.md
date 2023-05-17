@@ -28,7 +28,7 @@ En cada asamblea se asignan una serie de roles que se van rotando.
 | Gestión de los recursos tecnológicos | Se intenta llevar la tecnología suficiente para hacer reuniones por videollamada y configurarla para que la experiencia sea óptima. Ademas si hubiera alguna necesidad de cualquier aparato la gente intentará colaborar para que estén.| Llevar cacharros y buscar soluciones en caso de que haya problemas técnicos.| :spoon: :spoon: | No | Horizontal |
 | Traer comida, agua, juguetes sensoriales.| Quien quiera puede traer sus cosas para compartir. | - | :spoon: | No | Horizontal |
 | Búsqueda de espacio|  Quien se encarga de asegurar un lugar óptimo para las reuniones. | Verificar que la Ferro está disponible y que podemos tener acceso a ella. En caso contrario, localizar un espacio alternativo para llevar a cabo la reunión. | :spoon: :spoon: | No | Horizontal |
-
+| Facilitadore | Te encargas de supervisar a la gente nueva. Asegurarse de que se les expliquen las dudas, de que saben donde están nuestras herramientas, de que tienen las adaptaciones, de que están a gusto vamos. | Apoyar a la gente nueva o a la que lo pida tanto en asambleas como en privado. | :spoon: | No | Horizontal |
 
 # Roles
 | Nombre | Descripción | Funciones | ¿Límite de gente? | Tipo de organización interna |
