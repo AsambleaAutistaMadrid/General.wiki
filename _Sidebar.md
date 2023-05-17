@@ -51,6 +51,7 @@
 1. :mortar_board: Tutoriales
     * [Wiki](./Interno%3A-Tutorial-de-Markdown-(Lenguaje-de-edición-de-wiki))
     * [Telegram](./Interno%3A-Tutorial-de-Telegram)
+
 </details>
 <details>
   <summary>
