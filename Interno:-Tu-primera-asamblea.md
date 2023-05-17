@@ -26,11 +26,13 @@ Se recomienda ir :clock530: media hora antes de asistir a :one: **vuestra primer
 * Tienes derecho a que <u>une :bust_in_silhouette: facilitadore te acompañe</u> a :one: **tu primera asamblea** para apoyarte y tener una :bust_in_silhouette: persona de referencia a quien preguntar.
 
 ## 3. Durante la asamblea
-Se te debería asignar una persona de referencia para acompañarte durante :one: **tu primera asamblea**.
+Durante :one: **tu primera asamblea** se te debería asignar una persona (facilitadore) para acompañarte después de la asamblea. Puede ser la misma persona que se menciona en el punto anterior pero no necesariamente.
 * :ballot_box_with_check: Tendrás a tu primere amigue :)
 * :ballot_box_with_check: Responderá tus dudas en privado.
 * :ballot_box_with_check: Te explicará las dinámicas que necesites.
 * :ballot_box_with_check: Te aconsejará en la manera de hacer las tareas.
+
+Por favor <u>recuerdanoslo</u> por si se nos pudiera olvidar. Las asambleas a veces son complicadas y aquí somos voluntaries con bastastes cosas en la cabeza.
 
 ## 4. Después de tu primera asamblea 
 1. Tendrás que firmar un [formulario de aceptación](https://forms.gle/5FGvqwmB54erCSXK8) de las [normas y principios de la asamblea](Interno%3A-Manifiesto-de-principios-y-normas). 
