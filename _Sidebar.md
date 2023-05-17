@@ -29,9 +29,9 @@
     <h2>:gear: Interno</h2> :arrow_down:[Desplegable]
   </summary>
 
-* :calendar: [**Calendario asambleas y terapia**](./Interno%3A-Calendario-asambleas-y-terapia)
-* :one: [**Tu primera asamblea**](./Interno%3A-Tu-primera-asamblea)
-* <details><summary>:memo: Documentos :arrow_down:</summary>
+1. :calendar: [**Calendario asambleas y terapia**](./Interno%3A-Calendario-asambleas-y-terapia)
+1. :one: [**Tu primera asamblea**](./Interno%3A-Tu-primera-asamblea)
+1. <details><summary>:memo: Documentos :arrow_down:</summary>
 
     * [**Manifiesto de principios y normas**](./Interno%3A-Manifiesto-de-principios-y-normas)
     * [Adaptaciones disponibles para miembros](./Interno%3A-Adaptaciones-disponibles-para-miembros)
@@ -42,16 +42,15 @@
         * [Bienvenida](./Interno%3A-Protocolo-de-bienvenida-a-la-asamblea)
       </details>
   </details>
-* :speaking_head: [Asambleas generales](./Interno%3A-Asambleas-generales)
+1. :speaking_head: [Asambleas generales](./Interno%3A-Asambleas-generales)
     * [**Puntos del dia de la próxima asamblea**](./Interno%3A-Puntos-del-dia-próxima-asamblea)
     * [**Repositorio de actas**](./Interno%3A-Repositorio-de-actas)
-* :construction_worker: [Comisiones](./Interno%3A-Comisiones-y-roles)
+1. :construction_worker: [Comisiones](./Interno%3A-Comisiones-y-roles)
     * :spider_web: [Wiki](./Interno%3A-wiki)
     * [Estado de tareas de diseño gráfico](./Interno%3A-Estado-de-tareas-de-diseño-gráfico)
-* :mortar_board: Tutoriales
+1. :mortar_board: Tutoriales
     * [Wiki](./Interno%3A-Tutorial-de-Markdown-(Lenguaje-de-edición-de-wiki))
     * [Telegram](./Interno%3A-Tutorial-de-Telegram)
-
 </details>
 <details>
   <summary>
