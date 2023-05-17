@@ -1,6 +1,16 @@
 # Tabla de contenidos
+<!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
 
-## **1. Introducción**
+- [Tabla de contenidos](#tabla-de-contenidos)
+  * [1. Introducción](#1-introducción)
+  * [2. ¿Qué es un conflicto y por qué surge?](#2-qué-es-un-conflicto-y-por-qué-surge)
+  * [3. ¿Cómo evoluciona un conflicto?](#3-cómo-evoluciona-un-conflicto)
+  * [4. ¿En qué movida me he metido?](#4-en-qué-movida-me-he-metido)
+  * [5. ¿CÓMO PUEDO AFRONTAR UN CONFLICTO?](#5-cómo-puedo-afrontar-un-conflicto)
+  * [6. PROYECTO DE MEDIACIÓN](#6-proyecto-de-mediación)
+<!-- TOC end -->
+
+## 1. Introducción
 
 Esta **guía** es un recurso a disposición tanto de personas
 pertenecientes a la **asamblea** como de cualquier persona interesada
