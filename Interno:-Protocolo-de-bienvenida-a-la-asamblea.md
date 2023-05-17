@@ -13,7 +13,7 @@ En una bienvenida se deben presentar las siguientes partes:
 Habría que recoger los siguientes datos:
 1. Datos básicos (edad, profesión, pronombres, identidad, etc).
 2. Las aspiraciones y motivaciones -> Para saber como encajarían y sugerir maneras en las que pueden participar.
-3. **experiencia** anterior **en militancia**.
+3. Experiencia anterior **en militancia**.
 4. Las **necesidades de adaptaciones** que pueda tener cada persona.
 
 # Consejos para una buena bienvenida
