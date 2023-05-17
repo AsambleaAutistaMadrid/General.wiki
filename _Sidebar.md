@@ -40,7 +40,7 @@
         * [Violencias y conflictos](./Interno%3A-Protocolo-sobre-violencias-y-conflictos)
         * [Metodología de funcionamiento asamblea](./Interno%3A-Propuesta-metodología-de-funcionamiento-asamblea)
         * [Bienvenida](./Interno%3A-Protocolo-de-bienvenida-a-la-asamblea)
-        * Prevención de conflictos [[Ampliada]](Interno%3A-Gu%C3%ADa-de-prevenci%C3%B3n-de-conflictos-%5BAmpliada%5D) [[Resumida]](Interno%3A-Gu%C3%ADa-de-prevenci%C3%B3n-de-conflictos-%5BResumida%5D)
+        * Prevención de conflictos [[Ampliada]](Interno%3A-Gu%C3%ADa-de-prevenci%C3%B3n-de-conflictos-%5BAmpliada%5D) [[Resumida]](Interno%3A-Guía-de-prevención-y-gestión-de-conflictos-%5BResumida%5D)
       </details>
 
    </details>
