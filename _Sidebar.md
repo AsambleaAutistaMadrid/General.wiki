@@ -40,9 +40,10 @@
         * [Violencias y conflictos](./Interno%3A-Protocolo-sobre-violencias-y-conflictos)
         * [Metodología de funcionamiento asamblea](./Interno%3A-Propuesta-metodología-de-funcionamiento-asamblea)
         * [Bienvenida](./Interno%3A-Protocolo-de-bienvenida-a-la-asamblea)
+
       </details>
 
-  </details>
+   </details>
 
 1. :speaking_head: [Asambleas generales](./Interno%3A-Asambleas-generales)
     * [**Puntos del dia de la próxima asamblea**](./Interno%3A-Puntos-del-dia-próxima-asamblea)
@@ -55,6 +56,7 @@
     * [Telegram](./Interno%3A-Tutorial-de-Telegram)
 
 </details>
+
 <details>
   <summary>
     <h2>:mega: Difusión</h2> :arrow_down:[Desplegable]
