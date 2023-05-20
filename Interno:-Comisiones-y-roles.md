@@ -4,17 +4,17 @@
 * [Roles](#Roles)
 
 # Comisiones
-|Nombre<br/>|Descripción<br/>|Funciones<br/>|:busts_in_silhouette: Límite<br/>de miembros|Organización<br/>interna|¿Requiere<br/>aprendizaje?|Proceso<br/>de admisión|
+|Nombre<br/>|Descripción<br/>|Funciones<br/>|Organización<br/>interna|¿Requiere<br/>aprendizaje?|Proceso<br/>de admisión|
 |:-----: |:--------: |:-------: |:---------------: |:-----: |:-----: |:-----: |
-|Wiki/IT|Gestiona la wiki y las herramientas digitales|Documentación.<br/>Talleres de wiki|No|Horizontal|Si, un par de horas|No|
-|Difusión/<br/>Redes sociales|Llevan nuestras RRSS|Crean contenido.<br/>Gestionan las RRSS.|No|Horizontal|Si, conocimientos de RRSS|No|
-|Diseño gráfico|Gestionan nuestro material gráfico|Crear infografías, memes, carteles, merchandaising|No |Horizontal|Si, requiere conocer herramientas de diseño|No|
-|Cuidados|Gestionan conflictos y dinámicas internas|Prevenir y gestionar conflictos existentes. Mediación entre partes|Si|Horizontal|Si, requiere de bastantes sesiones de formación|Preguntar a cualquier persona de cuidados. Se reserva el derecho de admisión|
-|Tesoreria|Gestiona el dinero de la asamblea|Anotar y compensar gastos|No|Jerarquica|Si, manejo hojas de calculo|Se designa en la asamblea|
-|Auto<br/>diagnóstico|Gestiona la sección de autodiagnóstico|Investiga y documenta sobre autodiagnóstico|No|Horizontal|Si, requiere de aprendizaje de psicologia y neurodivergencias|No| 
-|Trabajadores<br/>de lo<br/> social|Se encarga de crear nuevas metodologías para ayudar a gente autista desde el conocimiento de lo social|Crear material de formación|No|Horizontal|No|No|
-|Ocio|Organizan eventos de entretenimiento para autistas|Gestión y organización del evento|No|Horizontal salvo por le coordinadore|Requiere leerse los protocolos de eventos para coordinar|No|
-|Eventos|Organizan eventos temporales de cualquier tipo Generalmente van asociados a fechas concretas y ser reivindicativos|Gestión y organización del evento |No|Horizontal salvo por le coordinadore|Requiere leerse los protocolos de eventos para coordinar|No|
+|Wiki/IT|Gestiona la wiki y las herramientas digitales|Documentación.<br/>Talleres de wiki|Horizontal|Si, un par de horas|No|
+|Difusión/<br/>Redes sociales|Llevan nuestras RRSS|Crean contenido.<br/>Gestionan las RRSS.|Horizontal|Si, conocimientos de RRSS|No|
+|Diseño gráfico|Gestionan nuestro material gráfico|Crear infografías, memes, carteles, merchandaising |Horizontal|Si, requiere conocer herramientas de diseño|No|
+|Cuidados|Gestionan conflictos y dinámicas internas|Prevenir y gestionar conflictos existentes. Mediación entre partes|Horizontal|Si, requiere de bastantes sesiones de formación|Preguntar a cualquier persona de cuidados. Se reserva el derecho de admisión. Hay límite de miembros|
+|Tesoreria|Gestiona el dinero de la asamblea|Anotar y compensar gastos|Jerarquica|Si, manejo hojas de calculo|Se designa en la asamblea|
+|Auto<br/>diagnóstico|Gestiona la sección de autodiagnóstico|Investiga y documenta sobre autodiagnóstico|Horizontal|Si, requiere de aprendizaje de psicologia y neurodivergencias|No| 
+|Trabajadores<br/>de lo<br/> social|Se encarga de crear nuevas metodologías para ayudar a gente autista desde el conocimiento de lo social|Crear material de formación|Horizontal|No|No|
+|Ocio|Organizan eventos de entretenimiento para autistas|Gestión y organización del evento|Horizontal salvo por le coordinadore|Requiere leerse los protocolos de eventos para coordinar|No|
+|Eventos|Organizan eventos temporales de cualquier tipo Generalmente van asociados a fechas concretas y ser reivindicativos|Gestión y organización del evento |Horizontal salvo por le coordinadore|Requiere leerse los protocolos de eventos para coordinar|No|
 
 # Comisión de asamblea
 En cada asamblea se asignan una serie de roles que se van rotando.  
