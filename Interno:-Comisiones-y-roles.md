@@ -4,7 +4,7 @@
 * [Roles](#Roles)
 
 # Comisiones
-| Nombre | Descripción | Funciones | ¿Límite de gente? | Tipo de organización interna | ¿Necesita aprendizaje? | ¿Proceso de admisión? |
+| Nombre<br/>______| Descripción<br/>___________ | Funciones<br/>________________________ | ¿Límite de gente?<br>________ | Tipo de organización interna<br/>______ | ¿Necesita aprendizaje?<br/>___________________ | ¿Proceso de admisión?<br/>__________ |
 | :-----: | :--------: | :-------: | :---------------: | :-----: | :-----: | :-----: | 
 | Wiki/IT | Gestiona la wiki y las herramientas digitales relacionadas. | Crea, modifica y borra páginas. Hace formaciones para editar | No | Horizontal aunque requiere de une webmaster que asigne permisos. | Si. Una o dos horas mínimo. | Entrar en el grupo de Telegram |
 | Difusión/Redes sociales | Organizan la difusión por redes sociales y medios digitales de nuestro contenido. | Gestionan varias redes sociales | No | Requiere de una persona coordinadora por cada red social principal y de gente de confianza a la que se le dan claves de acceso. | Si, conocimientos de RRSS | Entrar en el grupo de Telegram |
