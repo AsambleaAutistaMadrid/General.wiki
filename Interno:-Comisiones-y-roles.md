@@ -5,7 +5,7 @@
 
 # Comisiones
 |Nombre<br/>|Descripción<br/>|Funciones<br/>|Organización<br/>interna|¿Requiere<br/>aprendizaje?|Proceso<br/>de admisión|
-|:-----: |:--------: |:-------: |:---------------: |:-----: |:-----: |:-----: |
+|:---------:|:--------------:|:------------:|:----------------------:|:------------------------:|:---------------------:|
 |Wiki/IT|Gestiona la wiki y las herramientas digitales|Documentación.<br/>Talleres de wiki|Horizontal|Si, un par de horas|No|
 |Difusión/<br/>Redes sociales|Llevan nuestras RRSS|Crean contenido.<br/>Gestionan las RRSS.|Horizontal|Si, conocimientos de RRSS|No|
 |Diseño gráfico|Gestionan nuestro material gráfico|Crear infografías, memes, carteles, merchandaising |Horizontal|Si, requiere conocer herramientas de diseño|No|
