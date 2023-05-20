@@ -87,7 +87,8 @@ la patologización del autismo. Desde aquí os queremos proponer otras palabras
 para hablar de los mísmos términos o sucesos que no son capacitistas:
 | :x:Palabra médica | :heavy_check_mark: Alternativa |
 | ---------- | --------- |
-| Estereotípia | Coocurrencia, paralelismo |
+| Estereotipia | "Stimming" o autorregulación |
+| Comorbilidad | Coocurrencia, paralelismo |
 | Síntoma | Rasgo |
 | Con Autismo | Autista |
 | Transtorno | Discapacidad, Condición |
