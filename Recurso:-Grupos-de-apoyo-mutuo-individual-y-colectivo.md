@@ -1,4 +1,4 @@
-# Enlaces
+## Enlaces
 | Nombre | :link: Enlace | Descripción |
 | ------------------ | ------ | -------- |
 | **[RECOMENDADO]** :open_file_folder: Carpeta de Telegram <u>**con todos los grupos**</u>| ![Logo de Telegram][1] [[Carpeta de grupos]](https://t.me/addlist/fNCxtyzrCeNjY2Y0)| Carpeta que incluye todos los grupos de apoyo y bienvenida agrupados. |
@@ -6,14 +6,14 @@
 | :infinity::memo: Asesoramiento al autodiagnóstico | ![Logo de Telegram][1]  [[Invitación a grupo]](https://t.me/+Dn1zHF63pPAxMmU0) | El tema de este grupo es **rasgos autistas/ND**, **procesos de diagnóstico**, etc. <br/> Cualquiera que esté en proceso de **(auto)diagnóstico** de autismo puede pedir asesoramiento. <br/> Además se hacen **sesiones de resolución de dudas y de refuerzo** por (video)llamada.|
 | :office_worker: Asesoramiento de búsqueda de empleo | ![Logo de Telegram][1] [[Invitación a grupo]](https://t.me/+TrNj7d1ZXlVlMzdk) | Para autistas que necesiten ayuda para rellenar el **currículum** y con **entrevistas de trabajo**.|
 
-# Sesiónes de terapia/tertulia grupal
+## Sesiónes de terapia/tertulia grupal
 | Dato | Descripción|
 | ----- | :----- |
 | :memo: Contexto | Terapia de grupo **<u>gratis</u> entre autistas** para compartir experiencias, preocupaciones, etc.<br/>No es necesario tener diagnóstico oficial.|
 | :calendar: Fecha | El último domingo de cada mes (o penúltimo si coincidiera con asamblea)<br/>[:calendar: Enlace al calendario](Interno%3A-Calendario-asambleas-y-terapia#calendar-enlace-al-calendario-p%C3%BAblico-de-la-asamblea) 
 | :house: Lugar | Generalmente son [:house:presenciales y :earth_africa:online](#Lugares-de-reunión), salvo que se de aviso por los grupos de apoyo de Telegram de lo contrario.|
 
-# Lugares de reunión
+## Lugares de reunión
 - :house: **Presenciales**: Se celebran en CSOA La ferroviaria `Metro Delicias. Pl. Luca de Tena, 7, 28045 Madrid` [[Google Maps]](https://goo.gl/maps/DXqmqk9kvGT4Fpaq8)
     * ![logo de twitter][2][@LaFerroviaria_](https://twitter.com/LaFerroviaria_)
 - :earth_africa: **Por internet**: Usamos [JITSI](https://meet.jit.si/Asamblea_Autista) (Servicio de reuniones por videollamada de software libre). No es necesario tener una cuenta ni usar una dirección de correo.
