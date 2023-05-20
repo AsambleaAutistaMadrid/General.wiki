@@ -100,7 +100,7 @@ para hablar de los mísmos términos o sucesos que no son capacitistas:
 | Prevención del autismo, reducción de los "sintomas" | Intervenciones centradas en curar coocurrencias, enseñanza de habilidades a individuos, hacer un mundo mas accesible o mejorar su calidad de vida |
 | Rígido, inflexible | Solo debe usarse si consideras que el entorno no es tambien inflexible |
 
-[Fuente de algunos términos](https://publications.aap.org/pediatrics/article/149/Supplement%204/e2020049437N/185653/First-Do-No-Harm-Suggestions-Regarding-Respectful)
+[[Fuente de algunos de estos términos]](https://publications.aap.org/pediatrics/article/149/Supplement%204/e2020049437N/185653/First-Do-No-Harm-Suggestions-Regarding-Respectful)
 
 # Sobre los diagnósticos [[Ir arriba]][1]
 
