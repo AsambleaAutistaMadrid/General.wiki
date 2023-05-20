@@ -173,13 +173,37 @@ lo deseas).
 ### 3. :green_circle: Autodiagnósticarte documentando
 
 Nuestra idea es ofrecerte una manera autónoma de buscar respuestas que no requiera de tantísima burocracia,
-energía, más fiable y por supuesto <ins>**gratis**</ins>.
+energía, más fiable y por supuesto <ins>**gratis**</ins>. Está descrita mas
+abajo en la sección [Planteamiento y objetivo de la guía](#planteamiento-y-objetivo-de-la-guía).
 
 ---
 
-## Violencia recibida en procesos de diagnóstico oficial [[Ir arriba]][1]
+## Crítica a los procesos de diagnóstico oficiales [[Ir arriba]][1]
+>
+> Casi todo está mal.
 
-Generalmente la violencia de este sistema y de sus seguidores tiene como características:
+Por lo general, en los diagnósticos oficiales se evalúa lo "disruptivas" que son
+tus características personales generadas especificamente por tu neurodivergencia
+y se intenta separar lo que pudiera no estar causado por esta. Si la persona que
+ te evalúa es neurotípica, tendrán que:
+
+* Tener bastante **experiencia** tratando **con gente autista**. Puesto que al no ser
+  autistas no podrán aprender de si mismes.
+* **Deconstruir y desaprender** lo que se enseña en los **manuales de psiquiatría** (DSM, ICE, etc).
+* **Fijarse** mucho **en los detalles**, cosa que a la gente neurotípica le cuesta
+especialmente, puesto que no suelen ser tan perceptives como nosotres ni tampoco
+sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo suficientemente "disruptivos" o
+ estereotípicos es probable que su diagnóstico no sea correcto.
+
+:warning: <u>Aclaración</u>
+* <u>**No necesitas que une profesional te diagnostique para poder
+    considerarte autista.**</u>
+* <u>**El autodiagnóstico es válido para considerarse autista sin necesidad de profesionales.**</u>
+
+### Violencias habituales en la búsqueda de diagnóstico [[Ir arriba]][1]
+
+Generalmente la violencia de este sistema y de sus seguidores en los
+procedimientos de identificación y diagnóstico tiene como características:
 
 * :interrobang: <u>Cuestionamiento</u>:
 
@@ -239,29 +263,7 @@ Generalmente la violencia de este sistema y de sus seguidores tiene como caracte
 
 * :face_with_spiral_eyes: Te crean **traumas** en el proceso de diagnóstico por los puntos anteriores.
 
-## Crítica a los procesos de diagnóstico oficiales [[Ir arriba]][1]
->
-> Casi todo está mal.
-
-Por lo general, en los diagnósticos oficiales se evalúa lo "disruptivas" que son
-tus características personales generadas especificamente por tu neurodivergencia
-y se intenta separar lo que pudiera no estar causado por esta. Si la persona que
- te evalúa es neurotípica, tendrán que:
-
-* Tener bastante **experiencia** tratando **con gente autista**. Puesto que al no ser
-  autistas no podrán aprender de si mismes.
-* **Deconstruir y desaprender** lo que se enseña en los **manuales de psiquiatría** (DSM, ICE, etc).
-* **Fijarse** mucho **en los detalles**, cosa que a la gente neurotípica le cuesta
-especialmente, puesto que no suelen ser tan perceptives como nosotres ni tampoco
-sabrán lo que tendrán que ver. Si tus rasgos autistas no les parecen lo suficientemente "disruptivos" o
- estereotípicos es probable que su diagnóstico no sea correcto.
-
-:warning: <u>Aclaración</u>
-* <u>**No necesitas que une profesional te diagnostique para poder
-    considerarte autista.**</u>
-* <u>**El autodiagnóstico es válido para considerarse autista sin necesidad de profesionales.**</u>
-
-### Problemas del proceso de diagnóstico [[Ir arriba]][1]
+### Problemas habituales en procedimientos de diagnóstico oficiales [[Ir arriba]][1]
 * :x: :shushing_face: <u>**Ambiente poco adecuado**</u>
   > Se enmascara durante el propio proceso.
 
