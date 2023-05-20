@@ -4,15 +4,17 @@
 * [Roles](#Roles)
 
 # Comisiones
-| Nombre | Descripción | Funciones | ¿Límite de gente? | Tipo de organización interna |
-| :-----: | :--------: | :-------: | :---------------: | :-----: | 
-| Wiki/IT | Gestiona la wiki y las herramientas digitales relacionadas. | Crea, modifica y borra páginas. Hace formaciones para editar | No | Horizontal aunque requiere de une webmaster que asigne permisos. | 
-| Difusión/Redes sociales | Organizan la difusión por redes sociales y medios digitales de nuestro contenido. | Gestionan varias redes sociales | No | Requiere de una persona coordinadora por cada red social principal y de gente de confianza a la que se le dan claves de acceso. |
-| Diseño gráfico | Crea y gestiona el material gráfico de la asamblea. | Crea infografías, memes, publicaciones. Crea merchandaising (Pegatinas, camisetas, etc) | No  | Hay personas que guardarán material en físico según sea necesario. |
-| Cuidados | Se encarga de gestionar conflictos internos. | Prevenir y gestionar conflictos existentes. Mediación entre partes. | Si | Horizontal. Se gestionan de forma autónoma para asegurarse de la privacidad de las personas implicadas por lo que no tienen grupos públicos. |
-| Tesoreria | Se encarga de gestionar el dinero de la asamblea. | Llevar la contabilidad. Compensar gastos o conceder dinero para actividades. | No | Horizontal y dinámica. Cualquier persona con dinero de la asamblea puede mover dinero de forma dinámica mientras lo comunique a tesoreria. |
-| Autodiagnóstico | Se encarga de resolver dudas de autodiagnóstico y hacer sesiones de apoyo al autodiagnóstico. | Gestiona la sección de autodiagnóstico (wiki, grupo, etc). Trabaja en el material de apoyo al autodiagnóstico. | No | Horizontal |
-| Trabajadores de lo social | Se encarga de crear nuevas metodologías para ayudar a gente autista desde el conocimiento de lo social. | Crear material de formación. | No | Horizontal |
+| Nombre | Descripción | Funciones | ¿Límite de gente? | Tipo de organización interna | ¿Necesita aprendizaje? | ¿Proceso de admisión? |
+| :-----: | :--------: | :-------: | :---------------: | :-----: | :-----: | :-----: | 
+| Wiki/IT | Gestiona la wiki y las herramientas digitales relacionadas. | Crea, modifica y borra páginas. Hace formaciones para editar | No | Horizontal aunque requiere de une webmaster que asigne permisos. | Si. Una o dos horas mínimo. | Entrar en el grupo de Telegram |
+| Difusión/Redes sociales | Organizan la difusión por redes sociales y medios digitales de nuestro contenido. | Gestionan varias redes sociales | No | Requiere de una persona coordinadora por cada red social principal y de gente de confianza a la que se le dan claves de acceso. | Si, conocimientos de RRSS | Entrar en el grupo de Telegram |
+| Diseño gráfico | Crea y gestiona el material gráfico de la asamblea. | Crea infografías, memes, publicaciones. Crea merchandaising (Pegatinas, camisetas, etc) | No  | Hay personas que guardarán material en físico según sea necesario. | Si,. requiere conocimientos de herramientas de diseño | Entrar en el grupo de Telegram |
+| Cuidados | Se encarga de gestionar conflictos internos. | Prevenir y gestionar conflictos existentes. Mediación entre partes. | Si | Horizontal. Se gestionan de forma autónoma para asegurarse de la privacidad de las personas implicadas por lo que no tienen grupos públicos. | Si, requiere de bastantes sesiones de formación | Preguntar a cualquier persona de cuidados. Se reserva el derecho de admisión |
+| Tesoreria | Se encarga de gestionar el dinero de la asamblea. | Llevar la contabilidad. Compensar gastos o conceder dinero para actividades. | No | Horizontal y dinámica. Cualquier persona con dinero de la asamblea puede mover dinero de forma dinámica mientras lo comunique a tesoreria. | Solo conocer como manejar hojas de calculo | Se designa en la asamblea |
+| Autodiagnóstico | Se encarga de resolver dudas de autodiagnóstico y hacer sesiones de apoyo al autodiagnóstico. | Gestiona la sección de autodiagnóstico (wiki, grupo, etc). Trabaja en el material de apoyo al autodiagnóstico. | No | Horizontal | Si, requiere de amplia lectura de material y aprendizaje de como apoyar en autodiagnóstico. Preferible conocimientos de psicologia y neurodivergencias. | Entrar en el grupo de Telegram |  
+| Trabajadores de lo social | Se encarga de crear nuevas metodologías para ayudar a gente autista desde el conocimiento de lo social. | Crear material de formación. | No | Horizontal | No | Entrar en el grupo de Telegram |
+| Ocio | Organizan eventos de entretenimiento para autistas. | Gestión y organización del evento.  | No | Horizontal salvo por le coordinadore. | Requiere leerse los protocolos de eventos para coordinar. | Entrar en el grupo de Telegram |
+| Eventos | Organizan eventos temporales de cualquier tipo. Generalmente van asociados a fechas concretas y ser reivindicativos. | Gestión y organización del evento.  | No | Horizontal salvo por le coordinadore. | Requiere leerse los protocolos de eventos para coordinar. | Entrar en el grupo de Telegram si existe. |
 
 # Comisión de asamblea
 En cada asamblea se asignan una serie de roles que se van rotando.  
@@ -29,6 +31,8 @@ En cada asamblea se asignan una serie de roles que se van rotando.
 | Traer comida, agua, juguetes sensoriales.| Quien quiera puede traer sus cosas para compartir. | - | :spoon: | No | Horizontal |
 | Búsqueda de espacio|  Quien se encarga de asegurar un lugar óptimo para las reuniones. | Verificar que la Ferro está disponible y que podemos tener acceso a ella. En caso contrario, localizar un espacio alternativo para llevar a cabo la reunión. | :spoon: :spoon: | No | Horizontal |
 | Facilitadore | Te encargas de supervisar a la gente nueva. Asegurarse de que se les expliquen las dudas, de que saben donde están nuestras herramientas, de que tienen las adaptaciones, de que están a gusto vamos. | Apoyar a la gente nueva o a la que lo pida tanto en asambleas como en privado. | :spoon: | No | Horizontal |
+
+
 
 # Roles
 | Nombre | Descripción | Funciones | ¿Límite de gente? | Tipo de organización interna |
