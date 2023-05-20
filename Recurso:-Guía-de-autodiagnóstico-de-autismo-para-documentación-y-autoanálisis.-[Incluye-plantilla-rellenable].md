@@ -9,9 +9,9 @@
     1. :memo: [Vías de (auto)diagnosticarse](#vías-de-autodiagnosticarse-ir-arriba)
     1. :x: :-1: [Crítica a los procesos de diagnóstico
    oficiales](#crítica-a-los-procesos-de-diagnóstico-oficiales-ir-arriba)
-        1. :cry: [Violencia recibida en procesos de diagnóstico oficial](#violencia-recibida-en-procesos-de-diagnóstico-oficial-ir-arriba)
-        1. :-1: [Problemas de las pruebas diagnósticas](#problemas-de-las-pruebas-diagn%C3%B3sticas-ir-arriba)
-        1. :-1: [Problemas del proceso de diagnóstico](#problemas-del-proceso-de-diagnóstico-ir-arriba)
+        1. :cry: [Violencias habituales en la búsqueda de diagnóstico](#violencias-habituales-en-la-búsqueda-de-diagnóstico-ir-arriba)
+        1. :-1: [Problemas habituales en procedimientos de diagnóstico oficiales](#problemas-habituales-en-procedimientos-de-diagnóstico-oficiales-ir-arriba)
+        1. :-1: [Problemas de las pruebas diagnósticas](#problemas-de-las-pruebas-diagnósticas-ir-arriba)
         1. :+1: [Ventajas del autodiagnóstico documentado](#ventajas-del-autodiagn%C3%B3stico-documentado-ir-arriba)
 1. [Planteamiento y objetivo de la guía](#planteamiento-y-objetivo-de-la-guía-ir-arriba)
     1. :page_facing_up: [¿Como rellenar la plantilla de autodiagnóstico?](#como-rellenar-la-plantilla-de-autodiagnóstico)
