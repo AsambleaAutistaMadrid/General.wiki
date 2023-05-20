@@ -1,10 +1,10 @@
 ## Enlaces
-| Nombre | :link: Enlace | Descripción |
+| Nombre | :link: Enlace | Descripción y función del grupo |
 | ------------------ | ------ | -------- |
-| **[RECOMENDADO]** :open_file_folder: Carpeta de Telegram <u>**con todos los grupos**</u>| ![Logo de Telegram][1] [[Carpeta de grupos]](https://t.me/addlist/fNCxtyzrCeNjY2Y0)| Carpeta que incluye todos los grupos de apoyo y bienvenida agrupados. |
-| :hugs: Apoyo y acompañamiento general | ![Logo de Telegram][1] [[Invitación a grupo]](https://t.me/+7mYMARvZmkJhZDRk) | Sirve para pedir ayuda en los siguientes casos: <br/>- Para pedir **acompañamiento a citas de salud** (en Madrid generalmente). <br/>- **Solicitar apoyo** en momentos que se necesite apoyo y refuerzo. <br/>
-| :infinity::memo: Asesoramiento al autodiagnóstico | ![Logo de Telegram][1]  [[Invitación a grupo]](https://t.me/+Dn1zHF63pPAxMmU0) | El tema de este grupo es **rasgos autistas/ND**, **procesos de diagnóstico**, etc. <br/> Cualquiera que esté en proceso de **(auto)diagnóstico** de autismo puede pedir asesoramiento. <br/> Además se hacen **sesiones de resolución de dudas y de refuerzo** por (video)llamada.|
-| :office_worker: Asesoramiento de búsqueda de empleo | ![Logo de Telegram][1] [[Invitación a grupo]](https://t.me/+TrNj7d1ZXlVlMzdk) | Para autistas que necesiten ayuda para rellenar el **currículum** y con **entrevistas de trabajo**.|
+| **[RECOMENDADO]**<br/>:open_file_folder: Carpeta de Telegram <u>**<br/>con todos los grupos**</u>| ![Logo de Telegram][1] [[Carpeta de grupos]](https://t.me/addlist/fNCxtyzrCeNjY2Y0)| Carpeta que incluye todos los grupos de apoyo y bienvenida agrupados. |
+| :hugs: Apoyo y<br/>acompañamiento general | ![Logo de Telegram][1] [[Invitación a grupo]](https://t.me/+7mYMARvZmkJhZDRk) | Sirve para pedir ayuda en los siguientes casos: <br/>- Para pedir **acompañamiento a citas de salud** (en Madrid generalmente). <br/>- **Solicitar apoyo** en momentos que se necesite apoyo y refuerzo. <br/>
+| :infinity::memo: Asesoramiento<br/>al autodiagnóstico | ![Logo de Telegram][1]  [[Invitación a grupo]](https://t.me/+Dn1zHF63pPAxMmU0) | El tema de este grupo es **rasgos autistas/ND**, **procesos de diagnóstico**, etc. <br/> Cualquiera que esté en proceso de **(auto)diagnóstico** de autismo puede pedir asesoramiento. <br/> Además se hacen **sesiones de resolución de dudas y de refuerzo** por (video)llamada.|
+| :office_worker: Asesoramiento<br/>de búsqueda de empleo | ![Logo de Telegram][1] [[Invitación a grupo]](https://t.me/+TrNj7d1ZXlVlMzdk) | Para autistas que necesiten ayuda para rellenar el **currículum** y con **entrevistas de trabajo**.|
 
 ## Sesiónes de terapia/tertulia grupal
 | Dato | Descripción|
