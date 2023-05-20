@@ -91,7 +91,7 @@ para hablar de los mísmos términos o sucesos que no son capacitistas:
 | Comorbilidad | Coocurrencia, paralelismo |
 | Síntoma | Rasgo |
 | Con Autismo | Autista |
-| Transtorno | Discapacidad, Condición |
+| Trastorno | Discapacidad, Condición |
 | Deficit | Dificultad |
 | Alertas de autismo | Signos o indicadores de autismo |
 | Factor de riesgo | Correlación, factor de predicción |
@@ -124,8 +124,8 @@ encontrar a alguien que te escuche de verdad sin juzgarte.
     * AACC (Altas capacidades).
 
     o que te intenten asignar otros diagnósticos como:
-    * TEL (Transtorno Especifico del Lenguaje)
-    * TGD (Transtorno Generalizado del desarrollo)
+    * TEL (Trastorno Especifico del Lenguaje)
+    * TGD (Trastorno Generalizado del desarrollo)
     * Sindrome de Asperger (Antígua denominación del autismo)
     * TLP (Trastorno Limite de Personalidad).
     * TDAH (Trastorno de Deficit de Atención e Hiperactividad).
@@ -711,11 +711,26 @@ Toda actividad de autoestimulación que se produce cuando necesitas autorregulac
 
 ### Comportamiento rígido y patrones de pensamiento atípicos y/o autistas [[Ir arriba]][1]
 >
-> Funciono A -\> B -\> C porque siempre me funciona y me cuesta no hacerlo.  
+> Funciono A -\> B -\> C porque siempre me funciona y me cuesta no hacerlo.
 
-Aquí pondremos todos los aspectos que consideremos extraños y es de las partes que requiere más autorreflexión. La rigidez mental es la incapacidad para hacer cosas de manera diferente a pesar de que son perfectamente factibles y, en ocasiones, más óptimas, pero que provocan un conflicto interno si se intentan cambiar. Respecto a patrones de pensamiento, realmente es buscar y leer sobre rasgos asociados con el autismo y reflejarse en ellos.
+Aquí pondremos todos los aspectos que consideremos extraños y es de las partes
+que requiere más autorreflexión. La rigidez mental es la dificultad para hacer
+cosas de manera diferente a pesar de que son perfectamente factibles y, en
+ocasiones, más óptimas, pero que provocan un conflicto interno si se intentan
+cambiar. Respecto a patrones de pensamiento, realmente es buscar y leer sobre
+rasgos asociados con el autismo y reflejarse en ellos.
 
-Por ejemplo, la necesidad de aprender las reglas de algo para poder interactuar con ese algo. Unido al comportamiento rígido también hay una intersección, y por eso estos puntos van juntos. La gente autista se aísla en micromundos cerrados donde tiene un cierto control y le puede costar salir de ellos o cambiar esos mundos. La idea sería explicar que es lo que compone tu pequeño mundo y cómo interactúas con el mundo exterior a este.
+Por ejemplo, la necesidad de aprender las reglas de algo para poder interactuar
+con ese algo. Unido al comportamiento rígido también hay una intersección, y por
+eso estos puntos van juntos. La gente autista se aísla en micromundos cerrados
+donde tiene un cierto control y le puede costar salir de ellos o cambiar esos
+mundos. La idea sería explicar que es lo que compone tu pequeño mundo y cómo
+interactúas con el mundo exterior a este.
+
+Una pequeña nota, la supuesta rigidez puede estar asociada también a un
+comportamiento de autorregulación. Esto se da porque el mundo suele ser también
+inflexible, exclusivista, etc y dicha rigidez puede darnos paz mental y
+sensación de control.
 
 :information_source: <u>**Ejemplos de patrones autistas**</u>:
 
@@ -968,7 +983,7 @@ Hay bastantes enfermedades, trastornos y condiciones relacionadas con el autismo
 * Prosopagnosia (dificultad para recordar caras)
 * TOC (trastorno obsesivo compulsivo)
 * Trastornos de ansiedad (generalizada, etc.), "depresión", etc
-* TCA: Transtornos de conducta alimentaria.
+* TCA: Trastornos de conducta alimentaria.
 * Bruxismo/Dolencias musculares en la cara
 * Otras neurodivergencias.
 
