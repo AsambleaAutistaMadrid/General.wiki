@@ -4,16 +4,16 @@
 * [Roles](#Roles)
 
 # Comisiones
-| Nombre<br/>| Descripción<br/> | Funciones<br/> | ¿Límite<br/>de miembros? | Organización<br/>interna | ¿Requiere<br/>aprendizaje? | Proceso<br/>de admisión |
+| Nombre<br/>| Descripción<br/> | Funciones<br/> | :busts_in_silhouette: Límite<br/>de miembros | Organización<br/>interna | ¿Requiere<br/>aprendizaje? | Proceso<br/>de admisión |
 | :-----: | :--------: | :-------: | :---------------: | :-----: | :-----: | :-----: | 
 |Wiki/IT| Gestiona la wiki y las herramientas digitales. | Wikificar documentos.<br/>Talleres de wiki. | No | Horizontal | Si, un par de horas. | No hay |
-|Difusión/<br/>Redes sociales| Llevan nuestras redes | Crean contenido.<br/>Gestionan las redes sociales.<br/>Atienden a preguntas online. | No | Horizontal con coordinadores. | Si, conocimientos de RRSS. | Entrar en el grupo de Telegram |
+|Difusión/<br/>Redes sociales| Llevan nuestras redes | Crean contenido.<br/>Gestionan las redes sociales.<br/>Atienden a preguntas online. | No | Horizontal con coordinadores|Si, conocimientos de RRSS.| Entrar en el grupo de Telegram |
 |Diseño gráfico| Crea y gestiona el material gráfico de la asamblea. | Crea infografías, memes, publicaciones. Crea merchandaising (Pegatinas, camisetas, etc) | No  | Hay personas que guardarán material en físico según sea necesario. | Si, requiere conocimientos de herramientas de diseño | Entrar en el grupo de Telegram |
 |Cuidados| Se encarga de gestionar conflictos internos. | Prevenir y gestionar conflictos existentes. Mediación entre partes. | Si | Horizontal. Se gestionan de forma autónoma para asegurarse de la privacidad de las personas implicadas por lo que no tienen grupos públicos. | Si, requiere de bastantes sesiones de formación | Preguntar a cualquier persona de cuidados. Se reserva el derecho de admisión |
-|Tesoreria| Se encarga de gestionar el dinero de la asamblea. | Llevar la contabilidad. Compensar gastos o conceder dinero para actividades. | No | Horizontal y dinámica. Cualquier persona con dinero de la asamblea puede mover dinero de forma dinámica mientras lo comunique a tesoreria. | Solo conocer como manejar hojas de calculo | Se designa en la asamblea |
-|Auto<br/>diagnóstico| Se encarga de resolver dudas de autodiagnóstico y hacer sesiones de apoyo al autodiagnóstico. | Gestiona la sección de autodiagnóstico (wiki, grupo, etc). Trabaja en el material de apoyo al autodiagnóstico. | No | Horizontal | Si, requiere de amplia lectura de material y aprendizaje de como apoyar en autodiagnóstico. Preferible conocimientos de psicologia y neurodivergencias. | Entrar en el grupo de Telegram |  
-|Trabajadores<br/>de lo<br/> social| Se encarga de crear nuevas metodologías para ayudar a gente autista desde el conocimiento de lo social. | Crear material de formación. | No | Horizontal | No | Entrar en el grupo de Telegram |
-|Ocio| Organizan eventos de entretenimiento para autistas. | Gestión y organización del evento.  | No | Horizontal salvo por le coordinadore. | Requiere leerse los protocolos de eventos para coordinar. | Entrar en el grupo de Telegram |
+|Tesoreria| Gestiona el dinero de la asamblea. | Anotar y compensar gastos. | No | Jerarquica | Si, manejo hojas de calculo | Se designa en la asamblea|
+|Auto<br/>diagnóstico|Gestiona la sección de autodiagnóstico|Investiga y documenta sobre autodiagnóstico. | No | Horizontal | Si, requiere de aprendizaje de psicologia y neurodivergencias| Entrar en el grupo de Telegram |  
+|Trabajadores<br/>de lo<br/> social| Se encarga de crear nuevas metodologías para ayudar a gente autista desde el conocimiento de lo social. | Crear material de formación. |No|Horizontal|No|Entrar en el grupo de Telegram |
+|Ocio| Organizan eventos de entretenimiento para autistas. | Gestión y organización del evento.|No|Horizontal salvo por le coordinadore.|Requiere leerse los protocolos de eventos para coordinar|Entrar en el grupo de Telegram |
 |Eventos| Organizan eventos temporales de cualquier tipo. Generalmente van asociados a fechas concretas y ser reivindicativos. | Gestión y organización del evento.  | No | Horizontal salvo por le coordinadore. | Requiere leerse los protocolos de eventos para coordinar. | Entrar en el grupo de Telegram si existe. |
 
 # Comisión de asamblea
