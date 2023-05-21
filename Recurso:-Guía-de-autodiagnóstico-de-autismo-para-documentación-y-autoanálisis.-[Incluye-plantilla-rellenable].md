@@ -423,7 +423,7 @@ entre si:
        diferentes matices
     2. Que mejore la coherencia de tu historia
 
-* Una propuesta de **estructura** para anotar cada rasgo:
+* Una propuesta de :writing_hand: **estructura** para anotar cada rasgo:
     1. **Descripción aproximada** del rasgo.
         > "Me cuesta socializar en ambientes con gente neurotípica. No consigo hablar de mis temas de interés y acabo en crisis cuando llego a casa"
     2. **Ejemplos de las ocurrencias** del rasgo: Indicar el mayor número
@@ -489,7 +489,33 @@ concreta, extensa, profunda y sobretodo **fiel a nuestra realidad**.
 >
 > Todo lo que sea de relacionarse con gente.
   
-En esta sección se tratarán los puntos relacionados con toda interacción social que no encaje y que provoque fricciones en todos los ámbitos relacionales. Familia, conocidos, extraños, grupos de interacción social intensa (amistad y pareja).
+En esta sección se tratarán los puntos relacionados con toda interacción social
+que no encaje y que provoque fricciones en todos los ámbitos
+relacionales. Familia, conocidos, extraños, grupos de interacción social intensa
+(amistad y pareja).
+
+:information_source: <u>**Ejemplos**</u>:
+* Tu necesidad frustrada de un lugar de autorregulación te hace cambiar tus
+  planes sociales de forma incómoda.
+* Te miran raro si intentas autorregularte en público y acabas cohibiéndote.
+* Tu forma de expresar afecto no le encaja a tus círculos sociales y tienes
+  broncas porque no lo interpretan correctamente y acabas dudando de si sabes
+  mostrar afecto.
+* La gente piensa que eres borde y maleducade porque no sigues ciertas normas
+  sociales aceptadas aunque sean solo formalidades sin sentido.
+* Tus dinámicas en grupo son miradas de forma negativa porque no encajas sea por
+  desentonar mucho cuando participas o porque no te atreves a intervenir.
+* Te cansas muchísimo después de socializar de cualquier manera.
+* Se te mira con lupa cuando hablas de tus hiperfijaciones.
+* No entienden cuando sufres una crisis y entienden que les estás retando o
+  similar.
+* Te cuesta adaptarte a planes ajenos porque generalmente no se hacen de una manera
+  respetuosa con tus necesidades ni con tiempo suficiente para que te puedas
+  organizar y te genera mucho estrés.
+
+:writing_hand: Para <u>rellenar esta sección</u> en la plantilla de
+autodiagnóstico sería importante anotar una relación entre como sientes que
+interactúas socialmente y como influye tu neurodivergencia. 
 
 ---
 
@@ -959,7 +985,7 @@ Otras cosas relevantes a tener en cuenta:
   * Saborear sonidos/texturas.
   * Oler emociones.
 
-Para <u>**rellenar esta sección**</u> de la plantilla de autodiagnóstico tienes varias
+:writing_hand: Para <u>**rellenar esta sección**</u> de la plantilla de autodiagnóstico tienes varias
 opciones:
 
 1. La creación de un perfil sensorial sea por cuenta propia o por medio de une profesional.
@@ -972,7 +998,8 @@ opciones:
 
 > Tengo enfermedades que parecen "normales" pero en realidad son posibles rasgos autistas.
 
-Hay bastantes enfermedades, trastornos y condiciones relacionadas con el autismo.
+Hay bastantes enfermedades, trastornos y condiciones relacionadas con el
+autismo.
 
 :information_source: <u>**Ejemplos**</u>:
 
@@ -986,6 +1013,10 @@ Hay bastantes enfermedades, trastornos y condiciones relacionadas con el autismo
 * TCA: Trastornos de conducta alimentaria.
 * Bruxismo/Dolencias musculares en la cara
 * Otras neurodivergencias.
+
+:writing_hand: Para <u>**rellenar esta sección**</u> en la plantilla de autodiagnóstico sería bueno hacer una lista de tus
+enfermedades, trastornos y condiciones y si puedes, luego enlazarnos con el
+autismo.
 
 ---
 
