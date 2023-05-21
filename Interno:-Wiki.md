@@ -77,9 +77,7 @@ o hacer acuerdos con quienes las mantengan.
 * Misión/visión/valores? Misión: Crear comunidad, visibilizar el autismo en Madrid Visión: conseguirlo a trevés del apoyo mutuo? Valores ya tenemos :) => Asamblea de principios
 * ~Enfermedades autistas y que hacer al respecto.~
 * Articulo sobre el sindrome del cuidador en cuidadores autistas, no en cuidadores de autistas.
-
-
-
+* Comida y formas de estructurar la dieta para una persona autista. 
 
 # Tareas de mantenimiento
 | Tarea  | Sin empezar| Primer borrador | En desarrollo | Pendiente de revisión | Terminadas | Comentario |
