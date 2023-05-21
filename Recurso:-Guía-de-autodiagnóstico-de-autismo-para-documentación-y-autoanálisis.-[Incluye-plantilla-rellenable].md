@@ -494,29 +494,6 @@ que no encaje y que provoque fricciones en todos los ámbitos
 relacionales. Familia, conocidos, extraños, grupos de interacción social intensa
 (amistad y pareja).
 
-:information_source: <u>**Ejemplos**</u>:
-* Tu necesidad frustrada de un lugar de autorregulación te hace cambiar tus
-  planes sociales de forma incómoda.
-* Te miran raro si intentas autorregularte en público y acabas cohibiéndote.
-* Tu forma de expresar afecto no le encaja a tus círculos sociales y tienes
-  broncas porque no lo interpretan correctamente y acabas dudando de si sabes
-  mostrar afecto.
-* La gente piensa que eres borde y maleducade porque no sigues ciertas normas
-  sociales aceptadas aunque sean solo formalidades sin sentido.
-* Tus dinámicas en grupo son miradas de forma negativa porque no encajas sea por
-  desentonar mucho cuando participas o porque no te atreves a intervenir.
-* Te cansas muchísimo después de socializar de cualquier manera.
-* Se te mira con lupa cuando hablas de tus hiperfijaciones.
-* No entienden cuando sufres una crisis y entienden que les estás retando o
-  similar.
-* Te cuesta adaptarte a planes ajenos porque generalmente no se hacen de una manera
-  respetuosa con tus necesidades ni con tiempo suficiente para que te puedas
-  organizar y te genera mucho estrés.
-
-:writing_hand: Para <u>rellenar esta sección</u> en la plantilla de
-autodiagnóstico sería importante anotar una relación entre como sientes que
-interactúas socialmente y como influye tu neurodivergencia. 
-
 ---
 
 ### Reciprocidad socio-emocional / Empatía y alexitimia [[Ir arriba]][1]
@@ -524,19 +501,6 @@ interactúas socialmente y como influye tu neurodivergencia.
 > ¿Te cuesta mucho saber qué sientes?
 > Y ¿saber lo que sienten les demás?
 > ¿No suelen entender cómo o por qué sientes?
-
-En la **plantilla de autodiagnóstico** querremos apuntar todas las:
-
-* **Empatía autista** / Manifestaciones atípicas de empatía
-  * Opinión y explicación de la manera en las que se perciben las normas
-      sociales respecto a la expresión emocional y la empatía.
-  * Tu propia percepción sobre como funciona tu expresión emocional y tu empatía.
-* **Alexitimia**: Dificultades para identificar e interpretar los sentimientos
-  propios y ajenos.
-  * Alexitimia emocional
-  * Alexitimia fisiológica
-
----
 
 #### <u>**Alexitimia**</u>
 
@@ -645,21 +609,49 @@ a nosotres nos sirven  para resolver dicho sufrimiento; somos pragmátiques.
   “el subidón” y por lo tanto pensar que no tenéis sentimientos porque no os enamoráis de la forma alista.
 * Que vuestro cuerpo os "pida" acercaros o alejaros de alguien pero no sabéis por qué. Esto pasa cuando alguien realmente os hace estar a gusto/a disgusto y actuáis por inercia. El cuerpo es muy sabio, hacedle caso menos cuando os olvidáis de hacerle caso.
 
+:writing_hand: Para <u>rellenar esta sección</u> en la plantilla de autodiagnóstico** querremos apuntar todas las:
+
+* **Empatía autista** / Manifestaciones atípicas de empatía
+  * Opinión y explicación de la manera en las que se perciben las normas
+      sociales respecto a la expresión emocional y la empatía.
+  * Tu propia percepción sobre como funciona tu expresión emocional y tu empatía.
+* **Alexitimia**: Dificultades para identificar e interpretar los sentimientos
+  propios y ajenos.
+  * Alexitimia emocional
+  * Alexitimia fisiológica
+
 ---
 
 ### Comunicación no verbal [[Ir arriba]][1]
 >
 > Tengo una comunicación muy diferente de la alista que mola mucho, les parece muy rara a les neurotípiques.
 
-Se deberían incluir los patrones atípicos que divergen de lo que se
-considera una comunicación “natural” según parámetros neurotípicos.
+Generalmente para les autistas la comunicación no verbal es mas sencilla que la
+verbal. En ocasiones nos sentiremos mas cómodes utilizando lenguaje no verbal y cuando
+lleguemos a crisis que nos impidan verbalizar, acabaremos usando otros métodos
+de comunicación. 
+
+Se habla mucho de que nos cuesta aprender a hablar mas que a la
+gente neurotípica. Sin embargo, la comunicación no verbal autista puede reflejar
+muchas cosas que la verbal no puede y nos expresamos de una manera diferente, de
+hecho podemos incluso comunicarnos mucho sin que la gente alista lo entienda,
+porque tenemos nuestro propio lenguaje. 
 
 :information_source: <u>**Ejemplos**</u>:
 
 * No mirar a directamente a los ojos de otra persona
 * No usar gestos o usarlos excesivamente
 * No hablar o tener dificultad para comunicarse verbalmente en situaciones como estados límite (estrés alto, falta de sueño...)
-* También las personas autistas tienen algunas formas atípicas de mover los labios, la cara y de gesticular. Un ejemplo que me parece representativo es Mark Zuckerberg el dueño de Meta/Facebook, que es una persona muy conocida por esto, sin embargo, es una persona autista y no es bien vista socialmente.
+* También las personas autistas tienen algunas formas atípicas de mover los
+  labios, la cara y de gesticular. Un ejemplo que me parece representativo es
+  Mark Zuckerberg el dueño de Meta/Facebook, que es una persona muy conocida por
+  esto, sin embargo, es una persona autista y no es bien vista socialmente.
+* Tener temporadas largas sin ser capaz de verbalizar por el estrés de trabajar
+  u hacer actividades que nos sobrecargan.
+
+:writing_hand: Para <u>rellenar esta sección</u> en la plantilla de
+autodiagnóstico** se deberían incluir los patrones atípicos que divergen de lo
+que se considera una comunicación “natural” según parámetros neurotípicos.
 
 ---
 
@@ -667,8 +659,10 @@ considera una comunicación “natural” según parámetros neurotípicos.
 >
 > Las dinámicas de grupo autistas son raras para alistas y estamos aquí para demostrarlo.
 
-En esta sección de la plantilla de autodiagnóstico se deberían incluir los
-problemas para relacionarse socialmente tanto en grupo como con de uno a uno.
+Les autistas interactuamos de forma muy diferente a la gente alista tanto en
+grupo como individualmente. Sea por lo que sea, nos cuesta mucho mantenernos en
+temas banales, espacios dañinos sensorialmente, costumbres sociales sin sentido,
+planes demasiado difusos, etc.
 
 :information_source: <u>**Ejemplos**</u>:
 
@@ -679,6 +673,28 @@ problemas para relacionarse socialmente tanto en grupo como con de uno a uno.
 * Incapacidad para conectar los intereses propios e hiperfijaciones con los
 intereses ajenos.
 * Choques “culturales” (cultura alista/mayoritaria vs autista).
+* Tu necesidad frustrada de un lugar de autorregulación te hace cambiar tus
+  planes sociales de forma incómoda.
+* Te miran raro si intentas autorregularte en público y acabas cohibiéndote.
+* Tu forma de expresar afecto no le encaja a tus círculos sociales y tienes
+  broncas porque no lo interpretan correctamente y acabas dudando de si sabes
+  mostrar afecto.
+* La gente piensa que eres borde y maleducade porque no sigues ciertas normas
+  sociales aceptadas aunque sean solo formalidades sin sentido.
+* Tus dinámicas en grupo son miradas de forma negativa porque no encajas sea por
+  desentonar mucho cuando participas o porque no te atreves a intervenir.
+* Te cansas muchísimo después de socializar de cualquier manera.
+* Se te mira con lupa cuando hablas de tus hiperfijaciones.
+* No entienden cuando sufres una crisis y entienden que les estás retando o
+  similar.
+* Te cuesta adaptarte a planes ajenos porque generalmente no se hacen de una manera
+  respetuosa con tus necesidades ni con tiempo suficiente para que te puedas
+  organizar y te genera mucho estrés.
+
+:writing_hand: Para <u>rellenar esta sección</u> en la plantilla de
+autodiagnóstico sería importante anotar una relación entre como sientes que
+interactúas socialmente y como influye tu neurodivergencia. 
+
 
 <u>**Metáfora de las cucharas**</u>
 
