@@ -709,7 +709,7 @@ personas  que pueden consumir la energía social muy rápido o, por el contrario
 >
 > La gente autista tiende a ser o muy progre o muy conservadora
 
-Aquí entraría un aspecto que no es muy comentado en las guías, que son
+Este aspecto que no es muy comentado en las guías, que son
 todos los aspectos que se consideran disidentes en la manera en la que
 está organizada la sociedad.
 
@@ -729,6 +729,10 @@ Hay un sector de la gente autista que, por el contrario, es bastante
 conservadora. Si no, no se explicaría que hubiera tanta gente de hace varias generaciones
 siendo tan egoísta y que, sin embargo, les siguen costando las
 convenciones sociales y siguen siendo autistas con sus rasgos y dificultades.
+
+:writing_hand: Para <u>rellenar esta sección</u> en la plantilla de
+autodiagnóstico habría que hacer una lista de las maneras en las que diverges
+de las convenciones sociales.
 
 ---
 
