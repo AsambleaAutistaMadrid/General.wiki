@@ -60,17 +60,13 @@ o hacer acuerdos con quienes las mantengan.
 * Manual interno para facilitar "entrevista" en entrada al grupo de Telegram de autodiagnostico.
 * Planificador autista para dia, semana, mes año.
 * Manual para perfil sensorial
-* Mapa loko
-* Misión/visión/valores? Misión: Crear comunidad, visibilizar el autismo en Madrid Visión: conseguirlo a trevés del apoyo mutuo? Valores ya tenemos :)
-* Enfermedades autistas y que hacer al respecto.
-* Cosas a tener en cuenta para pedir la discapacidad
-* Falsos diagnosticos y fallos comunes al diagnosticar a autistas.
-* Como prepararte para un diagnóstico
+* Mapa loko => Promocionarlo
+* Misión/visión/valores? Misión: Crear comunidad, visibilizar el autismo en Madrid Visión: conseguirlo a trevés del apoyo mutuo? Valores ya tenemos :) => Asamblea de principios
+* ~Enfermedades autistas y que hacer al respecto.~
 * Articulo sobre el sindrome del cuidador en cuidadores autistas, no en cuidadores de autistas.
 
 # Estado de las páginas
 <!-- Copia pega para editores markdown  -->
-<!-- |   Nombre de página   |  1  |  2  | 3   |  4  |  5 | 6 | -->
 <!-- |[]()                  |     |     |     |     |    |   | -->
 <!-- :white_check_mark: -->
 
