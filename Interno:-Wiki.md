@@ -6,10 +6,10 @@
 * [Guía de estilo](#guía-de-estilo)
 * [Ideas de páginas pendientes de escribir](#ideas-de-páginas-pendientes-de-escribir)
 * [Estado de las páginas](#estado-de-las-páginas)
-* [Tareas de mantenimiento](#tareas-de-mantenimiento)
-* [Cosas a mejorar en páginas](#cosas-a-mejorar-en-páginas)
-  * [Guia de autodiagnostico](#guia-de-autodiagnostico)
-  * [Baremo de discapacidad](#baremo-de-discapacidad)
+    * [Tareas de mantenimiento](#tareas-de-mantenimiento)
+    * [Cosas a mejorar en páginas](#cosas-a-mejorar-en-páginas)
+      * [Guia de autodiagnostico](#guia-de-autodiagnostico)
+      * [Baremo de discapacidad](#baremo-de-discapacidad)
 
 # Bienvenida
 Bienvenide a la comisión de wiki. Somos les encargades de gestionar esta web.
@@ -54,11 +54,10 @@ o hacer acuerdos con quienes las mantengan.
 
 ---
 # Estado de las páginas
-<!-- Copia pega para editores markdown  -->
-<!-- |[]()                  |     |     |     |     |    |   | -->
 <!-- :white_check_mark: -->
 
 | Enlace a la página  | Sin empezar| Primer borrador | En desarrollo | Pendiente de revisión | Terminadas | :vertical_traffic_light: Comentario |
+<!-- |[]()                  |     |     |     |     |    |   | -->
 | ------------------- | :-------: | :-------------: | :-----------: | :-------------------: | :---------: | :---------: |
 | [Guia de autodiagnostico](Recurso%3A-Gu%C3%ADa-de-autodiagn%C3%B3stico-de-autismo-para-documentaci%C3%B3n-y-autoan%C3%A1lisis.-%5BIncluye-plantilla-rellenable%5D)   |     |    |  :white_check_mark:  |    |   | :green_circle: Se está progresando mucho en la [revisión general](#guia-de-autodiagnostico). Faltaría hacer los puntos pendientes y una reedición de las secciones mas cortas y con menos ejemplos y menos desarrolladas. |
 | [Principios y normas](Interno%3A-Manifiesto-de-principios-y-normas) |     |     |      |  :white_check_mark:    |    | :red_circle: Falta revisar norma de paradigma autista |
@@ -66,6 +65,8 @@ o hacer acuerdos con quienes las mantengan.
 |  [Protocolo de la asamblea](Interno%3A-Propuesta-metodología-de-funcionamiento-asamblea) |     | :white_check_mark: |      | :white_check_mark:     |    |  :red_circle: Habría que revisar supongo. Había alguien encargade. |
 | [Baremo de reconocimiento de la discapacidad](https://github.com/AsambleaAutistaMadrid/General/wiki/Recurso:-Baremo-de-reconocimiento-de-la-discapacidad#tabla-de-contenidos) |      |      |  :white_check_mark:  |      |      | :green_circle: [En revisionado](#baremo-de-discapacidad) |
 | [Asamblea General](Interno%3A-Asamblea-general)  | :white_check_mark:  |  |  |  |  | :yellow_circle: |
+
+---
 
 # Ideas de páginas pendientes de escribir
 * Página de asamblea general explicando lo que hacemos y cual es el procedimiento.
@@ -80,26 +81,30 @@ o hacer acuerdos con quienes las mantengan.
 * Comida y formas de estructurar la dieta para una persona autista. 
 * Guía para publicar artículos de autismo.
 
-# Tareas de mantenimiento
+## Tareas de mantenimiento
 | Tarea  | Sin empezar| Primer borrador | En desarrollo | Pendiente de revisión | Terminadas | Comentario |
 | ------------------- | :-------: | :-------------: | :-----------: | :-------------------: | :---------: |  :---------: |
 | Agrupar y simplificar las páginas relativas a [asambleas generales](Interno%3A-Asambleas-generales) | :white_check_mark: |  |  | | | Habría que crear una "super página" que agrupe todas las cosas de las asambleas para facilitar la lectura |
 
-# Cosas a mejorar en páginas
-## Guia de autodiagnostico
+---
+
+## Cosas a mejorar en páginas
+### Guia de autodiagnostico
 * Comunicación verbal y no verbal. Extensión y explicación larga.
 * Cara autista, expresión facial autista, etc
 * Añadir información sobre la co-ocurrencia entre Autismo + TDAH: mismas situaciones que se viven por diferentes rasgos, similitudes y diferencias, etc.
 * Añadir diferenciación entre sensorialidad por trauma y sensorialidad autista. [EMDR & friends](https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1578-908X2013000100009)
 
-## Baremo de discapacidad
+### Baremo de discapacidad
 * Aplicación de ley en criterios TDG/TEA (Tabla 1.6.1) 
 * Otras coocurrencias comunes: TDAH (Tablas: 1.2; 1.7)
 * Proceso de solicitud de discapacidad para la CCAA de Madrid
 * Dónde acudir si se tienen dudas durante el procedimiento 
 * Resumen de [servicios, prestaciones y beneficios vinculados a los diferentes grados de discapacidad](https://www.comunidad.madrid/sites/default/files/doc/servicios-sociales/2020_documento_orientativo_sobre_los_servicios_prestaciones_y_beneficios_vinculados_al_grado_de_discapacidad.pdf)
 
- # Otras propuestas
+---
+
+## Otras propuestas
 * "Convertir" la guia de autodx a mp3, mp4, mp5 o a los formatos mas accesibles posibles.
 * Adjuntar videos para ver mas en profundidad cosas de autodiagnostico
 * Escribir tests propios de autodiagnostico
