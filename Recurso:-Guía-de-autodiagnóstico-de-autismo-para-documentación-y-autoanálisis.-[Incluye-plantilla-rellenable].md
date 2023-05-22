@@ -3,11 +3,11 @@
 <!-- MarkdownTOC -->
 1. [Presentación](#presentación-ir-arriba)
 1. [Glosario](#glosario-ir-arriba)
-    1. [Palabras relevantes](#palabras-relevantes)
-    1. [Sobre el lenguaje médico](#sobre-el-lenguaje-médico-ir-arriba)
+    1. :heavy_check_mark::capital_abcd: [Expresiones relevantes](#expresiones-relevantes)
+    1. :x::blue_book: [Sobre el lenguaje médico](#sobre-el-lenguaje-médico)
 1. [Sobre los diagnósticos](#sobre-los-diagnósticos-ir-arriba)
     1. :memo: [Vías de (auto)diagnosticarse](#vías-de-autodiagnosticarse-ir-arriba)
-    1. :x: :-1: [Crítica a los procesos de diagnóstico
+    1. :x::-1: [Crítica a los procesos de diagnóstico
    oficiales](#crítica-a-los-procesos-de-diagnóstico-oficiales-ir-arriba)
         1. :cry: [Violencias habituales en la búsqueda de diagnóstico](#violencias-habituales-en-la-búsqueda-de-diagnóstico-ir-arriba)
         1. :-1: [Problemas habituales en procedimientos de diagnóstico oficiales](#problemas-habituales-en-procedimientos-de-diagnóstico-oficiales-ir-arriba)
@@ -69,17 +69,17 @@ Somos un colectivo con un 80-96% de paro y que no puede permitirse perder más a
 
 # Glosario [[Ir arriba]][1]
 
-## Palabras relevantes [[Ir arriba]][1]
+## Expresiones relevantes
 
-* **"Stimming"**: Autoestimulación, cosas que hacen les autistas para autorregularse
-* **NT** o **Neurotípique**: Tu cerebro es normativo. Gente que no es neurodivergente.
-* **ND** o **Neurodivergente**: Tu cerebro es diferente a lo normativo. Puede
-  ser por desarrollo durante la vida o en el proceso de gestación.
-* **Alista**: No autista. Incluye personas neurodivergentes que no son autistas
-  y a personas neurotípicas.
-* **Misautismia**: Discriminación contra las personas autistas.
-
-## Sobre el lenguaje médico [[Ir arriba]][1]
+| Palabra | Explicación |
+| :-----: | :------- |
+| "Stimming" | Autoestimulación, cosas que hacen les neurodivergentes para autorregularse |
+| NT o Neurotípique/o/a | Tu cerebro es normativo. Gente que no es neurodivergente. |
+| ND o Neurodivergente| Tu cerebro es diferente a lo normativo. Puede ser por desarrollo por tus circunstancias vitales o por genética. |
+| Alista | No autista. Incluye personas neurodivergentes que no son autistas y a personas neurotípicas.|
+| Misautismia | Discriminación contra las personas autistas.|
+| Capacitismo | Discriminación en base a las capacidades de las personas.|
+## Sobre el lenguaje médico
 
 Se suelen hablar de las palabras para refererirse a la gente autista y a sus
 rasgos en términos médicos. Esto es malo por varias razones pero la principal es
