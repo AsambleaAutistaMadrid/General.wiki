@@ -86,14 +86,10 @@ o hacer acuerdos con quienes las mantengan.
 
 # Cosas a mejorar en páginas
 ## Guia de autodiagnostico
-* Comunicación verbal (a ver que hay)
-* Dificultad con amistades y relaciones. Hablar sobre los patrones alistas.  [QUE TAL](https://susananeridasuarezblog.wordpress.com/2019/10/04/que-tal/)
-* cara autista, expresión facial autista, etc
+* Comunicación verbal y no verbal. Extensión y explicación larga.
+* Cara autista, expresión facial autista, etc
 * Añadir información sobre la co-ocurrencia entre Autismo + TDAH: mismas situaciones que se viven por diferentes rasgos, similitudes y diferencias, etc.
-* Considerar glosario a pie de página para definiciones largas (?)
-* Aclaración sobre lenguaje médico
-* Añadir razones para rigidez
-* Añadir diferenciación entre sensorialidad por trama y sensorialidad autista.
+* Añadir diferenciación entre sensorialidad por trauma y sensorialidad autista.
 
 ## Baremo de discapacidad
 * Aplicación de ley en criterios TDG/TEA (Tabla 1.6.1) 
