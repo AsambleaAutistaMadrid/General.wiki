@@ -29,6 +29,8 @@ Además este nuevo sistema, también trae consigo importantes mejoras:
 - 🗓 **Plazo de resolución de máximo 6 meses** desde la solicitud. 
 	(Esto supuestamente ya estaba establecido de esta forma en la anterior ley, pero en la práctica estaba muy lejos de cumplirse, pudiendo demorarse hasta un año. Veremos si ponen los medios para se efectue en plazo.)
 
+- :briefcase: Cambios en la **Incapacidad Permanente**, se concede automáticamente el 33% de discapacidad pero solo a efectos laborales.
+
 
 # Baremo de discapacidad [[Ir arriba]](#Tabla-de-contenidos)
 
