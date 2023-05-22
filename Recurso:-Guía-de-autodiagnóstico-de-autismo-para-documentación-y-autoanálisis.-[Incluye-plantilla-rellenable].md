@@ -387,7 +387,7 @@ procedimientos de identificación y diagnóstico tiene como características:
   de las pruebas de diagnóstico oficial. Ha sido creada en un esfuerzo
   colaborativo por la comunidad autistas, uniendo las experiencias de todes.
 
-###### Imagen 1
+#### Imagen 1
 
 ![Espectro Autista
 El espectro autista no es lineal,
@@ -662,7 +662,10 @@ que se considera una comunicación “natural” según parámetros neurotípico
 Les autistas interactuamos de forma muy diferente a la gente alista tanto en
 grupo como individualmente. Sea por lo que sea, nos cuesta mucho mantenernos en
 temas banales, espacios dañinos sensorialmente, costumbres sociales sin sentido,
-planes demasiado difusos, etc.
+planes demasiado difusos, etc. Por otra parte, la socialización puede ser muy
+diferente dependiendo de la *cultura mayoritaria de la sociedad* en la que estemos
+viviendo. Generalmente la gente autista diverge respecto a la norma
+social. Podemos hablar tanto de *patrones alistas* como de *patrones sociales*.
 
 :information_source: <u>**Ejemplos**</u>:
 
@@ -673,6 +676,9 @@ planes demasiado difusos, etc.
 * Incapacidad para conectar los intereses propios e hiperfijaciones con los
 intereses ajenos.
 * Choques “culturales” (cultura alista/mayoritaria vs autista).
+    * Evitar charlas banales de cualquier tipo. "- ¿Que tal? - Bien"
+	* El protocolo de cuando te encuentras mal o en una crisis es muy diferente
+      si eres alista o autista.
 * Tu necesidad frustrada de un lugar de autorregulación te hace cambiar tus
   planes sociales de forma incómoda.
 * Te miran raro si intentas autorregularte en público y acabas cohibiéndote.
@@ -759,24 +765,21 @@ Toda actividad de autoestimulación que se produce cuando necesitas autorregulac
 >
 > Funciono A -\> B -\> C porque siempre me funciona y me cuesta no hacerlo.
 
-Aquí pondremos todos los aspectos que consideremos extraños y es de las partes
-que requiere más autorreflexión. La rigidez mental es la dificultad para hacer
-cosas de manera diferente a pesar de que son perfectamente factibles y, en
-ocasiones, más óptimas, pero que provocan un conflicto interno si se intentan
-cambiar. Respecto a patrones de pensamiento, realmente es buscar y leer sobre
-rasgos asociados con el autismo y reflejarse en ellos.
+Respecto a **patrones de pensamiento típicos** en autistas, es bueno buscar y leer
+ejemplos sobre rasgos asociados con el autismo y reflejarse en ellos.
 
 Por ejemplo, la necesidad de aprender las reglas de algo para poder interactuar
-con ese algo. Unido al comportamiento rígido también hay una intersección, y por
-eso estos puntos van juntos. La gente autista se aísla en micromundos cerrados
-donde tiene un cierto control y le puede costar salir de ellos o cambiar esos
-mundos. La idea sería explicar que es lo que compone tu pequeño mundo y cómo
-interactúas con el mundo exterior a este.
+con un entorno desconocido. El *comportamiento rígido* es otro ejemplo de un
+patrón autista típico que se da por las circunstancias de como está organizado
+el mundo y lo difícil que puede resultar adaptarnos,
 
-Una pequeña nota, la supuesta rigidez puede estar asociada también a un
-comportamiento de autorregulación. Esto se da porque el mundo suele ser también
-inflexible, exclusivista, etc y dicha rigidez puede darnos paz mental y
-sensación de control.
+<u>**La rigidez mental**</u> es la dificultad para hacer cosas de manera diferente a pesar
+de que son perfectamente factibles y, en ocasiones, más óptimas, pero que
+provocan un conflicto interno si se intentan cambiar. La supuesta rigidez puede
+estar asociada también a un comportamiento de autorregulación. Esto se da porque
+el mundo suele ser también inflexible, exclusivista, etc y dicha rigidez puede
+darnos paz mental y sensación de control. La gente autista se suele aislar en micromundos cerrados,
+donde tienen un cierto control. Nos puede costar salir de ellos o cambiar esos mundos. 
 
 :information_source: <u>**Ejemplos de patrones autistas**</u>:
 
@@ -787,10 +790,22 @@ sensación de control.
 * Memoria fotográfica
 * Intereses fijos respecto a vestimenta, comida, multimedia, etc.
 * Necesidad de control (posiblemente TOC o TCA)
-* Facilidad para ver patrones neurotípicos como extraños y por lo general una percepción muy diferente de la realidad (solemos pensar que la forma de funcionar de la sociedad neurotípica es extraña y que no tiene lógica)
+* Facilidad para ver patrones neurotípicos como extraños y por lo general una
+  percepción muy diferente de la realidad (solemos pensar que la forma de
+  funcionar de la sociedad neurotípica es extraña y que no tiene lógica)
 * Necesidad de justicia (social, personal, etc.)
 * Necesidad de tener planes de escape para situaciones sociales, etc.
-* Hay muchos más que se pueden buscar o leer fuera, pero creo que es un buen resumen.
+
+Hay muchos más que se pueden buscar o leer fuera. Entrevistandote con otres
+autistas podrás reflejarte en muchas de sus experiencias.
+
+:writing_hand: Para <u>rellenar esta sección</u> en la plantilla de
+autodiagnóstico habría que incluir todos los aspectos que consideremos
+divergentes y sería bueno que pudiéramos darles explicación en base a tus otros rasgos
+autistas. Analiza tus necesidades y piensa en las razones por las que tienes
+estos comportamientos. Es de las partes que requiere más reflexión y autoobservación.
+Sería bueno que explicaras que es lo que compone *tu pequeño mundo* o *micromundo* y cómo
+interactúas con el mundo exterior.
 
 ---
 
@@ -824,11 +839,11 @@ puede ser una <u>forma de autorregulación</u> ("stimming").
 
 :warning: <u>**Aclaración**</u>
 
-No hay que confundirlo con el lenguaje preformado, en el que se dan respuestas también
+No hay que confundirlo con el *lenguaje preformado*, en el que se dan respuestas también
 automáticas, pero no son generadas a raíz de lo que se escucha o se ha estado
-escuchando, sino que suelen ser meditadas y requieren un mayor esfuerzo
-cognitivo a priori, a modo de pensar en posibles respuestas a determinadas
-situaciones en conversaciones, y luego realizarlas ya pensadas de forma más
+escuchando. Suelen ser respuestas preparadas que pueden requerir de un mayor esfuerzo
+cognitivo. El *lenguaje preformado* se utiliza para tener posibles respuestas a determinadas
+situaciones en conversaciones, y luego utilizarlas de forma más
 automática para satisfacer las demandas de respuesta de le interlocutore.
 
 :information_source: <u>**Otros ejemplos**</u>:
@@ -882,27 +897,27 @@ nos llaman obsesives.
 
 En la **sección de la plantilla de autodiagnóstico** de intereses especiales,
 deberías desgranarlos y explicar cuales son y de qué manera los disfrutas.
-Ideas para analizar tus intereses y saber si se parecen a la idea de los
-intereses especiales:
+Para sacar ideas para analizar tus intereses y saber si se parecen a la idea de los
+intereses especiales, te recomendamos comentar sobre:
 
-* Comenta cosas que te gustan aunque no creas que son hiperficaciones
-* Analiza si tu interés genera una "disrupción social" cuando socializas en base
+* Cosas que te gustan aunque no creas que son hiperficaciones
+* Si piensas que tu interés genera una "disrupción social" cuando socializas en base
   a ello. Solemos tener una necesidad grande de hablar de ello, compartirlo y
   explicar todos sus detalles y en ocasiones puede ser disruptivo socialmente en
   algunos ambientes.
-* Comenta si tienes dificultades sociales cuando no consigues insertar alguno de
+* Si tienes dificultades sociales cuando no consigues insertar alguno de
   tus intereses especiales en tu forma de socializar.
-* Explica el vinculo que tienes con lo que te gusta, las razones, si notas algo
+* El vinculo que sientes con lo que te gusta, las razones, si notas algo
   especial al pensar en dicho interés
-* Analiza si has pasado por algún periodo de duelo cuando en algún no has podido continuar con algún
+* Si has pasado por algún periodo de duelo cuando en algún no has podido continuar con algún
   interés especial.
-* Comenta si en algún momento has olvidado de tus necesidades fisiológicas
+* Si en algún momento has olvidado de tus necesidades fisiológicas
   (comer, beber, defecar, etc) por atender a tu interés especial.
-* Comenta las diferencias ves entre la forma en que la gente neurotípica interactúa cuando
+* Las diferencias ves entre la forma en que la gente neurotípica interactúa cuando
 compartes con elles tus intereses.
-* Piensa en si las maneras en las que disfrutas de tus intereses especiales
-tienen la misma intensidad que el resto de personas. ¿Has tenido algún grupo de
-intereses especiales en que participe gente neurotípica?
+* Si las maneras en las que disfrutas de tus intereses especiales
+tienen la misma intensidad que el resto de personas. *¿Has tenido algún grupo de
+intereses especiales en que participe gente neurotípica?*
 
 ---
 
@@ -942,7 +957,8 @@ sus compulsiones.
 > Acabo de golpearme con algo no me duele, tendría que irme al hospital.
 
 Les autistas procesamos los estímulos de forma diferente a la gente
-alista por nuestro cerebro conectado.
+alista por nuestro cerebro hiperconectado. Y esto puede suceder de diferentes
+maneras, tanto de forma mas intensa, menos o diferente.
 
 #### Términos importantes
 
@@ -982,7 +998,7 @@ simplemente son atípicos:
   malos reflejos. Hay que mirar reacciones atípicas y la forma de controlar
   todas nuestras articulaciones.
 
-Otras cosas relevantes a tener en cuenta:
+#### Otras cosas relevantes a tener en cuenta:
 
 * Aparte de molestia o satisfacción también puede haber una **búsqueda de
   estímulos o experiencias sensoriales**. Es natural que para conseguir placer:
@@ -1004,7 +1020,7 @@ Otras cosas relevantes a tener en cuenta:
   * Escuchar sabores/colores.
   * Saborear sonidos/texturas.
   * Oler emociones.
-
+  
 :writing_hand: Para <u>**rellenar esta sección**</u> de la plantilla de autodiagnóstico tienes varias
 opciones:
 
@@ -1045,15 +1061,25 @@ autismo.
 > Se me da muy bien hacer este patrón A -\> B -\> C y encima tengo hiperfijación, así que “hiperfunciono”.
 > Pero se me da muy mal hacer este otro C -\> A -\> D -\> B, ayuda, me atasco y me "hipercuesta".
 
-La gente autista puede ser muy particular a la hora de funcionar y depende de cómo sea la persona puede tener funcionamientos muy buenos en determinadas tareas y muy malos en otras. Habría que reflexionar sobre en qué tareas existe de verdad una diferencia de capacidad y funcionamiento, qué clase de estrategias ayudan a funcionar mejor, qué tareas o interacciones pueden provocar disfunción o incapacidad.
+La gente autista puede ser muy particular a la hora de funcionar y depende de
+cómo sea la persona puede tener funcionamientos muy buenos en determinadas
+tareas y muy malos en otras. Habría que reflexionar sobre en qué tareas existe
+de verdad una diferencia de capacidad y funcionamiento, qué clase de estrategias
+ayudan a funcionar mejor, qué tareas o interacciones pueden provocar disfunción
+o incapacidad.
 
 :information_source: <u>**Ejemplos**</u>:
 
-* A altas horas de la noche, tras haber despejado mi cabeza de socializar durante el día, soy capaz de hacer escritos y guías de autodiagnóstico de forma mucho mas eficiente y rápida que de día. Sin embargo, me tiro el día languideciendo cuando pierdo la energía social.
-* Sólo soy capaz de trabajar cuando mis deberes van de dinosaurios o de otro tema por el que tengo interés especial.
+* A altas horas de la noche, tras haber despejado mi cabeza de socializar
+  durante el día, soy capaz de hacer escritos y guías de autodiagnóstico de
+  forma mucho mas eficiente y rápida que de día. Sin embargo, me tiro el día
+  languideciendo cuando pierdo la energía social.
+* Sólo soy capaz de trabajar cuando mis deberes van de dinosaurios o de otro
+  tema por el que tengo interés especial.
 * Me cuesta muchísimo limpiar la casa o simplemente hacer una tarea de 5 minutos y tiendo a procrastinar durante días.
 * Me olvido inconscientemente de beber, comer y demás, porque me cuesta levantarme de la silla si estoy muy muy cansade.
-* Si me mandan tareas nuevas que no conozco, o que me disgustan, tardo muchísimo más tiempo.
+* Si me mandan tareas nuevas que no conozco, o que me disgustan, tardo muchísimo
+  más tiempo.
 
 ---
 
