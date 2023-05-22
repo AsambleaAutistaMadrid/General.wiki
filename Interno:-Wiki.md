@@ -89,7 +89,7 @@ o hacer acuerdos con quienes las mantengan.
 * Comunicación verbal y no verbal. Extensión y explicación larga.
 * Cara autista, expresión facial autista, etc
 * Añadir información sobre la co-ocurrencia entre Autismo + TDAH: mismas situaciones que se viven por diferentes rasgos, similitudes y diferencias, etc.
-* Añadir diferenciación entre sensorialidad por trauma y sensorialidad autista.
+* Añadir diferenciación entre sensorialidad por trauma y sensorialidad autista. [EMDR & friends](https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1578-908X2013000100009)
 
 ## Baremo de discapacidad
 * Aplicación de ley en criterios TDG/TEA (Tabla 1.6.1) 
