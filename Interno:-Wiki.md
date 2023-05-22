@@ -78,6 +78,7 @@ o hacer acuerdos con quienes las mantengan.
 * ~Enfermedades autistas y que hacer al respecto.~
 * Articulo sobre el sindrome del cuidador en cuidadores autistas, no en cuidadores de autistas.
 * Comida y formas de estructurar la dieta para una persona autista. 
+* Guía para publicar artículos de autismo.
 
 # Tareas de mantenimiento
 | Tarea  | Sin empezar| Primer borrador | En desarrollo | Pendiente de revisión | Terminadas | Comentario |
