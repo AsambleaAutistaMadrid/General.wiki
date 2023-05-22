@@ -57,7 +57,6 @@ o hacer acuerdos con quienes las mantengan.
 <!-- :white_check_mark: -->
 
 | Enlace a la página  | Sin empezar| Primer borrador | En desarrollo | Pendiente de revisión | Terminadas | :vertical_traffic_light: Comentario |
-<!-- |[]()                  |     |     |     |     |    |   | -->
 | ------------------- | :-------: | :-------------: | :-----------: | :-------------------: | :---------: | :---------: |
 | [Guia de autodiagnostico](Recurso%3A-Gu%C3%ADa-de-autodiagn%C3%B3stico-de-autismo-para-documentaci%C3%B3n-y-autoan%C3%A1lisis.-%5BIncluye-plantilla-rellenable%5D)   |     |    |  :white_check_mark:  |    |   | :green_circle: Se está progresando mucho en la [revisión general](#guia-de-autodiagnostico). Faltaría hacer los puntos pendientes y una reedición de las secciones mas cortas y con menos ejemplos y menos desarrolladas. |
 | [Principios y normas](Interno%3A-Manifiesto-de-principios-y-normas) |     |     |      |  :white_check_mark:    |    | :red_circle: Falta revisar norma de paradigma autista |
