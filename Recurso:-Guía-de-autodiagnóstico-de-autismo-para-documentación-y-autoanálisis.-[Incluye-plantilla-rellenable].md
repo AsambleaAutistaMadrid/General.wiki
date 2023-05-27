@@ -33,7 +33,7 @@
         1. :repeat: [Compulsiones y TOCs](#compulsiones-y-tocs-ir-arriba)
         1. :pill: [Enfermedades, trastornos y condiciones conocidos](#enfermedades-trastornos-y-condiciones-conocidos-ir-arriba)
         1. :zzz: :battery: [Disfuncionalidad ejecutiva y/o funcionalidad atípica](#disfuncionalidad-ejecutiva-yo-funcionalidad-atípica-ir-arriba)
-        1. :mask: :face_in_clouds: [Enmascaramiento/Masking](#enmascaramientomasking-ir-arriba)
+        1. :mask: :face_in_clouds: [Enmascaramiento/*"Masking"*](#enmascaramientomasking-ir-arriba)
     1. :child: [Rasgos en la infancia/desarrollo](#rasgos-en-la-infanciadesarrollo-ir-arriba)
     1. :weary:  [Efectos en la vida diaria](#efectos-en-la-vida-diaria-ir-arriba)
     1. [Otros](#otros-ir-arriba)
@@ -52,7 +52,7 @@ Madrid</u>](https://github.com/AsambleaAutistaMadrid/General/wiki/)
 
 # Presentación [[Ir arriba]][1]
 
-Si has llegado hasta aquí con la intención de buscar respuestas significa que hay una **probabilidad altísima de que seas autista**. Esta guía fue creada con la idea de facilitar el autodiagnóstico y creemos que os puede ayudar mucho, especialmente si no sabéis por dónde empezar. Creemos que cualquier persona puede decidir si es autista o no sin necesidad de que otra gente opine al respecto. El proceso de diagnosticarse como autista en la mayoría de los casos no es tan simple como sentarse durante horas frente a profesionales y esperar que con eso baste, sino la persona interesada debe implicarse muy activamente para que se le perciba correctamente. Por eso hemos creado esta guía para **facilitaros la vida** y que tengáis información actualizada, fiable y compilada <ins>**por autistas y para autistas**</ins>.
+Si has llegado hasta aquí con la intención de buscar respuestas significa que hay una **probabilidad altísima de que seas autista**. Esta guía fue creada con la idea de facilitar el autodiagnóstico y creemos que os puede ayudar mucho, especialmente si no sabéis por dónde empezar. Creemos que cualquier persona puede decidir si es autista o no sin necesidad de que otra gente opine al respecto. El proceso de diagnosticarse como autista en la mayoría de los casos no es tan simple como sentarse durante horas frente a profesionales y esperar que con eso baste, sino la persona interesada debe implicarse muy activamente para que se le perciba correctamente. Por eso hemos creado esta guía para **facilitaros la vida** y que tengáis información actualizada, fiable y compilada <u>**por autistas y para autistas**</u>.
 
 Actualmente autodiagnosticarse es un infierno para mucha gente porque no existen prácticamente recursos de autodiagnóstico fiables mas allá de las pruebas de entre diez y cientos de preguntas de respuesta múltiple, generalmente creadas por alistas. Dichas pruebas no ayudan a prepararse para un diagnóstico oficial o siquiera para autodiagnosticarse porque:
 
@@ -61,11 +61,11 @@ Actualmente autodiagnosticarse es un infierno para mucha gente porque no existen
 * No dan mucha información cualitativa ni se acompañan de fuentes de información sobre los rasgos para conocer los siguientes pasos a seguir.
 * No consideran factores importantes como:
   * Otras neurodivergencias, traumas y condiciones.
-  * El enmascaramiento de los rasgos ("masking")
+  * El enmascaramiento de los rasgos (*"masking"*)
 
     Lo cual hace que las puntuaciones sean mas bajas cuando la persona no ha empezado su proceso de autodiagnóstico y autodescubrimiento.
 
-Somos un colectivo con un 80-96% de paro y que no puede permitirse perder más autonomía por el alto grado de intromisión, capacitismo y maltrato que existe por parte del sistema capitalista y sus instituciones (familias, editoriales, profesionales de la mente, gobiernos, alistas influencers, etc.) a toda la gente neurodivergente y/o discapacitada. Esta guía es una respuesta a eso.
+Somos un colectivo con un 80-96% de paro y que no puede permitirse perder más autonomía por el alto grado de intromisión, capacitismo y maltrato que existe por parte del sistema capitalista y sus instituciones (familias, editoriales, profesionales de la mente, gobiernos, alistas *influencers*, etc.) a toda la gente neurodivergente y/o discapacitada. Esta guía es una respuesta a eso.
 
 # Glosario [[Ir arriba]][1]
 
@@ -81,25 +81,25 @@ Somos un colectivo con un 80-96% de paro y que no puede permitirse perder más a
 | Capacitismo | Discriminación en base a las capacidades de las personas.|
 ## Sobre el lenguaje médico
 
-Se suelen hablar de las palabras para refererirse a la gente autista y a sus
+Se suelen hablar de las palabras para referirse a la gente autista y a sus
 rasgos en términos médicos. Esto es malo por varias razones pero la principal es
 la patologización del autismo. Desde aquí os queremos proponer otras palabras
 para hablar de los mísmos términos o sucesos que no son capacitistas:
 | :x:Palabra médica | :heavy_check_mark: Alternativa |
 | ---------- | --------- |
-| Estereotipia | "Stimming" o autorregulación |
+| Estereotipia | *"Stimming"*, autorregulación, mecanismos de autorregulación |
 | Comorbilidad | Coocurrencia, paralelismo |
 | Síntoma | Rasgo |
 | Con Autismo | Autista |
 | Trastorno | Discapacidad, Condición |
-| Deficit | Dificultad |
+| Déficit | Dificultad |
 | Alertas de autismo | Signos o indicadores de autismo |
 | Factor de riesgo | Correlación, factor de predicción |
 | Riesgo | Probabilidad |
 | Sano | Neurotípico, alista | 
-| Autista de alto/bajo funcionamiento | Describir caracteristicas individuales y detalladas |
-| Prevención del autismo, reducción de los "sintomas" | Intervenciones centradas en curar coocurrencias, enseñanza de habilidades a individuos, hacer un mundo mas accesible o mejorar su calidad de vida |
-| Rígido, inflexible | Solo debe usarse si consideras que el entorno no es tambien inflexible |
+| Autista de alto/bajo funcionamiento. Autismo leve/moderado/severo. | Describir características individuales y detalladas |
+| Prevención del autismo, reducción de los "síntomas" | Intervenciones centradas en curar coocurrencias, enseñanza de habilidades a individuos, hacer un mundo mas accesible o mejorar su calidad de vida |
+| Rígido, inflexible | Solo debe usarse si consideras que el entorno no es también inflexible |
 
 [[Fuente de algunos de estos términos]](https://publications.aap.org/pediatrics/article/149/Supplement%204/e2020049437N/185653/First-Do-No-Harm-Suggestions-Regarding-Respectful)
 
@@ -126,18 +126,18 @@ encontrar a alguien que te escuche de verdad sin juzgarte.
     o que te intenten asignar otros diagnósticos como:
     * TEL (Trastorno Especifico del Lenguaje)
     * TGD (Trastorno Generalizado del desarrollo)
-    * Sindrome de Asperger (Antígua denominación del autismo)
+    * Sindrome de Asperger (Antigua denominación del autismo)
     * TLP (Trastorno Limite de Personalidad).
-    * TDAH (Trastorno de Deficit de Atención e Hiperactividad).
+    * TDAH (Trastorno de Déficit de Atención e Hiperactividad).
     * Trastorno esquizotípico, antisocial, de ansiedad, esquizofrenia, etc.
-    * TEPT(C): Trastorno de Estrés Post-traumático (Complejo).
+    * TEPT(C): Trastorno de Estrés Pos-traumático (Complejo).
     * Cualquier otro diagnostico aleatorio que a tu profesional le parezca
     según el momento.
 
 1. Pueden llegar a aplicar terapias que no tienen efecto e inútiles sin realmente escuchar tus necesidades.
     1. Les profesionales no suelen estar bien informados y se suelen negar a aceptar
     cambios o avances en los campos científicos incluso en las fuentes de
-    referencia que usan para diagnósticar por ir en contra de sus prejuicios
+    referencia que usan para diagnosticar por ir en contra de sus prejuicios
     capacitistas, falta de humanidad, capacitismo, etc.
     1. Las fuentes de referencia oficiales donde se difunde y enseña sobre autismo (planes de
     estudios, documentación, investigación, etc) suelen ser erróneas,
@@ -156,13 +156,13 @@ pero tiene los siguientes problemas:
 
 * Requiere de mucha suerte
 * Es necesaria **mucha formación** y no es habitual encontrar espacios que te ofrezcan acceso a información de forma simplificada, fiable, en bloque y desde una perspectiva anticapacitista.
-* Es díficil encontrar información como:
+* Es difícil encontrar información como:
   * Formas de investigar y evaluar sobre tus rasgos autistas.
   * Lugares donde recibir ayuda profesional y diagnosticarte oficialmente (si
 lo deseas).
   * Requisitos para prepararte para un reconocimiento de la discapacidad, etc.
 * Hay muchísima información errónea, poco accesible (en inglés).
-* La información mas accesible tiene criterios desactualizados y generalmente capacititisas y patologizantes.
+* La información mas accesible tiene criterios desactualizados y generalmente capacitistas y patologizantes.
 
 :information_source: **Ejemplos**:
 
@@ -175,7 +175,7 @@ lo deseas).
 ### 3. :green_circle: Autodiagnósticarte documentando
 
 Nuestra idea es ofrecerte una manera autónoma de buscar respuestas que no requiera de tantísima burocracia,
-energía, más fiable y por supuesto <ins>**gratis**</ins>. Está descrita mas
+energía, más fiable y por supuesto <u>**gratis**</u>. Está descrita mas
 abajo en la sección [Planteamiento y objetivo de la guía](#planteamiento-y-objetivo-de-la-guía).
 
 ---
@@ -185,7 +185,7 @@ abajo en la sección [Planteamiento y objetivo de la guía](#planteamiento-y-obj
 > Casi todo está mal.
 
 Por lo general, en los diagnósticos oficiales se evalúa lo "disruptivas" que son
-tus características personales generadas especificamente por tu neurodivergencia
+tus características personales generadas específicamente por tu neurodivergencia
 y se intenta separar lo que pudiera no estar causado por esta. Si la persona que
  te evalúa es neurotípica, tendrán que:
 
@@ -359,7 +359,7 @@ procedimientos de identificación y diagnóstico tiene como características:
   está siendo evaluada de forma opaca por varias personas con un criterio
   cuestionable basado en libros de psiquiatría también bastante cuestionables.
   
-* :heavy_check_mark: :mag_right: <u>**Analisis profundo**</u>
+* :heavy_check_mark: :mag_right: <u>**Análisis profundo**</u>
 
   En mi experiencia y también la del resto de la comunidad que se ha autodiagnosticado, ha sido
   muy provechoso tener documentados todos mis rasgos autistas, que realizar un
@@ -395,13 +395,13 @@ De poco autista a muy autista.
 El espectro autista se ve así:
 Salen dos diagramas de tarta con diferentes apartados: habilidades
 sociales, intereses especiales, rutinas, procesamiento sensorial,
-stimming/autorregulación, percepción, función ejecutiva, otros.
+*"stimming"*/autorregulación, percepción, función ejecutiva, otros.
 Términos como “alto funcionamiento”, “bajo funcionamiento” y “Asperger”
 son dañinos y obsoletos.
 @NEURODIVERLETRAS ÂÛ Autism_sketches
 ](https://github.com/AsambleaAutistaMadrid/General/raw/main/p%C3%A1ginas_wiki/guia-de-autodiagnostico/im%C3%A1genes/espectro-autista-no-lineal.jpeg)
 
-Fuente: [@NEURODIVERLETRAS ÂÛ](https://www.facebook.com/neurodiverletrasau) | [Imágen traducida](https://www.facebook.com/neurodiverletrasau/photos/pb.100063575712237.-2207520000../791956375569110/?type=3) | [Autism_sketches](https://www.instagram.com/autism_sketches/) | [Imágen original](https://www.instagram.com/p/Cb2ykmTM0TN/)
+Fuente: [@NEURODIVERLETRAS ÂÛ](https://www.facebook.com/neurodiverletrasau) | [Imagen traducida](https://www.facebook.com/neurodiverletrasau/photos/pb.100063575712237.-2207520000../791956375569110/?type=3) | [Autism_sketches](https://www.instagram.com/autism_sketches/) | [Imagen original](https://www.instagram.com/p/Cb2ykmTM0TN/)
 
 # Planteamiento y objetivo de la guía [[Ir arriba]][1]
 
@@ -470,8 +470,8 @@ información falsa.
 
 El diagnóstico de autismo es mucho más eficaz y mejor por las siguientes razones:
 
-* La plantilla rellena proporciona a la persona que se diagnóstica <ins>**la
-  propiedad  y el control de su proceso**</ins>
+* La plantilla rellena proporciona a la persona que se diagnóstica <u>**la
+  propiedad  y el control de su proceso**</u>
 * En una entrevista clínica ayuda a responder a las preguntas sin necesidad de
 pensar o de recordar eventos pasados o borrados/ocultos.
 * La documentación que hagamos de nuestros rasgos y divergencias puede llegar a
@@ -529,7 +529,7 @@ autistas nos cuesta poner  remedio a nuestras necesidades (fisiológicas y emoci
   desagradable, etc.) y confundirlo con un  enfado (con alguien). Y que al
   retirar las cosas que  te provocan ese desagrado se resuelva el problema.
 * A veces me siento mal y tengo que **repasar los eventos del día** para ver cuál es la causa.
-* También puedo tener meltdowns sin saber por qué y me doy cuenta de que mi
+* También puedo tener *"meltdowns"* sin saber por qué y me doy cuenta de que mi
   **ambiente es saturante** o que se produce **misautismia** hacia mí.
 
 ##### <u>**Causas de la alexitimia**</u>
@@ -606,7 +606,7 @@ a nosotres nos sirven  para resolver dicho sufrimiento; somos pragmátiques.
 * No entender que alguien está triste hasta que llora
 * Preguntar por cómo se siente alguien porque no entendéis su tono.
 * **No entender** el concepto de **“enamoramiento fisiológico”** porque no habéis notado
-  “el subidón” y por lo tanto pensar que no tenéis sentimientos porque no os enamoráis de la forma alista.
+  "el subidón" y por lo tanto pensar que no tenéis sentimientos porque no os enamoráis de la forma alista.
 * Que vuestro cuerpo os "pida" acercaros o alejaros de alguien pero no sabéis por qué. Esto pasa cuando alguien realmente os hace estar a gusto/a disgusto y actuáis por inercia. El cuerpo es muy sabio, hacedle caso menos cuando os olvidáis de hacerle caso.
 
 :writing_hand: Para <u>rellenar esta sección</u> en la plantilla de autodiagnóstico** querremos apuntar todas las:
@@ -746,7 +746,7 @@ de las convenciones sociales.
 >
 > Relacionarse con une misme
 
-### Autoestimulación / "Stimming" [[Ir arriba]][1]
+### Autoestimulación / *"Stimming"* [[Ir arriba]][1]
 
 Toda actividad de autoestimulación que se produce cuando necesitas autorregulación. Puede ir desde movimientos del cuerpo tanto en una silla, de pie como tumbade. Las personas autistas se autoestimulan cuando no existe un plan a seguir y no hay una concentración total sobre este, como cuando durante un plan que requiere bastante concentración hay capacidad mental y necesidad de estimularse.
 
@@ -796,7 +796,7 @@ donde tienen un cierto control. Nos puede costar salir de ellos o cambiar esos m
 * Necesidad de justicia (social, personal, etc.)
 * Necesidad de tener planes de escape para situaciones sociales, etc.
 
-Hay muchos más que se pueden buscar o leer fuera. Entrevistandote con otres
+Hay muchos más que se pueden buscar o leer fuera. Entrevistándote con otres
 autistas podrás reflejarte en muchas de sus experiencias.
 
 :writing_hand: Para <u>rellenar esta sección</u> en la plantilla de
@@ -835,7 +835,7 @@ ecolalia, pues llegamos a tenerlo muy enmascarado sin darnos cuenta. Sin
 embargo, si se prueba a conversar de esta forma se puede encontrar
 como satisfactorio, o que os requiere menos cucharas, o que os permite generar
 una respuesta comunicativa a la vez que se piensan o hacen otras cosas. Además,
-puede ser una <u>forma de autorregulación</u> ("stimming").
+puede ser una <u>forma de autorregulación</u> (*"stimming"*).
 
 :warning: <u>**Aclaración**</u>
 
