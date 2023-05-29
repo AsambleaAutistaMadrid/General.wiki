@@ -1,5 +1,5 @@
 
-| Nombre | Especialidad(es) | Contacto | Empresa/Asociación | :round_pushpin:  Dirección | Enlace | ¿Hace<br/>online? | ¿Es neurodivergente? |
+| Nombre | Especialidad(es) | Contacto | Empresa<br/>/Asociación | :round_pushpin:  Dirección | Enlace | ¿Hace<br/>online? | ¿Es neurodivergente? |
 | -------------------------- | ----------------- | ------------------------------- | --------- | ------ | ---------- | ---------- | ---------- 
 | Raquel Ayuda Pascual | Autismo | [Contacto](https://www.deletrea.es/contacto.php) | Deletrea | C. del Dr. Esquerdo, 82, 28007 Madrid | [Deletrea](https://www.deletrea.es) | :question: | :question: |
 | Eva Flores |  Neuropsicóloga. Vinculo afectivo | [Instagram](https://instagram.com/evaflores_neuro) | INA Memory Center |  Barcelona C/Balmes, 399 | - | :question: | :heavy_check_mark: |
