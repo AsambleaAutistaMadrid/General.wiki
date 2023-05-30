@@ -21,7 +21,7 @@
 1. [Apartados](#apartados-ir-arriba)
     1. :busts_in_silhouette:  [Interacción/comunicación social atípica](#interaccióncomunicación-social-atípica-ir-arriba)
         1. :people_hugging:  [Reciprocidad socio-emocional / empatía y alexitimia](#reciprocidad-socio-emocional--empatía-y-alexitimia-ir-arriba)
-        1. :deaf_person: [Comunicación no verbal](#comunicación-no-verbal-ir-arriba)
+        1. :deaf_person: [Comunicación atípica](#Comunicación-atipica-ir-arriba)
         1. :speaking_head: [Dificultad con amistades y relaciones](#dificultad-con-amistades-y-relaciones-ir-arriba)
         1. :rainbow_flag: [Disidencias respecto a convenciones sociales](#disidencias-respecto-a-convenciones-sociales-ir-arriba)
     1. :repeat: :infinity: [Comportamientos y actividades restrictivas/repetitivas](#comportamientos-y-actividades-restrictivasrepetitivas-ir-arriba)
@@ -621,15 +621,75 @@ a nosotres nos sirven  para resolver dicho sufrimiento; somos pragmátiques.
   * Alexitimia fisiológica
 
 ---
+### Comunicación atípica [[Ir arriba]][1]
+Uno de los rasgos mas asociados con el autismo es nuestra forma de
+comunicarnos. Es de los rasgos mas llamativos para la gente que nos observa. El
+autismo se suele asociar con una supuesta dificultad en el lenguaje tanto verbal como no
+verbal. 
 
-### Comunicación no verbal [[Ir arriba]][1]
+Es importante destacar que  tenemos nuestras propias formas alternativas de
+comunicarnos y son igual de válidas que las formas alistas. A la hora de conocer
+nuestra forma de comunicarnos o trabajar en las habilidades comunicativas, les
+alistas no entienden que en realidad le faltan conocimientos y habilidades y que
+tienen que adaptarse o adaptarnos porque si no, vamos a reaccionar negativamente
+y nos vamos a aislar. Por otra parte, la mayoría de documentación sobre
+comunicación autista está desde una perspectiva alista, en 3ª persona y es muy
+capacitista.
+
+La gente autista necesitamos un ambiente positivo hacia nosotres y adaptado para
+poder desarrollar habilidades sociales y de comunicación, que es uno de las
+cosas obvias que podrían ver les alistas si intentaran entendernos y ver el
+autismo en 1ª persona. Generalmente tener peores habilidades de comunicación es
+resultado de la exclusión social y falta de apoyos.
+
+El principal causante de esto, es que la sociedad es excluyente y arrasa con
+quienes somos diferentes. Hay un déficit gigantesco de inclusividad en los
+espacios que habitamos. Esto causa que se nos asocie con comportamientos
+agresivos o desafiantes, pero es que estamos hartes de vuestra incomprensión y
+necesitamos sistemas efectivos para poder comunicarnos tanto con alistas como
+con autistas.
+
+Hay mas causas, una de las principales características autistas es una
+*dificultad en el procesamiento del lenguaje*. Suele asociarse con un retraso en
+el desarrollo del lenguaje y dificultades en el aprendizaje. Se habla de TEL
+(Transtorno Especifico del Lenguaje) para hablar de dichas dificultades y está
+separado en varios tipos de TEL.
+
+#### Formas alternativas de comunicarse
+Es importante destacar que existen muchas formas alternativas de comunicarse a
+la forma verbal y no verbal y que son perfectamente válidas e incluso mas
+accesibles y mas sencillas de interpretar bien. 
+
+* Imágenes o pictogramas
+* Expresiones faciales
+* Gestos convencionales y personales
+* Ecolalia
+* Lenguaje de signos
+* Cercanía física
+* Autolesiones
+* Agresiones
+
+
+#### Comunicación verbal [[Ir arriba]][1]
+
+:information_source: <u>**Ejemplos**</u>:
+* Habla monótona
+* Ecolálias
+* Dificultad para entender el lenguaje no literal: Bromas, sarcasmo, etc.
+* Dificultad con el lenguaje verbal generalizada
+    * Alteraciones en la prosodia
+	* Falta de contexto
+	* Dificultad para ordenar eventos
+	* Problemas para procesar correctamente sonidos/fonética
+
+#### Comunicación no verbal [[Ir arriba]][1]
 >
 > Tengo una comunicación muy diferente de la alista que mola mucho, les parece muy rara a les neurotípiques.
 
-Generalmente para les autistas la comunicación no verbal es mas sencilla que la
-verbal. En ocasiones nos sentiremos mas cómodes utilizando lenguaje no verbal y cuando
-lleguemos a crisis que nos impidan verbalizar, acabaremos usando otros métodos
-de comunicación. 
+Generalmente para les autistas las formas de comunicación no verbal puede ser mas sencilla que la
+verbal. Muchas veces nos sentiremos mas cómodes no utilizando formas verbales de
+comunicarnos, especialmente en crisis autistas (como la sobrecarga o apagón causado por
+lo sensorial, etc) que nos impiden verbalizar.
 
 Se habla mucho de que nos cuesta aprender a hablar mas que a la
 gente neurotípica. Sin embargo, la comunicación no verbal autista puede reflejar
@@ -637,17 +697,22 @@ muchas cosas que la verbal no puede y nos expresamos de una manera diferente, de
 hecho podemos incluso comunicarnos mucho sin que la gente alista lo entienda,
 porque tenemos nuestro propio lenguaje. 
 
+A pesar de que es visto de forma negativa comunicarse de formas no
+convencionales, es una parte muy importante de nuestra
+personalidad y nuestra identidad que hay que cuidar y conocer.
+
 :information_source: <u>**Ejemplos**</u>:
 
 * No mirar a directamente a los ojos de otra persona
 * No usar gestos o usarlos excesivamente
-* No hablar o tener dificultad para comunicarse verbalmente en situaciones como estados límite (estrés alto, falta de sueño...)
+* No hablar o tener dificultad para comunicarse verbalmente en situaciones como
+  estados límite (estrés alto, falta de sueño...)
 * También las personas autistas tienen algunas formas atípicas de mover los
   labios, la cara y de gesticular. Un ejemplo que me parece representativo es
   Mark Zuckerberg el dueño de Meta/Facebook, que es una persona muy conocida por
   esto, sin embargo, es una persona autista y no es bien vista socialmente.
-* Tener temporadas largas sin ser capaz de verbalizar por el estrés de trabajar
-  u hacer actividades que nos sobrecargan.
+* Tener temporadas (largas) sin ser capaz de comunicarnos verbalmente por
+  multiples factores de estrés que nos sobrecargan.
 
 :writing_hand: Para <u>rellenar esta sección</u> en la plantilla de
 autodiagnóstico** se deberían incluir los patrones atípicos que divergen de lo
@@ -1159,7 +1224,7 @@ Estas plantillas sirven para documentar los rasgos autistas/no normativos.
 
 * ### Alexitimia y dificultades con la interocepción (fisiológica y emocional)
 
-* ### Comunicación no verbal.
+* ### Comunicación.
 
 * ### Dificultad con amistades y relaciones.
 
