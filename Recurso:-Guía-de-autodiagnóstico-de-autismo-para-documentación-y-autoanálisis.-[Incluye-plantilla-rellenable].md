@@ -642,14 +642,14 @@ cosas obvias que podrían ver les alistas si intentaran entendernos y ver el
 autismo en 1ª persona. Generalmente tener peores habilidades de comunicación es
 resultado de la exclusión social y falta de apoyos.
 
-El principal causante de esto, es que la sociedad es excluyente y arrasa con
-quienes somos diferentes. Hay un déficit gigantesco de inclusividad en los
-espacios que habitamos. Esto causa que se nos asocie con comportamientos
-agresivos o desafiantes, pero es que estamos hartes de vuestra incomprensión y
-necesitamos sistemas efectivos para poder comunicarnos tanto con alistas como
-con autistas.
+El **principal causante** de que tengamos problemas de comunicación con alistas, 
+es que la sociedad es excluyente y arrasa con quienes somos diferentes. Hay un déficit 
+gigantesco de inclusividad en los espacios que habitamos. Esto provoca que se nos 
+ asocie con comportamientos agresivos o desafiantes, pero es que estamos hartes 
+de vuestra incomprensión y necesitamos sistemas efectivos para poder comunicarnos tanto 
+con alistas como con autistas.
 
-Hay mas causas, una de las principales características autistas es una
+Hay **mas causas**, una de las principales características autistas es una
 *dificultad en el procesamiento del lenguaje*. Suele asociarse con un retraso en
 el desarrollo del lenguaje y dificultades en el aprendizaje. Se habla de TEL
 (Transtorno Especifico del Lenguaje) para hablar de dichas dificultades y está
