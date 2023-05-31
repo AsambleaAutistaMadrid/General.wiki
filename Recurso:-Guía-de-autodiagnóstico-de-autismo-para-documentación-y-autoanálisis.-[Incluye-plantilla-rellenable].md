@@ -21,7 +21,7 @@
 1. [Apartados](#apartados-ir-arriba)
     1. :busts_in_silhouette:  [Interacción/comunicación social atípica](#interaccióncomunicación-social-atípica-ir-arriba)
         1. :people_hugging:  [Reciprocidad socio-emocional / empatía y alexitimia](#reciprocidad-socio-emocional--empatía-y-alexitimia-ir-arriba)
-        1. :deaf_person: [Comunicación atípica](#Comunicación-atipica-ir-arriba)
+        1. :deaf_person: [Comunicación atípica](#Comunicación-atípica-ir-arriba)
         1. :speaking_head: [Dificultad con amistades y relaciones](#dificultad-con-amistades-y-relaciones-ir-arriba)
         1. :rainbow_flag: [Disidencias respecto a convenciones sociales](#disidencias-respecto-a-convenciones-sociales-ir-arriba)
     1. :repeat: :infinity: [Comportamientos y actividades restrictivas/repetitivas](#comportamientos-y-actividades-restrictivasrepetitivas-ir-arriba)
