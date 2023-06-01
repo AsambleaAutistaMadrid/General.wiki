@@ -1,3 +1,73 @@
+# Acta de 28 de mayo de 2023
+
+1. <ins>**Comisión de organización/reparto de responsabilidades**</ins>
+
+	**Se plantea** que hay trabajo recurrente de la asamblea que se rotar entre los miembros de la asamblea. 
+	
+	**Se comenta** las tareas que habría que repartir:
+	- Sesiones de bienvenida
+	- Sesiones de autodiagnóstico
+	- Pasar actas
+	- Gestión de la wiki
+	- Actualizaciones del calendario
+	- Mantenimiento de Google Drive
+	- Llevar al día el excel de tesorería
+	- Administrar los grupos de Telegram
+	
+	**Se propone:**
+	- Traer otro PC o dispositivo electrónico para las asambleas
+	- Automatizar encuestas y alertas de Telegram a través de los eventos del calendario
+	- Para que puedan rotarse algunas responsabilidades, definir protocolos para:
+		- Sesiones de bienvenida
+		- Tesorería
+	- Dejar hechas/organizar cosas de cara a la siguiente asamblea. 
+	- Utilizar el fichero *Plantilla.docx* a la hora de tomar el acta para que se mantenga el formato correcto. 
+	- Se cede:
+		- La maquetación del acta a formato markdown. 
+		- La organización/mantenimiento de Google Drive
+	
+	**Se decide** crear un documento compartido con una tabla con las tareas a repartir en conjunto y realizar el reparto.
+	
+	**Se menciona** la posibilidad de añadir una sesión de organización para repartir y esclarecer quien realizará algunas tareas. 
+	Requiere cucharas y no está claro. 
+
+2. <u>Gestión de grupos de Telegram</u>
+
+	**Se propone** establecer unos criterios para los permisos de Telegram.
+
+	**Se decide**:
+	* Todo el mundo perteneciente a la asamblea será administrador. 
+	* En caso de originar conflictos significativos, se debe expulsar temporalmente a la persona. 
+	* Crear un bot para el Tablón de anuncios. 
+
+3. <u>Criterios de feedback en debates o decisiones conjuntas</u>
+
+	**Se decide:** 
+	- Esperar hasta 12 horas, cuando una gestión es urgente o hay un problema que requieran un abordaje temprano.
+	- Una vez pasadas las 12 horas, la persona comunicará como se resolvió la gestión al resto del grupo. 
+
+4. <u>Orgullo loco</u>
+  
+	**Se comenta** que tras la manifestación, habrá 5 minutos de intervención. El escrito de la misma se debe mandar con 3 días de antelación al evento sobre lo que vamos a decir, con el objetivo de que pueda prepararse de forma anticipada en lengua de signos. 
+
+	**Se propone** realizar un debate interno para aclarar:
+		- Quién va a ir
+		- Quién puede encargarse de realizar el comunicado
+		- Quién se encargará de hablar
+
+5. <u>Orgullo autista</u>
+   
+	**Se comenta** que será una actividad al aire libre con varios puestos. Se necesitan al menos 2 personas para cada uno. 
+
+ <u>Comisión ética de la investigación</u>
+	<br>**PENDIENTE**
+
+<u>Comisión de cuidados</u>
+	<br>Quieren hacer una sesión de cuidados para tratar un conflicto pasado y gestionar pronto con las personas implicadas **(PRIVADO)**
+
+<u>Pendientes para la próxima asamblea:</u>
+* Revisión de la tabla de tareas compatidas y sus asignaciones. 
+
 # Acta 14 de Mayo 2023
 
 1. <u>Quitar retraso grupos</u>
