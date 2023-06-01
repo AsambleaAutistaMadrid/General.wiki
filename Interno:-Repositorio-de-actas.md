@@ -51,9 +51,9 @@
 	**Se comenta** que tras la manifestación, habrá 5 minutos de intervención. El escrito de la misma se debe mandar con 3 días de antelación al evento sobre lo que vamos a decir, con el objetivo de que pueda prepararse de forma anticipada en lengua de signos. 
 
 	**Se propone** realizar un debate interno para aclarar:
-		- Quién va a ir
-		- Quién puede encargarse de realizar el comunicado
-		- Quién se encargará de hablar
+	- Quién va a ir
+	- Quién puede encargarse de realizar el comunicado
+	- Quién se encargará de hablar
 
 5. <u>Orgullo autista</u>
    
