@@ -4,7 +4,7 @@
 
 	**Se plantea** que hay trabajo recurrente de la asamblea que se rotar entre los miembros de la asamblea. 
 	
-	**Se comenta** las tareas que habría que repartir:
+	**Se comentan** las tareas que habría que repartir:
 	- Sesiones de bienvenida
 	- Sesiones de autodiagnóstico
 	- Pasar actas
@@ -35,7 +35,7 @@
 
 	**Se propone** establecer unos criterios para los permisos de Telegram.
 
-	**Se decide**:
+	**Se decide:**
 	* Todo el mundo perteneciente a la asamblea será administrador. 
 	* En caso de originar conflictos significativos, se debe expulsar temporalmente a la persona. 
 	* Crear un bot para el Tablón de anuncios. 
@@ -63,10 +63,10 @@
 	<br>**PENDIENTE**
 
 <u>Comisión de cuidados</u>
-	<br>Quieren hacer una sesión de cuidados para tratar un conflicto pasado y gestionar pronto con las personas implicadas **(PRIVADO)**
+	<br>Quieren hacer una sesión de cuidados para tratar un conflicto pasado y gestionarlo pronto con las personas implicadas **(PRIVADO)**
 
 <u>Pendientes para la próxima asamblea:</u>
-* Revisión de la tabla de tareas compatidas y sus asignaciones. 
+* Revisión de la tabla de tareas compartidas y sus asignaciones. 
 
 # Acta 14 de Mayo 2023
 
