@@ -1,42 +1,54 @@
 # [Tabla de contenidos](#Tabla-de-contenidos)
-1. [Anucios](#anuncios)
-1. [Grupo de Telegram de autodiagnóstico](#grupo-de-telegram-de-autodiagnóstico---telegram)
+1. [Grupo de Telegram de autodiagnóstico](#-invitación-a-grupo-de-autodiagnóstico-en-telegram)
 1. [Recursos de autodiagnóstico](#recursos-de-autodiagnóstico)
 1. [Sesiones de apoyo al autodiagnostico](#Sesiones-de-apoyo-al-autodiagnóstico)
 
-# Anuncios
-- [**Necesidades de la comisión interna de autodiagnóstico**] 
-    - Se necesita gente para apoyar en el autodiagnóstico. Gente con interés en el autismo para hacer sesiónes de apoyo. Hablar con les admins del grupo de autodiagnostico.
+##  ![Logo Telegram][1] [Invitación a grupo de autodiagnóstico en Telegram](https://t.me/+Dn1zHF63pPAxMmU0) 
+El grupo de Telegram de autodiagnóstico es un lugar de :speaking_head: **discusión colectiva sobre rasgos autistas** donde la gente comparte experiencias y se :people_hugging: apoya mutuamente. Entrad y comentad cualquier rasgo o experiencia que os parezca y el propio grupo os apoyará. 
 
-# ![Logo Telegram][1] [Grupo de Telegram de autodiagnóstico](https://t.me/+Dn1zHF63pPAxMmU0) 
-El grupo de Telegram de autodiagnóstico es un lugar de **discusión colectiva sobre rasgos autistas** donde la gente comparte experiencias y se apoya mutuamente. Entrad y comentad cualquier rasgo o experiencia que os parezca y el propio grupo os apoyará. 
+Principios del grupo:
+* :heavy_check_mark: Solo deberían entrar personas que quieran **investigar sobre si son autistas**.  
+* :+1: Son :wave: bienvenides quienes tengan dudas y ganas de aprender y explorar.  
+* :busts_in_silhouette: Les miembros de la asamblea intervendrán para apoyar,aconsejar o moderar cuando puedan.
+* :+1: Creemos que puede ser un apoyo con :smile: :partying_face: <u>**fines terapéuticos**</u> 
+* :mega: Nos facilita <u>**agendar sesiones de apoyo al autodiagnóstico**</u>.
 
-Para entrar solo es **necesario** tener una **sospecha de ser autista** y/o querer investigar sobre dicha posibilidad. Les miembros de la asamblea intervendrán para apoyar,aconsejar o moderar cuando puedan.
+---
 
 # Recursos de autodiagnóstico
-* :book: [Guía de autodiagnóstico de autismo para documentación y autoanálisis](Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable]). 
-    Este documento es una herramienta escrita por la Asamblea Autista de Madrid para **facilitar el autoconocimiento** y la **recopilación de todos los rasgos** "divergentes" o "autistas". 
-    - Permite adueñarse de la propia experiencia autista y evita depender de las conclusiones de profesionales probablemente neurotípiques.
-    - Facilita mucho los diagnósticos "oficiales".
-    - Ayuda a no tener que explicar y recopilar mentalmente todos los rasgos autistas y puede usarse incluso de "diario autista".
-    * Tiene una **plantilla rellenable** al final para que recopiles todos tus rasgos autistas.
+## :book: [Guía de autodiagnóstico de autismo para documentación y autoanálisis](Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable]). 
+Este documento es una herramienta escrita por la Asamblea Autista de Madrid para **facilitar el autoconocimiento** y la **recopilación de todos los rasgos** "divergentes" o "autistas". 
+* :pick: :hammer: <u>**Te adueñas de tu proceso de diagnóstico**</u>: Evita depender de las conclusiones de profesionales (probablemente neurotípiques). 
+* :heavy_check_mark: :memo: <u>**Facilita los diagnósticos oficiales**</u>: Vas con los deberes hechos y además ayudará a la evaluación.
+* :brain: :battery: <u>**Requiere de menos memoria**</u>: La plantilla permite ir grabando tus pensamientos .Puede usarse incluso de "diario autista".
+* Utiliza nuestra :sparkles::spiral_notepad:[**plantilla rellenable**](Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable]#plantillas-rellenables-para-documentación-de-rasgos-ir-arriba):sparkles: para que recopiles todos tus rasgos autistas.
+
+---
+
+## Otros recursos
 * :link: [Articulo de la asamblea sobre crisis autistas](Recurso%3A-Referencia-sobre-crisis-autistas-y-como-ayudar)
 * :ballot_box_with_check: [Diversos tests sobre autismo](https://embrace-autism.com/autism-tests/)
 * :person_curly_hair: [Podcast en primera persona de experiencias de mujeres autistas adultas en castellano](https://www.rtve.es/play/audios/soy-mujer-soy-autista/):  
 Sentirse identificade con muchos de los aspectos que narran puede ser muy revelador para un autodiagnóstico
 * :movie_camera: [Videos de difusión general de Mi cerebro atípico](https://www.youtube.com/@autismomicerebroatipico8549)
+* :1234: [Diferenciar ansiedad social de autismo](https://es.wikihow.com/diferenciar-la-ansiedad-social-del-autismo)
+* :movie_camera: [Conocer la cultura autista](https://es.wikihow.com/experimentar-la-cultura-autista)
 
+---
+---
 
 # Sesiones de apoyo al autodiagnóstico
 Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de rasgos autistas, experiencias y preparamos para diagnóstico oficial. 
 | Dato | Descripción |
-| ---- | ----------- |
-| :reunion: **Lugar** | Se realizan por nuestra [sala de videollamada permanente](https://meet.jit.si/Asamblea_Autista) en Jitsi. <br/> En algunos casos se harán presencialmente pero serán excepcionales. |
-| :watch: **Duración**| Alrededor de dos horas. |
-| :classical_building: **Asistentes** | Se permiten oyentes y preguntas del público, excepto si pide hacerla en privado. |
-| :calendar: **Fechas**| Se publican en el [calendario google de la asamblea](Interno%3A-Calendario-asambleas-y-terapia). |
-| :outbox_tray: **Pedir sesiones**| Hay que rellenar [este formulario](https://forms.gle/mFDyKPA2FT4CY1898).<br/> Es para organizar las sesiones y pedir las adaptaciones necesarias.<br/>Se organizan cuando les voluntaries tienen disponibilidad horaria y cucharas :spoon:. |
-| :inbox_tray: **Opiniones/Agradecimientos/Quejas** | [Formulario](https://forms.gle/xKAPvHu8gM5MZuPr8) para aportar tu opinión. |
+| :----: | :----------- |
+| :reunion: **Lugar** | Se realizan por nuestra :calling: [sala de videollamada permanente](https://meet.jit.si/Asamblea_Autista) en :genie: Jitsi. <br/> Se harán presencialmente excepcionalmente. |
+| :watch: **Duración**| Dos horas aproximadamente. |
+| :moneybag:  **Precio** | :cat: <u>Gratuito</u>/Gatuito |
+| :classical_building: **Asistentes** | Se permiten :ear: oyentes, :question: preguntas e intervenciones del público.<br/>Si no quieres que sea pública o tienes cualquier reparo con les asistentes, comunicalo. |
+| :calendar: **Fechas**| Se publican en el [calendario google de la asamblea](Interno%3A-Calendario-asambleas-y-terapia#calendar-enlace-al-calendario-google-p%C3%BAblico-de-la-asamblea). |
+| :outbox_tray: **Pedir sesiones**| Hay que rellenar :writing_hand: [este formulario](https://forms.gle/mFDyKPA2FT4CY1898).<br/> Es para organizar las sesiones y **pedir las adaptaciones** necesarias.<br/>Se organizan cuando les voluntaries tienen disponibilidad horaria y cucharas :spoon:. |
+| :inbox_tray: **Opiniones** o <br/> **Agradecimientos** / **Quejas** | [Formulario](https://forms.gle/xKAPvHu8gM5MZuPr8) para aportar tu opinión. |
+---
 
 ## Preparar antes de la sesión
 
@@ -52,6 +64,7 @@ Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de r
 
 :heavy_plus_sign: **(Opcional)** Rellenar la plantilla de autodiagnóstico adjunta a la guía de autodiagnóstico o alguna lista de rasgos similar que te cuadre.
 
+---
 
 ## Dinámicas de apoyo al autodiagnóstico
 Los diferentes modos que podemos utilizar en las sesiones de apoyo al autodiagnóstico pueden variar según el caso:

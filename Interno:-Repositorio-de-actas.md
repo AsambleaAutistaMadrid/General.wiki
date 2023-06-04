@@ -1,3 +1,273 @@
+# Acta de 28 de mayo de 2023
+
+1. <ins>**Comisión de organización/reparto de responsabilidades**</ins>
+
+	**Se plantea** que hay trabajo recurrente de la asamblea que se rotar entre los miembros de la asamblea. 
+	
+	**Se comentan** las tareas que habría que repartir:
+	- Sesiones de bienvenida
+	- Sesiones de autodiagnóstico
+	- Pasar actas
+	- Gestión de la wiki
+	- Actualizaciones del calendario
+	- Mantenimiento de Google Drive
+	- Llevar al día el excel de tesorería
+	- Administrar los grupos de Telegram
+	
+	**Se propone:**
+	- Traer otro PC o dispositivo electrónico para las asambleas
+	- Automatizar encuestas y alertas de Telegram a través de los eventos del calendario
+	- Para que puedan rotarse algunas responsabilidades, definir protocolos para:
+		- Sesiones de bienvenida
+		- Tesorería
+	- Dejar hechas/organizar cosas de cara a la siguiente asamblea. 
+	- Utilizar el fichero *Plantilla.docx* a la hora de tomar el acta para que se mantenga el formato correcto. 
+	- Se cede:
+		- La maquetación del acta a formato markdown. 
+		- La organización/mantenimiento de Google Drive
+	
+	**Se decide** crear un documento compartido con una tabla con las tareas a repartir en conjunto y realizar el reparto.
+	
+	**Se menciona** la posibilidad de añadir una sesión de organización para repartir y esclarecer quien realizará algunas tareas. 
+	Requiere cucharas y no está claro. 
+
+2. <u>Gestión de grupos de Telegram</u>
+
+	**Se propone** establecer unos criterios para los permisos de Telegram.
+
+	**Se decide:**
+	* Todo el mundo perteneciente a la asamblea será administrador. 
+	* En caso de originar conflictos significativos, se debe expulsar temporalmente a la persona. 
+	* Crear un bot para el Tablón de anuncios. 
+
+3. <u>Criterios de feedback en debates o decisiones conjuntas</u>
+
+	**Se decide:** 
+	- Esperar hasta 12 horas, cuando una gestión es urgente o hay un problema que requieran un abordaje temprano.
+	- Una vez pasadas las 12 horas, la persona comunicará como se resolvió la gestión al resto del grupo. 
+
+4. <u>Orgullo loco</u>
+  
+	**Se comenta** que tras la manifestación, habrá 5 minutos de intervención. El escrito de la misma se debe mandar con 3 días de antelación al evento sobre lo que vamos a decir, con el objetivo de que pueda prepararse de forma anticipada en lengua de signos. 
+
+	**Se propone** realizar un debate interno para aclarar:
+	- Quién va a ir
+	- Quién puede encargarse de realizar el comunicado
+	- Quién se encargará de hablar
+
+5. <u>Orgullo autista</u>
+   
+	**Se comenta** que será una actividad al aire libre con varios puestos. Se necesitan al menos 2 personas para cada uno. 
+
+ <u>Comisión ética de la investigación</u>
+	<br>**PENDIENTE**
+
+<u>Comisión de cuidados</u>
+	<br>Quieren hacer una sesión de cuidados para tratar un conflicto pasado y gestionarlo pronto con las personas implicadas **(PRIVADO)**
+
+<u>Pendientes para la próxima asamblea:</u>
+* Revisión de la tabla de tareas compartidas y sus asignaciones. 
+
+# Acta 14 de Mayo 2023
+
+1. <u>Quitar retraso grupos</u>
+
+	**Se plantea** que es un privilegio el que los admin no tienen la espera en
+	el grupo y el resto sí, no se considera horizontal. 
+	
+	**Se comenta** que 1 min es mucho y se baraja la opción de bajar el tiempo. 
+	
+	**Se consensúa** quitarlo con vistas de ponerlo de nuevo si hace falta ya que es
+	una  herramienta que puede ser útil como medida de seguridad contra los bots.
+
+2. <u>Criterios de debate en reuniones presenciales/chats</u>
+
+	**Se expone** confusión respecto a qué cuestiones se hablan en asamblea y
+	cuáles en el grupo de debate, ya que en los grupos de Telegram cuando
+	surgen debates a veces se queda sin concluir y puede generar ansiedad.
+	
+	Una persona veterana explica que al principio cuando se creó la asamblea
+	se decidió que las cuestiones rápidas iban en debate y las que pueden
+	generar controversias o son largas van en asamblea.
+
+	**Se comenta** sobre que puede ser no horizontal que muchas personas no
+	puedan seguir el volumen de los mensajes y no participan de las
+	decisiones y a veces las decisiones pueden resultar unilaterales.
+
+	**Se propone**:
+	* Debatir cosas en debate, pero no se puede decidir nada y se llevaría la
+	decisión a la siguiente asamblea. 
+	* Se abre la posibilidad en cosas muy concreta que se cree un subgrupo en
+	debate. 
+	* Poner una encuesta general para tener en cuenta a quién no pueda acudir a
+	las asambleas. 
+	
+	**Propuestas**:
+	* Se plantea también qué cuestiones se tienen que llevar a la asamblea y
+	cuáles se puede decidir sin consultar. 
+	* Se plantea hacer actualizaciones de las decisiones de las comisiones, pero
+	**no se llega a consenso**. 
+	
+	**Se comenta** que no se ha llegado a hacer operativos los valores y que eso
+	nos ayudaría a saber las líneas rojas sobre qué se puede hacer sin
+	llevar a la asamblea o no, es decir no se ha establecido límites de
+	acciones: dentro de nuestros valores cómo se articulan, ya que los
+	valores son interpretables.
+
+	**Se decide**:
+	* Solo tomar decisiones en las asambleas, es decir, se puede
+	proponer en debate cuestiones cortas o pequeñas, pero se decide en
+	asamblea.
+	* Las cuestiones pequeñas en los grupos de comisiones, se deciden
+	en la propia comisión, pero que siempre se informe en grupo general 
+	y en la asamblea presencial en el caso de que las personas 
+	involucradas estén presentes. 
+	* No se puede tomar	una decisión sin que haya una respuesta.
+	* Vamos a hacer una asamblea extraordinaria para hablar de cuáles son
+	nuestros valores y principios en cuanto a acciones concretas y que para
+	poder llevarlo a cabo vamos a informar previamente y se va a crear un
+	grupo en el que ir preparando el tema. 
+	* Se creará un documento de actuación para comisiones, no sé deja a ninguna
+    persona asignada para convocar la asamblea no para crear el documento.
+
+3. <u>Orgullo autista 18 junio</u>
+  
+	**Se propone** hacer una acción para ese día. 
+	**Lluvia de ideas**:
+	* Manifestación
+	* Puesto informativo
+	* Quedada de celebrar el autismo
+	* Sesión de auto diagnóstico
+	* Hacer un vídeo o rescatar el spot del 2 abril
+	* Hacer unas jornadas
+	* Podcast
+	
+	**Se decide** hacer una comisión para organizar el evento. 
+	* **Objetivo**: Hacer un evento externo para encontrarnos con personas
+	autistas de fuera de la asamblea y seguir forjando comunidad de personas
+	que pueden interactuar con nosotres. 
+	* Sale gente que coordinará.
+	* Se comenta que de las personas presentes hay gente que está activa.
+
+4. <u>Gestión miembros cuidados</u>
+
+	**Se comunica** la salida de un miembro de la comisión temporal. 
+	**Se plantean** dudas sobre cuántos miembros puede haber, si alguien sale y quiere
+	volver a entrar cómo hacer o si quieren entrar personas qué criterios
+	tener. 
+	
+	**Se propone** que dentro de la comisión haya roles o fases desde que
+	entras como pasos a seguir y se reflexiona sobre como funciona en otras
+	asambleas cuidados. 
+	decide una asamblea y sesión abierta para ir creando el
+	documento en conjunto. Se explica que las decisiones
+	de cuidados se deciden en las asambleas y no unilateralmente en
+	cuidados. 
+	
+	**Se debate** sobre si hay sensación de que cuidados es como la
+	policía, se explicitará en el protocolo que está en construcción la
+	definición de la comisión y sus funciones. 
+	
+	**Se decide** amadrinar a las personas nuevas para acompañar a la persona nueva, entra todo el mundo
+	como en periodo de prueba y si no funciona se hablaría con la persona de
+	forma asertiva. 
+	* Solo puede entrar 2 personas a la vez para poderlo
+	gestionar. 
+	* No pueden entrar más del 50% de la asamblea a la vez, queda
+	pendiente decidir el número exacto máximo de miembros que podrán estar.
+	* Priorizar que sean las personas nuevas las que hagan las sesiones de
+	cuidados.
+
+5. <u>Orgullo loco 3 de junio</u>
+
+	**Se explica** que es un colectivo en contra de la psiquiatría, nos ha
+	propuesto que colaboremos en una manifestación para el 3 junio para dar un 
+	discurso psiquiatrización en el colectivo autista. 
+	
+	**Se debate** sobre si somos compatibles, pero no se sabe si realmente lo somos
+	por lo que haría falta conversar con el colectivo o hacer una reunión
+	para decidir si nos apetece participar o no. 
+	Se comparten impresiones sobre qué es el colectivo. 
+	
+	**Se decide** reunirnos con elles y sale una persona que lo hará.
+
+6. Pendiente
+   * **Gestión de Telegram**: admins, roles, estructura, subcarpetas, etc.
+   * Comisión de ética en la investigación
+
+
+# Acta 30 Abril 2023
+> Lo primero de todo, ¿Cómo están los máquinas? 
+
+1. <u>**Merch pegatinas/enganchinas**</u>
+
+    **Se comenta** sobre hacer más pegatinas y merch en general para obtener financiación y difusión.
+    Salen voluntaries para:
+    - Hacer cosas en 3D, pero se necesita, por un lado, alguien que diseñe y se necesitaría dinero o alguien que puede aportar los materiales o recursos necesarios. 
+    - Hacer chapas con una máquina de chapas 
+    - Hacer llaveros en base a unos proveedores. 
+    - Llevar merch a BCN.
+
+    **Se propone** hacer también fidget toys.
+
+    **Se debate** de si hacer merch par otras asociaciones/ asambleas porque se considera que puede ser algo complicado en cuanto a distribución y logística. Se consensua:
+    - El precio del merch cubrirá solamente los gastos de creación y de envio.
+    - Enviar merch a modo de colaboración con las asambleas autistas u otras entidades aunque no sean autistas si las piden.
+    - Hacer un pedido grande puede tener tiene más sentido que hacer pedidos pequeños por facilidad logística pero dependerá del caso.  
+
+2. <u>**Organización de actividades de ocio**</u>
+
+    **Se propone**:
+    * Hacer actividades de ocio y no solamente talleres, ya que se ha observado la necesidad de diversas personas para esto.
+    * Se pueden hacer torneos, picnic, juegos de campamento, parques, mostrar nuestras cosas, perrear, etc. 
+
+    **Se consensúa**:
+    * Hacer una comisión de ocio y difundir las actividades por redes sociales. 
+    * Hay voluntarie para crearla.
+    * Crear el grupo ya, empezar a hacer eventos para verano y que cada actividad la coordine una persona cada vez. 
+    * **Objetivo de la comisión**: Cubrir necesidades lúdicas para personas autistas. 
+
+1.  <u>**Cuidados generales tras eventos tochos**</u>
+
+    **Se comenta**: 
+    * Se ha creado un formulario para hablar de como se siente une, se lee brevemente y se acuerdan que las preguntas sería bueno reformularlas desde cuidados cuando se vayan gestionado los conflictos pendientes.
+    * Sobre hacer sesiones de cuidados y que el formulario sirva como anticipación. 
+
+    **Se consensúa**: 
+    * Que alguien de la comisión que organiza el evento difunda el formulario tras cada evento.
+    * Que alguien se encargue de revisar el formulario tras las actividades.
+    * Que la comisión evalue los datos recogidos del formulario y convoque asamblea de cuidados o lo que crea conveniente. 
+ 
+1. <u>**Ultimos retoques para el día del trabajo**</u>
+
+    **Se comenta**:
+    * Que se ha terminado un manifiesto que haría falta revisar y difundir por redes (falta crearlo en Canvas primeros).  
+    * Haría falta recoger testimonios.
+ 
+    Une voluntarie que se encarga de pasar el manifiesto a versión redes sociales revisado.
+
+1.  <u>**Jornadas autis de UCM**</u>
+
+    **Se comenta**:
+    * Que nos ha hablado Pluma Diska para informar sobre estas jornadas capacitistas.
+    * Existe una asociación autista de la UCM pero hay otros colectivos involucrados con el que ha habido conflictos y una asociación con una ideología que no compartimos.
+
+    **Se consensúa** que teniendo el cuenta el conflictos de valores y energías, no nos conviene participar.
+
+    **Se propone** poner un puesto informativo en universidades porque se ve más efectivo que inmiscuirse en "peleas".
+
+1. <u>**Creación comisión de profesionales de lo social**</u>
+
+    **Se propone** crear una comisión que tenga el objetivo de darse apoyo mutuo entre profesionales de lo social autistas y a largo plazo. 
+    Esta comisión podría encargarse de la creación de formación para profesionales como una forma de lucha contra la industria azul.
+
+    **Se consensúa**:
+
+    * Crearlo.
+    * Que la nueva comisión sea no mixta, pero los eventos puedan ser no mixtos.
+    * Que pertenezcan psicólogues, educadores sociales, integradores, profesores o personal del sector educativo.
+    * Que cada quien valore si tiene sentido pertenecer a dicha comisión.
+
 # Acta 16 Abril 2023
 
 1. <ins>**Revisión de necesidades/propuestas de la asamblea**</ins>
