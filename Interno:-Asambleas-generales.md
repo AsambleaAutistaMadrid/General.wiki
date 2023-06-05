@@ -39,7 +39,7 @@ Plantilla de acta (docx) [[Enlace a google drive]](https://docs.google.com/docum
       * Hemos conseguido el proyector y la mesa plegable
 
     **Se necesita**:
-      * fotocopiar el comunicado, se busca voluntarie. 
+      * Fotocopiar el comunicado, se busca voluntarie. 
       * Faltan tablets
       * Hacer quizá pegatinas y pensar en como atraer a la gente. 
       * Llevar la pancarta grande de la asamblea tiene que ir a [LUGAR] a recogerlas, se busca
