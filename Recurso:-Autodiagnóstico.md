@@ -47,6 +47,7 @@ Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de r
 | :moneybag:  **Precio** | :cat: <u>Gratuito</u>/Gatuito |
 | :classical_building: **Asistentes** | Se permiten :ear: oyentes, :question: preguntas e intervenciones del público.<br/>Si no quieres que sea pública o tienes cualquier reparo con les asistentes, comunicalo. |
 | :calendar: **Fechas**| Se publican en el [calendario google de la asamblea](Interno%3A-Calendario-asambleas-y-terapia#calendar-enlace-al-calendario-google-p%C3%BAblico-de-la-asamblea). |
+| :memo: :warning: **Antes de la sesión | Hay que traer [estos deberes](#preparar-antes-de-la-sesión) hechos antes de la sesión para aprovecharla al máximo. |
 | :outbox_tray: **Pedir sesiones**| Hay que rellenar :writing_hand: [este formulario](https://forms.gle/mFDyKPA2FT4CY1898).<br/> Es para organizar las sesiones y **pedir las adaptaciones** necesarias.<br/>Se organizan cuando les voluntaries tienen disponibilidad horaria y cucharas :spoon:. |
 | :inbox_tray: **Opiniones** o <br/> **Agradecimientos** / **Quejas** | [Formulario](https://forms.gle/xKAPvHu8gM5MZuPr8) para aportar tu opinión. |
 ---
@@ -64,6 +65,8 @@ Son sesiones guiadas por voluntaries de la asamblea donde hacemos un repaso de r
 1. ¿Cuales son mis mayores **bloqueos** para poder autodiagnosticarme como autista?
 
 :heavy_plus_sign: **(Opcional)** Rellenar la plantilla de autodiagnóstico adjunta a la guía de autodiagnóstico o alguna lista de rasgos similar que te cuadre.
+
+:bangbang: <u>**NO es necesario**</u> traer todos tus rasgos autistas escritos para asistir a la sesión. Lo que hay que traer son preguntas para discutir. No hay tiempo para analizar tus rasgos autistas en sesión, por eso nos centramos en las dudas.
 
 ---
 
