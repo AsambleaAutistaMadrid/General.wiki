@@ -33,6 +33,7 @@ Sentirse identificade con muchos de los aspectos que narran puede ser muy revela
 * :movie_camera: [Videos de difusión general de Mi cerebro atípico](https://www.youtube.com/@autismomicerebroatipico8549)
 * :1234: [Diferenciar ansiedad social de autismo](https://es.wikihow.com/diferenciar-la-ansiedad-social-del-autismo)
 * :movie_camera: [Conocer la cultura autista](https://es.wikihow.com/experimentar-la-cultura-autista)
+* :nose: [Sugerencias de perfil sensorial rápido](https://sensory.semh.co.uk/) :warning: Está en :uk: inglés.
 
 ---
 ---
