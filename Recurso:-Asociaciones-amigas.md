@@ -11,7 +11,7 @@
 | País Valencià | **Assemblea Autista País Valencià** | ![logo Telegram][3] [[Telegram]](https://t.me/+Hp3DZrAeQaRlY2M0)<br/>![logo twitter][1] [[Twitter]](https://twitter.com/pv_ass_autista) <br/> ![logo instagram][2] [[Instagram]](https://www.instagram.com/assembleaautista)| Autogestionada, No Mixta. Per a autistes (o amb dubtes) adults. |
 | Galicia | Asamblea Autista Galicia | Pendiente | Pendiente |
 | Asturias | Asamblea Autista Asturias | ![logo instagram][2] [[Instagram]](https://www.instagram.com/asamblea_autista_asturias) | Pendiente |
-| Castilla y León | Asamblea Autista Castilla y Leon | ![logo twitter][1] [[Twitter]](https://twitter.com/AsambAutistaCyL) | Pendiente |
+| Castilla y León | Asamblea Autista Castilla y Leon | ![logo twitter][1] [[Twitter]](https://twitter.com/AsambAutistaCyL) ![logo instagram][2] [[Instagram]](https://www.instagram.com/asambautistacyl/) | Pendiente |
 
 
 [1]: https://user-images.githubusercontent.com/8699204/216101625-353e2966-b34c-4eb7-a21e-e9f2c08a9075.png
