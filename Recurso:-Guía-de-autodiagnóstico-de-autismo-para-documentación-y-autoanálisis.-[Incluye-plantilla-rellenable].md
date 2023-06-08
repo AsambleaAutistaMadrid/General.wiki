@@ -72,11 +72,11 @@ Somos un colectivo con un 80-96% de paro y que no puede permitirse perder más a
 ## Expresiones relevantes
 
 | Palabra | Explicación |
-| :-----: | :------- |
+| ----- | ------- |
 | "Stimming" | Autoestimulación, cosas que hacen les neurodivergentes para autorregularse |
 | NT o Neurotípique/o/a | Tu cerebro es normativo. Gente que no es neurodivergente. |
-| ND o Neurodivergente| Tu cerebro es diferente a lo normativo. Puede ser por desarrollo por tus circunstancias vitales o por genética. |
-| Alista | No autista. Incluye personas neurodivergentes que no son autistas y a personas neurotípicas.|
+| ND o Neurodivergente| Tu cerebro es diferente a lo normativo.<br/>Puede ser por desarrollo por tus circunstancias vitales o por genética. |
+| Alista | No autista.<br/>Incluye personas neurodivergentes que no son autistas y a personas neurotípicas.|
 | Misautismia | Discriminación contra las personas autistas.|
 | Capacitismo | Discriminación en base a las capacidades de las personas.|
 ## Sobre el lenguaje médico
@@ -85,21 +85,27 @@ Se suelen hablar de las palabras para referirse a la gente autista y a sus
 rasgos en términos médicos. Esto es malo por varias razones pero la principal es
 la patologización del autismo. Desde aquí os queremos proponer otras palabras
 para hablar de los mísmos términos o sucesos que no son capacitistas:
-| :x:Palabra médica | :heavy_check_mark: Alternativa |
-| ---------- | --------- |
-| Estereotipia | *"Stimming"*, autorregulación, mecanismos de autorregulación |
+
+
+| :x: Palabra médica | :heavy_check_mark: Alternativa |
+| :---------------- | :--------------------------- |
+| Estereotipia | *"Stimming"*, (mecanismos de) autorregulación |
 | Comorbilidad | Coocurrencia, paralelismo |
-| Síntoma | Rasgo |
-| Con Autismo | Autista |
-| Trastorno | Discapacidad, Condición |
-| Déficit | Dificultad |
+| Síntoma      | Rasgo                     |
+| Con Autismo  | Autista                   |
+| Trastorno    | Discapacidad, Condición |
+| Déficit      | Dificultad |
+| Riesgo       | Probabilidad |
+| Sano         | Neurotípico, alista | 
+| Rígido, inflexible | Evaluar primero si el entorno es también inflexible |
+|                    | Somos inflexibles porque siempre tenemos que ceder |
 | Alertas de autismo | Signos o indicadores de autismo |
-| Factor de riesgo | Correlación, factor de predicción |
-| Riesgo | Probabilidad |
-| Sano | Neurotípico, alista | 
-| Autista de alto/bajo funcionamiento. Autismo leve/moderado/severo. | Describir características individuales y detalladas |
-| Prevención del autismo, reducción de los "síntomas" | Intervenciones centradas en curar coocurrencias, enseñanza de habilidades a individuos, hacer un mundo mas accesible o mejorar su calidad de vida |
-| Rígido, inflexible | Solo debe usarse si consideras que el entorno no es también inflexible |
+| Factor de riesgo   | Correlación, factor de predicción |
+| Autista de alto/bajo funcionamiento | Describir características individuales y detalladas|
+| Autismo leve/moderado/severo. |                                                           |
+| Prevención del autismo, reducción de los "síntomas" | Intervenciones centradas en curar coocurrencias, |
+|                                                     | Enseñanza de habilidades a individuos |
+|                                                     | Hacer un mundo mas accesible o mejorar su calidad de vida |
 
 [[Fuente de algunos de estos términos]](https://publications.aap.org/pediatrics/article/149/Supplement%204/e2020049437N/185653/First-Do-No-Harm-Suggestions-Regarding-Respectful)
 
