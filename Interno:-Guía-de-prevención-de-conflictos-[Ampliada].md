@@ -376,49 +376,46 @@ inicial. Es por esto que debemos intentar tener mucha **paciencia** y
 * Conducta de huida o **permisiva**: se tiende al titubeo, a las
  dudas, excusas, apatía y/o a la búsqueda de <u>aceptación</u>.
 
-* <u>Estilo agresivo:
- </u>
-* Se expresan los sentimientos, pensamientos y/o emociones de forma
- hostil y agresiva hacia las demás personas.
-* Se usa el sarcasmo para intimidar a las demás personas.
-* Se priorizan las emociones desagradables a la búsqueda de
- soluciones.
-* Conducta explosiva: baja autoestima, hostilidad, entonación muy
- alta, ritmo acelerado, pueden sucederse faltas de respeto o golpeo
- de objetos y personas.
+* <u>Estilo agresivo</u>:
+    * Se expresan los sentimientos, pensamientos y/o emociones de forma 
+    hostil y agresiva hacia las demás personas.
+    * Se usa el sarcasmo para intimidar a las demás personas.
+    * Se priorizan las emociones desagradables a la búsqueda de
+     soluciones.
+    * Conducta explosiva: baja autoestima, hostilidad, entonación muy
+     alta, ritmo acelerado, pueden sucederse faltas de respeto o golpeo
+     de objetos y personas.
 
 * <u>Estilo asertivo:</u>
+    * Se expresan los sentimientos, pensamientos y opiniones de forma
+    clara y constructiva, es decir, ofreciendo alternativas. Se solicita
+    el cumplimiento de los propios derechos sin intención de herir al
+    otro, respetando su punto de vista e invitándole a que también sea
+    asertivo. Utilizar un lenguaje socialmente adecuado no significa ser
+    asertivo, ya que esta conducta puede ser utilizada desde la
+    imposición, acercándose más a la manipulación que a la
+    asertividad.
 
-* Se expresan los sentimientos, pensamientos y opiniones de forma
-clara y constructiva, es decir, ofreciendo alternativas. Se solicita
-el cumplimiento de los propios derechos sin intención de herir al
-otro, respetando su punto de vista e invitándole a que también sea
-asertivo. Utilizar un lenguaje socialmente adecuado no significa ser
-asertivo, ya que esta conducta puede ser utilizada desde la
-imposición, acercándose más a la manipulación que a la
-asertividad.
+    * Se manifiesta con libertad estableciendo límites claros y
+    concisos.
 
-* Se manifiesta con libertad estableciendo límites claros y
-concisos.
+    * Hay franqueza y sinceridad, la persona es directa.
 
-* Hay franqueza y sinceridad, la persona es directa.
+    * La autoestima se mantiene estable a pesar de las críticas.
 
-* La autoestima se mantiene estable a pesar de las críticas.
+    * Es el estilo que ha demostrado ser más efectivo en cuestiones de
+    probabilidad estadística, ya que es más probable que se llegue a la
+    resolución del conflicto si se usa este estilo.
 
-* Es el estilo que ha demostrado ser más efectivo en cuestiones de
-probabilidad estadística, ya que es más probable que se llegue a la
-resolución del conflicto si se usa este estilo.
+    * Hay respeto por las demás personas y por sus necesidades,
+    intereses, valores y puntos de vista, aunque exista enfado,
+    molestia, oposición o discordancia.
 
-* Hay respeto por las demás personas y por sus necesidades,
-intereses, valores y puntos de vista, aunque exista enfado,
-molestia, oposición o discordancia.
+    * La autorregulación y autocontrol es importante para favorecer la
+    toma de decisiones de forma autónoma y ajustable a sus situaciones
+    de vida.
 
-* La autorregulación y autocontrol es importante para favorecer la
-toma de decisiones de forma autónoma y ajustable a sus situaciones
-de vida.
-
-* <u>Estilo pasivo-agresivo.
-   </u>
+* <u>Estilo pasivo-agresivo</u>:
   * Se utiliza un lenguaje coloquialmente adecuado (entonación neutra
    o ausencia de insultos o golpes) para imponer los propios
    intereses.
