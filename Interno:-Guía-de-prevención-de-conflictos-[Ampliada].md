@@ -366,15 +366,15 @@ entender otras *realidades ajenas a la nuestra* desde nuestra posición
 inicial. Es por esto que debemos intentar tener mucha **paciencia** y
 **explicar** las cosas de *forma muy sencilla.*
 
-* <u>Estilo pasivo:</u>
-* **No se expresan** los sentimientos, pensamientos ni opiniones.
-* Se prioriza **complacer** a las otras partes por <u>miedo</u> a la
- disputa, *infravalorando* las propias emociones, necesidades y/o
- intereses.
-* Se asumen las **críticas** de las demás personas <u>sin</u> poner
- **límites** o límites *insuficientes* para la propia protección.
-* Conducta de huida o **permisiva**: se tiende al titubeo, a las
- dudas, excusas, apatía y/o a la búsqueda de <u>aceptación</u>.
+* <u>Estilo pasivo</u>:
+    * **No se expresan** los sentimientos, pensamientos ni opiniones.
+    * Se prioriza **complacer** a las otras partes por <u>miedo</u> a la
+    disputa, *infravalorando* las propias emociones, necesidades y/o
+    intereses.
+    * Se asumen las **críticas** de las demás personas <u>sin</u> poner
+    **límites** o límites *insuficientes* para la propia protección.
+    * Conducta de huida o **permisiva**: se tiende al titubeo, a las
+    dudas, excusas, apatía y/o a la búsqueda de <u>aceptación</u>.
 
 * <u>Estilo agresivo</u>:
     * Se expresan los sentimientos, pensamientos y/o emociones de forma 
