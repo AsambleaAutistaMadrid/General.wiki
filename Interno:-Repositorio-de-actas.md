@@ -1,6 +1,8 @@
 ### <u>Puntos previamente enunciados que quedan por resolver: </u>
 
-	#punto Asambleas en verano. Propuesta de 1.  retomar en septiembre/ 2. Limitar los temas a discutir hasta la vuelta   
+	#punto Asambleas en verano: 
+		Propuesta 1.  Retomar en septiembre. 
+		Propuesta 2. Limitar los temas a discutir hasta la vuelta   
 
 	#punto propuesta de creación de blog para compartir experiencias, consejos y reflexiones en primera persona Insertando imagen...  
 
@@ -40,7 +42,7 @@
 
 3. <u>Reflexión dinámicas de asamblea</u>
 
-	**Se ha anunciado** una explicación al punto por parte de quien mediaba hoy. Se lee reflexión sobre dinámicas en la asamblea hecho entre varias personas. 
+	**Se ha anunciado** una explicación al punto por parte de quien mediaba hoy. Se lee reflexión sobre dinámicas en la asamblea hecho entre varias personas. (Es largo así que en lugar de resumirlo se puede pegar aquí si se quiere)
 
 	**Se plantea** la importancia de no compartir conversaciones privadas con terceros sin permiso.
 
