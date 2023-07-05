@@ -1,6 +1,69 @@
+### <u>Puntos previamente enunciados que quedan por resolver: </u>
+
+	#punto Asambleas en verano. Propuesta de 1.  retomar en septiembre/ 2. Limitar los temas a discutir hasta la vuelta   
+
+	#punto propuesta de creación de blog para compartir experiencias, consejos y reflexiones en primera persona Insertando imagen...  
+
+		- Recuperar una conversación que tuvimos persona 1 y persona 2 en diseño sobre la creación de la web para la parte más "de cara al público" con la info, guía, etc y meter el apartado de experiencias, consejos etc en dicha web/blog.   
+
+	#punto propuesta de sacar una tirada de pegatinas con el logo y las redes de la asamblea para pegarlas everywhere y así hacernos publi 
+
+	#punto Revisar la elaboración de actas públicas o privadas. Ver opciones.  
+
+	#punto Estructuración correcta de las comisiones.  
+
+	#punto Grupo de bienvenida, revisar funciones....
+
+# Acta de 25 de junio de 2023 
+
+1. <ins>Evaluación 18J</ins>
+
+	**Se comenta** en general la sensación respecto al 18J.
+
+	**Se considera** que se ha recibido feedback positivo de parte de les peques. Todes con buena sensación. Sin embargo, se plantea que los eventos sean muy accesibles, más accesibles. Que no se invierta tanta energía en la elaboración de las actividades también queda propuesto como idea.
+
+	**Se menciona** que podría ser interesante realizarlo en la Ferro en cualquier otro momento. Se mejoraron muchas de las cosas que se plantearon en la evaluación del 2 de abril y es positivo.
+
+	 **Se propone** que es buena idea tener las cosas necesarias para los eventos con anticipación para evitar fallos y estrés.
+
+	**Se concluye** de cara a eventos o puestos informativos exteriores, la elaboración lonas o carteles. Ya existe una lona pero deberíamos hacer más.
+
+2. <u>Rotar propiedad de grupos</u>
+
+	**Se ha percibido** que la propiedad de los grupos no es rotativa y que las contraseñas no son compartidas en el grupo.
+
+	**Se propone** que se roten mensualmente las propiedades de los grupos y se gestionen las contraseñas. Es mejor que no coincida la misma persona en varios grupos como administrador para repartir responsabilidades y generar la dinámica más horizontal posible.
+	
+	**Se ha investigado** la edición de roles en grupos de chat de Telegram. No sabemos si el rol de administrador es igual al rol de propietario
+
+	**Queda pendiente** elaborar un método para ver cómo repartir los roles en los chats en próximas asambleas. Debería hacerse un punto al respecto para seguir con ello.
+
+3. <u>Reflexión dinámicas de asamblea</u>
+
+	**Se ha anunciado** una explicación al punto por parte de quien mediaba hoy. Se lee reflexión sobre dinámicas en la asamblea hecho entre varias personas. 
+
+	**Se plantea** la importancia de no compartir conversaciones privadas con terceros sin permiso.
+
+	**Se propone** juntar protocolos de cuidados y violencia para que se ajusten a las necesidades de gente que esté en shutdown.
+
+	**Desde la comisión de cuidados:**
+	- Se reconoce no haber manejado correctamente la situación
+	- Se habla del derecho de les miembres de la asamblea a decidir acabar/limitar vínculos sin consecuencias dañinas dentro de la asamblea. (ej. Castigos puntuales por comportamientos concretos)
+
+	**Espacio de autodiagnóstico y bienvenida:**
+	- Se propone protocolizar el uso de estos espacios para evitar que afecte a las dinámicas entre miembros y que no haya sensación de deuda hacia quienes han ayudado con diagnóstico o con la bienvenida.
+	- Además, hay que ser especialmente cuidadoses en estos espacios, pues en la asamblea en general pero aquí especialmente les participantes tienden a bajar la guardia y ponerse en posiciones especialmente vulnerables al entender que están en un espacio seguro.
+
+	**Se menciona:** 
+	- No escribir por privado a la gente sin consentimiento previo.
+	- Hay personas que no han podido desarrollar ideas o propuestas debido al rechazo de otras personas a escuchar y valorar sus ideas y propuestas. Hay gente que se ha sentido violentada respecto a la situación negativa que surge.
+	- Se exige revisar lo del consentimiento porque ha sido no respetado el avisar de que una de las personas presentes en el chat tenía una persona acompañante sin haberlo avisado previamente.
+
+	**Se concluye** la asamblea de hoy en este punto porque lleva mucho tiempo y conlleva mucha energía. Se propone traspasar el resto de #punto a la próxima asamblea. Se añaden varios más antes de concluir.
+
 # Acta de 11 de junio de 2023
 
-1. <ins>**Info del 18J**</ins>
+1. <ins>Info del 18J</ins>
 
 	**Se plantea** que se necesita gente que entre a participar. La organización está bastante avanzada, hacen falta manos que lleven a cabo las tareas.
 	
