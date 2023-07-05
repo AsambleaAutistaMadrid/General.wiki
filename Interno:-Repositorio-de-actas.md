@@ -1,3 +1,74 @@
+# Acta de 11 de junio de 2023
+
+1. <ins>**Info del 18J**</ins>
+
+	**Se plantea** que se necesita gente que entre a participar. La organización está bastante avanzada, hacen falta manos que lleven a cabo las tareas.
+	
+	**Se comenta**:
+	- El Retiro está difícil para hacerlo por permisos, ruido y demás. 
+	- Una alternativa sería hacerlo en la Ferro (el permiso debería ser fácil de llevar)
+	
+	**Se solicita** gente voluntaria para el Humor y gestionar el resto de los minijuegos, acabar el formulario, imprimir cosas...
+
+2. <u>Comisión ética de la investigación</u>
+
+	**Se plantea** que recibimos TFGs y TFMs sobre autismo para revisar y dar el visto bueno no misautismia etc de la que debería ocuparse esta comisión, si es que acabamos constituyéndola.
+
+	**Se comenta**:
+	* Habría que revisar las propuestas y saber si el estudio propuesto va a jugar a favor o en contra del colectivo. 
+	* La comisión no debería llevar mucho trabajo, pero hace falta que alguien se presente voluntarie. 
+	* Queda pendiente pedir voluntaries por el grupo de Telegram. 
+	* Hay que tener en cuenta que la mayor carga de trabajo estaría alrededor de mayo, septiembre y febrero.
+
+3. <u>Gestión de grupos abiertos</u>
+
+	**Se plantea** que Autodiagnóstico y Apoyo son grupos donde entran muchas personas y aunque haya protocolos, normas etc les participantes hablan de muchos asuntos que no tienen cosas que ver con el grupo o se generan "subtemas". 
+
+	**Se comenta:**
+	- Se podrían gestionar cerrando los grupos (haciéndolos internos) o desviando cualquier tema que surja mediante grupos nuevos (no sólo algunos temas). 
+	- También pueden dejarse los grupos abiertos como están pero abrir grupos sucedáneos que sean internos. 
+	- Hay que tener en cuenta que en los grupos abiertos el apoyo que se puede recibir no es el mismo (les participantes tienen otro nivel de deconstrucción misautista) y se pueden evitar que surjan temas que constituyan un trigger. 
+	- Por otro lado hay que amoldarse a unas normas generales para evitar que cada participante sufra un trigger (spoilers, trigger warnings etc) en los grupos abiertos. Queda persona encargada. 
+
+	**Se concluye** que haremos un grupo interno y se establecerán las normas/protocolos de los grupos abiertos, que incluirán que en caso de conflicto donde un colectivo se sienta violentado se decidirá lo que la parte de la asamblea perteneciente a dicho colectivo consensue. 
+	Tenemos voluntarie que hará el grupo de apoyo interno.
+
+4. <u>Crear caja de fidget toys comunitaria + recursos para la asamblea</u>
+
+	**Se plantea** que estaría bien establecer la caja comunitaria y llenarla con los fidgets toys.
+
+	**Se comenta:**
+	- Si hay suficiente dinero lo más ético sería comprarlos a gente autista en Etsy. 
+	- Como segunda opción, más barata, está Amazon.
+	- Sería posible añadir recursos tecnológicos (como una tablet o un micro) con el dinero obtenido de eventos y demás. Hay que tener en cuenta que hay algunos contras (¿quién se lo guarda? Pueden generarse roles de poder).
+  
+	**Se concluye:** 
+	Encontramos un consenso al respecto. Podemos aprovechar la plantilla del Excell del merchandising para hacer inventario de los fidgets.
+
+5. <u>Reparto de tareas</u>
+   
+	Se reparten las tareas.
+
+6. <u>Celebración merchandising CyL</u>
+
+	Podríamos hacer el merch conjuntamente el grupo de diseño con Castilla y León. Se hará así y para imprimir las pegatinas se buscará la forma más barata de que lleguen a Madrid y CyL (se enviarán para imprimirse in situ, se pasará a recogerlas, etc).
+
+7. <u>Crear espacio para aconsejar a xadres de niñes autistas</u>
+
+	Hay que tener en cuenta que quien se meta se enfrenta a un trabajo muy exigente y desagradecido, quien se meta debe comprometerse seriamente. Podríamos pedirle al grupo de Telegram para gente profesional de la educación que realice la tarea. Se propone, en su lugar hacer un grupo a parte para la comisión de ayuda a xadres (¿xadricomio?)
+
+8. <u>Cuidados de une integrante</u>
+
+	**Le afectade pide que se traten varios puntos:**
+	* Hubo una discusión en el grupo de debate que le afectó bastante por sentirse atacade dentro de la asamblea. 
+	* No sintió que se intentase llegar a un consenso, sino que se le proporcionó un mensaje pasivo agresivo, se sintió acusado, invalidado y que se manipulaban sus argumentos. 
+	* Especialmente se sintió atacade cuando pidió dejar el tema. 
+	* Pide una forma de solucionar esto en asamblea puesto que el grupo de cuidados ha proporcionado únicamente un acompañamiento y no una mediación para resolverlo. 
+
+	**Se le contesta** que el grupo de cuidados le ha ofrecido varias soluciones para que elle hable con la persona que le hizo sentirse violentade. El grupo de cuidados se ha sentido afectado y no se ha prestado a hacer un "teléfono escacharrado". 
+
+	**Se comenta** que es mejor cortar ahora y no tratar el tema durante una asamblea.
+
 # Acta de 28 de mayo de 2023
 
 1. <ins>**Comisión de organización/reparto de responsabilidades**</ins>
