@@ -48,7 +48,7 @@
 1. :speaking_head: [Asambleas generales](./Interno%3A-Asambleas-generales)
     * [**Puntos del dia de la próxima asamblea**](./Interno%3A-Puntos-del-dia-próxima-asamblea)
     * [**Repositorio de actas**](./Interno%3A-Repositorio-de-actas)
-1. :construction_worker: [Comisiones](./Interno%3A-Comisiones-y-roles)
+1. :construction_worker: [Comisiones y roles](./Interno%3A-Comisiones-y-roles)
     * :spider_web: [Wiki](./Interno%3A-wiki)
     * [Estado de tareas de diseño gráfico](./Interno%3A-Estado-de-tareas-de-diseño-gráfico)
 1. :mortar_board: Tutoriales
