@@ -18,7 +18,7 @@
 
 	#punto Grupo de bienvenida, revisar funciones....
 
-# Acta de 09 de julio de 2023
+# Acta de 9 de julio de 2023
 
 1. <u>Asambleas en verano</u>
 
