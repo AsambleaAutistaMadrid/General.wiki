@@ -1,4 +1,6 @@
-### <u>Puntos previamente enunciados que quedan por resolver: </u>
+### 🗓️ **PRÓXIMA ASAMBLEA**: 20 de agosto
+
+#### <u>Puntos previamente enunciados que quedan por resolver: </u>
 
 	#punto Asambleas en verano: 
 		Propuesta 1.  Retomar en septiembre. 
