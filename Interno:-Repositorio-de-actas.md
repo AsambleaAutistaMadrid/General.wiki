@@ -35,7 +35,7 @@
 	**Temas a tratar en el descanso:**
 	- Comisión de ocio (Se amplia en punto 2)
 	- Comisión de redes sociales
-	- Comisión de Wiki/Web (Se amplia en el punto 5)
+	- Comisión de Wiki/Web (Se amplia en el punto 4)
 	
 	**Temas que deben esperar:**
 	- Comisión de cuidados 
