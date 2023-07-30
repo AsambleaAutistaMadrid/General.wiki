@@ -18,7 +18,7 @@
 
 # Acta de 09 de julio de 2023
 
-1. <u>**Asambleas en verano**</u>
+1. <u>Asambleas en verano</u>
 
 	**Se comenta** que hay pocas cucharas por lo tanto se propone un cese de la actividad durante un mes. 
 	
@@ -44,7 +44,7 @@
 
 	**Se concluye** que la vuelta será el **20 DE AGOSTO**.
 
-2. <u>**Comisión de ocio**</u>
+2. <u>Comisión de ocio</u>
 
 	**Se propone** la idea de realizar un mercadillo de verano. 
 
@@ -52,7 +52,7 @@
 
 	**Se concluye** posponer la actividad de la comisión hasta el regreso. 
 
-3. <u>**Comisión de autodiagnóstico**</u>
+3. <u>Comisión de autodiagnóstico</u>
 
 	**Se comenta** que en este momento es complicado mantener el funcionamiento de la comisión, pues la persona más capacitada para realizar las sesiones de autodiagnóstico, y por la gran de trabajo y esfuerzo que requieren, generaría un conflicto delegarlo a una persona que ya no forma parte de la asamblea. 
 
@@ -65,13 +65,13 @@
 
 	**Se propone** seguir redactando o reelaborar algunas secciones de la guía de autodiagnóstico que están incompletas de forma provisional. También se menciona la utilidad de elaborar un guión para realizar las sesiones de autodiagnóstico. 
 
-	**Se pide** evitar personalismos. Se trata de un trabajo que se realiza en nombre de la comisión, independientemente quien monitorice las sesiones. 
+	**Se pide** evitar personalismos. Se trata de un trabajo que se realiza en nombre de la comisión, independientemente de quien monitorice las sesiones. 
 
 5. <u>**Comisión de wiki/web**</u>
 
-	**Se comenta** que tras una conversación mantenida desde la comisión de diseño, es necesario trabajar al accesibilidad como algo prioritario. 
+	**Se comenta** que tras una conversación mantenida desde la comisión de diseño, es necesario trabajar la accesibilidad como algo prioritario. 
 
-	**Se menciona** que hay limitaciones técnicas a la hora de hacer adaptaciones de contenido en la wiki y que quizás sería buena de considerar otras opciones. 
+	**Se menciona** que hay limitaciones técnicas a la hora de hacer adaptaciones de contenido en la wiki y que quizás sería bueno considerar otras opciones. 
 
 	**Se propone** la realización de un análisis de la web durante el verano, de cara a una posible migración los próximos de meses. Después se expondrán los diferentes pros y contras de las opciones posibles, de cara a debatir que tecnología sería más conveniente teniendo en cuentas las necesidades de la asamblea. 
 
