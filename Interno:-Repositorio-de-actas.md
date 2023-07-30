@@ -16,6 +16,102 @@
 
 	#punto Grupo de bienvenida, revisar funciones....
 
+# Acta de 09 de julio de 2023
+
+1. <u>**Asambleas en verano**</u>
+
+	**Se comenta** que hay pocas cucharas por lo tanto se propone un cese de la actividad durante un mes. 
+	
+	**Se considera** que también se limiten los temas a debatir durante este tiempo y se no se tomen decisiones importantes hasta la vuelta. 
+
+	 **Se propone** que puedan seguir comisiones activas si esas comisiones concretas tienen gente suficiente. 
+
+	**Se menciona** la posibilidad de realizar reuniones periódicas dentro de los re
+
+	**Se dedicen** los temas que se pueden tratar durante el descanso y lo que es mejor retomar a la vuelta:
+	
+	**Temas a tratar en el descanso:**
+	- Comisión de ocio (Se amplia en punto 2)
+	- Comisión de redes sociales
+	- Comisión de Wiki/Web (Se amplia en el punto 5)
+	
+	**Temas que deben esperar:**
+	- Comisión de cuidados 
+	- Protocolos
+	- Comisión de autodiagnóstico (Se amplia en punto 3)
+
+	**Se pide** delegar la red social TikTok. 
+
+	**Se concluye** que la vuelta será el **20 DE AGOSTO**.
+
+2. <u>**Comisión de ocio**</u>
+
+	**Se propone** la idea de realizar un mercadillo de verano. 
+
+	**Se percibe** que no hay nadie con cucharas suficientes como para planificar actividades durante el verano. 
+
+	**Se concluye** posponer la actividad de la comisión hasta el regreso. 
+
+3. <u>**Comisión de autodiagnóstico**</u>
+
+	**Se comenta** que en este momento es complicado mantener el funcionamiento de la comisión, pues la persona más capacitada para realizar las sesiones de autodiagnóstico, y por la gran de trabajo y esfuerzo que requieren, generaría un conflicto delegarlo a una persona que ya no forma parte de la asamblea. 
+
+	**Se menciona** que hay personas que tienen más energía y tiempo para dedicar a la asamblea durante el verano, por lo que sería interesante invertirlo en formación y preparación interna. 
+
+	**Se plantea** limitar las sesiones de autodiagnóstico de forma internas entre los miembros de la comisión con el objetivo de aprender como se realizan e ir cogiendo soltura y seguridad.
+	Para ello, una persona sería la entrevistada y el resto de asistentes, en su conjunto, tendrían el rol de entrevistadores. 
+
+	**Se decide** posponer las sesiones de autodiagnóstico externas hasta que haya más personas de las comisiones formadas o hasta el regreso.  
+
+	**Se propone** seguir redactando o reelaborar algunas secciones de la guía de autodiagnóstico que están incompletas de forma provisional. También se menciona la utilidad de elaborar un guión para realizar las sesiones de autodiagnóstico. 
+
+	**Se pide** evitar personalismos. Se trata de un trabajo que se realiza en nombre de la comisión, independientemente quien monitorice las sesiones. 
+
+5. <u>**Comisión de wiki/web**</u>
+
+	**Se comenta** que tras una conversación mantenida desde la comisión de diseño, es necesario trabajar al accesibilidad como algo prioritario. 
+
+	**Se menciona** que hay limitaciones técnicas a la hora de hacer adaptaciones de contenido en la wiki y que quizás sería buena de considerar otras opciones. 
+
+	**Se propone** la realización de un análisis de la web durante el verano, de cara a una posible migración los próximos de meses. Después se expondrán los diferentes pros y contras de las opciones posibles, de cara a debatir que tecnología sería más conveniente teniendo en cuentas las necesidades de la asamblea. 
+
+	**Se plantea** que el trabajo en equipo es idóneo para esta comisión, pues hay personas interesadas solo en la redacción de contenido, pero otras solo en la parte técnica. 
+
+	**Se recuerda** que hay formaciones internas en la comisión a demanda para quien las necesite. 
+
+	**Se decide** tener una reunión extra para tratar el tema de la migración. 
+
+	**Se necesita** valorar cuantas personas estarían interesadas en implicarse en la comisión en el corto plano. 
+
+6. <u>**Propuesta de creación de blog**</u>
+
+	**Se propone** la creación de un blog para compartir experiencias autistas, consejos o reflexiones en primera persona. 
+
+	**Se comentan** los pasos previos necesarios:
+	- Crear un grupo de Telegram de carácter interno, para miembros que quieran trabajar en esta futura comisión.
+	- Elaborar un formulario para que personas externas puedan hacer sus aportaciones. 
+
+	**Se menciona** que quizás sería mejor posponerlo ya que primero los creadores de dicha idea, deben ampliar información o se debe decidir en que va a consistir el proyecto en concreto. 
+
+	**Se decide** desde el grupo de Telegram, se empiece a formar la comisión y que se decida internamente cuales serían esos objetivos o primeros pasos. 
+
+	**Se recuerda** que al tratarse de algo nuevo, se deben trasladar las conclusiones internas al resto de la asamblea. 
+
+7. <u>**Pegatinas**</u>
+
+	**Se propone** sacar una tirada de pegatinas con el logo y las redes de la asamblea para pegarlas y así poder hacernos publicidad. 
+
+	**Se concluye** que cualquiera que este con cucharas puede hacer lo que considere con el material con el que se cuenta. 
+
+8. <u>**Merchandising y micromecenazgos**</u>
+
+	(Pendiente incluir)
+
+10. <u>**Colaboración con la asamblea de Castilla y León**</u>
+
+	(Pendiente incluir)
+
+
 # Acta de 25 de junio de 2023 
 
 1. <ins>Evaluación 18J</ins>
