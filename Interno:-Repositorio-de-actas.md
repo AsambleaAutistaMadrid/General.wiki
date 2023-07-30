@@ -67,7 +67,7 @@
 
 	**Se pide** evitar personalismos. Se trata de un trabajo que se realiza en nombre de la comisión, independientemente de quien monitorice las sesiones. 
 
-5. <u>**Comisión de wiki/web**</u>
+5. <u>Comisión de wiki/web</u>
 
 	**Se comenta** que tras una conversación mantenida desde la comisión de diseño, es necesario trabajar la accesibilidad como algo prioritario. 
 
@@ -83,7 +83,7 @@
 
 	**Se necesita** valorar cuantas personas estarían interesadas en implicarse en la comisión en el corto plano. 
 
-6. <u>**Propuesta de creación de blog**</u>
+6. <u>Propuesta de creación de blog</u>
 
 	**Se propone** la creación de un blog para compartir experiencias autistas, consejos o reflexiones en primera persona. 
 
@@ -97,17 +97,17 @@
 
 	**Se recuerda** que al tratarse de algo nuevo, se deben trasladar las conclusiones internas al resto de la asamblea. 
 
-7. <u>**Pegatinas**</u>
+7. <u>Pegatinas</u>
 
 	**Se propone** sacar una tirada de pegatinas con el logo y las redes de la asamblea para pegarlas y así poder hacernos publicidad. 
 
 	**Se concluye** que cualquiera que este con cucharas puede hacer lo que considere con el material con el que se cuenta. 
 
-8. <u>**Merchandising y micromecenazgos**</u>
+8. <u>Merchandising y micromecenazgos</u>
 
 	(Pendiente incluir)
 
-10. <u>**Colaboración con la asamblea de Castilla y León**</u>
+10. <u>Colaboración con la asamblea de Castilla y León</u>
 
 	(Pendiente incluir)
 
