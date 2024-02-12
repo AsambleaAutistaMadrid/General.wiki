@@ -1,3 +1,5 @@
+## ⚠️<b>​¡AVISO!</b>⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
 # Sobre ir a terapia
 Lo socialmente aceptado cuando queremos acudir a une psicologue, psiquiatra, etc es que:
 
