@@ -1,3 +1,5 @@
+## ⚠️<b>​¡AVISO!</b>⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
 <!-- Copia pega para editores markdown  -->
 <!-- |   Nombre de tarea    |  1  |  2  | 3   |  4  |  5 | 6 | -->
 <!-- |                      |     |     |     |     |    |   | -->
