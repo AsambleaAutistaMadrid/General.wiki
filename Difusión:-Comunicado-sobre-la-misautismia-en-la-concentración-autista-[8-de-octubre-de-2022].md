@@ -1,3 +1,5 @@
+## ⚠️<b>​¡AVISO!</b>⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
 Desde la Asamblea Autista Madrid queremos exponer la misautismia acaecida y sufrida por varies compas activistas autistas durante la concentración del 8 de octubre:
 
 - La falta de transparencia de la organización (no anunciar el programa hasta el día anterior, no permitir comentarios en RRSS, etc.) es en sí una misautismia muy grave teniendo en cuenta el hecho de que muches autistas necesitamos saber con detalle el programa de la concentración para poder participar.
