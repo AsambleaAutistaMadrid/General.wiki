@@ -1,3 +1,5 @@
+## ⚠️<b>​¡AVISO!</b>⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
 # [Tabla de contenidos](#Tabla-de-contenidos)
 <!-- MarkdownTOC -->
 1. [Nuevo procedimiento](#nuevo-procedimiento-ir-arriba)
