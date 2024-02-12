@@ -1,3 +1,5 @@
+## ⚠️<b>​¡AVISO!</b>⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
 # Tabla de contenidos
 1. [Burnout](#Burnout)
     * [Protocolo](#Protocolo-1)
