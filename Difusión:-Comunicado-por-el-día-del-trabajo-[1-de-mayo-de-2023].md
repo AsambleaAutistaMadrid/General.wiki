@@ -1,3 +1,5 @@
+## ⚠️<b>​¡AVISO!</b>⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
 Con motivo del día 1 de Mayo, día Internacional del Trabajo, la `Asamblea Autista de Madrid` en colaboración con la `Asamblea Autista de Castilla y León`, queremos denunciar la precaria situación que sufren a nivel laboral las personas autistas, las cuales, junto con otros colectivos de personas con discapacidad, se han visto desde el punto de vista capitalista, como **mano de obra no productiva**, y han sido relegadas a la **psiquiatrización** y la **eugenesia** para producir más. Otras personas autistas que se podían considerar **"de alto funcionamiento"** han sido explotadas y puesto en riesgo su salud cuando esta se encontraba al límite. Es por ello que queremos reivindicar los siguientes puntos: 
 
 1. ## Denunciar el difícil acceso al mercado laboral
