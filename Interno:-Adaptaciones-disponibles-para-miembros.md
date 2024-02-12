@@ -1,3 +1,5 @@
+## ⚠️<b>​¡AVISO!</b>⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
 Desde la asamblea queremos que todes les miembros estén comodes y que puedan asistir a nuestras reuniones y participar en nuestras dinamicas de la forma mas segura, inclusiva y tranquila posible. Por ello, elaboramos una lista de adaptaciones para que cualquiera que pueda necesitar ayuda sepa que las puede pedir. Si no están en esta lista, comunicadlo y veremos que podemos hacer.
 
 # Auditivas
