@@ -1,3 +1,5 @@
+## ⚠️<b>​¡AVISO!</b>⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
 
 # Consejos para sobrevivir en el trabajo como persona autista:
 1.  **<u>Sindicarse</u>**. Es recomendable siempre estar inscrite a un sindicato al entrar o conocer la estructura sindical de tu empresa. En algún momento si tienes un despido ilegal o estás sufriendo abuso por parte de la empresa, será el primer lugar al que deberías acudir para tener orientación laboral. En España los sindicatos mayoritarios no protegen a le trabajadore,  así que busca otro que no tenga subvenciones del estado ni esté metido en líos de corrupción. Además si participas en sindicato podrás socializar y aprender sobre legislación laboral y probablemente puedas confiar mas que en otros entornos. Por otra parte, si haces declaración de la renta, las cuotas sindicales se devuelven en la declaración de la renta (casilla 14).
