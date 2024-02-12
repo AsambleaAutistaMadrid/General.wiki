@@ -1,3 +1,5 @@
+## ⚠️<b>​¡AVISO!</b>⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
 # Estructura de una bienvenida
 En una bienvenida se deben presentar las siguientes partes:
 1. Los principios de la asamblea.
