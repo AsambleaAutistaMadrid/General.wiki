@@ -1,10 +1,10 @@
 <h1 align="center">
 <img alt="logo-asamblea-autista" src="https://user-images.githubusercontent.com/8699204/228946416-4e37b874-e92d-4480-a749-a91d614b250f.png">
 Asamblea autista de Madrid :rainbow_flag: :infinity: :sparkles:
-⚠️​¡AVISO!⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
 </h1>
 
-
+⚠️​¡AVISO!⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
 
 # Tabla de contenidos
 1. [Bienvenida](#bienvenidabienvenidobienvenide)
