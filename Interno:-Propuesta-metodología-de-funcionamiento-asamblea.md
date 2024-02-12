@@ -1,3 +1,5 @@
+## ⚠️<b>​¡AVISO!</b>⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
 Antes de empezar a trabajar la metodología asamblearia que queremos
 poner en práctica debemos conocer los conceptos básicos como el consenso
 y el disenso (tanto quienes vayan a llevar la moderación como todas las
