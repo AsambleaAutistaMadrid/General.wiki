@@ -1,3 +1,5 @@
+## ⚠️<b>​¡AVISO!</b>⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
 # Testimonios
 Estela (nombre ficticio) tuvo que irse de casa sin haber podido acabar los estudios por el maltrato familiar sufrido por ser neurodivergente, disca y queer. Hoy vive entre trabajos precarios, haciendo cuentas de cuantos meses puede seguir manteniendo la dignidad de tener una vivienda precaria en vez de subsistir en recursos sociales bastante turbios sin garantías de poder retomar su vida. Sueña con poder unirse al sistema de alguna manera. Tiene que denunciar a todas las entidades legales por las que pasa.
 
