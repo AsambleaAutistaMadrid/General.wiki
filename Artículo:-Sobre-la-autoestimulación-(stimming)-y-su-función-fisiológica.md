@@ -1,3 +1,5 @@
+## ⚠️<b>​¡AVISO!</b>⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
 Desde hace tiempo, en la comunidad autista defendemos el "stimming" (movimientos repetitivos) como una forma de regular la ansiedad. Sin embargo, aunque esto puede ser correcto, es incompleto.
 
 Antes de continuar cabe decir que en el DAH (déficit de atención e hiperactividad)/RAVE también aparecen STIMS teniendo muy probablemente la misma explicación fisiológica. En dicha explicación cobra una gran importancia las neuronas del cerebro que se ocupan de medir el tiempo, el espacio y la velocidad en la ejecución de diferentes actos motores. Estas neuronas se encuentran en el área motora suplementaria (AMS), la cual tiene la función de actuar como un “marcapasos” cerebral, es decir, se dedica a medir el tiempo calculando el timing para un acto motor adecuado. También intervienen otras áreas cerebrales como los núcleos basales, el cerebelo o los sistemas sensoriales y propioceptivos. Estas estructuras se encargan de dar la información necesaria a la AMS para elaborar un timing neuronal.
