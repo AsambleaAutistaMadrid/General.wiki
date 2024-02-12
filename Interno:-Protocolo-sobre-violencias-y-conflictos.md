@@ -1,3 +1,5 @@
+## ⚠️<b>​¡AVISO!</b>⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
 # Denuncias de violencia o conflicto
 
 En caso de denuncia de violencia o conflicto se puede:
