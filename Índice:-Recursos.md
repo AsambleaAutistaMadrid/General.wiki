@@ -1,4 +1,7 @@
 ## :sos: [Recursos](Índice%3A-Recursos)
+
+## ⚠️<b>​¡AVISO!</b>⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
 1. :people_hugging: [Grupos de apoyo mutuo individual y colectivo](./Recurso%3A-Grupos-de-apoyo-mutuo-individual-y-colectivo)
 1. :infinity: [**Autodiagnóstico**](./Recurso%3A-Autodiagnóstico)
     * :memo: [**Guía de autodiagnóstico de autismo**](./Recurso%3A-Guía-de-autodiagnóstico-de-autismo-para-documentación-y-autoanálisis.-[Incluye-plantilla-rellenable])
