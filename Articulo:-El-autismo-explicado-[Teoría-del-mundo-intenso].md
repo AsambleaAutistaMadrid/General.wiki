@@ -1,3 +1,5 @@
+## ⚠️<b>​¡AVISO!</b>⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
 # Presentación
 El autismo es muy complejo, se cree que hay una variedad de entre 600 y 1.200 genes diferentes en una persona autista, y estamos muy lejos de conocerlos a fondo por lo que todo lo que se diga es teorizar.  
 
