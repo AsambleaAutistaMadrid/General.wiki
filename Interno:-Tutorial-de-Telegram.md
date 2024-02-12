@@ -1,3 +1,5 @@
+## ⚠️<b>​¡AVISO!</b>⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
 # Instalación
 Para instalar `Telegram` necesitarás tener un teléfono o un ordenador.
 Es totalmente compatible e independiente del teléfono.
