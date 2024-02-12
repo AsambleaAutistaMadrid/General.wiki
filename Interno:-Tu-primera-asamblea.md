@@ -1,3 +1,5 @@
+## ⚠️<b>​¡AVISO!</b>⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
 # Proceso de entrada
 ## Conócenos primero 
 1. Es recomendable que te pases por nuestro :house: [grupo de bienvenida](https://t.me/asambleautistamadrid) para facilitar la comunicación pero no es necesario.  
