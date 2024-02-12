@@ -1,3 +1,5 @@
+## ⚠️<b>​¡AVISO!</b>⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
 
 | Nombre | :mag: Especialidad(es) | :envelope: Contacto | :building_construction: Empresa<br/>/Asociación | :round_pushpin:  Dirección | :link: Enlace | :earth_africa: ¿Hace<br/>online? | :brain: ¿Es neurodivergente? |
 | -------------------------- | ----------------- | ------------------------------- | --------- | ------ | ---------- | ---------- | ---------- 
