@@ -1,4 +1,4 @@
-⚠️​¡AVISO!⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+## ⚠️<b>​¡AVISO!</b>⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
 
 # [Tabla de contenidos](#Tabla-de-contenidos)
 1. [Grupo de Telegram de autodiagnóstico](#-invitación-a-grupo-de-autodiagnóstico-en-telegram)
