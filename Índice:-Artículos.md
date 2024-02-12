@@ -1,3 +1,5 @@
+## ⚠️<b>​¡AVISO!</b>⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
 ## :newspaper: [Artículos](Índice%3A-Artículos)
 * [**Antipsiquiatria** y autogestión de la neurodiversidad](./Articulo%3A-Antipsiquiatria-y-autogestión-de-la-neurodiversidad)
 * [El **autismo explicado** [Teoría del mundo intenso]](./Articulo%3A-El-autismo-explicado-[Teoría-del-mundo-intenso])
