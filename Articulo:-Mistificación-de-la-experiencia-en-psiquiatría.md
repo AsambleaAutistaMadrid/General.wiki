@@ -1,3 +1,5 @@
+## ⚠️<b>​¡AVISO!</b>⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
 # Explicación 
 La **mistificación de la experiencia** (concepto aportado por R. Laing) es una forma de establecer una relación de poder unilateral, en la que una persona pretende tener poder sobre otra mediante la **negación de sus experiencias**: "Lo que estás diciendo no lo piensas realmente, aunque tú no te des cuenta...", que incluso puede llegar a negar no sólo lo pensado, sino las acciones mismas - unes neidres que niegan que sea cierto que su hija sea trans, como la hija ha manifestado, porque es demasiado pequeña para saber esas cosas.
 Este tipo de situaciones son las realmente esquizogénicas y generan paranoia, depresión y ansiedad en quienes las reciben ya que las posicionan en una posición sin salida, de la cual intentarán escapar por insoportable, por ejemplo, con el viaje psicótico; este implica situarse en otra "realidad", a veces no compartida y en la mayoría de ocasiones sufriente, en la que se puede quedar empantanade si no se encuentra un final conclusivo y/o una forma de entrar y salir a voluntad.
