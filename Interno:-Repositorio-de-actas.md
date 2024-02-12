@@ -1,3 +1,5 @@
+## ⚠️<b>​¡AVISO!</b>⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
 ### 🗓️ **PRÓXIMA ASAMBLEA**: 20 de agosto
 
 #### <u>Puntos previamente enunciados que quedan por resolver: </u>
