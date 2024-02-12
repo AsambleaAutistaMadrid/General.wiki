@@ -1,4 +1,4 @@
-⚠️​¡AVISO!⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+⚠️**​¡AVISO!**⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
 
 # Madrid
 
