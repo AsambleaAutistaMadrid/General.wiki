@@ -3,6 +3,8 @@
 Asamblea autista de Madrid :rainbow_flag: :infinity: :sparkles:
 </h1>
 
+⚠️​¡AVISO!⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
 # Tabla de contenidos
 1. [Bienvenida](#bienvenidabienvenidobienvenide)
 1. [¿Como participar?](#Como-participar-ir-arriba)
