@@ -1,4 +1,8 @@
 ## Enlaces
+
+⚠️​¡AVISO!⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
+
 | Nombre | :link: Enlace | Descripción y función del grupo |
 | ------------------ | ------ | -------- |
 | **[RECOMENDADO]**<br/>:open_file_folder: Carpeta de Telegram <u>**<br/>con todos los grupos**</u>| ![Logo de Telegram][1] [[Carpeta de grupos]](https://t.me/addlist/fNCxtyzrCeNjY2Y0)| Carpeta que incluye todos los grupos de apoyo y bienvenida agrupados. |
