@@ -1,3 +1,5 @@
+## ⚠️<b>​¡AVISO!</b>⚠️​ Nos hemos mudado de web, ahora estamos en [https://asambleautista.noblogs.org/](https://asambleautista.noblogs.org/)
+
 Este 2 de Abril, Día Mundial de la Visibilización Autista, hemos conseguido un gran
 avance para toda la comunidad autista, ya que, con ayuda del Instituto de la
 Neurodivergencia (ION), la ONU se ha posicionado a favor del paradigma de la
